@@ -1865,14 +1865,14 @@
     "kind": "pictogram"
   },
   "clinic": {
-    "src": "visual/icons/1F3E5.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/community-clinic.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "doctor": {
-    "src": "visual/icons/1F9D1-200D-2695-FE0F.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/jobs-doctor.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "appointment": {
     "src": "visual/icons/1F4C5.svg",
@@ -2946,6 +2946,136 @@
   },
   "website": {
     "src": "visual/custom/technology-website.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "airplane": {
+    "src": "visual/lexiarcade/airplane.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "firefighter": {
+    "src": "visual/custom/jobs-firefighter.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "chef": {
+    "src": "visual/custom/jobs-chef.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "mechanic": {
+    "src": "visual/custom/jobs-mechanic.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "librarian": {
+    "src": "visual/custom/jobs-librarian.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "dentist": {
+    "src": "visual/custom/jobs-dentist.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "artist": {
+    "src": "visual/custom/jobs-artist.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "pilot": {
+    "src": "visual/custom/jobs-pilot.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "calendar": {
+    "src": "visual/custom/dates-calendar.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "watch": {
+    "src": "visual/custom/dates-watch.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "deadline": {
+    "src": "visual/custom/dates-deadline.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "week": {
+    "src": "visual/custom/dates-week.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "day": {
+    "src": "visual/custom/dates-day.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "weekend": {
+    "src": "visual/custom/dates-weekend.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "traffic": {
+    "src": "visual/custom/directions-traffic.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "crossing": {
+    "src": "visual/custom/directions-crossing.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "sidewalk": {
+    "src": "visual/custom/directions-sidewalk.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "road": {
+    "src": "visual/custom/directions-road.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "arrow": {
+    "src": "visual/custom/directions-arrow.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "fire": {
+    "src": "visual/custom/community-fire.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "ambulance": {
+    "src": "visual/custom/community-ambulance.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "paramedic": {
+    "src": "visual/custom/community-paramedic.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "volunteer": {
+    "src": "visual/custom/community-volunteer.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "police": {
+    "src": "visual/custom/jobs-police.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "january": {
+    "src": "visual/custom/dates-january.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "december": {
+    "src": "visual/custom/dates-december.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   }

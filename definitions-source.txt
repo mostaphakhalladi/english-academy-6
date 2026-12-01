@@ -1152,3 +1152,98 @@ responsibly|In a careful way that considers effects on others and safety.|بطر
 nervous|Feeling worried or not relaxed about something that may happen.|يشعر بالقلق أو عدم الارتياح بشأن شيء قد يحدث.
 proud|Feeling pleased about something you or someone else has done.|يشعر بالسعادة والاعتزاز بشيء قمت به أو قام به شخص آخر.
 group|A number of people or things considered together.|عدد من الأشخاص أو الأشياء يُنظر إليهم معًا.
+firefighter|A person trained to stop fires and rescue people.|شخص مدرّب على إخماد الحرائق وإنقاذ الناس.
+emergencies|Serious unexpected situations that need quick action.|مواقف خطيرة وغير متوقعة تتطلب تدخلاً سريعًا.
+neighbour|A person who lives near you.|شخص يسكن بالقرب منك.
+chef|A professional cook, especially in a restaurant.|طاهٍ محترف، خاصة في مطعم.
+police|The people and organization responsible for enforcing the law.|الأشخاص والمؤسسة المسؤولة عن تطبيق القانون.
+officer|A person with an official position, such as a police officer.|شخص يشغل منصبًا رسميًا، مثل شرطي.
+neighbourhood|An area of a town or city where people live.|منطقة في مدينة أو بلدة يسكن فيها الناس.
+farm|A place where crops are grown or animals are raised.|مكان تُزرع فيه المحاصيل أو تُربّى فيه الحيوانات.
+mechanic|A person who repairs machines or vehicles.|شخص يصلح الآلات أو المركبات.
+repairs|Fixes something that is broken or damaged.|يصلح شيئًا معطلاً أو تالفًا.
+cars|Road vehicles with an engine, usually carrying a small number of people.|مركبات تسير على الطرق ولها محرك وتنقل عادة عددًا قليلاً من الأشخاص.
+buses|Large road vehicles that carry many passengers.|مركبات كبيرة تنقل عددًا كبيرًا من الركاب.
+librarian|A person who works in a library and helps people find information and books.|شخص يعمل في مكتبة ويساعد الناس في العثور على الكتب والمعلومات.
+people's|Belonging to or relating to people.|ما يخص الناس أو يتعلق بهم.
+artist|A person who creates art, such as pictures or sculptures.|شخص يبدع أعمالاً فنية مثل الصور أو المنحوتات.
+creates|Makes something new.|يصنع شيئًا جديدًا.
+designs|Plans or creates how something will look or work.|يخطط أو يبتكر شكل شيء أو طريقة عمله.
+pilot|A person trained to fly an aircraft.|شخص مدرّب على قيادة طائرة.
+flies|Travels through the air, or controls an aircraft.|يتنقل في الجو أو يقود طائرة.
+airplane|A powered flying vehicle with wings.|مركبة تطير بمحرك وأجنحة.
+builder|A person whose work is building houses or other structures.|شخص يعمل في بناء المنازل أو المنشآت.
+constructs|Builds something by putting parts together.|يبني شيئًا بجمع أجزائه.
+houses|Buildings where people live.|مبانٍ يسكن فيها الناس.
+schools|Places where students learn.|أماكن يتعلم فيها التلاميذ.
+scientist|A person who studies the natural world using evidence and experiments.|شخص يدرس العالم الطبيعي باستخدام الأدلة والتجارب.
+studies|Learns about a subject carefully; also school work.|يتعلم موضوعًا بعناية؛ وقد تعني الدروس أيضًا.
+photographer|A person who takes photographs as a job or hobby.|شخص يلتقط الصور كمهنة أو هواية.
+moments|Short periods of time or special occasions.|فترات قصيرة من الزمن أو مناسبات مميزة.
+become|To begin to be something different.|أن يصبح شيئًا مختلفًا.
+veterinarian|A doctor who treats animals.|طبيب يعالج الحيوانات.
+engineer|A person who designs or builds machines, systems or structures.|شخص يصمم أو يبني آلات أو أنظمة أو منشآت.
+requires|Needs something in order to happen or work.|يحتاج إلى شيء لكي يحدث أو يعمل.
+workers|People who do a job or work.|أشخاص يؤدون عملاً أو وظيفة.
+safety|The condition of being protected from danger or harm.|حالة الحماية من الخطر أو الأذى.
+equipment|Tools or objects needed for a particular activity or job.|أدوات أو أشياء لازمة لنشاط أو عمل معين.
+quarter|One of four equal parts; in time, fifteen minutes.|واحد من أربعة أجزاء متساوية؛ وفي الوقت تعني خمس عشرة دقيقة.
+meeting|A planned gathering of people to talk or work together.|اجتماع مخطط له ليتحدث الناس أو يعملوا معًا.
+half|One of two equal parts.|واحد من جزأين متساويين.
+slow|Moving or working at a low speed.|يتحرك أو يعمل بسرعة قليلة.
+twelfth|The position or number after eleventh.|الترتيب أو العدد الذي يأتي بعد الحادي عشر.
+december|The twelfth month of the year.|الشهر الثاني عشر من السنة.
+thursday|The day of the week between Wednesday and Friday.|يوم من أيام الأسبوع بين الأربعاء والجمعة.
+february|The second month of the year.|الشهر الثاني من السنة.
+january|The first month of the year.|الشهر الأول من السنة.
+june|The sixth month of the year.|الشهر السادس من السنة.
+deadline|The latest time or date by which something must be done.|آخر وقت أو تاريخ يجب إنجاز شيء قبله.
+been|A form of the verb be, used with have or has.|صيغة من الفعل be تُستخدم مع have أو has.
+moved|Changed position or place; past form of move.|غيّر مكانه أو موضعه؛ صيغة الماضي من move.
+calendar|A chart that shows days, weeks and months.|جدول يعرض الأيام والأسابيع والأشهر.
+making|The act of creating or doing something.|عملية صنع شيء أو القيام به.
+plans|Ideas about what someone intends to do.|أفكار حول ما ينوي شخص القيام به.
+remind|To help someone remember something.|مساعدة شخص على تذكّر شيء.
+plan|To decide what to do; an organized idea for the future.|يقرر ما يجب فعله؛ أو فكرة منظمة للمستقبل.
+supermarket|A large shop where people buy food and household items.|متجر كبير يشتري منه الناس الطعام والأغراض المنزلية.
+north|The direction toward the top of most maps.|الاتجاه نحو أعلى معظم الخرائط.
+arrow|A sign shaped like a line with a pointed end showing direction.|علامة على شكل خط برأس مدبب تشير إلى الاتجاه.
+shows|Makes something visible or gives information.|يجعل شيئًا مرئيًا أو يقدم معلومات.
+entrance|A place or door through which people enter.|مكان أو باب يدخل منه الناس.
+shortest|Having less length or distance than the others.|أقل طولاً أو مسافة من غيره.
+route|A way or path used to travel from one place to another.|طريق يُستخدم للانتقال من مكان إلى آخر.
+signal|A sign, light or sound that gives information or instructions.|علامة أو ضوء أو صوت يقدم معلومات أو تعليمات.
+signs|Symbols or notices that give information or directions.|رموز أو لافتات تقدم معلومات أو إرشادات.
+building|A structure with walls and a roof.|منشأة لها جدران وسقف.
+offers|Makes something available to someone.|يتيح شيئًا لشخص ما.
+accepts|Takes or agrees to receive something.|يوافق على أخذ شيء أو استلامه.
+volunteer|A person who helps without being paid.|شخص يساعد دون أن يتقاضى أجرًا.
+guard|A person who protects or watches a place or people.|شخص يحمي مكانًا أو أشخاصًا ويراقبهم.
+paramedic|A trained medical worker who gives emergency care.|عامل صحي مدرّب يقدم الرعاية الطبية الطارئة.
+ambulance|A special vehicle that takes sick or injured people to hospital.|مركبة خاصة تنقل المرضى أو المصابين إلى المستشفى.
+social|Relating to people living and working together in a community.|ما يتعلق بالناس الذين يعيشون ويعملون معًا في مجتمع.
+worker|A person who does a job or performs work.|شخص يؤدي وظيفة أو عملاً.
+families|Groups of people related to one another.|مجموعات من الأشخاص تربطهم صلة قرابة.
+local|Relating to a nearby area or community.|ما يتعلق بمنطقة قريبة أو بمجتمع محلي.
+visitors|People who go to a place for a short time.|أشخاص يذهبون إلى مكان لفترة قصيرة.
+recyclable|Able to be processed and used again.|يمكن معالجته واستخدامه مرة أخرى.
+service|Help or work provided to people; also a public facility.|مساعدة أو عمل يقدم للناس؛ وقد يعني مرفقًا عامًا.
+report|To tell someone officially about a problem or event.|إبلاغ شخص رسميًا عن مشكلة أو حدث.
+streetlight|A light placed beside a street to illuminate it at night.|مصباح يوضع بجانب الطريق لإنارته ليلاً.
+organizing|Planning and arranging an activity or event.|التخطيط لنشاط أو حدث وترتيبه.
+cleanup|An activity in which people clean an area together.|نشاط ينظف فيه الناس منطقة معًا.
+volunteered|Offered to help without being asked or paid.|عرض المساعدة دون طلب أو أجر.
+event|Something planned that happens at a particular time or place.|شيء مخطط يحدث في وقت أو مكان معين.
+contribute|To give help, time or ideas to achieve something.|تقديم المساعدة أو الوقت أو الأفكار لتحقيق شيء.
+collected|Gathered things together; past form of collect.|جمع أشياء معًا؛ صيغة الماضي من collect.
+donations|Money or objects given to help people or an organization.|أموال أو أشياء تُقدّم لمساعدة أشخاص أو مؤسسة.
+danger|A situation that could cause harm or injury.|حالة قد تسبب أذى أو إصابة.
+register|To put a name on an official list or record information.|إضافة اسم إلى قائمة رسمية أو تسجيل معلومات.
+emergency|A serious situation that needs immediate action.|حالة خطيرة تتطلب تدخلاً فورياً.
+activity|Something that people do, often for learning, work or fun.|شيء يفعله الناس غالبًا للتعلم أو العمل أو الترفيه.
+lists|Names or items written one after another; also means to display items.|أسماء أو عناصر مكتوبة واحدًا تلو الآخر؛ وتعني أيضًا يعرض العناصر.
+
+watch|A small device worn on the wrist that shows the time.|جهاز صغير يُلبس على المعصم لعرض الوقت.
+week|A period of seven days.|مدة تتكون من سبعة أيام.
+day|A period of twenty-four hours, or the time when it is light outside.|مدة أربع وعشرين ساعة، أو الوقت الذي يكون فيه الجو مضيئًا.
+weekend|Saturday and Sunday, or the days when many people do not work or go to school.|السبت والأحد، أو الأيام التي لا يعمل أو يدرس فيها كثير من الناس.

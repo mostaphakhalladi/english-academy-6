@@ -10593,5 +10593,525 @@
         "section": "Décrire la technologie"
       }
     ]
+  },
+  {
+    "name": "Jobs & Professions — Les métiers",
+    "items": [
+      {
+        "en": "My aunt is a nurse at the city hospital.",
+        "fr": "Ma tante est infirmière à l’hôpital de la ville.",
+        "section": "Les métiers à l’école et dans la communauté"
+      },
+      {
+        "en": "A firefighter helps people during emergencies.",
+        "fr": "Un pompier aide les gens pendant les urgences.",
+        "section": "Les métiers à l’école et dans la communauté"
+      },
+      {
+        "en": "My neighbour works as a chef in a restaurant.",
+        "fr": "Mon voisin travaille comme chef cuisinier dans un restaurant.",
+        "section": "Les métiers à l’école et dans la communauté"
+      },
+      {
+        "en": "The police officer keeps our neighbourhood safe.",
+        "fr": "Le policier veille à la sécurité de notre quartier.",
+        "section": "Les métiers à l’école et dans la communauté"
+      },
+      {
+        "en": "A teacher helps students learn new things.",
+        "fr": "Un enseignant aide les élèves à apprendre de nouvelles choses.",
+        "section": "Les métiers à l’école et dans la communauté"
+      },
+      {
+        "en": "The doctor works at a clinic.",
+        "fr": "Le médecin travaille dans une clinique.",
+        "section": "Les lieux de travail"
+      },
+      {
+        "en": "A farmer grows food on a farm.",
+        "fr": "Un agriculteur cultive des aliments dans une ferme.",
+        "section": "Les lieux de travail"
+      },
+      {
+        "en": "The mechanic repairs cars and buses.",
+        "fr": "Le mécanicien répare les voitures et les autobus.",
+        "section": "Les lieux de travail"
+      },
+      {
+        "en": "The librarian helps us find books.",
+        "fr": "Le bibliothécaire nous aide à trouver des livres.",
+        "section": "Les lieux de travail"
+      },
+      {
+        "en": "A dentist takes care of people's teeth.",
+        "fr": "Un dentiste prend soin des dents des gens.",
+        "section": "Les lieux de travail"
+      },
+      {
+        "en": "An artist creates pictures and designs.",
+        "fr": "Un artiste crée des images et des dessins.",
+        "section": "Les compétences et les tâches"
+      },
+      {
+        "en": "The pilot flies an airplane.",
+        "fr": "Le pilote conduit un avion.",
+        "section": "Les compétences et les tâches"
+      },
+      {
+        "en": "A builder constructs houses and schools.",
+        "fr": "Un constructeur bâtit des maisons et des écoles.",
+        "section": "Les compétences et les tâches"
+      },
+      {
+        "en": "The scientist studies how the world works.",
+        "fr": "Le scientifique étudie le fonctionnement du monde.",
+        "section": "Les compétences et les tâches"
+      },
+      {
+        "en": "A photographer takes pictures of special moments.",
+        "fr": "Un photographe prend des photos de moments spéciaux.",
+        "section": "Les compétences et les tâches"
+      },
+      {
+        "en": "What would you like to be when you grow up?",
+        "fr": "Que voudrais-tu devenir quand tu seras grand ?",
+        "section": "Parler des métiers"
+      },
+      {
+        "en": "I would like to become a veterinarian.",
+        "fr": "J’aimerais devenir vétérinaire.",
+        "section": "Parler des métiers"
+      },
+      {
+        "en": "My brother wants to be an engineer.",
+        "fr": "Mon frère veut devenir ingénieur.",
+        "section": "Parler des métiers"
+      },
+      {
+        "en": "She is interested in helping animals.",
+        "fr": "Elle s’intéresse aux soins des animaux.",
+        "section": "Parler des métiers"
+      },
+      {
+        "en": "Every job requires different skills.",
+        "fr": "Chaque métier demande des compétences différentes.",
+        "section": "Parler des métiers"
+      },
+      {
+        "en": "My father starts work at eight o'clock.",
+        "fr": "Mon père commence à travailler à huit heures.",
+        "section": "Le travail et les responsabilités"
+      },
+      {
+        "en": "The workers wear safety equipment.",
+        "fr": "Les travailleurs portent de l’équipement de sécurité.",
+        "section": "Le travail et les responsabilités"
+      },
+      {
+        "en": "A team works together to finish a project.",
+        "fr": "Une équipe travaille ensemble pour terminer un projet.",
+        "section": "Le travail et les responsabilités"
+      },
+      {
+        "en": "People should respect every honest job.",
+        "fr": "Les gens devraient respecter chaque métier honnête.",
+        "section": "Le travail et les responsabilités"
+      },
+      {
+        "en": "I want a job where I can help others.",
+        "fr": "Je veux un métier où je peux aider les autres.",
+        "section": "Le travail et les responsabilités"
+      }
+    ]
+  },
+  {
+    "name": "Time & Dates — L’heure et les dates",
+    "items": [
+      {
+        "en": "It is a quarter past seven.",
+        "fr": "Il est sept heures et quart.",
+        "section": "Dire l’heure"
+      },
+      {
+        "en": "The meeting starts at half past nine.",
+        "fr": "La réunion commence à neuf heures et demie.",
+        "section": "Dire l’heure"
+      },
+      {
+        "en": "My watch is five minutes slow.",
+        "fr": "Ma montre retarde de cinq minutes.",
+        "section": "Dire l’heure"
+      },
+      {
+        "en": "What time does the library close?",
+        "fr": "À quelle heure la bibliothèque ferme-t-elle ?",
+        "section": "Dire l’heure"
+      },
+      {
+        "en": "We have fifteen minutes before the bus arrives.",
+        "fr": "Nous avons quinze minutes avant l’arrivée de l’autobus.",
+        "section": "Dire l’heure"
+      },
+      {
+        "en": "My birthday is on the twelfth of May.",
+        "fr": "Mon anniversaire est le douze mai.",
+        "section": "Les jours, les mois et les dates"
+      },
+      {
+        "en": "Today is the first day of December.",
+        "fr": "Aujourd’hui est le premier jour de décembre.",
+        "section": "Les jours, les mois et les dates"
+      },
+      {
+        "en": "Our school trip is next Thursday.",
+        "fr": "Notre sortie scolaire est jeudi prochain.",
+        "section": "Les jours, les mois et les dates"
+      },
+      {
+        "en": "February usually has twenty-eight days.",
+        "fr": "Février compte habituellement vingt-huit jours.",
+        "section": "Les jours, les mois et les dates"
+      },
+      {
+        "en": "The year begins in January.",
+        "fr": "L’année commence en janvier.",
+        "section": "Les jours, les mois et les dates"
+      },
+      {
+        "en": "Write the date at the top of the page.",
+        "fr": "Écris la date en haut de la page.",
+        "section": "Le calendrier et les événements"
+      },
+      {
+        "en": "The concert takes place on Saturday evening.",
+        "fr": "Le concert a lieu samedi soir.",
+        "section": "Le calendrier et les événements"
+      },
+      {
+        "en": "We celebrate the end of the school year in June.",
+        "fr": "Nous célébrons la fin de l’année scolaire en juin.",
+        "section": "Le calendrier et les événements"
+      },
+      {
+        "en": "The deadline is two days from now.",
+        "fr": "La date limite est dans deux jours.",
+        "section": "Le calendrier et les événements"
+      },
+      {
+        "en": "Our appointment has been moved to Monday.",
+        "fr": "Notre rendez-vous a été déplacé à lundi.",
+        "section": "Le calendrier et les événements"
+      },
+      {
+        "en": "I practise the piano three times a week.",
+        "fr": "Je pratique le piano trois fois par semaine.",
+        "section": "La fréquence et la durée"
+      },
+      {
+        "en": "The film lasts about two hours.",
+        "fr": "Le film dure environ deux heures.",
+        "section": "La fréquence et la durée"
+      },
+      {
+        "en": "She usually arrives ten minutes early.",
+        "fr": "Elle arrive habituellement dix minutes à l’avance.",
+        "section": "La fréquence et la durée"
+      },
+      {
+        "en": "We have a short break between lessons.",
+        "fr": "Nous avons une courte pause entre les cours.",
+        "section": "La fréquence et la durée"
+      },
+      {
+        "en": "I have never missed my English class.",
+        "fr": "Je n’ai jamais manqué mon cours d’anglais.",
+        "section": "La fréquence et la durée"
+      },
+      {
+        "en": "Let's check the calendar before making plans.",
+        "fr": "Vérifions le calendrier avant de faire des projets.",
+        "section": "Organiser son temps"
+      },
+      {
+        "en": "I need an hour to finish my homework.",
+        "fr": "J’ai besoin d’une heure pour terminer mes devoirs.",
+        "section": "Organiser son temps"
+      },
+      {
+        "en": "Please remind me about the appointment tomorrow.",
+        "fr": "Rappelle-moi le rendez-vous de demain, s’il te plaît.",
+        "section": "Organiser son temps"
+      },
+      {
+        "en": "We must arrive on time for the exam.",
+        "fr": "Nous devons arriver à l’heure à l’examen.",
+        "section": "Organiser son temps"
+      },
+      {
+        "en": "I plan my week every Sunday.",
+        "fr": "Je planifie ma semaine chaque dimanche.",
+        "section": "Organiser son temps"
+      }
+    ]
+  },
+  {
+    "name": "Directions & Places — Les directions et les lieux",
+    "items": [
+      {
+        "en": "Excuse me, how can I get to the library?",
+        "fr": "Excusez-moi, comment puis-je aller à la bibliothèque ?",
+        "section": "Demander son chemin"
+      },
+      {
+        "en": "Is the bus station near here?",
+        "fr": "La gare routière est-elle près d’ici ?",
+        "section": "Demander son chemin"
+      },
+      {
+        "en": "Could you show me the way to the museum?",
+        "fr": "Pourriez-vous m’indiquer le chemin du musée ?",
+        "section": "Demander son chemin"
+      },
+      {
+        "en": "Which street should I take?",
+        "fr": "Quelle rue dois-je prendre ?",
+        "section": "Demander son chemin"
+      },
+      {
+        "en": "How far is the sports centre from here?",
+        "fr": "À quelle distance le centre sportif se trouve-t-il d’ici ?",
+        "section": "Demander son chemin"
+      },
+      {
+        "en": "Go straight ahead for two blocks.",
+        "fr": "Continue tout droit pendant deux pâtés de maisons.",
+        "section": "Donner des directions"
+      },
+      {
+        "en": "Turn left at the traffic lights.",
+        "fr": "Tourne à gauche aux feux de circulation.",
+        "section": "Donner des directions"
+      },
+      {
+        "en": "Cross the street at the pedestrian crossing.",
+        "fr": "Traverse la rue au passage piéton.",
+        "section": "Donner des directions"
+      },
+      {
+        "en": "The post office is opposite the bank.",
+        "fr": "Le bureau de poste est en face de la banque.",
+        "section": "Donner des directions"
+      },
+      {
+        "en": "Walk past the supermarket and turn right.",
+        "fr": "Passe devant le supermarché et tourne à droite.",
+        "section": "Donner des directions"
+      },
+      {
+        "en": "The playground is behind the school.",
+        "fr": "Le terrain de jeu est derrière l’école.",
+        "section": "Situer les lieux"
+      },
+      {
+        "en": "The pharmacy is between the bakery and the bank.",
+        "fr": "La pharmacie est entre la boulangerie et la banque.",
+        "section": "Situer les lieux"
+      },
+      {
+        "en": "Our house is at the end of this street.",
+        "fr": "Notre maison se trouve au bout de cette rue.",
+        "section": "Situer les lieux"
+      },
+      {
+        "en": "The museum is across from the town hall.",
+        "fr": "Le musée est de l’autre côté de la rue, en face de l’hôtel de ville.",
+        "section": "Situer les lieux"
+      },
+      {
+        "en": "There is a bridge over the river.",
+        "fr": "Il y a un pont au-dessus de la rivière.",
+        "section": "Situer les lieux"
+      },
+      {
+        "en": "Look at the map before you leave.",
+        "fr": "Regarde la carte avant de partir.",
+        "section": "Lire une carte"
+      },
+      {
+        "en": "The north arrow is at the top of the map.",
+        "fr": "La flèche du nord se trouve en haut de la carte.",
+        "section": "Lire une carte"
+      },
+      {
+        "en": "The blue line shows the river.",
+        "fr": "La ligne bleue représente la rivière.",
+        "section": "Lire une carte"
+      },
+      {
+        "en": "We are standing near the main entrance.",
+        "fr": "Nous sommes près de l’entrée principale.",
+        "section": "Lire une carte"
+      },
+      {
+        "en": "The shortest route takes about ten minutes.",
+        "fr": "Le chemin le plus court prend environ dix minutes.",
+        "section": "Lire une carte"
+      },
+      {
+        "en": "Wait for the green pedestrian signal.",
+        "fr": "Attends le feu vert pour les piétons.",
+        "section": "Se déplacer en sécurité"
+      },
+      {
+        "en": "Use the sidewalk instead of walking in the road.",
+        "fr": "Utilise le trottoir plutôt que de marcher sur la chaussée.",
+        "section": "Se déplacer en sécurité"
+      },
+      {
+        "en": "Look both ways before crossing.",
+        "fr": "Regarde des deux côtés avant de traverser.",
+        "section": "Se déplacer en sécurité"
+      },
+      {
+        "en": "Follow the signs inside the building.",
+        "fr": "Suis les panneaux à l’intérieur du bâtiment.",
+        "section": "Se déplacer en sécurité"
+      },
+      {
+        "en": "Stay with your group in a crowded place.",
+        "fr": "Reste avec ton groupe dans un endroit bondé.",
+        "section": "Se déplacer en sécurité"
+      }
+    ]
+  },
+  {
+    "name": "Community & Services — La communauté et les services",
+    "items": [
+      {
+        "en": "The fire station is near the sports centre.",
+        "fr": "La caserne de pompiers se trouve près du centre sportif.",
+        "section": "Les services de la communauté"
+      },
+      {
+        "en": "We borrow books from the public library.",
+        "fr": "Nous empruntons des livres à la bibliothèque publique.",
+        "section": "Les services de la communauté"
+      },
+      {
+        "en": "The community centre offers activities for children.",
+        "fr": "Le centre communautaire propose des activités pour les enfants.",
+        "section": "Les services de la communauté"
+      },
+      {
+        "en": "The recycling centre accepts cardboard and glass.",
+        "fr": "Le centre de recyclage accepte le carton et le verre.",
+        "section": "Les services de la communauté"
+      },
+      {
+        "en": "The post office is closed on Sundays.",
+        "fr": "Le bureau de poste est fermé le dimanche.",
+        "section": "Les services de la communauté"
+      },
+      {
+        "en": "A volunteer helps at the food bank every week.",
+        "fr": "Un bénévole aide à la banque alimentaire chaque semaine.",
+        "section": "Les personnes qui aident"
+      },
+      {
+        "en": "The crossing guard helps children cross the street.",
+        "fr": "Le brigadier scolaire aide les enfants à traverser la rue.",
+        "section": "Les personnes qui aident"
+      },
+      {
+        "en": "The paramedic arrived in an ambulance.",
+        "fr": "Le paramédic est arrivé dans une ambulance.",
+        "section": "Les personnes qui aident"
+      },
+      {
+        "en": "The social worker supports families in need.",
+        "fr": "Le travailleur social soutient les familles dans le besoin.",
+        "section": "Les personnes qui aident"
+      },
+      {
+        "en": "A local guide shows visitors around the town.",
+        "fr": "Un guide local fait découvrir la ville aux visiteurs.",
+        "section": "Les personnes qui aident"
+      },
+      {
+        "en": "Keep the park clean for everyone.",
+        "fr": "Gardons le parc propre pour tout le monde.",
+        "section": "Les règles de vie collective"
+      },
+      {
+        "en": "Put recyclable materials in the correct bin.",
+        "fr": "Mets les matières recyclables dans le bon bac.",
+        "section": "Les règles de vie collective"
+      },
+      {
+        "en": "We should respect public spaces.",
+        "fr": "Nous devrions respecter les espaces publics.",
+        "section": "Les règles de vie collective"
+      },
+      {
+        "en": "Please wait in line at the service desk.",
+        "fr": "Attends en file au comptoir de service, s’il te plaît.",
+        "section": "Les règles de vie collective"
+      },
+      {
+        "en": "Report a broken streetlight to the city.",
+        "fr": "Signale à la ville un lampadaire brisé.",
+        "section": "Les règles de vie collective"
+      },
+      {
+        "en": "Our class is organizing a neighbourhood cleanup.",
+        "fr": "Notre classe organise un nettoyage du quartier.",
+        "section": "Participer à sa communauté"
+      },
+      {
+        "en": "I volunteered to help at the local event.",
+        "fr": "Je me suis porté volontaire pour aider à l’événement local.",
+        "section": "Participer à sa communauté"
+      },
+      {
+        "en": "The town is building a new playground.",
+        "fr": "La ville construit un nouveau terrain de jeu.",
+        "section": "Participer à sa communauté"
+      },
+      {
+        "en": "Everyone can contribute to the community.",
+        "fr": "Tout le monde peut contribuer à la communauté.",
+        "section": "Participer à sa communauté"
+      },
+      {
+        "en": "We collected donations for the food bank.",
+        "fr": "Nous avons recueilli des dons pour la banque alimentaire.",
+        "section": "Participer à sa communauté"
+      },
+      {
+        "en": "Where can I find information about this service?",
+        "fr": "Où puis-je trouver des renseignements sur ce service ?",
+        "section": "S’informer et demander de l’aide"
+      },
+      {
+        "en": "Call the emergency number if someone is in danger.",
+        "fr": "Appelle le numéro d’urgence si quelqu’un est en danger.",
+        "section": "S’informer et demander de l’aide"
+      },
+      {
+        "en": "The information desk is next to the main entrance.",
+        "fr": "Le comptoir d’information est à côté de l’entrée principale.",
+        "section": "S’informer et demander de l’aide"
+      },
+      {
+        "en": "You can register for the activity online.",
+        "fr": "Tu peux t’inscrire à l’activité en ligne.",
+        "section": "S’informer et demander de l’aide"
+      },
+      {
+        "en": "The city website lists local events.",
+        "fr": "Le site Web de la ville répertorie les événements locaux.",
+        "section": "S’informer et demander de l’aide"
+      }
+    ]
   }
 ]

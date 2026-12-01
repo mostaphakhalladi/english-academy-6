@@ -1749,3 +1749,93 @@ record|enregistrer ; enregistrement
 world|monde
 disturbing|déranger ; perturbant
 responsibly|de façon responsable
+firefighter|pompier
+emergencies|urgences
+neighbour|voisin ; voisine
+chef|chef cuisinier ; cheffe cuisinière
+police|police
+officer|agent ; officier
+neighbourhood|quartier
+farm|ferme
+mechanic|mécanicien ; mécanicienne
+repairs|répare ; réparations
+cars|voitures
+buses|autobus
+librarian|bibliothécaire
+people's|des gens ; des personnes
+artist|artiste
+creates|crée ; conçoit
+designs|dessins ; conçoit
+pilot|pilote
+flies|vole ; pilote
+airplane|avion
+builder|constructeur ; constructeur de bâtiments
+constructs|construit
+houses|maisons
+schools|écoles
+scientist|scientifique
+studies|étudie ; études
+photographer|photographe
+moments|moments
+become|devenir
+veterinarian|vétérinaire
+engineer|ingénieur ; ingénieure
+requires|nécessite ; exige
+workers|travailleurs ; travailleuses
+safety|sécurité
+equipment|équipement ; matériel
+quarter|quart ; quart d’heure
+meeting|réunion ; rendez-vous
+half|moitié ; demi-heure
+slow|lent ; en retard
+twelfth|douzième
+december|décembre
+thursday|jeudi
+february|février
+january|janvier
+june|juin
+deadline|date limite
+been|été ; allé
+moved|déplacé ; déménagé
+calendar|calendrier
+making|faire ; en train de faire
+plans|plans ; projets
+remind|rappeler
+plan|planifier ; plan
+supermarket|supermarché
+north|nord
+arrow|flèche
+shows|montre ; indique
+entrance|entrée
+shortest|le plus court
+route|itinéraire ; trajet
+signal|signal ; feu
+signs|panneaux ; signes
+building|bâtiment
+offers|offre ; propose
+accepts|accepte
+volunteer|bénévole ; faire du bénévolat
+guard|gardien ; surveillant
+paramedic|paramédic ; ambulancier spécialisé
+ambulance|ambulance
+social|social ; sociale
+worker|travailleur ; travailleuse
+families|familles
+local|local ; locale
+visitors|visiteurs ; visiteuses
+recyclable|recyclable
+service|service
+report|signaler ; rapport
+streetlight|lampadaire
+organizing|organiser ; organisation
+cleanup|nettoyage collectif
+volunteered|s’est porté volontaire
+event|événement
+contribute|contribuer
+collected|a recueilli ; a collectionné
+donations|dons
+danger|danger
+register|s’inscrire ; enregistrer
+emergency|urgence
+activity|activité
+lists|listes ; répertorie

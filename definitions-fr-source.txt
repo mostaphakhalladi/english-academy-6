@@ -1151,3 +1151,98 @@ responsibly|D'une manière réfléchie qui tient compte des autres et de la séc
 nervous|Qui ressent de l’inquiétude ou de la tension à propos de quelque chose qui pourrait arriver.
 proud|Qui ressent de la satisfaction ou de la fierté à propos de quelque chose que soi-même ou une autre personne a accompli.
 group|Ensemble de plusieurs personnes ou choses considérées comme un tout.
+firefighter|Personne formée pour éteindre les incendies et secourir les gens.
+emergencies|Situations graves et imprévues qui exigent une action rapide.
+neighbour|Personne qui habite près de chez vous.
+chef|Cuisinier professionnel, notamment dans un restaurant.
+police|Ensemble des personnes et de l’organisation chargées de faire respecter la loi.
+officer|Personne qui occupe une fonction officielle, comme un policier.
+neighbourhood|Secteur d’une ville où des personnes habitent.
+farm|Lieu où l’on cultive des plantes ou élève des animaux.
+mechanic|Personne qui répare des machines ou des véhicules.
+repairs|Remet en état quelque chose qui est brisé ou endommagé.
+cars|Véhicules à moteur qui circulent sur les routes et transportent généralement peu de personnes.
+buses|Grands véhicules routiers qui transportent de nombreux passagers.
+librarian|Personne qui travaille dans une bibliothèque et aide à trouver des livres et des renseignements.
+people's|Qui appartient aux personnes ou se rapporte à elles.
+artist|Personne qui crée des œuvres d’art, comme des images ou des sculptures.
+creates|Fabrique ou imagine quelque chose de nouveau.
+designs|Imagine ou planifie l’apparence ou le fonctionnement de quelque chose.
+pilot|Personne formée pour piloter un aéronef.
+flies|Se déplace dans les airs ou commande un avion.
+airplane|Véhicule motorisé qui vole grâce à des ailes.
+builder|Personne dont le métier consiste à construire des maisons ou d’autres bâtiments.
+constructs|Bâtit quelque chose en assemblant ses éléments.
+houses|Bâtiments où les gens habitent.
+schools|Lieux où les élèves apprennent.
+scientist|Personne qui étudie le monde naturel à l’aide de preuves et d’expériences.
+studies|Examine un sujet avec attention ; peut aussi désigner des travaux scolaires.
+photographer|Personne qui prend des photographies comme métier ou loisir.
+moments|Courtes périodes de temps ou instants particuliers.
+become|Commencer à être quelque chose de différent.
+veterinarian|Médecin qui soigne les animaux.
+engineer|Personne qui conçoit ou construit des machines, des systèmes ou des structures.
+requires|A besoin de quelque chose pour fonctionner ou se produire.
+workers|Personnes qui effectuent un travail ou exercent un métier.
+safety|État d’une personne protégée contre les dangers ou les blessures.
+equipment|Outils ou objets nécessaires à une activité ou à un métier.
+quarter|Une des quatre parties égales ; pour l’heure, quinze minutes.
+meeting|Rencontre prévue pour discuter ou travailler ensemble.
+half|Une des deux parties égales.
+slow|Qui se déplace ou fonctionne à faible vitesse.
+twelfth|Rang ou nombre qui vient après le onzième.
+december|Douzième mois de l’année.
+thursday|Jour de la semaine entre mercredi et vendredi.
+february|Deuxième mois de l’année.
+january|Premier mois de l’année.
+june|Sixième mois de l’année.
+deadline|Date ou heure limite à laquelle une tâche doit être terminée.
+been|Forme du verbe be employée avec have ou has.
+moved|A changé de place ; participe passé de move.
+calendar|Tableau qui présente les jours, les semaines et les mois.
+making|Action de créer ou de réaliser quelque chose.
+plans|Idées de ce qu’une personne a l’intention de faire.
+remind|Aider quelqu’un à se souvenir de quelque chose.
+plan|Décider de ce qu’on va faire ; projet organisé pour l’avenir.
+supermarket|Grand magasin où l’on achète des aliments et des produits ménagers.
+north|Direction située en haut de la plupart des cartes.
+arrow|Signe en forme de ligne terminée par une pointe qui indique une direction.
+shows|Rend quelque chose visible ou fournit une information.
+entrance|Lieu ou porte par lequel on entre.
+shortest|Qui a la longueur ou la distance la plus petite.
+route|Chemin emprunté pour aller d’un endroit à un autre.
+signal|Signe, lumière ou son qui transmet une information ou une consigne.
+signs|Symboles ou panneaux qui donnent des renseignements ou des indications.
+building|Construction composée de murs et d’un toit.
+offers|Met quelque chose à la disposition de quelqu’un.
+accepts|Accepte de prendre ou de recevoir quelque chose.
+volunteer|Personne qui apporte son aide sans être rémunérée.
+guard|Personne qui protège un lieu ou des personnes et veille sur eux.
+paramedic|Professionnel de santé formé pour donner des soins d’urgence.
+ambulance|Véhicule spécial qui transporte les malades ou les blessés à l’hôpital.
+social|Qui concerne les personnes vivant et travaillant ensemble dans une communauté.
+worker|Personne qui exerce un métier ou effectue un travail.
+families|Groupes de personnes liées par des liens familiaux.
+local|Qui concerne un secteur voisin ou une communauté de proximité.
+visitors|Personnes qui se rendent quelque part pour une courte durée.
+recyclable|Qui peut être transformé et réutilisé.
+service|Aide ou travail fourni aux personnes ; peut aussi désigner un service public.
+report|Signaler officiellement un problème ou un événement.
+streetlight|Lampe installée le long d’une rue pour l’éclairer la nuit.
+organizing|Préparer et coordonner une activité ou un événement.
+cleanup|Activité durant laquelle des personnes nettoient ensemble un endroit.
+volunteered|A proposé son aide sans qu’on le lui demande et sans rémunération.
+event|Fait ou activité prévue qui se déroule à un moment ou à un endroit précis.
+contribute|Apporter une aide, du temps ou des idées pour réaliser quelque chose.
+collected|A rassemblé des choses ; participe passé de collect.
+donations|Argent ou objets offerts pour aider des personnes ou un organisme.
+danger|Situation susceptible de causer un dommage ou une blessure.
+register|Inscrire un nom sur une liste officielle ou consigner des renseignements.
+emergency|Situation grave qui exige une intervention immédiate.
+activity|Action réalisée pour apprendre, travailler ou se divertir.
+lists|Noms ou éléments écrits les uns à la suite des autres ; peut aussi signifier énumérer.
+
+watch|Petit appareil porté au poignet qui indique l’heure.
+week|Période de sept jours.
+day|Période de vingt-quatre heures, ou moment où il fait clair dehors.
+weekend|Samedi et dimanche, ou jours pendant lesquels beaucoup de personnes ne travaillent pas et ne vont pas à l’école.

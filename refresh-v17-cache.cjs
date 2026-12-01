@@ -1,0 +1,1 @@
+const fs=require('fs'),a=require('./visual/illustrations.json'),p='sw.js';let s=fs.readFileSync(p,'utf8'),m=s.match(/const FILES=(\[[^;]*\]);/);if(!m)throw Error('cache list missing');s=s.replace(m[0],'const FILES='+JSON.stringify([...new Set([...JSON.parse(m[1]),...Object.values(a).map(x=>x.src)])])+';');fs.writeFileSync(p,s);
