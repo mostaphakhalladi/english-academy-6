@@ -1,0 +1,1176 @@
+{
+  "lessons": [
+    {
+      "id": "be",
+      "title": "1. To be — être",
+      "rule": [
+        "Au présent : I am, you/we/they are, he/she/it is.",
+        "Pour nier, ajoute not après am/is/are. Pour poser une question, place am/is/are avant le sujet."
+      ],
+      "examples": [
+        {
+          "en": "I am ready.",
+          "fr": "Je suis prêt."
+        },
+        {
+          "en": "She is not tired.",
+          "fr": "Elle n’est pas fatiguée."
+        },
+        {
+          "en": "Are you happy?",
+          "fr": "Es-tu heureux ?"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "I ___ ready.",
+          "correct": "am",
+          "wrong": [
+            "is",
+            "are"
+          ],
+          "why": "Avec I, on utilise am."
+        },
+        {
+          "prompt": "She ___ at school.",
+          "correct": "is",
+          "wrong": [
+            "am",
+            "are"
+          ],
+          "why": "Avec she, on utilise is."
+        },
+        {
+          "prompt": "They ___ not late.",
+          "correct": "are",
+          "wrong": [
+            "am",
+            "is"
+          ],
+          "why": "Avec they, on utilise are."
+        },
+        {
+          "prompt": "___ he your brother?",
+          "correct": "Is",
+          "wrong": [
+            "Am",
+            "Are"
+          ],
+          "why": "Dans une question, is précède he."
+        },
+        {
+          "prompt": "We ___ friends.",
+          "correct": "are",
+          "wrong": [
+            "am",
+            "is"
+          ],
+          "why": "Avec we, on utilise are."
+        }
+      ]
+    },
+    {
+      "id": "have",
+      "title": "2. To have — avoir",
+      "rule": [
+        "Au présent : I/you/we/they have ; he/she/it has.",
+        "Pour les questions et les négations au présent simple, utilise do/does ou don't/doesn't suivi de have, sans -s."
+      ],
+      "examples": [
+        {
+          "en": "I have two pencils.",
+          "fr": "J’ai deux crayons."
+        },
+        {
+          "en": "He has a dog.",
+          "fr": "Il a un chien."
+        },
+        {
+          "en": "Does she have a bike?",
+          "fr": "A-t-elle un vélo ?"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "I ___ a book.",
+          "correct": "have",
+          "wrong": [
+            "has",
+            "having"
+          ],
+          "why": "I s’accorde avec have."
+        },
+        {
+          "prompt": "My brother ___ a bike.",
+          "correct": "has",
+          "wrong": [
+            "have",
+            "having"
+          ],
+          "why": "My brother correspond à he : has."
+        },
+        {
+          "prompt": "They ___ two cats.",
+          "correct": "have",
+          "wrong": [
+            "has",
+            "having"
+          ],
+          "why": "Avec they, on utilise have."
+        },
+        {
+          "prompt": "Does he ___ a pencil?",
+          "correct": "have",
+          "wrong": [
+            "has",
+            "having"
+          ],
+          "why": "Après does, le verbe reste à la forme de base."
+        },
+        {
+          "prompt": "She doesn't ___ a dog.",
+          "correct": "have",
+          "wrong": [
+            "has",
+            "having"
+          ],
+          "why": "Après doesn't, on écrit have, et non has."
+        }
+      ]
+    },
+    {
+      "id": "present-simple",
+      "title": "3. Present simple — les habitudes",
+      "rule": [
+        "Utilise le présent simple pour les habitudes et les faits généraux.",
+        "À la troisième personne du singulier (he/she/it), ajoute généralement -s ; certains verbes prennent -es (go → goes) ou -ies (study → studies)."
+      ],
+      "examples": [
+        {
+          "en": "I play soccer every day.",
+          "fr": "Je joue au soccer tous les jours."
+        },
+        {
+          "en": "She studies English.",
+          "fr": "Elle étudie l’anglais."
+        },
+        {
+          "en": "He goes to school by bus.",
+          "fr": "Il va à l’école en autobus."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "My sister ___ soccer every Saturday.",
+          "correct": "plays",
+          "wrong": [
+            "play",
+            "playing"
+          ],
+          "why": "My sister = she : ajoute -s."
+        },
+        {
+          "prompt": "I ___ to school every day.",
+          "correct": "go",
+          "wrong": [
+            "goes",
+            "going"
+          ],
+          "why": "Avec I, conserve la forme de base go."
+        },
+        {
+          "prompt": "He ___ English on Monday.",
+          "correct": "studies",
+          "wrong": [
+            "study",
+            "studying"
+          ],
+          "why": "Study devient studies avec he."
+        },
+        {
+          "prompt": "We ___ breakfast at seven.",
+          "correct": "eat",
+          "wrong": [
+            "eats",
+            "eating"
+          ],
+          "why": "Avec we, conserve eat."
+        },
+        {
+          "prompt": "My father ___ to work by bus.",
+          "correct": "goes",
+          "wrong": [
+            "go",
+            "going"
+          ],
+          "why": "Go devient goes avec he."
+        }
+      ]
+    },
+    {
+      "id": "do-does",
+      "title": "4. Do / does — questions et négations",
+      "rule": [
+        "Pour poser une question au présent simple, commence par do avec I/you/we/they, ou does avec he/she/it.",
+        "Pour nier : don't ou doesn't. Le verbe principal reste toujours à la forme de base."
+      ],
+      "examples": [
+        {
+          "en": "Do you like music?",
+          "fr": "Aimes-tu la musique ?"
+        },
+        {
+          "en": "Does he play tennis?",
+          "fr": "Joue-t-il au tennis ?"
+        },
+        {
+          "en": "She doesn't eat meat.",
+          "fr": "Elle ne mange pas de viande."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "___ you like science?",
+          "correct": "Do",
+          "wrong": [
+            "Does",
+            "Is"
+          ],
+          "why": "Avec you, utilise do."
+        },
+        {
+          "prompt": "___ your sister play tennis?",
+          "correct": "Does",
+          "wrong": [
+            "Do",
+            "Are"
+          ],
+          "why": "My sister correspond à she : does."
+        },
+        {
+          "prompt": "He doesn't ___ fish.",
+          "correct": "eat",
+          "wrong": [
+            "eats",
+            "eating"
+          ],
+          "why": "Après doesn't, conserve eat."
+        },
+        {
+          "prompt": "They ___ like cold weather.",
+          "correct": "don't",
+          "wrong": [
+            "doesn't",
+            "isn't"
+          ],
+          "why": "Avec they, utilise don't."
+        },
+        {
+          "prompt": "Does she ___ to school?",
+          "correct": "walk",
+          "wrong": [
+            "walks",
+            "walking"
+          ],
+          "why": "Après does, conserve walk."
+        }
+      ]
+    },
+    {
+      "id": "present-continuous",
+      "title": "5. Present continuous — en ce moment",
+      "rule": [
+        "Pour une action en cours, utilise am/is/are + verbe en -ing.",
+        "Attention à l’orthographe : write → writing, run → running, play → playing."
+      ],
+      "examples": [
+        {
+          "en": "I am reading a book now.",
+          "fr": "Je lis un livre en ce moment."
+        },
+        {
+          "en": "She is writing a letter.",
+          "fr": "Elle écrit une lettre."
+        },
+        {
+          "en": "They are running in the park.",
+          "fr": "Ils courent dans le parc."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "I ___ reading a book now.",
+          "correct": "am",
+          "wrong": [
+            "is",
+            "are"
+          ],
+          "why": "I am + reading."
+        },
+        {
+          "prompt": "She is ___ a letter now.",
+          "correct": "writing",
+          "wrong": [
+            "write",
+            "writes"
+          ],
+          "why": "Après is, utilise writing."
+        },
+        {
+          "prompt": "They ___ playing outside now.",
+          "correct": "are",
+          "wrong": [
+            "is",
+            "am"
+          ],
+          "why": "They are + playing."
+        },
+        {
+          "prompt": "Look! He is ___.",
+          "correct": "running",
+          "wrong": [
+            "runs",
+            "run"
+          ],
+          "why": "Run double le n avant -ing : running."
+        },
+        {
+          "prompt": "We are ___ dinner right now.",
+          "correct": "eating",
+          "wrong": [
+            "eat",
+            "eats"
+          ],
+          "why": "Après are, utilise eating pour l’action en cours."
+        }
+      ]
+    },
+    {
+      "id": "past-regular",
+      "title": "6. Simple past — verbes réguliers",
+      "rule": [
+        "Pour une action terminée dans le passé, ajoute généralement -ed : play → played.",
+        "Si le verbe finit par e, ajoute seulement -d : close → closed. Une consonne suivie de y devient souvent -ied : study → studied."
+      ],
+      "examples": [
+        {
+          "en": "I played soccer yesterday.",
+          "fr": "J’ai joué au soccer hier."
+        },
+        {
+          "en": "She closed the door.",
+          "fr": "Elle a fermé la porte."
+        },
+        {
+          "en": "We studied English last night.",
+          "fr": "Nous avons étudié l’anglais hier soir."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Yesterday, I ___ soccer.",
+          "correct": "played",
+          "wrong": [
+            "play",
+            "plays"
+          ],
+          "why": "Play est régulier : played."
+        },
+        {
+          "prompt": "Last night, she ___ the door.",
+          "correct": "closed",
+          "wrong": [
+            "closes",
+            "close"
+          ],
+          "why": "Close se termine par e : ajoute -d."
+        },
+        {
+          "prompt": "We ___ English yesterday.",
+          "correct": "studied",
+          "wrong": [
+            "study",
+            "studies"
+          ],
+          "why": "Study devient studied au passé."
+        },
+        {
+          "prompt": "He ___ his friend last week.",
+          "correct": "helped",
+          "wrong": [
+            "helps",
+            "help"
+          ],
+          "why": "Help devient helped."
+        },
+        {
+          "prompt": "They ___ the museum yesterday.",
+          "correct": "visited",
+          "wrong": [
+            "visit",
+            "visits"
+          ],
+          "why": "Visit devient visited."
+        }
+      ]
+    },
+    {
+      "id": "past-irregular",
+      "title": "7. Simple past — verbes irréguliers",
+      "rule": [
+        "Les verbes irréguliers ont une forme de passé à mémoriser : go → went, eat → ate, see → saw.",
+        "Pour les questions et les négations au simple past, utilise did/didn't + forme de base, même avec un verbe irrégulier."
+      ],
+      "examples": [
+        {
+          "en": "I went to the park yesterday.",
+          "fr": "Je suis allé au parc hier."
+        },
+        {
+          "en": "She ate an apple.",
+          "fr": "Elle a mangé une pomme."
+        },
+        {
+          "en": "Did you see the movie?",
+          "fr": "As-tu vu le film ?"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Yesterday, I ___ to school.",
+          "correct": "went",
+          "wrong": [
+            "go",
+            "gone"
+          ],
+          "why": "Went est le prétérit de go."
+        },
+        {
+          "prompt": "She ___ an apple this morning.",
+          "correct": "ate",
+          "wrong": [
+            "eat",
+            "eaten"
+          ],
+          "why": "Ate est le prétérit de eat."
+        },
+        {
+          "prompt": "We ___ a movie last night.",
+          "correct": "saw",
+          "wrong": [
+            "see",
+            "seen"
+          ],
+          "why": "Saw est le prétérit de see."
+        },
+        {
+          "prompt": "Did he ___ his homework?",
+          "correct": "do",
+          "wrong": [
+            "did",
+            "done"
+          ],
+          "why": "Après did, utilise la forme de base do."
+        },
+        {
+          "prompt": "They didn't ___ the bus.",
+          "correct": "take",
+          "wrong": [
+            "took",
+            "taken"
+          ],
+          "why": "Après didn't, utilise take."
+        }
+      ]
+    },
+    {
+      "id": "future",
+      "title": "8. Le futur avec will et going to",
+      "rule": [
+        "Will + verbe de base permet notamment d’exprimer une décision, une promesse ou une prédiction.",
+        "Am/is/are going to + verbe de base sert notamment à parler d’une intention ou d’un projet. Les deux formes peuvent parfois convenir au même contexte."
+      ],
+      "examples": [
+        {
+          "en": "I will help you.",
+          "fr": "Je vais t’aider."
+        },
+        {
+          "en": "She is going to visit her aunt.",
+          "fr": "Elle va rendre visite à sa tante."
+        },
+        {
+          "en": "We won't be late.",
+          "fr": "Nous ne serons pas en retard."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "I will ___ you tomorrow.",
+          "correct": "help",
+          "wrong": [
+            "helps",
+            "helping"
+          ],
+          "why": "Après will, conserve la forme de base."
+        },
+        {
+          "prompt": "She ___ going to visit her aunt.",
+          "correct": "is",
+          "wrong": [
+            "am",
+            "are"
+          ],
+          "why": "She is going to + visit."
+        },
+        {
+          "prompt": "They are going to ___ soccer.",
+          "correct": "play",
+          "wrong": [
+            "plays",
+            "playing"
+          ],
+          "why": "Après going to, conserve play."
+        },
+        {
+          "prompt": "We ___ not be late tomorrow.",
+          "correct": "will",
+          "wrong": [
+            "are",
+            "do"
+          ],
+          "why": "Will not (won't) exprime le futur négatif."
+        },
+        {
+          "prompt": "___ you help me tomorrow?",
+          "correct": "Will",
+          "wrong": [
+            "Are",
+            "Does"
+          ],
+          "why": "Will se place avant le sujet dans une question au futur."
+        }
+      ]
+    },
+    {
+      "id": "can",
+      "title": "9. Can et can't — capacité",
+      "rule": [
+        "Can + verbe de base exprime notamment une capacité. Can't indique qu’on ne peut pas faire quelque chose.",
+        "Can ne prend jamais -s, même avec he/she/it. Dans une question, place can avant le sujet."
+      ],
+      "examples": [
+        {
+          "en": "I can swim.",
+          "fr": "Je sais nager."
+        },
+        {
+          "en": "He can't fly.",
+          "fr": "Il ne peut pas voler."
+        },
+        {
+          "en": "Can you help me?",
+          "fr": "Peux-tu m’aider ?"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "She can ___ the piano.",
+          "correct": "play",
+          "wrong": [
+            "plays",
+            "playing"
+          ],
+          "why": "Après can, utilise play."
+        },
+        {
+          "prompt": "___ you swim?",
+          "correct": "Can",
+          "wrong": [
+            "Does",
+            "Are"
+          ],
+          "why": "Pour demander une capacité, commence par Can."
+        },
+        {
+          "prompt": "Fish can swim, but they ___ walk.",
+          "correct": "can't",
+          "wrong": [
+            "can",
+            "doesn't"
+          ],
+          "why": "Can't exprime ici l’impossibilité."
+        },
+        {
+          "prompt": "He ___ speak English.",
+          "correct": "can",
+          "wrong": [
+            "cans",
+            "is"
+          ],
+          "why": "Can ne change pas avec he."
+        },
+        {
+          "prompt": "We can ___ this puzzle together.",
+          "correct": "solve",
+          "wrong": [
+            "solves",
+            "solving"
+          ],
+          "why": "Après can, conserve solve."
+        }
+      ]
+    },
+    {
+      "id": "articles-plurals",
+      "title": "10. A / an et pluriels",
+      "rule": [
+        "A s’emploie devant un son consonne, an devant un son voyelle : a book, an apple. C’est le son qui compte : an hour.",
+        "Le pluriel régulier prend souvent -s ou -es ; certains pluriels sont irréguliers (child → children, foot → feet)."
+      ],
+      "examples": [
+        {
+          "en": "I have an apple.",
+          "fr": "J’ai une pomme."
+        },
+        {
+          "en": "She has a book.",
+          "fr": "Elle a un livre."
+        },
+        {
+          "en": "Two children are playing.",
+          "fr": "Deux enfants jouent."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "I have ___ apple.",
+          "correct": "an",
+          "wrong": [
+            "a",
+            "two"
+          ],
+          "why": "Apple commence par un son voyelle."
+        },
+        {
+          "prompt": "She has ___ book.",
+          "correct": "a",
+          "wrong": [
+            "an",
+            "two"
+          ],
+          "why": "Book commence par un son consonne."
+        },
+        {
+          "prompt": "We have two ___.",
+          "correct": "boxes",
+          "wrong": [
+            "box",
+            "boxs"
+          ],
+          "why": "Box prend -es au pluriel."
+        },
+        {
+          "prompt": "Three ___ are playing.",
+          "correct": "children",
+          "wrong": [
+            "child",
+            "childs"
+          ],
+          "why": "Children est le pluriel irrégulier de child."
+        },
+        {
+          "prompt": "I have two ___.",
+          "correct": "feet",
+          "wrong": [
+            "foot",
+            "foots"
+          ],
+          "why": "Feet est le pluriel irrégulier de foot."
+        }
+      ]
+    }
+  ],
+  "verbs": [
+    {
+      "base": "be",
+      "past": "was / were",
+      "participle": "been",
+      "fr": "être",
+      "examples": [
+        "I am happy.",
+        "I was happy yesterday.",
+        "I have been happy here."
+      ],
+      "translations": [
+        "Je suis heureux.",
+        "J’étais heureux hier.",
+        "J’ai été heureux ici."
+      ]
+    },
+    {
+      "base": "have",
+      "past": "had",
+      "participle": "had",
+      "fr": "avoir",
+      "examples": [
+        "I have a bike.",
+        "I had a bike last year.",
+        "I have had this bike for a year."
+      ],
+      "translations": [
+        "J’ai un vélo.",
+        "J’avais un vélo l’année dernière.",
+        "J’ai ce vélo depuis un an."
+      ]
+    },
+    {
+      "base": "do",
+      "past": "did",
+      "participle": "done",
+      "fr": "faire",
+      "examples": [
+        "I do my homework.",
+        "I did my homework yesterday.",
+        "I have done my homework."
+      ],
+      "translations": [
+        "Je fais mes devoirs.",
+        "J’ai fait mes devoirs hier.",
+        "J’ai fait mes devoirs."
+      ]
+    },
+    {
+      "base": "go",
+      "past": "went",
+      "participle": "gone",
+      "fr": "aller",
+      "examples": [
+        "I go to school.",
+        "I went to school yesterday.",
+        "She has gone to school."
+      ],
+      "translations": [
+        "Je vais à l’école.",
+        "Je suis allé à l’école hier.",
+        "Elle est partie à l’école."
+      ]
+    },
+    {
+      "base": "eat",
+      "past": "ate",
+      "participle": "eaten",
+      "fr": "manger",
+      "examples": [
+        "I eat an apple.",
+        "I ate an apple yesterday.",
+        "I have eaten an apple."
+      ],
+      "translations": [
+        "Je mange une pomme.",
+        "J’ai mangé une pomme hier.",
+        "J’ai mangé une pomme."
+      ]
+    },
+    {
+      "base": "drink",
+      "past": "drank",
+      "participle": "drunk",
+      "fr": "boire",
+      "examples": [
+        "I drink water.",
+        "I drank water yesterday.",
+        "I have drunk water."
+      ],
+      "translations": [
+        "Je bois de l’eau.",
+        "J’ai bu de l’eau hier.",
+        "J’ai bu de l’eau."
+      ]
+    },
+    {
+      "base": "see",
+      "past": "saw",
+      "participle": "seen",
+      "fr": "voir",
+      "examples": [
+        "I see a bird.",
+        "I saw a bird yesterday.",
+        "I have seen that bird before."
+      ],
+      "translations": [
+        "Je vois un oiseau.",
+        "J’ai vu un oiseau hier.",
+        "J’ai déjà vu cet oiseau."
+      ]
+    },
+    {
+      "base": "take",
+      "past": "took",
+      "participle": "taken",
+      "fr": "prendre",
+      "examples": [
+        "I take the bus.",
+        "I took the bus yesterday.",
+        "I have taken the bus before."
+      ],
+      "translations": [
+        "Je prends l’autobus.",
+        "J’ai pris l’autobus hier.",
+        "J’ai déjà pris l’autobus."
+      ]
+    },
+    {
+      "base": "make",
+      "past": "made",
+      "participle": "made",
+      "fr": "faire ; fabriquer",
+      "examples": [
+        "I make a cake.",
+        "I made a cake yesterday.",
+        "I have made a cake."
+      ],
+      "translations": [
+        "Je fais un gâteau.",
+        "J’ai fait un gâteau hier.",
+        "J’ai fait un gâteau."
+      ]
+    },
+    {
+      "base": "come",
+      "past": "came",
+      "participle": "come",
+      "fr": "venir",
+      "examples": [
+        "I come home after school.",
+        "I came home early yesterday.",
+        "I have come home early."
+      ],
+      "translations": [
+        "Je rentre à la maison après l’école.",
+        "Je suis rentré tôt hier.",
+        "Je suis rentré tôt."
+      ]
+    },
+    {
+      "base": "give",
+      "past": "gave",
+      "participle": "given",
+      "fr": "donner",
+      "examples": [
+        "I give my friend a book.",
+        "I gave my friend a book yesterday.",
+        "I have given my friend a book."
+      ],
+      "translations": [
+        "Je donne un livre à mon ami.",
+        "J’ai donné un livre à mon ami hier.",
+        "J’ai donné un livre à mon ami."
+      ]
+    },
+    {
+      "base": "get",
+      "past": "got",
+      "participle": "gotten",
+      "fr": "obtenir ; recevoir",
+      "examples": [
+        "I get a message.",
+        "I got a message yesterday.",
+        "I have gotten a message."
+      ],
+      "translations": [
+        "Je reçois un message.",
+        "J’ai reçu un message hier.",
+        "J’ai reçu un message."
+      ]
+    },
+    {
+      "base": "write",
+      "past": "wrote",
+      "participle": "written",
+      "fr": "écrire",
+      "examples": [
+        "I write a story.",
+        "I wrote a story yesterday.",
+        "I have written a story."
+      ],
+      "translations": [
+        "J’écris une histoire.",
+        "J’ai écrit une histoire hier.",
+        "J’ai écrit une histoire."
+      ]
+    },
+    {
+      "base": "read",
+      "past": "read",
+      "participle": "read",
+      "fr": "lire",
+      "examples": [
+        "I read a book every day.",
+        "I read a book yesterday.",
+        "I have read this book."
+      ],
+      "translations": [
+        "Je lis un livre tous les jours.",
+        "J’ai lu un livre hier.",
+        "J’ai lu ce livre."
+      ]
+    },
+    {
+      "base": "speak",
+      "past": "spoke",
+      "participle": "spoken",
+      "fr": "parler",
+      "examples": [
+        "I speak English.",
+        "I spoke English yesterday.",
+        "I have spoken English today."
+      ],
+      "translations": [
+        "Je parle anglais.",
+        "J’ai parlé anglais hier.",
+        "J’ai parlé anglais aujourd’hui."
+      ]
+    },
+    {
+      "base": "run",
+      "past": "ran",
+      "participle": "run",
+      "fr": "courir",
+      "examples": [
+        "I run in the park.",
+        "I ran in the park yesterday.",
+        "I have run in the park before."
+      ],
+      "translations": [
+        "Je cours dans le parc.",
+        "J’ai couru dans le parc hier.",
+        "J’ai déjà couru dans le parc."
+      ]
+    },
+    {
+      "base": "swim",
+      "past": "swam",
+      "participle": "swum",
+      "fr": "nager",
+      "examples": [
+        "I swim in the pool.",
+        "I swam in the pool yesterday.",
+        "I have swum in that pool."
+      ],
+      "translations": [
+        "Je nage dans la piscine.",
+        "J’ai nagé dans la piscine hier.",
+        "J’ai déjà nagé dans cette piscine."
+      ]
+    },
+    {
+      "base": "sing",
+      "past": "sang",
+      "participle": "sung",
+      "fr": "chanter",
+      "examples": [
+        "I sing a song.",
+        "I sang a song yesterday.",
+        "I have sung this song before."
+      ],
+      "translations": [
+        "Je chante une chanson.",
+        "J’ai chanté une chanson hier.",
+        "J’ai déjà chanté cette chanson."
+      ]
+    },
+    {
+      "base": "find",
+      "past": "found",
+      "participle": "found",
+      "fr": "trouver",
+      "examples": [
+        "I find my keys.",
+        "I found my keys yesterday.",
+        "I have found my keys."
+      ],
+      "translations": [
+        "Je trouve mes clés.",
+        "J’ai trouvé mes clés hier.",
+        "J’ai trouvé mes clés."
+      ]
+    },
+    {
+      "base": "buy",
+      "past": "bought",
+      "participle": "bought",
+      "fr": "acheter",
+      "examples": [
+        "I buy bread.",
+        "I bought bread yesterday.",
+        "I have bought bread."
+      ],
+      "translations": [
+        "J’achète du pain.",
+        "J’ai acheté du pain hier.",
+        "J’ai acheté du pain."
+      ]
+    },
+    {
+      "base": "bring",
+      "past": "brought",
+      "participle": "brought",
+      "fr": "apporter",
+      "examples": [
+        "I bring my bag.",
+        "I brought my bag yesterday.",
+        "I have brought my bag."
+      ],
+      "translations": [
+        "J’apporte mon sac.",
+        "J’ai apporté mon sac hier.",
+        "J’ai apporté mon sac."
+      ]
+    },
+    {
+      "base": "think",
+      "past": "thought",
+      "participle": "thought",
+      "fr": "penser",
+      "examples": [
+        "I think about my project.",
+        "I thought about my project yesterday.",
+        "I have thought about my project."
+      ],
+      "translations": [
+        "Je pense à mon projet.",
+        "J’ai pensé à mon projet hier.",
+        "J’ai pensé à mon projet."
+      ]
+    },
+    {
+      "base": "know",
+      "past": "knew",
+      "participle": "known",
+      "fr": "savoir ; connaître",
+      "examples": [
+        "I know my teacher.",
+        "I knew the answer yesterday.",
+        "I have known my teacher for a year."
+      ],
+      "translations": [
+        "Je connais mon enseignant.",
+        "Je connaissais la réponse hier.",
+        "Je connais mon enseignant depuis un an."
+      ]
+    },
+    {
+      "base": "tell",
+      "past": "told",
+      "participle": "told",
+      "fr": "dire ; raconter",
+      "examples": [
+        "I tell a story.",
+        "I told a story yesterday.",
+        "I have told this story before."
+      ],
+      "translations": [
+        "Je raconte une histoire.",
+        "J’ai raconté une histoire hier.",
+        "J’ai déjà raconté cette histoire."
+      ]
+    },
+    {
+      "base": "say",
+      "past": "said",
+      "participle": "said",
+      "fr": "dire",
+      "examples": [
+        "I say hello.",
+        "I said hello yesterday.",
+        "I have said hello."
+      ],
+      "translations": [
+        "Je dis bonjour.",
+        "J’ai dit bonjour hier.",
+        "J’ai dit bonjour."
+      ]
+    },
+    {
+      "base": "hear",
+      "past": "heard",
+      "participle": "heard",
+      "fr": "entendre",
+      "examples": [
+        "I hear a bird.",
+        "I heard a bird yesterday.",
+        "I have heard that sound before."
+      ],
+      "translations": [
+        "J’entends un oiseau.",
+        "J’ai entendu un oiseau hier.",
+        "J’ai déjà entendu ce son."
+      ]
+    },
+    {
+      "base": "sleep",
+      "past": "slept",
+      "participle": "slept",
+      "fr": "dormir",
+      "examples": [
+        "I sleep well.",
+        "I slept well last night.",
+        "I have slept well this week."
+      ],
+      "translations": [
+        "Je dors bien.",
+        "J’ai bien dormi hier soir.",
+        "J’ai bien dormi cette semaine."
+      ]
+    },
+    {
+      "base": "feel",
+      "past": "felt",
+      "participle": "felt",
+      "fr": "ressentir ; se sentir",
+      "examples": [
+        "I feel happy.",
+        "I felt happy yesterday.",
+        "I have felt happy today."
+      ],
+      "translations": [
+        "Je me sens heureux.",
+        "Je me sentais heureux hier.",
+        "Je me suis senti heureux aujourd’hui."
+      ]
+    },
+    {
+      "base": "leave",
+      "past": "left",
+      "participle": "left",
+      "fr": "partir ; quitter",
+      "examples": [
+        "I leave at seven.",
+        "I left at seven yesterday.",
+        "I have left the house."
+      ],
+      "translations": [
+        "Je pars à sept heures.",
+        "Je suis parti à sept heures hier.",
+        "J’ai quitté la maison."
+      ]
+    },
+    {
+      "base": "break",
+      "past": "broke",
+      "participle": "broken",
+      "fr": "casser",
+      "examples": [
+        "I break an egg.",
+        "I broke an egg yesterday.",
+        "I have broken an egg."
+      ],
+      "translations": [
+        "Je casse un œuf.",
+        "J’ai cassé un œuf hier.",
+        "J’ai cassé un œuf."
+      ]
+    }
+  ]
+}
