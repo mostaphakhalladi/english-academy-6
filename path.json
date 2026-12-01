@@ -1,0 +1,440 @@
+[
+  {
+    "id": "essential",
+    "title": "Niveau 1 — Les bases",
+    "description": "Se présenter, comprendre des phrases simples et décrire son quotidien.",
+    "phraseTarget": 50,
+    "milestones": [
+      {
+        "id": "grammar:be",
+        "flag": "completed",
+        "title": "To be",
+        "mode": "grammar"
+      },
+      {
+        "id": "grammar:have",
+        "flag": "completed",
+        "title": "To have",
+        "mode": "grammar"
+      },
+      {
+        "id": "grammar:present-simple",
+        "flag": "completed",
+        "title": "Présent simple",
+        "mode": "grammar"
+      },
+      {
+        "id": "grammar:articles-plurals",
+        "flag": "completed",
+        "title": "Articles et pluriels",
+        "mode": "grammar"
+      },
+      {
+        "id": "oral:dictation:basic",
+        "flag": "completed",
+        "title": "Dictée — niveau 1",
+        "mode": "oral"
+      },
+      {
+        "id": "conversation:school-project",
+        "flag": "completed",
+        "title": "Conversation à l’école",
+        "mode": "conversation"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Complète : I ___ a student.",
+        "correct": "am",
+        "wrong": [
+          "is",
+          "are"
+        ],
+        "why": "I am : première personne du singulier."
+      },
+      {
+        "prompt": "She ___ two brothers.",
+        "correct": "has",
+        "wrong": [
+          "have",
+          "having"
+        ],
+        "why": "She has : troisième personne du singulier."
+      },
+      {
+        "prompt": "Choisis la traduction : Je joue au soccer.",
+        "correct": "I play soccer.",
+        "wrong": [
+          "I plays soccer.",
+          "I playing soccer."
+        ],
+        "why": "I + forme de base play."
+      },
+      {
+        "prompt": "An ___ (une pomme).",
+        "correct": "apple",
+        "wrong": [
+          "book",
+          "chair"
+        ],
+        "why": "An précède un son voyelle : an apple."
+      },
+      {
+        "prompt": "Two ___ (deux enfants).",
+        "correct": "children",
+        "wrong": [
+          "child",
+          "childs"
+        ],
+        "why": "Children est le pluriel de child."
+      },
+      {
+        "prompt": "The cat is under the table. Where is the cat?",
+        "correct": "Under the table.",
+        "wrong": [
+          "On the table.",
+          "In the bag."
+        ],
+        "why": "Under signifie sous."
+      },
+      {
+        "prompt": "What time is it? — It is seven o'clock.",
+        "correct": "Sept heures.",
+        "wrong": [
+          "Six heures.",
+          "Huit heures."
+        ],
+        "why": "Seven o'clock : sept heures."
+      },
+      {
+        "prompt": "___ you like music?",
+        "correct": "Do",
+        "wrong": [
+          "Does",
+          "Is"
+        ],
+        "why": "Do + you + verbe de base."
+      },
+      {
+        "prompt": "Maya has a blue bag. What color is her bag?",
+        "correct": "Blue.",
+        "wrong": [
+          "Red.",
+          "Green."
+        ],
+        "why": "Le texte précise blue."
+      },
+      {
+        "prompt": "Can you swim? — Yes, I ___.",
+        "correct": "can",
+        "wrong": [
+          "am",
+          "do"
+        ],
+        "why": "Réponse courte à can : Yes, I can."
+      }
+    ]
+  },
+  {
+    "id": "intermediate",
+    "title": "Niveau 2 — Communiquer",
+    "description": "Poser des questions, raconter au passé et comprendre des situations courantes.",
+    "phraseTarget": 150,
+    "milestones": [
+      {
+        "id": "grammar:do-does",
+        "flag": "completed",
+        "title": "Questions et négations",
+        "mode": "grammar"
+      },
+      {
+        "id": "grammar:present-continuous",
+        "flag": "completed",
+        "title": "Présent continu",
+        "mode": "grammar"
+      },
+      {
+        "id": "grammar:past-regular",
+        "flag": "completed",
+        "title": "Passé régulier",
+        "mode": "grammar"
+      },
+      {
+        "id": "grammar:past-irregular",
+        "flag": "completed",
+        "title": "Passé irrégulier",
+        "mode": "grammar"
+      },
+      {
+        "id": "grammar:verbs-0",
+        "flag": "completed",
+        "title": "Verbes irréguliers — lot 1",
+        "mode": "grammar"
+      },
+      {
+        "id": "reading:school-science",
+        "flag": "completed",
+        "title": "Compréhension écrite — école",
+        "mode": "reading"
+      },
+      {
+        "id": "writing:questions",
+        "flag": "written",
+        "title": "Rédaction — questions",
+        "mode": "writing"
+      },
+      {
+        "id": "oral:dictation:intermediate",
+        "flag": "completed",
+        "title": "Dictée — niveau 2",
+        "mode": "oral"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Look! They ___ playing outside.",
+        "correct": "are",
+        "wrong": [
+          "is",
+          "am"
+        ],
+        "why": "They are + verbe en -ing."
+      },
+      {
+        "prompt": "Yesterday, we ___ to the park.",
+        "correct": "went",
+        "wrong": [
+          "go",
+          "gone"
+        ],
+        "why": "Went est le prétérit de go."
+      },
+      {
+        "prompt": "Did she ___ her homework?",
+        "correct": "finish",
+        "wrong": [
+          "finished",
+          "finishes"
+        ],
+        "why": "Après did, utilise la base verbale."
+      },
+      {
+        "prompt": "He doesn't ___ fish.",
+        "correct": "eat",
+        "wrong": [
+          "eats",
+          "eating"
+        ],
+        "why": "Après doesn't, conserve eat."
+      },
+      {
+        "prompt": "We have English ___ Monday.",
+        "correct": "on",
+        "wrong": [
+          "at",
+          "in"
+        ],
+        "why": "On devant un jour de la semaine."
+      },
+      {
+        "prompt": "Emma has a bike. The bike is ___.",
+        "correct": "hers",
+        "wrong": [
+          "her",
+          "she"
+        ],
+        "why": "Hers remplace her bike."
+      },
+      {
+        "prompt": "A train is ___ than a bicycle (plus rapide).",
+        "correct": "faster",
+        "wrong": [
+          "fastest",
+          "fast"
+        ],
+        "why": "Fast → faster than."
+      },
+      {
+        "prompt": "At the restaurant: Could we have the bill, please?",
+        "correct": "Pourrions-nous avoir l’addition ?",
+        "wrong": [
+          "Pourrions-nous avoir le menu ?",
+          "Où sont les toilettes ?"
+        ],
+        "why": "Bill désigne ici l’addition."
+      },
+      {
+        "prompt": "Adam missed the bus, so he walked to school. How did he get to school?",
+        "correct": "On foot.",
+        "wrong": [
+          "By bus.",
+          "By train."
+        ],
+        "why": "He walked : il est allé à pied."
+      },
+      {
+        "prompt": "I will ___ you tomorrow.",
+        "correct": "help",
+        "wrong": [
+          "helped",
+          "helps"
+        ],
+        "why": "Will + base verbale."
+      }
+    ]
+  },
+  {
+    "id": "challenge",
+    "title": "Niveau 3 — Gagner en autonomie",
+    "description": "Comparer, exprimer des projets, écrire et comprendre des informations plus longues.",
+    "phraseTarget": 300,
+    "milestones": [
+      {
+        "id": "grammar:comparatives",
+        "flag": "completed",
+        "title": "Comparatifs",
+        "mode": "grammar"
+      },
+      {
+        "id": "grammar:superlatives",
+        "flag": "completed",
+        "title": "Superlatifs",
+        "mode": "grammar"
+      },
+      {
+        "id": "grammar:future",
+        "flag": "completed",
+        "title": "Futur",
+        "mode": "grammar"
+      },
+      {
+        "id": "grammar:possessives",
+        "flag": "completed",
+        "title": "Possessifs",
+        "mode": "grammar"
+      },
+      {
+        "id": "grammar:verbs-2",
+        "flag": "completed",
+        "title": "Verbes irréguliers — lot 3",
+        "mode": "grammar"
+      },
+      {
+        "id": "reading:computer-project",
+        "flag": "completed",
+        "title": "Compréhension écrite — technologie",
+        "mode": "reading"
+      },
+      {
+        "id": "writing:future",
+        "flag": "written",
+        "title": "Rédaction — projets",
+        "mode": "writing"
+      },
+      {
+        "id": "oral:dictation:advanced",
+        "flag": "completed",
+        "title": "Dictée — niveau 3",
+        "mode": "oral"
+      },
+      {
+        "id": "oral:pronunciation",
+        "flag": "completed",
+        "title": "Prononciation",
+        "mode": "oral"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "This is the ___ interesting book in the class.",
+        "correct": "most",
+        "wrong": [
+          "more",
+          "much"
+        ],
+        "why": "The most + adjectif long : superlatif."
+      },
+      {
+        "prompt": "She has ___ a story.",
+        "correct": "written",
+        "wrong": [
+          "wrote",
+          "write"
+        ],
+        "why": "Have/has + participe passé : written."
+      },
+      {
+        "prompt": "They are going to ___ a model.",
+        "correct": "build",
+        "wrong": [
+          "built",
+          "building"
+        ],
+        "why": "Going to + base verbale."
+      },
+      {
+        "prompt": "The book is mine, but the pencil is ___. (à eux)",
+        "correct": "theirs",
+        "wrong": [
+          "their",
+          "them"
+        ],
+        "why": "Theirs remplace their pencil."
+      },
+      {
+        "prompt": "I have ___ this song before.",
+        "correct": "heard",
+        "wrong": [
+          "hear",
+          "hearing"
+        ],
+        "why": "Heard est le participe passé de hear."
+      },
+      {
+        "prompt": "Choose the correct sentence.",
+        "correct": "If you need help, ask the teacher.",
+        "wrong": [
+          "If you needs help, ask the teacher.",
+          "If you need help, asks the teacher."
+        ],
+        "why": "You need ; ask est l’impératif."
+      },
+      {
+        "prompt": "Although it was raining, they went for a walk. Did they stay home?",
+        "correct": "No, they went for a walk.",
+        "wrong": [
+          "Yes, they stayed home.",
+          "They took a bus."
+        ],
+        "why": "Although signifie bien que ; ils sont sortis malgré la pluie."
+      },
+      {
+        "prompt": "Maya saved her file before she turned off the computer. What did she do first?",
+        "correct": "She saved her file.",
+        "wrong": [
+          "She turned off the computer.",
+          "She opened a new file."
+        ],
+        "why": "Before indique que l’enregistrement précède l’arrêt."
+      },
+      {
+        "prompt": "Choose the correct question.",
+        "correct": "When will the next bus arrive?",
+        "wrong": [
+          "When the next bus will arrive?",
+          "When will arrive the next bus?"
+        ],
+        "why": "Mot interrogatif + will + sujet + verbe."
+      },
+      {
+        "prompt": "We have already finished our homework. Which action is complete?",
+        "correct": "Finishing our homework.",
+        "wrong": [
+          "Going to school tomorrow.",
+          "Starting a new project."
+        ],
+        "why": "Have finished signale ici un résultat déjà obtenu."
+      }
+    ]
+  }
+]
