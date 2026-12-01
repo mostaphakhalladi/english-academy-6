@@ -689,6 +689,558 @@
           "why": "Feet est le pluriel irrégulier de foot."
         }
       ]
+    },
+    {
+      "id": "adjectives",
+      "title": "11. Adjectifs — décrire",
+      "rule": [
+        "En anglais, l’adjectif se place généralement avant le nom : a red car. Il peut aussi suivre be : the car is red.",
+        "L’adjectif ne prend pas de marque de féminin ni de pluriel : two red cars."
+      ],
+      "examples": [
+        {
+          "en": "She has a small dog.",
+          "fr": "Elle a un petit chien."
+        },
+        {
+          "en": "The flowers are beautiful.",
+          "fr": "Les fleurs sont belles."
+        },
+        {
+          "en": "They wear blue shirts.",
+          "fr": "Ils portent des chemises bleues."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "A ___ bag (un sac lourd).",
+          "correct": "heavy",
+          "wrong": [
+            "heavily",
+            "heavies"
+          ],
+          "why": "Heavy est l’adjectif qui décrit bag."
+        },
+        {
+          "prompt": "Two ___ apples (deux pommes rouges).",
+          "correct": "red",
+          "wrong": [
+            "reds",
+            "redly"
+          ],
+          "why": "L’adjectif reste invariable au pluriel."
+        },
+        {
+          "prompt": "The room ___ clean.",
+          "correct": "is",
+          "wrong": [
+            "are",
+            "am"
+          ],
+          "why": "Room est singulier : is."
+        },
+        {
+          "prompt": "She has a ___ dog (un chien blanc).",
+          "correct": "white",
+          "wrong": [
+            "whites",
+            "whitely"
+          ],
+          "why": "White se place avant dog."
+        },
+        {
+          "prompt": "The children are ___ (heureux).",
+          "correct": "happy",
+          "wrong": [
+            "happily",
+            "happiness"
+          ],
+          "why": "Après are, happy décrit l’état des enfants."
+        }
+      ]
+    },
+    {
+      "id": "comparatives",
+      "title": "12. Comparatifs — comparer deux éléments",
+      "rule": [
+        "Les adjectifs courts prennent souvent -er + than : taller than. Pour beaucoup d’adjectifs longs, utilise more + adjectif + than.",
+        "Quelques formes irrégulières : good → better, bad → worse. Big double le g : bigger. Happy devient happier."
+      ],
+      "examples": [
+        {
+          "en": "A horse is bigger than a rabbit.",
+          "fr": "Un cheval est plus grand qu’un lapin."
+        },
+        {
+          "en": "This book is more interesting than that one.",
+          "fr": "Ce livre est plus intéressant que celui-là."
+        },
+        {
+          "en": "Today is better than yesterday.",
+          "fr": "Aujourd’hui est mieux qu’hier."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "A giraffe is ___ than a rabbit.",
+          "correct": "taller",
+          "wrong": [
+            "tallest",
+            "tall"
+          ],
+          "why": "Tall → taller pour comparer deux animaux."
+        },
+        {
+          "prompt": "This puzzle is ___ difficult than that one.",
+          "correct": "more",
+          "wrong": [
+            "most",
+            "muchest"
+          ],
+          "why": "More difficult than forme le comparatif de difficult."
+        },
+        {
+          "prompt": "A train is ___ than a bicycle (plus rapide).",
+          "correct": "faster",
+          "wrong": [
+            "fastest",
+            "fastly"
+          ],
+          "why": "Fast → faster."
+        },
+        {
+          "prompt": "This result is ___ than the last one (meilleur).",
+          "correct": "better",
+          "wrong": [
+            "gooder",
+            "best"
+          ],
+          "why": "Better est le comparatif irrégulier de good."
+        },
+        {
+          "prompt": "My bag is ___ than yours (plus gros).",
+          "correct": "bigger",
+          "wrong": [
+            "biger",
+            "biggest"
+          ],
+          "why": "Big double le g avant -er."
+        }
+      ]
+    },
+    {
+      "id": "superlatives",
+      "title": "13. Superlatifs — le plus, la plus",
+      "rule": [
+        "Pour désigner un élément parmi un groupe, utilise généralement the + adjectif court en -est ou the most + adjectif long.",
+        "Good → the best ; bad → the worst. Avec un possessif, on peut dire my best friend sans the."
+      ],
+      "examples": [
+        {
+          "en": "This is the tallest tree in the park.",
+          "fr": "C’est le plus grand arbre du parc."
+        },
+        {
+          "en": "This is the most interesting book in the class.",
+          "fr": "C’est le livre le plus intéressant de la classe."
+        },
+        {
+          "en": "She is my best friend.",
+          "fr": "Elle est ma meilleure amie."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "This is the ___ mountain in the area (la plus haute).",
+          "correct": "highest",
+          "wrong": [
+            "higher",
+            "high"
+          ],
+          "why": "High → highest."
+        },
+        {
+          "prompt": "It is the ___ difficult question.",
+          "correct": "most",
+          "wrong": [
+            "more",
+            "muchest"
+          ],
+          "why": "The most difficult est un superlatif."
+        },
+        {
+          "prompt": "This is my ___ score ever (meilleur).",
+          "correct": "best",
+          "wrong": [
+            "better",
+            "goodest"
+          ],
+          "why": "Best est le superlatif de good."
+        },
+        {
+          "prompt": "It is the ___ day of the week (le plus chaud).",
+          "correct": "hottest",
+          "wrong": [
+            "hotter",
+            "hotest"
+          ],
+          "why": "Hot double le t avant -est."
+        },
+        {
+          "prompt": "This is the ___ box of all (la plus petite).",
+          "correct": "smallest",
+          "wrong": [
+            "smaller",
+            "small"
+          ],
+          "why": "Of all indique une comparaison avec tout le groupe."
+        }
+      ]
+    },
+    {
+      "id": "place-prepositions",
+      "title": "14. Prépositions de lieu",
+      "rule": [
+        "In = dans, on = sur, under = sous, behind = derrière, next to = à côté de.",
+        "Between indique une position entre des éléments ; in front of signifie devant."
+      ],
+      "examples": [
+        {
+          "en": "The keys are in the bag.",
+          "fr": "Les clés sont dans le sac."
+        },
+        {
+          "en": "The cat is under the table.",
+          "fr": "Le chat est sous la table."
+        },
+        {
+          "en": "The school is next to the park.",
+          "fr": "L’école est à côté du parc."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "The book is ___ the table (sur).",
+          "correct": "on",
+          "wrong": [
+            "under",
+            "behind"
+          ],
+          "why": "On signifie sur."
+        },
+        {
+          "prompt": "The pencil is ___ the box (dans).",
+          "correct": "in",
+          "wrong": [
+            "on",
+            "behind"
+          ],
+          "why": "In signifie à l’intérieur de."
+        },
+        {
+          "prompt": "The ball is ___ the chair (sous).",
+          "correct": "under",
+          "wrong": [
+            "on",
+            "next to"
+          ],
+          "why": "Under signifie sous."
+        },
+        {
+          "prompt": "The bank is ___ the school and the park (entre).",
+          "correct": "between",
+          "wrong": [
+            "behind",
+            "under"
+          ],
+          "why": "Between signifie entre."
+        },
+        {
+          "prompt": "The bus is ___ the school (devant).",
+          "correct": "in front of",
+          "wrong": [
+            "behind",
+            "under"
+          ],
+          "why": "In front of signifie devant."
+        }
+      ]
+    },
+    {
+      "id": "time-prepositions",
+      "title": "15. Prépositions de temps — in, on, at",
+      "rule": [
+        "At pour une heure précise ; on pour un jour ou une date ; in pour un mois, une année, une saison ou une partie de la journée.",
+        "Exemples particuliers : at night, in the morning. Ne mets pas de préposition devant every day ou next Monday."
+      ],
+      "examples": [
+        {
+          "en": "School starts at eight.",
+          "fr": "L’école commence à huit heures."
+        },
+        {
+          "en": "We play soccer on Monday.",
+          "fr": "Nous jouons au soccer le lundi."
+        },
+        {
+          "en": "My birthday is in June.",
+          "fr": "Mon anniversaire est en juin."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "I wake up ___ seven o'clock.",
+          "correct": "at",
+          "wrong": [
+            "on",
+            "in"
+          ],
+          "why": "At précède une heure précise."
+        },
+        {
+          "prompt": "We have English ___ Friday.",
+          "correct": "on",
+          "wrong": [
+            "in",
+            "at"
+          ],
+          "why": "On précède un jour de la semaine."
+        },
+        {
+          "prompt": "My birthday is ___ May.",
+          "correct": "in",
+          "wrong": [
+            "at",
+            "on"
+          ],
+          "why": "In précède un mois."
+        },
+        {
+          "prompt": "It is cold ___ winter.",
+          "correct": "in",
+          "wrong": [
+            "at",
+            "on"
+          ],
+          "why": "In précède une saison."
+        },
+        {
+          "prompt": "I read ___ night.",
+          "correct": "at",
+          "wrong": [
+            "in",
+            "on"
+          ],
+          "why": "At night est une expression courante."
+        }
+      ]
+    },
+    {
+      "id": "subject-object-pronouns",
+      "title": "16. Pronoms personnels — sujet et complément",
+      "rule": [
+        "Sujet : I, you, he, she, it, we, they. Il indique qui fait l’action.",
+        "Complément : me, you, him, her, it, us, them. Il se place souvent après un verbe ou une préposition."
+      ],
+      "examples": [
+        {
+          "en": "She likes music.",
+          "fr": "Elle aime la musique."
+        },
+        {
+          "en": "I help him.",
+          "fr": "Je l’aide."
+        },
+        {
+          "en": "They play with us.",
+          "fr": "Ils jouent avec nous."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "___ am a student.",
+          "correct": "I",
+          "wrong": [
+            "Me",
+            "Him"
+          ],
+          "why": "I est le pronom sujet de la première personne."
+        },
+        {
+          "prompt": "Emma is my friend. ___ likes soccer.",
+          "correct": "She",
+          "wrong": [
+            "Her",
+            "Him"
+          ],
+          "why": "She remplace Emma comme sujet."
+        },
+        {
+          "prompt": "I see Adam. I see ___.",
+          "correct": "him",
+          "wrong": [
+            "he",
+            "they"
+          ],
+          "why": "Him remplace Adam comme complément."
+        },
+        {
+          "prompt": "We are here. Please help ___.",
+          "correct": "us",
+          "wrong": [
+            "we",
+            "they"
+          ],
+          "why": "Us est le complément correspondant à we."
+        },
+        {
+          "prompt": "The children are outside. I can see ___.",
+          "correct": "them",
+          "wrong": [
+            "they",
+            "he"
+          ],
+          "why": "Them est le complément pluriel."
+        }
+      ]
+    },
+    {
+      "id": "possessives",
+      "title": "17. Possessifs — à qui appartient cet objet ?",
+      "rule": [
+        "Les déterminants possessifs précèdent le nom : my, your, his, her, its, our, their.",
+        "Les pronoms possessifs remplacent le groupe nominal : mine, yours, his, hers, ours, theirs. Its est un déterminant ; it's signifie it is ou it has."
+      ],
+      "examples": [
+        {
+          "en": "This is my book.",
+          "fr": "C’est mon livre."
+        },
+        {
+          "en": "That pencil is hers.",
+          "fr": "Ce crayon est à elle."
+        },
+        {
+          "en": "Their house is near ours.",
+          "fr": "Leur maison est près de la nôtre."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "I have a bag. This is ___ bag.",
+          "correct": "my",
+          "wrong": [
+            "mine",
+            "me"
+          ],
+          "why": "My se place avant bag."
+        },
+        {
+          "prompt": "She has a bike. This bike is ___.",
+          "correct": "hers",
+          "wrong": [
+            "her",
+            "she"
+          ],
+          "why": "Hers remplace her bike."
+        },
+        {
+          "prompt": "We have a dog. It is ___ dog.",
+          "correct": "our",
+          "wrong": [
+            "ours",
+            "us"
+          ],
+          "why": "Our précède dog."
+        },
+        {
+          "prompt": "They have a car. The car is ___.",
+          "correct": "theirs",
+          "wrong": [
+            "their",
+            "them"
+          ],
+          "why": "Theirs remplace their car."
+        },
+        {
+          "prompt": "You have a book. This book is ___.",
+          "correct": "yours",
+          "wrong": [
+            "your",
+            "you"
+          ],
+          "why": "Yours remplace your book."
+        }
+      ]
+    },
+    {
+      "id": "demonstratives",
+      "title": "18. This, that, these, those",
+      "rule": [
+        "This désigne généralement un élément proche ; that un élément plus éloigné.",
+        "These est le pluriel de this ; those est le pluriel de that."
+      ],
+      "examples": [
+        {
+          "en": "This book is mine.",
+          "fr": "Ce livre-ci est à moi."
+        },
+        {
+          "en": "That tree is tall.",
+          "fr": "Cet arbre-là est grand."
+        },
+        {
+          "en": "These shoes are new.",
+          "fr": "Ces chaussures-ci sont neuves."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "___ pencil is here in my hand.",
+          "correct": "This",
+          "wrong": [
+            "These",
+            "Those"
+          ],
+          "why": "This correspond à un élément proche et singulier."
+        },
+        {
+          "prompt": "___ books are here on my desk.",
+          "correct": "These",
+          "wrong": [
+            "This",
+            "That"
+          ],
+          "why": "These correspond à plusieurs livres proches."
+        },
+        {
+          "prompt": "Look at ___ bird far away.",
+          "correct": "that",
+          "wrong": [
+            "these",
+            "those"
+          ],
+          "why": "That correspond à un élément singulier éloigné."
+        },
+        {
+          "prompt": "Look at ___ mountains far away.",
+          "correct": "those",
+          "wrong": [
+            "this",
+            "that"
+          ],
+          "why": "Those correspond à plusieurs éléments éloignés."
+        },
+        {
+          "prompt": "___ are my shoes here beside me.",
+          "correct": "These",
+          "wrong": [
+            "This",
+            "That"
+          ],
+          "why": "These s’accorde avec shoes au pluriel."
+        }
+      ]
     }
   ],
   "verbs": [
@@ -1490,6 +2042,326 @@
         "Je porte une chemise bleue.",
         "J’ai porté une chemise bleue hier.",
         "J’ai déjà porté cette chemise."
+      ]
+    },
+    {
+      "base": "become",
+      "past": "became",
+      "participle": "become",
+      "fr": "devenir",
+      "examples": [
+        "I want to become a teacher.",
+        "She became a teacher last year.",
+        "She has become a teacher."
+      ],
+      "translations": [
+        "Je veux devenir enseignant.",
+        "Elle est devenue enseignante l’année dernière.",
+        "Elle est devenue enseignante."
+      ]
+    },
+    {
+      "base": "blow",
+      "past": "blew",
+      "participle": "blown",
+      "fr": "souffler",
+      "examples": [
+        "The wind can blow hard.",
+        "The wind blew hard yesterday.",
+        "The wind has blown all day."
+      ],
+      "translations": [
+        "Le vent peut souffler fort.",
+        "Le vent a soufflé fort hier.",
+        "Le vent a soufflé toute la journée."
+      ]
+    },
+    {
+      "base": "draw",
+      "past": "drew",
+      "participle": "drawn",
+      "fr": "dessiner",
+      "examples": [
+        "I draw pictures.",
+        "I drew a picture yesterday.",
+        "I have drawn a picture."
+      ],
+      "translations": [
+        "Je dessine des images.",
+        "J’ai dessiné une image hier.",
+        "J’ai dessiné une image."
+      ]
+    },
+    {
+      "base": "fly",
+      "past": "flew",
+      "participle": "flown",
+      "fr": "voler",
+      "examples": [
+        "Birds fly in the sky.",
+        "The bird flew away.",
+        "The bird has flown away."
+      ],
+      "translations": [
+        "Les oiseaux volent dans le ciel.",
+        "L’oiseau s’est envolé.",
+        "L’oiseau s’est envolé."
+      ]
+    },
+    {
+      "base": "hide",
+      "past": "hid",
+      "participle": "hidden",
+      "fr": "cacher ; se cacher",
+      "examples": [
+        "I hide my toy.",
+        "I hid my toy yesterday.",
+        "I have hidden my toy."
+      ],
+      "translations": [
+        "Je cache mon jouet.",
+        "J’ai caché mon jouet hier.",
+        "J’ai caché mon jouet."
+      ]
+    },
+    {
+      "base": "hold",
+      "past": "held",
+      "participle": "held",
+      "fr": "tenir",
+      "examples": [
+        "I hold the door open.",
+        "I held the door open yesterday.",
+        "I have held that book before."
+      ],
+      "translations": [
+        "Je tiens la porte ouverte.",
+        "J’ai tenu la porte ouverte hier.",
+        "J’ai déjà tenu ce livre."
+      ]
+    },
+    {
+      "base": "keep",
+      "past": "kept",
+      "participle": "kept",
+      "fr": "garder",
+      "examples": [
+        "I keep my room clean.",
+        "I kept my room clean last week.",
+        "I have kept my old books."
+      ],
+      "translations": [
+        "Je garde ma chambre propre.",
+        "J’ai gardé ma chambre propre la semaine dernière.",
+        "J’ai gardé mes anciens livres."
+      ]
+    },
+    {
+      "base": "lend",
+      "past": "lent",
+      "participle": "lent",
+      "fr": "prêter",
+      "examples": [
+        "I lend books to my friends.",
+        "I lent a book yesterday.",
+        "I have lent my friend a book."
+      ],
+      "translations": [
+        "Je prête des livres à mes amis.",
+        "J’ai prêté un livre hier.",
+        "J’ai prêté un livre à mon ami."
+      ]
+    },
+    {
+      "base": "pay",
+      "past": "paid",
+      "participle": "paid",
+      "fr": "payer",
+      "examples": [
+        "I pay for my lunch.",
+        "I paid for lunch yesterday.",
+        "I have paid for lunch."
+      ],
+      "translations": [
+        "Je paie mon dîner.",
+        "J’ai payé le dîner hier.",
+        "J’ai payé le dîner."
+      ]
+    },
+    {
+      "base": "sell",
+      "past": "sold",
+      "participle": "sold",
+      "fr": "vendre",
+      "examples": [
+        "They sell fruit at the market.",
+        "They sold apples yesterday.",
+        "They have sold all the apples."
+      ],
+      "translations": [
+        "Ils vendent des fruits au marché.",
+        "Ils ont vendu des pommes hier.",
+        "Ils ont vendu toutes les pommes."
+      ]
+    },
+    {
+      "base": "shake",
+      "past": "shook",
+      "participle": "shaken",
+      "fr": "secouer",
+      "examples": [
+        "I shake the bottle.",
+        "I shook the bottle yesterday.",
+        "I have shaken the bottle."
+      ],
+      "translations": [
+        "Je secoue la bouteille.",
+        "J’ai secoué la bouteille hier.",
+        "J’ai secoué la bouteille."
+      ]
+    },
+    {
+      "base": "show",
+      "past": "showed",
+      "participle": "shown",
+      "fr": "montrer",
+      "examples": [
+        "I show my work to my teacher.",
+        "I showed my work yesterday.",
+        "I have shown my work."
+      ],
+      "translations": [
+        "Je montre mon travail à mon enseignant.",
+        "J’ai montré mon travail hier.",
+        "J’ai montré mon travail."
+      ]
+    },
+    {
+      "base": "shut",
+      "past": "shut",
+      "participle": "shut",
+      "fr": "fermer",
+      "examples": [
+        "I shut the door at night.",
+        "I shut the door yesterday.",
+        "I have shut the door."
+      ],
+      "translations": [
+        "Je ferme la porte la nuit.",
+        "J’ai fermé la porte hier.",
+        "J’ai fermé la porte."
+      ]
+    },
+    {
+      "base": "steal",
+      "past": "stole",
+      "participle": "stolen",
+      "fr": "voler (dérober)",
+      "examples": [
+        "Some people steal things.",
+        "Someone stole my bike yesterday.",
+        "Someone has stolen my bike."
+      ],
+      "translations": [
+        "Certaines personnes volent des objets.",
+        "Quelqu’un a volé mon vélo hier.",
+        "Quelqu’un a volé mon vélo."
+      ]
+    },
+    {
+      "base": "sweep",
+      "past": "swept",
+      "participle": "swept",
+      "fr": "balayer",
+      "examples": [
+        "I sweep the floor.",
+        "I swept the floor yesterday.",
+        "I have swept the floor."
+      ],
+      "translations": [
+        "Je balaie le plancher.",
+        "J’ai balayé le plancher hier.",
+        "J’ai balayé le plancher."
+      ]
+    },
+    {
+      "base": "wake",
+      "past": "woke",
+      "participle": "woken",
+      "fr": "se réveiller",
+      "examples": [
+        "I wake up at seven.",
+        "I woke up at seven yesterday.",
+        "I have woken up early today."
+      ],
+      "translations": [
+        "Je me réveille à sept heures.",
+        "Je me suis réveillé à sept heures hier.",
+        "Je me suis réveillé tôt aujourd’hui."
+      ]
+    },
+    {
+      "base": "hurt",
+      "past": "hurt",
+      "participle": "hurt",
+      "fr": "faire mal ; blesser",
+      "examples": [
+        "My feet hurt after a long walk.",
+        "My feet hurt yesterday.",
+        "My feet have hurt all day."
+      ],
+      "translations": [
+        "J’ai mal aux pieds après une longue marche.",
+        "J’avais mal aux pieds hier.",
+        "J’ai eu mal aux pieds toute la journée."
+      ]
+    },
+    {
+      "base": "let",
+      "past": "let",
+      "participle": "let",
+      "fr": "laisser ; permettre",
+      "examples": [
+        "I let my friend use my pencil.",
+        "I let my friend use it yesterday.",
+        "I have let my friend use it before."
+      ],
+      "translations": [
+        "Je laisse mon ami utiliser mon crayon.",
+        "J’ai laissé mon ami l’utiliser hier.",
+        "J’ai déjà laissé mon ami l’utiliser."
+      ]
+    },
+    {
+      "base": "cost",
+      "past": "cost",
+      "participle": "cost",
+      "fr": "coûter",
+      "examples": [
+        "These books cost ten dollars.",
+        "The books cost ten dollars yesterday.",
+        "The books have cost us ten dollars."
+      ],
+      "translations": [
+        "Ces livres coûtent dix dollars.",
+        "Les livres coûtaient dix dollars hier.",
+        "Les livres nous ont coûté dix dollars."
+      ]
+    },
+    {
+      "base": "fight",
+      "past": "fought",
+      "participle": "fought",
+      "fr": "se battre",
+      "examples": [
+        "They sometimes fight.",
+        "They fought yesterday.",
+        "They have fought before."
+      ],
+      "translations": [
+        "Ils se battent parfois.",
+        "Ils se sont battus hier.",
+        "Ils se sont déjà battus."
       ]
     }
   ]
