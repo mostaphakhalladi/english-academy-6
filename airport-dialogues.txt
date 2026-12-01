@@ -1,0 +1,30 @@
+# À l’aéroport
+Where is the check-in counter for this flight? — Où se trouve le comptoir d’enregistrement pour ce vol ?
+Here are our passports and tickets. — Voici nos passeports et nos billets.
+How many bags can we check in? — Combien de bagages pouvons-nous enregistrer ?
+Is this the line for this flight? — Est-ce la file pour ce vol ?
+What time does boarding begin? — À quelle heure l’embarquement commence-t-il ?
+# Sécurité et embarquement
+Please put your bag on the belt. — Veuillez poser votre sac sur le tapis.
+Do I need to take off my jacket? — Dois-je enlever ma veste ?
+Where is gate number twelve? — Où se trouve la porte d’embarquement numéro douze ?
+Has the gate changed? — La porte d’embarquement a-t-elle changé ?
+Can I take this water bottle on the plane? — Puis-je apporter cette bouteille d’eau dans l’avion ?
+# Pendant le vol
+Could I have a window seat, please? — Pourrais-je avoir un siège côté hublot, s’il vous plaît ?
+Please fasten your seat belt. — Veuillez attacher votre ceinture de sécurité.
+May I have a glass of water? — Puis-je avoir un verre d’eau ?
+How long is the flight? — Combien de temps dure le vol ?
+Where should I put my backpack? — Où dois-je mettre mon sac à dos ?
+# Retard et correspondance
+Our flight has been delayed. — Notre vol a été retardé.
+Will we have enough time to catch our next flight? — Aurons-nous assez de temps pour prendre notre prochain vol ?
+Where can I find the information desk? — Où puis-je trouver le comptoir d’information ?
+My suitcase did not arrive. — Ma valise n’est pas arrivée.
+Who should I talk to about my missing luggage? — À qui dois-je parler au sujet de mes bagages manquants ?
+# À l’arrivée
+Where is the baggage claim area? — Où se trouve la zone de récupération des bagages ?
+I cannot find my suitcase. — Je ne trouve pas ma valise.
+Is there a bus to the city centre? — Y a-t-il un autobus pour le centre-ville ?
+Which exit should we use? — Quelle sortie devons-nous prendre ?
+Have a nice day. — Bonne journée.

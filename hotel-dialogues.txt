@@ -1,0 +1,30 @@
+# Arriver à l’hôtel
+Hello, I have a reservation under my name. — Bonjour, j’ai une réservation à mon nom.
+Could I check in, please? — Pourrais-je m’enregistrer, s’il vous plaît ?
+What time is breakfast served? — À quelle heure le petit-déjeuner est-il servi ?
+Is Internet access included in the room? — L’accès à Internet est-il compris dans la chambre ?
+Could I have two room keys? — Pourrais-je avoir deux clés de chambre ?
+# Demander des renseignements
+Where is the elevator? — Où est l’ascenseur ?
+What time do we have to check out? — À quelle heure devons-nous libérer la chambre ?
+Is there a swimming pool in the hotel? — Y a-t-il une piscine dans l’hôtel ?
+Can you recommend a family restaurant nearby? — Pouvez-vous recommander un restaurant familial à proximité ?
+How can we get to the beach? — Comment pouvons-nous aller à la plage ?
+# Dans la chambre
+The air conditioner is not working. — La climatisation ne fonctionne pas.
+Could we have an extra blanket? — Pourrions-nous avoir une couverture supplémentaire ?
+The room is a little noisy. — La chambre est un peu bruyante.
+There are no clean towels in the bathroom. — Il n’y a pas de serviettes propres dans la salle de bains.
+Could someone help us with our bags? — Quelqu’un pourrait-il nous aider avec nos bagages ?
+# Régler un problème
+I think there is a mistake on the bill. — Je crois qu’il y a une erreur sur la facture.
+We booked a room with two beds. — Nous avons réservé une chambre avec deux lits.
+Could you send someone to fix the shower? — Pourriez-vous envoyer quelqu’un réparer la douche ?
+The key card does not open the door. — La carte-clé n’ouvre pas la porte.
+Thank you for solving the problem. — Merci d’avoir réglé le problème.
+# Partir de l’hôtel
+We are checking out this morning. — Nous quittons l’hôtel ce matin.
+Could you call a taxi for us? — Pourriez-vous nous appeler un taxi ?
+Can we leave our luggage here for an hour? — Pouvons-nous laisser nos bagages ici pendant une heure ?
+May I have a receipt, please? — Puis-je avoir un reçu, s’il vous plaît ?
+We enjoyed our stay. — Nous avons apprécié notre séjour.

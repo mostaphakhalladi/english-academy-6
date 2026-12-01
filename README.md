@@ -1,6 +1,6 @@
-# English Academy 6 — version 1.7
+# English Academy 6 — version 1.8
 
-Application statique d’apprentissage de l’anglais pour la 6e année primaire. 2 191 entrées dans trente-deux packs, 2 124 phrases uniques et 1 841 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 616 formes (533 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 1 247 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
+Application statique d’apprentissage de l’anglais pour la 6e année primaire. 2 291 entrées dans trente-six packs, 2 222 phrases uniques et 1 888 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 630 formes (549 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 1 298 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
 
 ## Apprentissage
 
@@ -9,7 +9,7 @@ Application statique d’apprentissage de l’anglais pour la 6e année primaire
 
 - Phrases, QCM bilingues, jeux de mots, historique des erreurs, révisions FSRS 6.
 - Survol/focus d’un mot : traduction française, illustration si disponible, niveau et aide dans la langue choisie. Clic/tap : fiche superposée fermable, définition, exemple et QCM hors lecture.
-- Atlas visuel filtré par thème et sous-thème, trente-cinq scènes interactives (dont ferme, animaux sauvages, paysages, météo, saisons, sport, loisirs, jeux, musique/cinéma, ville, transports, achats, vacances, corps humain, émotions, communication, technologie, métiers, calendrier, orientation et services communautaires), jeu d’identification d’objet et jeu image → mot avec distracteurs du même niveau.
+- Atlas visuel filtré par thème et sous-thème, trente-neuf scènes interactives (dont ferme, animaux sauvages, paysages, météo, saisons, sport, loisirs, jeux, musique/cinéma, ville, transports, achats, vacances, corps humain, émotions, communication, technologie, métiers, calendrier, orientation, services communautaires, restaurant, consultation médicale, hôtel et aéroport), jeu d’identification d’objet et jeu image → mot avec distracteurs du même niveau.
 - Les scènes représentent une sélection de mots concrets ; l’atlas présente tous les mots du filtre, y compris ceux sans illustration.
 - Espace client local, profils étudiants indépendants, préférence de langue maternelle, difficulté, objectif et parcours sauvegardés. Migration additive de l’ancien format : même clé de stockage et mêmes identifiants de progression. Pas de compte en ligne, ni de synchronisation entre appareils.
 
@@ -55,3 +55,5 @@ Version 1.5 : Places in Town, Transport & Travel, Shopping & Money, Holidays & T
 Version 1.6 : Human Body, Feelings & Emotions, Communication, Technology. 100 phrases supplémentaires, vocabulaire français couvert, 70 nouvelles formes lexicales, 48 illustrations vectorielles dédiées et quatre scènes interactives de 12 objets.
 
 Version 1.7 : Jobs & Professions, Time & Dates, Directions & Places, Community & Services. 100 phrases, 94 définitions trilingues ajoutées au dictionnaire, 27 illustrations vectorielles originales et quatre scènes interactives de 12 objets.
+
+Version 1.8 : At the Restaurant, At the Doctor’s, At the Hotel et At the Airport. 100 phrases de situations pratiques, lexique de dialogue enrichi avec définitions en français, anglais et arabe, 48 dessins vectoriels originaux et quatre scènes interactives de 12 objets.

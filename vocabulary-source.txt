@@ -563,7 +563,6 @@ ride|faire du vélo ou monter sur
 right|droite ; correct ; raison
 ringing|en train de sonner
 roles|rôles
-room|pièce, chambre
 round|rond
 ruler|règle (instrument de mesure)
 rules|règles
@@ -580,7 +579,6 @@ scared|effrayé, qui a peur
 school|école
 science|sciences
 screen|écran
-seat|siège, place assise
 seats|sièges, places assises
 second|deuxième ; seconde (durée)
 see|voir
@@ -644,7 +642,6 @@ starts|commence
 stay|rester
 step|étape ; pas
 still|encore, toujours
-stomach|ventre, estomac
 stop|arrêter
 store|magasin ; ranger
 story|histoire, récit
@@ -663,7 +660,6 @@ sure|sûr ; bien sûr
 swim|nager
 switch|échanger, changer
 syllables|syllabes
-table|table ; tableau
 tag|jeu du chat (tag)
 take|prendre
 takes|prend
@@ -1170,7 +1166,6 @@ wearing|en train de porter
 red|rouge
 skirt|jupe
 black|noir
-belt|ceinture
 pair|paire
 dress|robe ; s'habiller
 shorts|shorts, culotte courte
@@ -1602,12 +1597,10 @@ drives|conduit ; roule
 plane|avion
 airport|aéroport
 scooter|trottinette ; scooter
-fasten|attacher ; boucler
 subway|métro
 arrives|arrive
 trip|voyage ; trajet
 journey|trajet ; voyage
-flight|vol
 delayed|retardé
 packed|a fait ses bagages ; emballé
 suitcase|valise
@@ -1839,3 +1832,63 @@ register|s’inscrire ; enregistrer
 emergency|urgence
 activity|activité
 lists|listes ; répertorie
+menu|menu
+nuts|noix ; fruits à coque
+vegetarian|végétarien ; végétarienne
+side|accompagnement ; côté
+less|moins
+fork|fourchette
+dessert|dessert
+bill|addition ; facture
+separately|séparément
+accept|accepter
+debit|débit ; carte de débit
+lovely|agréable ; charmant
+ordered|commandé
+asked|a demandé
+onions|oignons
+since|depuis
+coughing|tousser ; toux
+worse|pire ; plus mal
+allergies|allergies
+suitable|adapté ; approprié
+prescription|ordonnance
+syrup|sirop
+reservation|réservation
+served|servi
+wifi|Wi-Fi
+included|inclus ; compris
+elevators|ascenseurs
+conditioner|climatiseur ; conditionneur
+extra|supplémentaire
+noisy|bruyant ; bruyante
+towels|serviettes
+booked|réservé
+beds|lits
+fix|réparer ; corriger
+key|clé
+solving|résoudre ; résolution
+checking|vérifier ; enregistrement
+taxi|taxi
+luggage|bagages
+counter|comptoir ; guichet
+passports|passeports
+tickets|billets
+boarding|embarquement
+gate|porte d’embarquement ; portail
+baggage|bagages
+claim|réclamation ; récupération
+exit|sortie
+seat|siège ; place
+fasten|attacher ; fixer
+belt|ceinture
+delay|retard ; retarder
+flight|vol ; trajet aérien
+
+access|accès
+
+stomach|estomac ; ventre
+room|chambre ; pièce
+elevator|ascenseur
+
+table|table

@@ -11113,5 +11113,525 @@
         "section": "S’informer et demander de l’aide"
       }
     ]
+  },
+  {
+    "name": "At the Restaurant — Au restaurant",
+    "items": [
+      {
+        "en": "Good evening. A table for two, please.",
+        "fr": "Bonsoir. Une table pour deux, s’il vous plaît.",
+        "section": "Arriver et commander"
+      },
+      {
+        "en": "Do you have a table near the window?",
+        "fr": "Avez-vous une table près de la fenêtre ?",
+        "section": "Arriver et commander"
+      },
+      {
+        "en": "Could I see the menu, please?",
+        "fr": "Puis-je voir le menu, s’il vous plaît ?",
+        "section": "Arriver et commander"
+      },
+      {
+        "en": "What do you recommend today?",
+        "fr": "Que recommandez-vous aujourd’hui ?",
+        "section": "Arriver et commander"
+      },
+      {
+        "en": "I would like the chicken with rice.",
+        "fr": "Je voudrais le poulet avec du riz.",
+        "section": "Arriver et commander"
+      },
+      {
+        "en": "Does this dish contain nuts?",
+        "fr": "Est-ce que ce plat contient des noix ?",
+        "section": "Poser des questions sur le repas"
+      },
+      {
+        "en": "Is the soup vegetarian?",
+        "fr": "Est-ce que la soupe est végétarienne ?",
+        "section": "Poser des questions sur le repas"
+      },
+      {
+        "en": "Could I have a glass of water?",
+        "fr": "Pourrais-je avoir un verre d’eau ?",
+        "section": "Poser des questions sur le repas"
+      },
+      {
+        "en": "Can I have the sauce on the side?",
+        "fr": "Puis-je avoir la sauce à part ?",
+        "section": "Poser des questions sur le repas"
+      },
+      {
+        "en": "I would prefer something less spicy.",
+        "fr": "Je préférerais quelque chose de moins épicé.",
+        "section": "Poser des questions sur le repas"
+      },
+      {
+        "en": "Excuse me, could we have another fork?",
+        "fr": "Excusez-moi, pourrions-nous avoir une autre fourchette ?",
+        "section": "Pendant le repas"
+      },
+      {
+        "en": "The food is delicious.",
+        "fr": "Le repas est délicieux.",
+        "section": "Pendant le repas"
+      },
+      {
+        "en": "My order is missing a side dish.",
+        "fr": "Il manque un accompagnement dans ma commande.",
+        "section": "Pendant le repas"
+      },
+      {
+        "en": "Could you bring us some bread?",
+        "fr": "Pourriez-vous nous apporter du pain ?",
+        "section": "Pendant le repas"
+      },
+      {
+        "en": "I am ready to order dessert.",
+        "fr": "Je suis prêt à commander un dessert.",
+        "section": "Pendant le repas"
+      },
+      {
+        "en": "Could we have the bill, please?",
+        "fr": "Pourrions-nous avoir l’addition, s’il vous plaît ?",
+        "section": "Payer et terminer"
+      },
+      {
+        "en": "Can we pay separately?",
+        "fr": "Pouvons-nous payer séparément ?",
+        "section": "Payer et terminer"
+      },
+      {
+        "en": "Do you accept debit cards?",
+        "fr": "Acceptez-vous les cartes de débit ?",
+        "section": "Payer et terminer"
+      },
+      {
+        "en": "Keep the change, please.",
+        "fr": "Gardez la monnaie, s’il vous plaît.",
+        "section": "Payer et terminer"
+      },
+      {
+        "en": "Thank you. We had a lovely meal.",
+        "fr": "Merci. Nous avons passé un très bon repas.",
+        "section": "Payer et terminer"
+      },
+      {
+        "en": "I think this is not what I ordered.",
+        "fr": "Je crois que ce n’est pas ce que j’ai commandé.",
+        "section": "Résoudre un petit problème"
+      },
+      {
+        "en": "Could you check the order, please?",
+        "fr": "Pourriez-vous vérifier la commande, s’il vous plaît ?",
+        "section": "Résoudre un petit problème"
+      },
+      {
+        "en": "I asked for no onions.",
+        "fr": "J’avais demandé sans oignons.",
+        "section": "Résoudre un petit problème"
+      },
+      {
+        "en": "This drink is not mine.",
+        "fr": "Cette boisson n’est pas à moi.",
+        "section": "Résoudre un petit problème"
+      },
+      {
+        "en": "No problem. Thank you for your help.",
+        "fr": "Pas de problème. Merci pour votre aide.",
+        "section": "Résoudre un petit problème"
+      }
+    ]
+  },
+  {
+    "name": "At the Doctor’s — Chez le médecin",
+    "items": [
+      {
+        "en": "I would like to make an appointment.",
+        "fr": "J’aimerais prendre un rendez-vous.",
+        "section": "Prendre rendez-vous et expliquer"
+      },
+      {
+        "en": "I have an appointment at ten thirty.",
+        "fr": "J’ai un rendez-vous à dix heures trente.",
+        "section": "Prendre rendez-vous et expliquer"
+      },
+      {
+        "en": "I have had a headache since yesterday.",
+        "fr": "J’ai mal à la tête depuis hier.",
+        "section": "Prendre rendez-vous et expliquer"
+      },
+      {
+        "en": "My throat hurts when I swallow.",
+        "fr": "J’ai mal à la gorge quand j’avale.",
+        "section": "Prendre rendez-vous et expliquer"
+      },
+      {
+        "en": "I have been coughing for three days.",
+        "fr": "Je tousse depuis trois jours.",
+        "section": "Prendre rendez-vous et expliquer"
+      },
+      {
+        "en": "I have a fever and a runny nose.",
+        "fr": "J’ai de la fièvre et le nez qui coule.",
+        "section": "Décrire les symptômes"
+      },
+      {
+        "en": "My stomach hurts after I eat.",
+        "fr": "J’ai mal au ventre après avoir mangé.",
+        "section": "Décrire les symptômes"
+      },
+      {
+        "en": "I feel dizzy when I stand up.",
+        "fr": "J’ai des étourdissements quand je me lève.",
+        "section": "Décrire les symptômes"
+      },
+      {
+        "en": "The pain is worse at night.",
+        "fr": "La douleur est plus forte la nuit.",
+        "section": "Décrire les symptômes"
+      },
+      {
+        "en": "I do not have any allergies.",
+        "fr": "Je n’ai aucune allergie.",
+        "section": "Décrire les symptômes"
+      },
+      {
+        "en": "Could you explain that more slowly?",
+        "fr": "Pourriez-vous expliquer cela plus lentement ?",
+        "section": "Comprendre les consignes"
+      },
+      {
+        "en": "Do I need to take this medicine with food?",
+        "fr": "Dois-je prendre ce médicament avec de la nourriture ?",
+        "section": "Comprendre les consignes"
+      },
+      {
+        "en": "How many times a day should I take it?",
+        "fr": "Combien de fois par jour dois-je le prendre ?",
+        "section": "Comprendre les consignes"
+      },
+      {
+        "en": "Should I stay home from school?",
+        "fr": "Devrais-je rester à la maison au lieu d’aller à l’école ?",
+        "section": "Comprendre les consignes"
+      },
+      {
+        "en": "When should I come back?",
+        "fr": "Quand devrais-je revenir ?",
+        "section": "Comprendre les consignes"
+      },
+      {
+        "en": "I need something for a sore throat.",
+        "fr": "J’ai besoin de quelque chose contre le mal de gorge.",
+        "section": "À la pharmacie"
+      },
+      {
+        "en": "Is this medicine suitable for children?",
+        "fr": "Ce médicament convient-il aux enfants ?",
+        "section": "À la pharmacie"
+      },
+      {
+        "en": "Please follow the instructions on the label.",
+        "fr": "Suivez les instructions sur l’étiquette, s’il vous plaît.",
+        "section": "À la pharmacie"
+      },
+      {
+        "en": "I have a prescription from my doctor.",
+        "fr": "J’ai une ordonnance de mon médecin.",
+        "section": "À la pharmacie"
+      },
+      {
+        "en": "Where can I find the cough syrup?",
+        "fr": "Où puis-je trouver le sirop contre la toux ?",
+        "section": "À la pharmacie"
+      },
+      {
+        "en": "Thank you for taking the time to see me.",
+        "fr": "Merci d’avoir pris le temps de me recevoir.",
+        "section": "Remercier et demander de l’aide"
+      },
+      {
+        "en": "I do not understand this instruction.",
+        "fr": "Je ne comprends pas cette consigne.",
+        "section": "Remercier et demander de l’aide"
+      },
+      {
+        "en": "Could you write that down for me?",
+        "fr": "Pourriez-vous me l’écrire ?",
+        "section": "Remercier et demander de l’aide"
+      },
+      {
+        "en": "I will call if I feel worse.",
+        "fr": "J’appellerai si je me sens plus mal.",
+        "section": "Remercier et demander de l’aide"
+      },
+      {
+        "en": "I hope I feel better soon.",
+        "fr": "J’espère aller mieux bientôt.",
+        "section": "Remercier et demander de l’aide"
+      }
+    ]
+  },
+  {
+    "name": "At the Hotel — À l’hôtel",
+    "items": [
+      {
+        "en": "Hello, I have a reservation under my name.",
+        "fr": "Bonjour, j’ai une réservation à mon nom.",
+        "section": "Arriver à l’hôtel"
+      },
+      {
+        "en": "Could I check in, please?",
+        "fr": "Pourrais-je m’enregistrer, s’il vous plaît ?",
+        "section": "Arriver à l’hôtel"
+      },
+      {
+        "en": "What time is breakfast served?",
+        "fr": "À quelle heure le petit-déjeuner est-il servi ?",
+        "section": "Arriver à l’hôtel"
+      },
+      {
+        "en": "Is Internet access included in the room?",
+        "fr": "L’accès à Internet est-il compris dans la chambre ?",
+        "section": "Arriver à l’hôtel"
+      },
+      {
+        "en": "Could I have two room keys?",
+        "fr": "Pourrais-je avoir deux clés de chambre ?",
+        "section": "Arriver à l’hôtel"
+      },
+      {
+        "en": "Where is the elevator?",
+        "fr": "Où est l’ascenseur ?",
+        "section": "Demander des renseignements"
+      },
+      {
+        "en": "What time do we have to check out?",
+        "fr": "À quelle heure devons-nous libérer la chambre ?",
+        "section": "Demander des renseignements"
+      },
+      {
+        "en": "Is there a swimming pool in the hotel?",
+        "fr": "Y a-t-il une piscine dans l’hôtel ?",
+        "section": "Demander des renseignements"
+      },
+      {
+        "en": "Can you recommend a family restaurant nearby?",
+        "fr": "Pouvez-vous recommander un restaurant familial à proximité ?",
+        "section": "Demander des renseignements"
+      },
+      {
+        "en": "How can we get to the beach?",
+        "fr": "Comment pouvons-nous aller à la plage ?",
+        "section": "Demander des renseignements"
+      },
+      {
+        "en": "The air conditioner is not working.",
+        "fr": "La climatisation ne fonctionne pas.",
+        "section": "Dans la chambre"
+      },
+      {
+        "en": "Could we have an extra blanket?",
+        "fr": "Pourrions-nous avoir une couverture supplémentaire ?",
+        "section": "Dans la chambre"
+      },
+      {
+        "en": "The room is a little noisy.",
+        "fr": "La chambre est un peu bruyante.",
+        "section": "Dans la chambre"
+      },
+      {
+        "en": "There are no clean towels in the bathroom.",
+        "fr": "Il n’y a pas de serviettes propres dans la salle de bains.",
+        "section": "Dans la chambre"
+      },
+      {
+        "en": "Could someone help us with our bags?",
+        "fr": "Quelqu’un pourrait-il nous aider avec nos bagages ?",
+        "section": "Dans la chambre"
+      },
+      {
+        "en": "I think there is a mistake on the bill.",
+        "fr": "Je crois qu’il y a une erreur sur la facture.",
+        "section": "Régler un problème"
+      },
+      {
+        "en": "We booked a room with two beds.",
+        "fr": "Nous avons réservé une chambre avec deux lits.",
+        "section": "Régler un problème"
+      },
+      {
+        "en": "Could you send someone to fix the shower?",
+        "fr": "Pourriez-vous envoyer quelqu’un réparer la douche ?",
+        "section": "Régler un problème"
+      },
+      {
+        "en": "The key card does not open the door.",
+        "fr": "La carte-clé n’ouvre pas la porte.",
+        "section": "Régler un problème"
+      },
+      {
+        "en": "Thank you for solving the problem.",
+        "fr": "Merci d’avoir réglé le problème.",
+        "section": "Régler un problème"
+      },
+      {
+        "en": "We are checking out this morning.",
+        "fr": "Nous quittons l’hôtel ce matin.",
+        "section": "Partir de l’hôtel"
+      },
+      {
+        "en": "Could you call a taxi for us?",
+        "fr": "Pourriez-vous nous appeler un taxi ?",
+        "section": "Partir de l’hôtel"
+      },
+      {
+        "en": "Can we leave our luggage here for an hour?",
+        "fr": "Pouvons-nous laisser nos bagages ici pendant une heure ?",
+        "section": "Partir de l’hôtel"
+      },
+      {
+        "en": "May I have a receipt, please?",
+        "fr": "Puis-je avoir un reçu, s’il vous plaît ?",
+        "section": "Partir de l’hôtel"
+      },
+      {
+        "en": "We enjoyed our stay.",
+        "fr": "Nous avons apprécié notre séjour.",
+        "section": "Partir de l’hôtel"
+      }
+    ]
+  },
+  {
+    "name": "At the Airport — À l’aéroport",
+    "items": [
+      {
+        "en": "Where is the check-in counter for this flight?",
+        "fr": "Où se trouve le comptoir d’enregistrement pour ce vol ?",
+        "section": "À l’aéroport"
+      },
+      {
+        "en": "Here are our passports and tickets.",
+        "fr": "Voici nos passeports et nos billets.",
+        "section": "À l’aéroport"
+      },
+      {
+        "en": "How many bags can we check in?",
+        "fr": "Combien de bagages pouvons-nous enregistrer ?",
+        "section": "À l’aéroport"
+      },
+      {
+        "en": "Is this the line for this flight?",
+        "fr": "Est-ce la file pour ce vol ?",
+        "section": "À l’aéroport"
+      },
+      {
+        "en": "What time does boarding begin?",
+        "fr": "À quelle heure l’embarquement commence-t-il ?",
+        "section": "À l’aéroport"
+      },
+      {
+        "en": "Please put your bag on the belt.",
+        "fr": "Veuillez poser votre sac sur le tapis.",
+        "section": "Sécurité et embarquement"
+      },
+      {
+        "en": "Do I need to take off my jacket?",
+        "fr": "Dois-je enlever ma veste ?",
+        "section": "Sécurité et embarquement"
+      },
+      {
+        "en": "Where is gate number twelve?",
+        "fr": "Où se trouve la porte d’embarquement numéro douze ?",
+        "section": "Sécurité et embarquement"
+      },
+      {
+        "en": "Has the gate changed?",
+        "fr": "La porte d’embarquement a-t-elle changé ?",
+        "section": "Sécurité et embarquement"
+      },
+      {
+        "en": "Can I take this water bottle on the plane?",
+        "fr": "Puis-je apporter cette bouteille d’eau dans l’avion ?",
+        "section": "Sécurité et embarquement"
+      },
+      {
+        "en": "Could I have a window seat, please?",
+        "fr": "Pourrais-je avoir un siège côté hublot, s’il vous plaît ?",
+        "section": "Pendant le vol"
+      },
+      {
+        "en": "Please fasten your seat belt.",
+        "fr": "Veuillez attacher votre ceinture de sécurité.",
+        "section": "Pendant le vol"
+      },
+      {
+        "en": "May I have a glass of water?",
+        "fr": "Puis-je avoir un verre d’eau ?",
+        "section": "Pendant le vol"
+      },
+      {
+        "en": "How long is the flight?",
+        "fr": "Combien de temps dure le vol ?",
+        "section": "Pendant le vol"
+      },
+      {
+        "en": "Where should I put my backpack?",
+        "fr": "Où dois-je mettre mon sac à dos ?",
+        "section": "Pendant le vol"
+      },
+      {
+        "en": "Our flight has been delayed.",
+        "fr": "Notre vol a été retardé.",
+        "section": "Retard et correspondance"
+      },
+      {
+        "en": "Will we have enough time to catch our next flight?",
+        "fr": "Aurons-nous assez de temps pour prendre notre prochain vol ?",
+        "section": "Retard et correspondance"
+      },
+      {
+        "en": "Where can I find the information desk?",
+        "fr": "Où puis-je trouver le comptoir d’information ?",
+        "section": "Retard et correspondance"
+      },
+      {
+        "en": "My suitcase did not arrive.",
+        "fr": "Ma valise n’est pas arrivée.",
+        "section": "Retard et correspondance"
+      },
+      {
+        "en": "Who should I talk to about my missing luggage?",
+        "fr": "À qui dois-je parler au sujet de mes bagages manquants ?",
+        "section": "Retard et correspondance"
+      },
+      {
+        "en": "Where is the baggage claim area?",
+        "fr": "Où se trouve la zone de récupération des bagages ?",
+        "section": "À l’arrivée"
+      },
+      {
+        "en": "I cannot find my suitcase.",
+        "fr": "Je ne trouve pas ma valise.",
+        "section": "À l’arrivée"
+      },
+      {
+        "en": "Is there a bus to the city centre?",
+        "fr": "Y a-t-il un autobus pour le centre-ville ?",
+        "section": "À l’arrivée"
+      },
+      {
+        "en": "Which exit should we use?",
+        "fr": "Quelle sortie devons-nous prendre ?",
+        "section": "À l’arrivée"
+      },
+      {
+        "en": "Have a nice day.",
+        "fr": "Bonne journée.",
+        "section": "À l’arrivée"
+      }
+    ]
   }
 ]

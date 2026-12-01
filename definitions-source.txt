@@ -570,7 +570,6 @@ wearing|Having clothes or accessories on the body.|يرتدي ملابس أو إ
 red|The color of a ripe tomato.|أحمر؛ لون الطماطم الناضجة.
 skirt|A garment hanging from the waist.|تنورة؛ لباس يتدلّى من الخصر.
 black|The darkest color.|أسود؛ أحلك الألوان.
-belt|A band worn around the waist.|حزام يُلبس حول الخصر.
 pair|Two matching or related items.|زوج من شيئين متطابقين أو مرتبطين.
 dress|A garment covering the upper body and hanging down; also to put on clothes.|فستان؛ أو ارتداء الملابس.
 shorts|Short trousers ending above or near the knee.|سروال قصير ينتهي قرب الركبة أو فوقها.
@@ -1007,12 +1006,10 @@ drives|Controls and moves a car or other vehicle.|يقود سيارة أو مر�
 plane|An aircraft with wings and engines.|طائرة لها أجنحة ومحركات.
 airport|A place where aircraft take off and land.|مكان تقلع منه الطائرات وتهبط فيه.
 scooter|A small two-wheeled vehicle, often powered by a motor or pushed by foot.|مركبة صغيرة ذات عجلتين تُدفع بالقدم أو بمحرك.
-fasten|To close or secure something with a strap or fastener.|تثبيت شيء بحزام أو مشبك.
 subway|An underground or urban railway system.|نظام قطارات تحت الأرض أو داخل المدينة.
 arrives|Reaches a place after travelling.|يصل إلى مكان بعد السفر.
 trip|A journey to a place and often back again.|رحلة إلى مكان وغالبًا العودة منه.
 journey|The act of travelling from one place to another.|الانتقال من مكان إلى آخر.
-flight|A journey made in an aircraft.|رحلة تتم بالطائرة.
 delayed|Happening later than planned or expected.|يحدث متأخرًا عن الموعد المخطط أو المتوقع.
 packed|Put clothes or objects into a bag or suitcase.|وضع الملابس أو الأغراض في حقيبة.
 suitcase|A rectangular bag used to carry clothes when travelling.|حقيبة مستطيلة لحمل الملابس أثناء السفر.
@@ -1242,8 +1239,67 @@ register|To put a name on an official list or record information.|إضافة ا�
 emergency|A serious situation that needs immediate action.|حالة خطيرة تتطلب تدخلاً فورياً.
 activity|Something that people do, often for learning, work or fun.|شيء يفعله الناس غالبًا للتعلم أو العمل أو الترفيه.
 lists|Names or items written one after another; also means to display items.|أسماء أو عناصر مكتوبة واحدًا تلو الآخر؛ وتعني أيضًا يعرض العناصر.
-
 watch|A small device worn on the wrist that shows the time.|جهاز صغير يُلبس على المعصم لعرض الوقت.
 week|A period of seven days.|مدة تتكون من سبعة أيام.
 day|A period of twenty-four hours, or the time when it is light outside.|مدة أربع وعشرين ساعة، أو الوقت الذي يكون فيه الجو مضيئًا.
 weekend|Saturday and Sunday, or the days when many people do not work or go to school.|السبت والأحد، أو الأيام التي لا يعمل أو يدرس فيها كثير من الناس.
+menu|A list of food and drinks available in a restaurant.|قائمة الأطعمة والمشروبات المتاحة في المطعم.
+nuts|Edible seeds or fruits with hard shells, such as almonds or walnuts.|بذور أو ثمار صالحة للأكل ذات قشور صلبة مثل اللوز والجوز.
+vegetarian|Eating food that does not include meat or fish.|شخص يتناول طعامًا لا يحتوي على اللحوم أو الأسماك.
+side|A smaller dish served with the main meal; also one part of something.|طبق صغير يقدم مع الوجبة الرئيسية؛ أو أحد جوانب شيء.
+less|A smaller amount or degree of something.|كمية أو درجة أقل من شيء ما.
+fork|A tool with prongs used for eating food.|أداة ذات أسنان تُستخدم لتناول الطعام.
+dessert|Sweet food eaten at the end of a meal.|طعام حلو يؤكل في نهاية الوجبة.
+bill|A document showing how much money must be paid.|وثيقة توضح المبلغ الذي يجب دفعه.
+separately|In a way that keeps things or people apart.|بطريقة تُبقي الأشياء أو الأشخاص منفصلين.
+accept|To agree to receive or take something.|الموافقة على استلام شيء أو أخذه.
+debit|Money taken directly from a bank account; a debit card uses this system.|أموال تُخصم مباشرة من حساب مصرفي؛ وتستخدم بطاقة الخصم هذا النظام.
+lovely|Very pleasant, beautiful or enjoyable.|جميل أو لطيف أو ممتع للغاية.
+ordered|Asked for food or a product; past form of order.|طلب طعامًا أو منتجًا؛ صيغة الماضي من order.
+asked|Said a question or requested something.|طرح سؤالًا أو طلب شيئًا.
+onions|Vegetables with a strong smell and flavour, used in cooking.|خضروات ذات رائحة ونكهة قويتين تُستخدم في الطبخ.
+since|From a particular time in the past until now or another time.|من وقت محدد في الماضي وحتى الآن أو وقت آخر.
+coughing|Forcing air out of the lungs suddenly, often because the throat is irritated.|إخراج الهواء من الرئتين فجأة غالبًا بسبب تهيج الحلق.
+worse|Less good or more serious than before.|أقل جودة أو أكثر خطورة من السابق.
+allergies|Reactions of the body to substances that are usually harmless.|تفاعلات الجسم تجاه مواد تكون عادة غير ضارة.
+suitable|Right or appropriate for a particular person or purpose.|مناسب لشخص أو غرض معين.
+prescription|A written instruction from a qualified health professional for medicine or treatment.|تعليمات مكتوبة من مختص صحي مؤهل للحصول على دواء أو علاج.
+syrup|A thick sweet liquid; some kinds are used as medicine.|سائل كثيف وحلو؛ وتُستخدم بعض أنواعه كدواء.
+reservation|An arrangement to keep a room, table or place for someone.|ترتيب للاحتفاظ بغرفة أو طاولة أو مكان لشخص.
+served|Brought food or drinks to someone; past form of serve.|قدّم الطعام أو الشراب لشخص؛ صيغة الماضي من serve.
+wifi|A wireless system that connects devices to the Internet.|نظام لاسلكي يربط الأجهزة بالإنترنت.
+included|Part of a group, price or package.|جزء من مجموعة أو سعر أو حزمة.
+elevators|Machines that carry people between floors in a building.|آلات تنقل الأشخاص بين طوابق المبنى.
+conditioner|A machine or system that cools and controls the air in a room.|جهاز أو نظام يبرد هواء الغرفة ويتحكم فيه.
+extra|More than what is usual or already included.|أكثر مما هو معتاد أو مشمول بالفعل.
+noisy|Making a lot of unwanted sound.|يُصدر الكثير من الضوضاء غير المرغوبة.
+towels|Pieces of cloth used for drying the body or hands.|قطع قماش تُستخدم لتجفيف الجسم أو اليدين.
+booked|Arranged or reserved a place in advance.|حجز مكانًا مسبقًا.
+beds|Furniture used for sleeping.|أثاث يُستخدم للنوم.
+fix|To repair something or make it work properly.|إصلاح شيء أو جعله يعمل بشكل صحيح.
+key|An object used to lock or unlock a door; a key card may do the same.|أداة تُستخدم لقفل الباب أو فتحه؛ وقد تؤدي بطاقة المفتاح الوظيفة نفسها.
+solving|Finding an answer to a problem.|إيجاد حل لمشكلة.
+checking|Looking at something to make sure it is correct; at an airport, registering for a flight.|فحص شيء للتأكد من صحته؛ وفي المطار تسجيل الدخول إلى الرحلة.
+taxi|A car that carries passengers for payment.|سيارة تنقل الركاب مقابل المال.
+luggage|Bags and cases used when travelling.|حقائب وأمتعة تُستخدم أثناء السفر.
+counter|A long surface where customers are served or information is given.|سطح طويل تُقدّم عنده الخدمة أو المعلومات.
+passports|Official documents that identify people travelling between countries.|وثائق رسمية تثبت هوية الأشخاص المسافرين بين البلدان.
+tickets|Documents or digital records that allow people to travel or attend an event.|وثائق أو سجلات رقمية تسمح بالسفر أو حضور حدث.
+boarding|The process of getting onto an aircraft, train or ship.|عملية الصعود إلى الطائرة أو القطار أو السفينة.
+gate|The place at an airport where passengers enter an aircraft.|المكان في المطار الذي يعبر منه المسافرون للصعود إلى الطائرة.
+baggage|The suitcases and bags that travellers take on a journey.|الحقائب والأمتعة التي يأخذها المسافرون في الرحلة.
+claim|To ask for something that belongs to you; baggage claim is where bags are collected.|المطالبة بشيء يخصك؛ ومنطقة استلام الأمتعة مكان أخذ الحقائب.
+exit|A door or passage used to leave a place.|باب أو ممر يُستخدم لمغادرة مكان.
+seat|A place where a person can sit, especially on a vehicle.|مكان يجلس عليه شخص، خاصة في un véhicule.
+fasten|To close or secure something firmly, such as a seat belt.|إغلاق شيء أو تثبيته بإحكام مثل حزام الأمان.
+belt|A strip worn around the body or used to hold something in place.|شريط يُلبس حول الجسم أو يُستخدم لتثبيت شيء.
+delay|A situation in which something happens later than planned.|حالة يحدث فيها شيء متأخرًا عن الموعد المحدد.
+flight|A journey made by an aircraft.|رحلة تقوم بها طائرة.
+
+access|The ability or permission to enter or use something.|القدرة أو الإذن بالدخول إلى شيء أو استخدامه.
+
+stomach|The organ in the body where food goes after it is swallowed.|العضو في الجسم الذي يصل إليه الطعام بعد ابتلاعه.
+room|A space inside a building, usually separated by walls and used for a purpose.|مساحة داخل مبنى، تفصلها الجدران وتُستخدم لغرض معين.
+elevator|A machine that carries people up and down between floors of a building.|آلة تنقل الناس صعودًا وهبوطًا بين طوابق المبنى.
+
+table|A piece of furniture with a flat top used for eating, working or placing objects.|قطعة أثاث ذات سطح مستوٍ تُستخدم للأكل أو العمل أو وضع الأشياء.

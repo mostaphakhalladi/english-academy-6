@@ -65,8 +65,8 @@
     "kind": "illustration"
   },
   "bag": {
-    "src": "visual/lexiarcade/bag.svg",
-    "source": "LexiArcade — illustrations originales",
+    "src": "visual/custom/airport-bag.svg",
+    "source": "English Academy 6",
     "kind": "illustration"
   },
   "ruler": {
@@ -100,7 +100,7 @@
     "kind": "illustration"
   },
   "window": {
-    "src": "visual/custom/window.svg",
+    "src": "visual/custom/airport-window.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -215,8 +215,8 @@
     "kind": "pictogram"
   },
   "bed": {
-    "src": "visual/lexiarcade/bed.svg",
-    "source": "LexiArcade — illustrations originales",
+    "src": "visual/custom/hotel-bed.svg",
+    "source": "English Academy 6",
     "kind": "illustration"
   },
   "coat": {
@@ -235,8 +235,8 @@
     "kind": "illustration"
   },
   "bread": {
-    "src": "visual/lexiarcade/bread.svg",
-    "source": "LexiArcade — illustrations originales",
+    "src": "visual/custom/restaurant-bread.svg",
+    "source": "English Academy 6",
     "kind": "illustration"
   },
   "pizza": {
@@ -250,9 +250,9 @@
     "kind": "pictogram"
   },
   "water": {
-    "src": "visual/icons/1F4A7.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/airport-water.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "drink": {
     "src": "visual/icons/1F964.svg",
@@ -265,9 +265,9 @@
     "kind": "pictogram"
   },
   "breakfast": {
-    "src": "visual/icons/1F373.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/hotel-breakfast.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "lunch": {
     "src": "visual/icons/1F371.svg",
@@ -360,9 +360,9 @@
     "kind": "illustration"
   },
   "nurse": {
-    "src": "visual/icons/1F9D1-200D-2695-FE0F.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/doctor-nurse.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "happy": {
     "src": "visual/custom/emotions-happy.svg",
@@ -655,9 +655,9 @@
     "kind": "pictogram"
   },
   "headache": {
-    "src": "visual/icons/1F915.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/doctor-headache.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "office": {
     "src": "visual/icons/1F3E2.svg",
@@ -950,8 +950,8 @@
     "kind": "illustration"
   },
   "table": {
-    "src": "visual/lexiarcade/table.svg",
-    "source": "LexiArcade — illustrations originales",
+    "src": "visual/custom/restaurant-table.svg",
+    "source": "English Academy 6",
     "kind": "illustration"
   },
   "banana": {
@@ -985,8 +985,8 @@
     "kind": "illustration"
   },
   "towel": {
-    "src": "visual/lexiarcade/towel.svg",
-    "source": "LexiArcade — illustrations originales",
+    "src": "visual/custom/hotel-towel.svg",
+    "source": "English Academy 6",
     "kind": "illustration"
   },
   "comb": {
@@ -1065,7 +1065,7 @@
     "kind": "illustration"
   },
   "glass": {
-    "src": "visual/custom/glass.svg",
+    "src": "visual/custom/restaurant-glass.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -1315,8 +1315,8 @@
     "kind": "illustration"
   },
   "soup": {
-    "src": "visual/lexiarcade/soup.svg",
-    "source": "LexiArcade — illustrations originales",
+    "src": "visual/custom/restaurant-soup.svg",
+    "source": "English Academy 6",
     "kind": "illustration"
   },
   "lamp": {
@@ -1375,8 +1375,8 @@
     "kind": "illustration"
   },
   "plate": {
-    "src": "visual/lexiarcade/plate.svg",
-    "source": "LexiArcade — illustrations originales",
+    "src": "visual/custom/restaurant-plate.svg",
+    "source": "English Academy 6",
     "kind": "illustration"
   },
   "rice": {
@@ -1390,8 +1390,8 @@
     "kind": "illustration"
   },
   "spoon": {
-    "src": "visual/lexiarcade/spoon.svg",
-    "source": "LexiArcade — illustrations originales",
+    "src": "visual/custom/restaurant-spoon.svg",
+    "source": "English Academy 6",
     "kind": "illustration"
   },
   "toothbrush": {
@@ -1435,9 +1435,9 @@
     "kind": "pictogram"
   },
   "chicken": {
-    "src": "visual/icons/1F357.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/restaurant-chicken.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "pasta": {
     "src": "visual/icons/1F35D.svg",
@@ -1605,7 +1605,7 @@
     "kind": "illustration"
   },
   "blanket": {
-    "src": "visual/custom/blanket.svg",
+    "src": "visual/custom/hotel-blanket.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -1830,9 +1830,9 @@
     "kind": "pictogram"
   },
   "fever": {
-    "src": "visual/icons/1F912.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/doctor-fever.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "dizzy": {
     "src": "visual/icons/1F635.svg",
@@ -1845,9 +1845,9 @@
     "kind": "pictogram"
   },
   "cough": {
-    "src": "visual/icons/1F637.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/doctor-cough.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "runny": {
     "src": "visual/icons/1F927.svg",
@@ -1865,12 +1865,12 @@
     "kind": "pictogram"
   },
   "clinic": {
-    "src": "visual/custom/community-clinic.svg",
+    "src": "visual/custom/doctor-clinic.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
   "doctor": {
-    "src": "visual/custom/jobs-doctor.svg",
+    "src": "visual/custom/doctor-doctor.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -1885,14 +1885,14 @@
     "kind": "pictogram"
   },
   "medicine": {
-    "src": "visual/icons/1F48A.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/doctor-medicine.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "tissue": {
-    "src": "visual/icons/1F9FB.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/doctor-tissue.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "helmet": {
     "src": "visual/icons/26D1.svg",
@@ -1920,7 +1920,7 @@
     "kind": "illustration"
   },
   "belt": {
-    "src": "visual/custom/belt.svg",
+    "src": "visual/custom/airport-belt.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -1965,7 +1965,7 @@
     "kind": "illustration"
   },
   "stomach": {
-    "src": "visual/custom/stomach.svg",
+    "src": "visual/custom/doctor-stomach.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -2015,7 +2015,7 @@
     "kind": "illustration"
   },
   "throat": {
-    "src": "visual/custom/throat.svg",
+    "src": "visual/custom/doctor-throat.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -2620,9 +2620,9 @@
     "kind": "pictogram"
   },
   "ticket": {
-    "src": "visual/icons/1F3AB.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/airport-ticket.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "film": {
     "src": "visual/icons/1F3AC.svg",
@@ -2810,7 +2810,7 @@
     "kind": "illustration"
   },
   "plane": {
-    "src": "visual/custom/plane.svg",
+    "src": "visual/custom/airport-plane.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -2825,7 +2825,7 @@
     "kind": "illustration"
   },
   "airport": {
-    "src": "visual/custom/airport.svg",
+    "src": "visual/custom/airport-airport.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -2835,7 +2835,7 @@
     "kind": "illustration"
   },
   "suitcase": {
-    "src": "visual/custom/suitcase.svg",
+    "src": "visual/custom/airport-suitcase.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -2845,7 +2845,7 @@
     "kind": "illustration"
   },
   "receipt": {
-    "src": "visual/custom/receipt.svg",
+    "src": "visual/custom/hotel-receipt.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -2860,12 +2860,12 @@
     "kind": "illustration"
   },
   "passport": {
-    "src": "visual/custom/passport.svg",
+    "src": "visual/custom/airport-passport.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
   "hotel": {
-    "src": "visual/custom/hotel.svg",
+    "src": "visual/custom/hotel-hotel.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -3076,6 +3076,76 @@
   },
   "december": {
     "src": "visual/custom/dates-december.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "fork": {
+    "src": "visual/custom/restaurant-fork.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "key": {
+    "src": "visual/custom/hotel-key.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "menu": {
+    "src": "visual/custom/restaurant-menu.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "dessert": {
+    "src": "visual/custom/restaurant-dessert.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "bill": {
+    "src": "visual/custom/restaurant-bill.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "pain": {
+    "src": "visual/custom/doctor-pain.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "room": {
+    "src": "visual/custom/hotel-room.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "elevator": {
+    "src": "visual/custom/hotel-elevator.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "pool": {
+    "src": "visual/custom/hotel-pool.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "luggage": {
+    "src": "visual/custom/hotel-luggage.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "taxi": {
+    "src": "visual/custom/hotel-taxi.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "gate": {
+    "src": "visual/custom/airport-gate.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "seat": {
+    "src": "visual/custom/airport-seat.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "exit": {
+    "src": "visual/custom/airport-exit.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   }

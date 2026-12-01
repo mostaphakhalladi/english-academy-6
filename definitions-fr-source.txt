@@ -569,7 +569,6 @@ wearing|Action de porter un vêtement ou un accessoire.
 red|Couleur d'une tomate mûre.
 skirt|Vêtement qui descend à partir de la taille.
 black|Couleur la plus sombre.
-belt|Bande portée autour de la taille.
 pair|Ensemble de deux éléments associés.
 dress|Vêtement couvrant le buste et descendant sur les jambes ; aussi s'habiller.
 shorts|Pantalon court.
@@ -1001,12 +1000,10 @@ drives|Conduit une voiture ou un autre véhicule.
 plane|Aéronef muni d'ailes et de moteurs.
 airport|Lieu où les avions décollent et atterrissent.
 scooter|Petit véhicule à deux roues, poussé au pied ou muni d'un moteur.
-fasten|Attacher ou fermer quelque chose avec une sangle ou une attache.
 subway|Réseau ferroviaire souterrain ou urbain.
 arrives|Atteint un lieu après un déplacement.
 trip|Déplacement vers un endroit, souvent avec un retour.
 journey|Déplacement d'un endroit à un autre.
-flight|Voyage effectué à bord d'un avion.
 delayed|Qui se produit plus tard que prévu.
 packed|A placé des vêtements ou des objets dans un sac ou une valise.
 suitcase|Bagage rigide ou souple servant à transporter des vêtements.
@@ -1241,8 +1238,67 @@ register|Inscrire un nom sur une liste officielle ou consigner des renseignement
 emergency|Situation grave qui exige une intervention immédiate.
 activity|Action réalisée pour apprendre, travailler ou se divertir.
 lists|Noms ou éléments écrits les uns à la suite des autres ; peut aussi signifier énumérer.
-
 watch|Petit appareil porté au poignet qui indique l’heure.
 week|Période de sept jours.
 day|Période de vingt-quatre heures, ou moment où il fait clair dehors.
 weekend|Samedi et dimanche, ou jours pendant lesquels beaucoup de personnes ne travaillent pas et ne vont pas à l’école.
+menu|Liste des plats et des boissons proposés dans un restaurant.
+nuts|Graines ou fruits comestibles à coque dure, comme les amandes ou les noix.
+vegetarian|Qui ne mange pas de viande ni de poisson.
+side|Petit plat servi avec le plat principal ; peut aussi désigner un côté.
+less|Quantité ou degré inférieur.
+fork|Ustensile muni de dents qui sert à manger.
+dessert|Préparation sucrée servie à la fin d’un repas.
+bill|Document indiquant la somme à payer.
+separately|D’une manière qui sépare les choses ou les personnes.
+accept|Consentir à recevoir ou à prendre quelque chose.
+debit|Somme prélevée directement d’un compte bancaire ; une carte de débit utilise ce système.
+lovely|Très agréable, beau ou plaisant.
+ordered|A demandé un plat ou un produit ; participe passé de order.
+asked|A posé une question ou demandé quelque chose.
+onions|Légumes à l’odeur et au goût prononcés, utilisés en cuisine.
+since|À partir d’un moment précis du passé jusqu’à maintenant ou un autre moment.
+coughing|Expulser brusquement l’air des poumons, souvent à cause d’une irritation de la gorge.
+worse|Moins bon ou plus grave qu’avant.
+allergies|Réactions du corps à des substances généralement inoffensives.
+suitable|Qui convient à une personne ou à un usage précis.
+prescription|Instruction écrite d’un professionnel de santé autorisé pour un médicament ou un traitement.
+syrup|Liquide épais et sucré ; certaines sortes servent de médicament.
+reservation|Action de retenir une chambre, une table ou une place pour quelqu’un.
+served|A apporté un plat ou une boisson ; participe passé de serve.
+wifi|Système sans fil qui relie les appareils à Internet.
+included|Qui fait partie d’un ensemble, d’un prix ou d’un forfait.
+elevators|Appareils qui transportent les personnes entre les étages d’un bâtiment.
+conditioner|Appareil ou système qui refroidit et régule l’air d’une pièce.
+extra|Qui s’ajoute à ce qui est habituel ou déjà compris.
+noisy|Qui produit beaucoup de bruit.
+towels|Morceaux de tissu utilisés pour sécher le corps ou les mains.
+booked|A réservé une place à l’avance.
+beds|Meubles utilisés pour dormir.
+fix|Réparer quelque chose ou le remettre en état de fonctionner.
+key|Objet qui sert à verrouiller ou déverrouiller une porte ; une carte-clé peut remplir la même fonction.
+solving|Action de trouver une solution à un problème.
+checking|Vérification d’une chose ; à l’aéroport, formalités d’enregistrement d’un vol.
+taxi|Voiture qui transporte des passagers contre paiement.
+luggage|Sacs et valises emportés pendant un voyage.
+counter|Surface où l’on sert les clients ou donne des renseignements.
+passports|Documents officiels qui identifient les personnes voyageant entre les pays.
+tickets|Documents ou justificatifs numériques permettant de voyager ou d’assister à un événement.
+boarding|Action de monter à bord d’un avion, d’un train ou d’un navire.
+gate|Endroit de l’aéroport où les passagers accèdent à l’avion.
+baggage|Valises et sacs qu’un voyageur emporte avec lui.
+claim|Réclamer quelque chose qui vous appartient ; zone où l’on récupère les bagages.
+exit|Porte ou passage permettant de quitter un lieu.
+seat|Place où une personne peut s’asseoir, notamment dans un véhicule.
+fasten|Fermer ou fixer solidement quelque chose, comme une ceinture de sécurité.
+belt|Bande portée autour du corps ou servant à maintenir quelque chose.
+delay|Situation où quelque chose se produit plus tard que prévu.
+flight|Voyage effectué à bord d’un avion.
+
+access|Possibilité ou autorisation d’entrer dans un lieu ou d’utiliser quelque chose.
+
+stomach|Organe du corps où arrive la nourriture après avoir été avalée.
+room|Espace à l’intérieur d’un bâtiment, généralement séparé par des murs et destiné à un usage précis.
+elevator|Appareil qui transporte les personnes entre les étages d’un bâtiment.
+
+table|Meuble à plateau plat qui sert à manger, travailler ou poser des objets.
