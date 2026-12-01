@@ -1,0 +1,765 @@
+[
+  [
+    "practices",
+    "s'entraîne, pratique",
+    "Does an activity regularly to improve.",
+    "يتمرّن أو يمارس نشاطًا بانتظام لتحسين مهاراته.",
+    "Effectue régulièrement une activité pour progresser."
+  ],
+  [
+    "passes",
+    "passe",
+    "Sends something to another person.",
+    "يمرّر شيئًا إلى شخص آخر.",
+    "Envoie un objet à une autre personne."
+  ],
+  [
+    "scores",
+    "marque, inscrit",
+    "Earns points or goals in a game.",
+    "يسجّل نقاطًا أو أهدافًا في لعبة.",
+    "Obtient des points ou des buts pendant un jeu."
+  ],
+  [
+    "goal",
+    "but, objectif",
+    "A point scored in some sports; also something you aim to achieve.",
+    "هدف في الرياضة؛ أو غاية يسعى إليها الشخص.",
+    "Point marqué dans certains sports ; aussi objectif à atteindre."
+  ],
+  [
+    "win",
+    "gagner",
+    "Be the winner of a game or competition.",
+    "يفوز بمباراة أو منافسة.",
+    "Remporter une partie ou une compétition."
+  ],
+  [
+    "practise",
+    "pratiquer, s'entraîner",
+    "Do something repeatedly to improve a skill.",
+    "يمارس شيئًا مرارًا لتحسين مهارة.",
+    "Répéter une activité pour améliorer une habileté."
+  ],
+  [
+    "swimming",
+    "natation",
+    "The activity or sport of moving through water.",
+    "السباحة؛ نشاط التحرك في الماء.",
+    "Activité ou sport qui consiste à se déplacer dans l'eau."
+  ],
+  [
+    "community",
+    "communauté, collectivité",
+    "People living in the same area or sharing something.",
+    "مجموعة أشخاص يعيشون في منطقة أو يتشاركون أمرًا.",
+    "Groupe de personnes qui vivent dans un même milieu ou partagent un intérêt."
+  ],
+  [
+    "pool",
+    "piscine ; bassin",
+    "A place or container filled with water for swimming.",
+    "مسبح أو حوض ماء.",
+    "Bassin rempli d'eau destiné notamment à la natation."
+  ],
+  [
+    "tennis",
+    "tennis",
+    "A sport in which players hit a ball over a net with rackets.",
+    "رياضة يضرب فيها اللاعبون كرة بمضارب فوق شبكة.",
+    "Sport où des joueurs frappent une balle avec des raquettes au-dessus d'un filet."
+  ],
+  [
+    "lessons",
+    "cours, leçons",
+    "Periods of teaching or instruction.",
+    "دروس أو حصص تعليمية.",
+    "Périodes consacrées à l'enseignement ou à l'apprentissage."
+  ],
+  [
+    "rides",
+    "fait du vélo, monte",
+    "Travels on a bicycle or on an animal or vehicle.",
+    "يركب دراجة أو حيوانًا أو مركبة.",
+    "Se déplace à vélo, à cheval ou à bord d'un véhicule."
+  ],
+  [
+    "bicycle",
+    "vélo, bicyclette",
+    "A vehicle with two wheels powered by pedals.",
+    "دراجة ذات عجلتين تعمل بالدواسات.",
+    "Véhicule à deux roues avancé grâce à des pédales."
+  ],
+  [
+    "trail",
+    "sentier, piste",
+    "A path through a natural area or countryside.",
+    "مسار أو ممر في الطبيعة.",
+    "Chemin qui traverse un espace naturel."
+  ],
+  [
+    "jogging",
+    "jogging, course lente",
+    "Running at a steady, gentle pace for exercise.",
+    "الركض بوتيرة هادئة بغرض التمرين.",
+    "Course à pied pratiquée à allure modérée."
+  ],
+  [
+    "skating",
+    "patinage",
+    "The activity of moving on skates.",
+    "التزلج باستخدام أحذية ذات شفرات أو عجلات.",
+    "Activité qui consiste à se déplacer avec des patins."
+  ],
+  [
+    "coach",
+    "entraîneur, entraîneuse",
+    "A person who trains and guides a sports team or player.",
+    "مدرّب يوجّه فريقًا أو لاعبًا.",
+    "Personne qui entraîne et accompagne une équipe ou un sportif."
+  ],
+  [
+    "explains",
+    "explique",
+    "Makes an idea or instruction easier to understand.",
+    "يوضّح فكرة أو تعليمات.",
+    "Rend une idée ou une consigne plus facile à comprendre."
+  ],
+  [
+    "speed",
+    "vitesse",
+    "How fast something moves or happens.",
+    "سرعة حركة شيء أو حدوثه.",
+    "Rapidité avec laquelle quelque chose se déplace ou se produit."
+  ],
+  [
+    "referee",
+    "arbitre",
+    "An official who makes sure players follow the rules.",
+    "حكم يتأكد من احترام اللاعبين للقواعد.",
+    "Officiel qui veille au respect des règles."
+  ],
+  [
+    "blows",
+    "souffle ; siffle",
+    "Pushes air out; a referee blows a whistle.",
+    "ينفخ؛ والحكم يطلق صفارة.",
+    "Expulse de l'air ; un arbitre souffle dans un sifflet."
+  ],
+  [
+    "whistle",
+    "sifflet ; siffler",
+    "A small device that makes a high sound when blown.",
+    "صفارة تصدر صوتًا حادًا عند النفخ فيها.",
+    "Petit instrument qui produit un son aigu lorsqu'on souffle dedans."
+  ],
+  [
+    "players",
+    "joueurs, joueuses",
+    "People who take part in a game or sport.",
+    "أشخاص يشاركون في لعبة أو رياضة.",
+    "Personnes qui participent à un jeu ou à un sport."
+  ],
+  [
+    "teams",
+    "équipes",
+    "Groups of people playing or working together.",
+    "مجموعات من الأشخاص تلعب أو تعمل معًا.",
+    "Groupes de personnes qui jouent ou travaillent ensemble."
+  ],
+  [
+    "training",
+    "entraînement, formation",
+    "Practice that develops skills or fitness.",
+    "تدريب يطوّر المهارات أو اللياقة.",
+    "Ensemble d'exercices qui développent les compétences ou la forme physique."
+  ],
+  [
+    "winning",
+    "gagner ; victoire",
+    "Being successful in a competition or game.",
+    "الفوز أو تحقيق الانتصار.",
+    "Action de remporter une compétition ou une partie."
+  ],
+  [
+    "exciting",
+    "passionnant, excitant",
+    "Causing strong interest or enthusiasm.",
+    "مثير للاهتمام والحماس.",
+    "Qui suscite beaucoup d'intérêt ou d'enthousiasme."
+  ],
+  [
+    "matters",
+    "compte, importe",
+    "Is important or has an effect.",
+    "يكون مهمًا أو ذا تأثير.",
+    "A de l'importance ou produit un effet."
+  ],
+  [
+    "congratulate",
+    "féliciter",
+    "Tell someone you are pleased about their success.",
+    "يهنئ شخصًا على نجاحه.",
+    "Exprimer à quelqu'un sa satisfaction devant sa réussite."
+  ],
+  [
+    "effort",
+    "effort",
+    "The energy used to do something difficult.",
+    "جهد أو طاقة تُبذل لإنجاز شيء.",
+    "Énergie déployée pour accomplir une tâche."
+  ],
+  [
+    "sketchbook",
+    "carnet de croquis",
+    "A book of blank pages for drawing.",
+    "دفتر صفحات فارغة للرسم والتخطيط.",
+    "Carnet contenant des pages destinées au dessin."
+  ],
+  [
+    "paints",
+    "peint",
+    "Uses paint to make a picture or cover a surface.",
+    "يرسم أو يلوّن باستعمال الطلاء.",
+    "Utilise de la peinture pour créer une image ou couvrir une surface."
+  ],
+  [
+    "landscapes",
+    "paysages",
+    "Views of natural or built surroundings.",
+    "مناظر طبيعية أو عمرانية.",
+    "Vues d'un environnement naturel ou construit."
+  ],
+  [
+    "watercolors",
+    "aquarelles",
+    "Paints mixed with water, or pictures made with them.",
+    "ألوان مائية أو لوحات مرسومة بها.",
+    "Peintures diluées à l'eau ou œuvres réalisées avec elles."
+  ],
+  [
+    "bracelets",
+    "bracelets",
+    "Bands worn around the wrist as jewelry.",
+    "أساور تُلبس حول المعصم.",
+    "Bijoux en forme d'anneau portés au poignet."
+  ],
+  [
+    "colorful",
+    "coloré, multicolore",
+    "Having many bright or different colors.",
+    "ذو ألوان كثيرة أو زاهية.",
+    "Qui présente plusieurs couleurs, souvent vives."
+  ],
+  [
+    "beads",
+    "perles",
+    "Small decorative pieces with holes for stringing.",
+    "خرز صغير مثقوب لصنع الزينة.",
+    "Petits éléments décoratifs percés que l'on peut enfiler."
+  ],
+  [
+    "models",
+    "modèles, maquettes",
+    "Small or simplified copies of something.",
+    "نماذج أو مجسمات صغيرة لشيء ما.",
+    "Reproductions réduites ou simplifiées d'un objet."
+  ],
+  [
+    "cardboard",
+    "carton",
+    "Thick stiff paper used for boxes and crafts.",
+    "ورق مقوّى يُستخدم للصناديق والأشغال اليدوية.",
+    "Papier épais et rigide utilisé pour les boîtes et bricolages."
+  ],
+  [
+    "photographs",
+    "photographies, photos",
+    "Pictures made with a camera.",
+    "صور ملتقطة بواسطة آلة photo.",
+    "Images réalisées à l'aide d'un appareil photo."
+  ],
+  [
+    "adventure",
+    "aventure",
+    "An unusual or exciting experience or journey.",
+    "مغامرة أو تجربة مثيرة وغير مألوفة.",
+    "Expérience ou voyage inhabituel et passionnant."
+  ],
+  [
+    "writes",
+    "écrit",
+    "Uses words to create text.",
+    "يستخدم الكلمات لكتابة نص.",
+    "Forme un texte à l'aide de mots."
+  ],
+  [
+    "comics",
+    "bandes dessinées",
+    "Stories told through drawings and speech bubbles.",
+    "قصص تُروى بالرسوم وفقاعات الكلام.",
+    "Histoires racontées à l'aide de dessins et de bulles."
+  ],
+  [
+    "library",
+    "bibliothèque",
+    "A place where people can read or borrow books.",
+    "مكان لقراءة الكتب أو استعارتها.",
+    "Lieu où l'on peut lire ou emprunter des livres."
+  ],
+  [
+    "hiking",
+    "randonnée",
+    "Walking for pleasure on paths or in nature.",
+    "المشي لمسافات في الطبيعة للمتعة.",
+    "Marche de loisir sur des sentiers ou dans la nature."
+  ],
+  [
+    "camping",
+    "camping",
+    "Staying outdoors, often in a tent.",
+    "الإقامة في الهواء الطلق غالبًا داخل خيمة.",
+    "Séjour en plein air, souvent sous une tente."
+  ],
+  [
+    "fishing",
+    "pêche",
+    "The activity of catching fish.",
+    "نشاط صيد الأسماك.",
+    "Activité qui consiste à attraper des poissons."
+  ],
+  [
+    "explore",
+    "explorer",
+    "Travel through or examine a place to learn about it.",
+    "يستكشف مكانًا للتعرّف عليه.",
+    "Parcourir ou examiner un lieu pour le découvrir."
+  ],
+  [
+    "stamps",
+    "timbres",
+    "Small printed labels used on mail or collected as objects.",
+    "طوابع بريدية صغيرة تُلصق على الرسائل.",
+    "Petites vignettes collées sur le courrier ou collectionnées."
+  ],
+  [
+    "stickers",
+    "autocollants",
+    "Pictures or labels that stick to a surface.",
+    "ملصقات لها سطح لاصق.",
+    "Images ou étiquettes munies d'une surface adhésive."
+  ],
+  [
+    "album",
+    "album",
+    "A book or collection for photographs, cards or music.",
+    "ألبوم للصور أو البطاقات أو الموسيقى.",
+    "Livre ou collection destiné aux photos, cartes ou œuvres musicales."
+  ],
+  [
+    "puzzles",
+    "casse-têtes, puzzles",
+    "Games in which pieces or clues must be fitted or solved.",
+    "ألغاز أو ألعاب تركيب تحتاج إلى حل.",
+    "Jeux où il faut assembler des pièces ou résoudre des indices."
+  ],
+  [
+    "knits",
+    "tricote",
+    "Makes fabric by looping yarn with needles.",
+    "ينسج بالخيوط والإبر.",
+    "Fabrique un tissu en entrelaçant du fil avec des aiguilles."
+  ],
+  [
+    "repair",
+    "réparer",
+    "Fix something that is broken or damaged.",
+    "يصلح شيئًا مكسورًا أو تالفًا.",
+    "Remettre en état un objet endommagé."
+  ],
+  [
+    "hobby",
+    "loisir, passe-temps",
+    "An activity someone enjoys in free time.",
+    "نشاط يستمتع به الشخص في وقت الفراغ.",
+    "Activité pratiquée pour le plaisir pendant le temps libre."
+  ],
+  [
+    "indoor",
+    "à l'intérieur, intérieur",
+    "Happening or located inside a building.",
+    "يحدث داخل مبنى أو يقع فيه.",
+    "Qui se déroule ou se trouve à l'intérieur d'un bâtiment."
+  ],
+  [
+    "relax",
+    "se détendre, se relaxer",
+    "Rest and become less tense.",
+    "يستريح ويخفف التوتر.",
+    "Se reposer et diminuer la tension."
+  ],
+  [
+    "roll",
+    "lancer, faire rouler ; rouleau",
+    "Move something by turning; roll the dice means throw them.",
+    "يدحرج شيئًا؛ وعبارة roll the dice تعني رمي النرد.",
+    "Faire tourner ou avancer un objet ; lancer les dés."
+  ],
+  [
+    "dice",
+    "dés",
+    "Small cubes marked with numbers or dots used in games.",
+    "مكعبات مرquées بأ points تُستخدم في الألعاب.",
+    "Petits cubes marqués de points ou de nombres utilisés dans les jeux."
+  ],
+  [
+    "forward",
+    "vers l'avant, en avant",
+    "Toward the front or in the direction of movement.",
+    "نحو الأمام أو جهة الحركة.",
+    "En direction de l'avant."
+  ],
+  [
+    "spaces",
+    "cases, espaces",
+    "Empty areas or separate positions on a board.",
+    "فراغات أو خانات منفصلة على لوحة.",
+    "Emplacements distincts ou zones libres sur un plateau."
+  ],
+  [
+    "puzzle",
+    "casse-tête, énigme",
+    "A game or problem that requires thought to solve.",
+    "لعبة أو مسألة تحتاج إلى التفكير لحلها.",
+    "Jeu ou problème qui demande de la réflexion."
+  ],
+  [
+    "solved",
+    "a résolu",
+    "Found the answer to a problem or puzzle.",
+    "وجد حلًا لمسألة أو لغز.",
+    "A trouvé la réponse à un problème."
+  ],
+  [
+    "riddle",
+    "énigme, devinette",
+    "A question or statement that requires clever thinking to answer.",
+    "سؤال أو عبارة تحتاج إلى التفكير للوصول إلى حل.",
+    "Question ou phrase dont il faut découvrir la solution."
+  ],
+  [
+    "memory",
+    "mémoire",
+    "The ability to remember information; also a memory game.",
+    "القدرة على تذكر المعلومات؛ أو لعبة الذاكرة.",
+    "Capacité à se souvenir ; désigne aussi un jeu de mémoire."
+  ],
+  [
+    "cards",
+    "cartes",
+    "Small pieces of printed paper used in games.",
+    "قطع ورقية صغيرة مطبوعة تُستخدم في الألعاب.",
+    "Petits cartons imprimés utilisés dans les jeux."
+  ],
+  [
+    "finishing",
+    "terminer, en terminant",
+    "Bringing an activity or task to its end.",
+    "إنهاء نشاط أو مهمة.",
+    "Action de mener une activité ou une tâche à son terme."
+  ],
+  [
+    "player",
+    "joueur, joueuse",
+    "A person who takes part in a game.",
+    "شخص يشارك في لعبة.",
+    "Personne qui participe à un jeu."
+  ],
+  [
+    "controls",
+    "contrôle, commande",
+    "Directs how something moves or works.",
+    "يتحكم في حركة شيء أو طريقة عمله.",
+    "Dirige le mouvement ou le fonctionnement de quelque chose."
+  ],
+  [
+    "keyboard",
+    "clavier",
+    "A set of keys used to type or control a device.",
+    "مجموعة مفاتيح للكتابة أو التحكم بجهاز.",
+    "Ensemble de touches servant à écrire ou à commander un appareil."
+  ],
+  [
+    "level",
+    "niveau",
+    "A stage or degree of difficulty in a game or task.",
+    "مرحلة أو درجة صعوبة في لعبة أو مهمة.",
+    "Étape ou degré de difficulté dans un jeu ou une tâche."
+  ],
+  [
+    "chatting",
+    "discuter, bavarder",
+    "Talking informally, often online.",
+    "يتحدث بصورة غير رسمية، غالبًا عبر الإنترنت.",
+    "Discuter de manière informelle, parfois en ligne."
+  ],
+  [
+    "strangers",
+    "inconnus",
+    "People you do not know.",
+    "أشخاص لا تعرفهم.",
+    "Personnes que l'on ne connaît pas."
+  ],
+  [
+    "break",
+    "pause ; casser",
+    "A short rest; also to damage something.",
+    "استراحة قصيرة؛ أو يكسر شيئًا.",
+    "Courte période de repos ; signifie aussi endommager."
+  ],
+  [
+    "online",
+    "en ligne",
+    "Connected to or using the internet.",
+    "متصل بالإنترنت أو يستخدمه.",
+    "Connecté à Internet ou utilisant ce réseau."
+  ],
+  [
+    "strategy",
+    "stratégie",
+    "A plan for reaching a goal.",
+    "خطة للوصول إلى هدف.",
+    "Plan organisé pour atteindre un objectif."
+  ],
+  [
+    "challenge",
+    "défi",
+    "A difficult task that tests ability.",
+    "مهمة صعبة تختبر القدرة.",
+    "Tâche difficile qui met les capacités à l'épreuve."
+  ],
+  [
+    "instead",
+    "à la place, plutôt",
+    "As an alternative or replacement.",
+    "بدلًا من شيء آخر أو عوضًا عنه.",
+    "En remplacement ou comme autre possibilité."
+  ],
+  [
+    "competing",
+    "en compétition, en concurrence",
+    "Trying to win against someone else.",
+    "يتنافس مع شخص آخر للفوز.",
+    "Cherche à gagner face à d'autres personnes."
+  ],
+  [
+    "guitar",
+    "guitare",
+    "A stringed musical instrument played by plucking or strumming.",
+    "آلة موسيقية وترية تُعزف بالنقر أو الضرب على الأوتار.",
+    "Instrument à cordes dont on pince ou gratte les cordes."
+  ],
+  [
+    "drummer",
+    "batteur, batteuse",
+    "A musician who plays drums.",
+    "موسيقي يعزف على الطبول.",
+    "Musicien qui joue de la batterie."
+  ],
+  [
+    "violin",
+    "violon",
+    "A small string instrument played with a bow.",
+    "آلة وترية صغيرة تُعزف بالقوس.",
+    "Petit instrument à cordes frottées avec un archet."
+  ],
+  [
+    "strings",
+    "cordes",
+    "Thin lengths of material stretched on instruments or objects.",
+    "خيوط أو أوتار مشدودة على آلة أو جسم.",
+    "Fils tendus sur un instrument ou un objet."
+  ],
+  [
+    "choir",
+    "chorale, chœur",
+    "A group of people who sing together.",
+    "مجموعة أشخاص يغنون معًا.",
+    "Groupe de personnes qui chantent ensemble."
+  ],
+  [
+    "band",
+    "groupe, orchestre",
+    "A group of musicians who play together.",
+    "مجموعة موسيقيين يعزفون معًا.",
+    "Groupe de musiciens qui jouent ensemble."
+  ],
+  [
+    "performing",
+    "en train de se produire",
+    "Presenting music, acting or another performance to an audience.",
+    "يؤدي عرضًا موسيقيًا أو تمثيليًا أمام الجمهور.",
+    "Présenter une musique, une pièce ou un spectacle devant un public."
+  ],
+  [
+    "stage",
+    "scène ; étape",
+    "A raised area where performers appear; also a step in a process.",
+    "منصة للعروض؛ أو مرحلة من عملية.",
+    "Plateforme où se produisent les artistes ; aussi étape d'un processus."
+  ],
+  [
+    "audience",
+    "public, spectateurs",
+    "People watching or listening to a performance.",
+    "أشخاص يشاهدون عرضًا أو يستمعون إليه.",
+    "Ensemble des personnes qui regardent ou écoutent un spectacle."
+  ],
+  [
+    "claps",
+    "applaudit, frappe dans ses mains",
+    "Hits the hands together to show approval.",
+    "يصفق تعبيرًا عن الإعجاب.",
+    "Frappe dans ses mains pour manifester son approbation."
+  ],
+  [
+    "bought",
+    "a acheté",
+    "Past form of buy.",
+    "صيغة الماضي من buy؛ اشترى.",
+    "Forme passée du verbe buy."
+  ],
+  [
+    "ticket",
+    "billet, ticket",
+    "A document that gives permission to enter or travel.",
+    "وثيقة تسمح بالدخول أو السفر.",
+    "Document donnant le droit d'entrer ou de voyager."
+  ],
+  [
+    "concert",
+    "concert",
+    "A live performance of music.",
+    "عرض موسيقي présenté en direct.",
+    "Spectacle musical présenté en direct."
+  ],
+  [
+    "watching",
+    "en train de regarder",
+    "Looking at something attentively over time.",
+    "يشاهد أو يتابع شيئًا باهتمام.",
+    "Action de regarder quelque chose pendant un certain temps."
+  ],
+  [
+    "comedy",
+    "comédie",
+    "A story or performance intended to make people laugh.",
+    "عمل أو عرض يهدف إلى إضحاك الناس.",
+    "Œuvre ou spectacle destiné à faire rire."
+  ],
+  [
+    "hero",
+    "héros, héroïne",
+    "The main brave or admired character in a story.",
+    "الشخصية الرئيسية الشجاعة أو المحبوبة في قصة.",
+    "Personnage principal courageux ou admiré d'une histoire."
+  ],
+  [
+    "film",
+    "film",
+    "A story or documentary recorded as moving images.",
+    "قصة أو وثائقي مسجل على شكل صور متحركة.",
+    "Récit ou documentaire enregistré sous forme d'images animées."
+  ],
+  [
+    "begins",
+    "commence",
+    "Starts or comes into existence.",
+    "يبدأ أو ينطلق.",
+    "Commence ou prend naissance."
+  ],
+  [
+    "subtitles",
+    "sous-titres",
+    "Written words shown on screen to represent speech.",
+    "كلمات مكتوبة على الشاشة لعرض الحوار.",
+    "Texte affiché à l'écran pour transcrire les paroles."
+  ],
+  [
+    "ending",
+    "fin, conclusion",
+    "The final part of a story or event.",
+    "الجزء الأخير من قصة أو حدث.",
+    "Dernière partie d'une histoire ou d'un événement."
+  ],
+  [
+    "surprising",
+    "surprenant",
+    "Unexpected and causing interest or astonishment.",
+    "غير متوقع ويسبب الدهشة.",
+    "Inattendu et qui provoque l'étonnement."
+  ],
+  [
+    "actors",
+    "acteurs, actrices",
+    "People who play characters in a film or play.",
+    "أشخاص يؤدون أدوارًا في فيلم أو مسرحية.",
+    "Personnes qui interprètent des personnages au cinéma ou au théâtre."
+  ],
+  [
+    "performed",
+    "a joué, a interprété",
+    "Acted, played music or presented a performance.",
+    "أدى دورًا أو عزف أو قدم عرضًا.",
+    "A joué un rôle, de la musique ou présenté un spectacle."
+  ],
+  [
+    "documentary",
+    "documentaire",
+    "A factual film or program about a real subject.",
+    "فيلم أو برنامج يعرض موضوعًا حقيقيًا.",
+    "Film ou programme qui présente un sujet réel."
+  ],
+  [
+    "animated",
+    "animé",
+    "Made with drawings or computer images that appear to move.",
+    "مصنوع برسوم أو صور حاسوبية تبدو متحركة.",
+    "Réalisé avec des dessins ou des images qui semblent bouger."
+  ],
+  [
+    "movies",
+    "films, cinéma",
+    "Films; stories shown as moving images.",
+    "أفلام تُعرض على شكل صور متحركة.",
+    "Films présentés sous forme d'images animées."
+  ],
+  [
+    "recommend",
+    "recommander",
+    "Suggest something because you think it is good or suitable.",
+    "يقترح شيئًا لأنه يراه مناسبًا أو جيدًا.",
+    "Conseiller quelque chose parce qu'on le juge bon ou approprié."
+  ],
+  [
+    "soundtrack",
+    "bande sonore",
+    "The music and recorded sounds used in a film or show.",
+    "الموسيقى والأصوات المسجلة المستخدمة في فيلم أو عرض.",
+    "Musique et sons enregistrés qui accompagnent un film ou spectacle."
+  ],
+  [
+    "scene",
+    "scène",
+    "A part of a film, play or story happening in one place or time.",
+    "جزء من فيلم أو مسرحية يقع في مكان أو وقت معين.",
+    "Partie d'un film, d'une pièce ou d'un récit située à un moment ou un lieu."
+  ],
+  [
+    "hours",
+    "heures",
+    "Units of time, each containing sixty minutes.",
+    "وحدات زمنية، كل منها ستون دقيقة.",
+    "Unités de temps de soixante minutes chacune."
+  ]
+]

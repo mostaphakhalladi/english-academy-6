@@ -1,0 +1,1 @@
+const fs=require('fs'),assert=require('node:assert/strict');let s=fs.readFileSync('visual-learning.js','utf8');const a="b.append(image(w,'scene-icon'));if(!hideLabels)";const b="const art=image(w,'scene-icon');if(art){art.loading='eager';b.append(art);}if(!hideLabels)";assert.ok(s.includes(a));fs.writeFileSync('visual-learning.js',s.replace(a,b));

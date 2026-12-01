@@ -1,15 +1,15 @@
-# English Academy 6 — version 1.3
+# English Academy 6 — version 1.4
 
-Application statique d’apprentissage de l’anglais pour la 6e année primaire. 1 783 entrées dans seize packs, 1 722 phrases uniques et 1 441 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 506 formes (420 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 840 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
+Application statique d’apprentissage de l’anglais pour la 6e année primaire. 1 890 entrées dans vingt packs, 1 829 phrases uniques et 1 566 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 550 formes (455 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 965 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
 
 ## Apprentissage
 
 - Lecture par lots de 10, 15 ou 25 phrases ou mots, sans interrogation immédiate. Reprise du lot à la position sauvegardée. Audio automatique et bouton Réécouter ; la synthèse dépend des voix et autorisations du navigateur. Les tests et jeux sont ciblés sur le lot terminé. La lecture ne crée aucune note FSRS.
-- Import en lecture seule du corpus original LexiArcade : 910 correspondances exactes et exemples bilingues. Source épinglée : 6d9a61f0f40f1f91313fbb834cfc0d304274490d. Aucun profil ou historique importé. Les traductions existantes restent prioritaires.
+- Import en lecture seule du corpus original LexiArcade : 958 correspondances exactes et exemples bilingues. Source épinglée : 6d9a61f0f40f1f91313fbb834cfc0d304274490d. Aucun profil ou historique importé. Les traductions existantes restent prioritaires.
 
 - Phrases, QCM bilingues, jeux de mots, historique des erreurs, révisions FSRS 6.
 - Survol/focus d’un mot : traduction française, illustration si disponible, niveau et aide dans la langue choisie. Clic/tap : fiche superposée fermable, définition, exemple et QCM hors lecture.
-- Atlas visuel filtré par thème et sous-thème, dix-neuf scènes interactives (dont ferme, animaux sauvages, paysages, météo et saisons), jeu d’identification d’objet et jeu image → mot avec distracteurs du même niveau.
+- Atlas visuel filtré par thème et sous-thème, vingt-trois scènes interactives (dont ferme, animaux sauvages, paysages, météo, saisons, sport, loisirs, jeux et musique/cinéma), jeu d’identification d’objet et jeu image → mot avec distracteurs du même niveau.
 - Les scènes représentent une sélection de mots concrets ; l’atlas présente tous les mots du filtre, y compris ceux sans illustration.
 - Espace client local, profils étudiants indépendants, préférence de langue maternelle, difficulté, objectif et parcours sauvegardés. Migration additive de l’ancien format : même clé de stockage et mêmes identifiants de progression. Pas de compte en ligne, ni de synchronisation entre appareils.
 
@@ -19,7 +19,7 @@ Application statique d’apprentissage de l’anglais pour la 6e année primaire
 - `node build-vocabulary.cjs` reconstruit le dictionnaire et vérifie sa couverture.
 - `node build-definitions.cjs` reconstruit les définitions à partir des deux sources textuelles.
 - `npm pack openmoji@17.0.0`, puis `node build-illustrations.cjs` reconstruit les illustrations ; les SVG nécessaires sont déjà inclus dans le dépôt.
-- `node test.cjs`, `node vocab-test.cjs`, `node visual-test.cjs` : contrôles des données et des moteurs.
+- `node test.cjs`, `node vocab-test.cjs`, `node visual-test.cjs` : contrôles des données et des moteurs. Le test activity-definitions-test.cjs vérifie les champs français, anglais et arabe des nouveaux packs.
 - `node preview.cjs` : serveur de prévisualisation local, port 18764 par défaut (variable PORT).
 - Test du parcours par lots : `node batch-browser-test.cjs`. Tests navigateur : `browser-test.cjs`, `vocab-browser-test.cjs`, `visual-browser-test.cjs` avec Playwright Core et Edge (URL configurable via TEST_URL pour le test phrases et visuel).
 - Les packs importés localement peuvent contenir des mots encore non définis.
@@ -47,3 +47,5 @@ Version 1.1 : Clothes, Body Parts, Health & Feeling Sick, 120 phrases sources do
 Version 1.2 : passage automatique après chaque réponse (650 ms si correcte, 1 500 ms si incorrecte). Les erreurs rejoignent un tour de reprise dans le même lot, jusqu’à réussite. Le score du premier essai est conservé distinctement. QCM, écoute, dictée, reconstruction, associations et jeu image → mot. Le jeu de recherche d’objet dans les scènes utilise aussi des lots avec reprise automatique.
 
 Version 1.3 : Animals & Pets, Nature & Environment, Weather & Seasons. 110 phrases uniques supplémentaires, 162 nouvelles formes avec définitions trilingues, 97 formes illustrées supplémentaires dont 11 issues de LexiArcade. Cinq nouvelles planches interactives schématiques.
+
+Version 1.4 : Sports, Hobbies, Games & Video Games, Music & Movies. 107 phrases uniques supplémentaires dans quatre packs ; 125 nouvelles formes lexicales avec définitions françaises, anglaises et arabes ; 44 formes illustrées supplémentaires (35 nouveaux fichiers visuels distincts), dont 4 illustrations issues de LexiArcade. Quatre scènes interactives de 12 objets. Les jeux vidéo incluent un rappel de sécurité adapté aux élèves.

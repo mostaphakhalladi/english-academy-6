@@ -838,3 +838,128 @@ build|Fabriquer en assemblant des matériaux.
 snowman|Figure humaine fabriquée avec de la neige.
 snowfall|Neige qui tombe du ciel ou quantité tombée.
 season|Période de l'année caractérisée par des conditions climatiques.
+enjoys|Éprouve du plaisir à faire une activité ou vivre une expérience.
+builds|Construit quelque chose en assemblant des éléments.
+plays|Participe à un jeu ou pratique une activité musicale ou sportive.
+medal|Récompense métallique remise pour reconnaître une réussite.
+trophy|Récompense, souvent en forme de coupe, remise au gagnant d'une compétition.
+camera|Appareil servant à prendre des photos ou à enregistrer des vidéos.
+controller|Appareil utilisé pour commander un jeu vidéo ou une machine.
+drum|Instrument de musique joué en frappant une membrane tendue.
+microphone|Appareil qui transforme le son en signal électrique pour l'enregistrer ou l'amplifier.
+winner|Personne ou équipe qui remporte une compétition.
+receives|Obtient ou se voit remettre quelque chose.
+holds|Garde quelque chose dans les mains ou dans une position.
+beat|Pulsation régulière en musique ; signifie aussi frapper à plusieurs reprises.
+singer|Personne qui chante des chansons.
+speaks|Utilise la parole pour communiquer.
+practices|Effectue régulièrement une activité pour progresser.
+passes|Envoie un objet à une autre personne.
+scores|Obtient des points ou des buts pendant un jeu.
+goal|Point marqué dans certains sports ; aussi objectif à atteindre.
+win|Remporter une partie ou une compétition.
+practise|Répéter une activité pour améliorer une habileté.
+swimming|Activité ou sport qui consiste à se déplacer dans l'eau.
+community|Groupe de personnes qui vivent dans un même milieu ou partagent un intérêt.
+pool|Bassin rempli d'eau destiné notamment à la natation.
+tennis|Sport où des joueurs frappent une balle avec des raquettes au-dessus d'un filet.
+lessons|Périodes consacrées à l'enseignement ou à l'apprentissage.
+rides|Se déplace à vélo, à cheval ou à bord d'un véhicule.
+bicycle|Véhicule à deux roues avancé grâce à des pédales.
+trail|Chemin qui traverse un espace naturel.
+jogging|Course à pied pratiquée à allure modérée.
+skating|Activité qui consiste à se déplacer avec des patins.
+coach|Personne qui entraîne et accompagne une équipe ou un sportif.
+explains|Rend une idée ou une consigne plus facile à comprendre.
+speed|Rapidité avec laquelle quelque chose se déplace ou se produit.
+referee|Officiel qui veille au respect des règles.
+blows|Expulse de l'air ; un arbitre souffle dans un sifflet.
+whistle|Petit instrument qui produit un son aigu lorsqu'on souffle dedans.
+players|Personnes qui participent à un jeu ou à un sport.
+teams|Groupes de personnes qui jouent ou travaillent ensemble.
+training|Ensemble d'exercices qui développent les compétences ou la forme physique.
+winning|Action de remporter une compétition ou une partie.
+exciting|Qui suscite beaucoup d'intérêt ou d'enthousiasme.
+matters|A de l'importance ou produit un effet.
+congratulate|Exprimer à quelqu'un sa satisfaction devant sa réussite.
+effort|Énergie déployée pour accomplir une tâche.
+sketchbook|Carnet contenant des pages destinées au dessin.
+paints|Utilise de la peinture pour créer une image ou couvrir une surface.
+landscapes|Vues d'un environnement naturel ou construit.
+watercolors|Peintures diluées à l'eau ou œuvres réalisées avec elles.
+bracelets|Bijoux en forme d'anneau portés au poignet.
+colorful|Qui présente plusieurs couleurs, souvent vives.
+beads|Petits éléments décoratifs percés que l'on peut enfiler.
+models|Reproductions réduites ou simplifiées d'un objet.
+cardboard|Papier épais et rigide utilisé pour les boîtes et bricolages.
+photographs|Images réalisées à l'aide d'un appareil photo.
+adventure|Expérience ou voyage inhabituel et passionnant.
+writes|Forme un texte à l'aide de mots.
+comics|Histoires racontées à l'aide de dessins et de bulles.
+library|Lieu où l'on peut lire ou emprunter des livres.
+hiking|Marche de loisir sur des sentiers ou dans la nature.
+camping|Séjour en plein air, souvent sous une tente.
+fishing|Activité qui consiste à attraper des poissons.
+explore|Parcourir ou examiner un lieu pour le découvrir.
+stamps|Petites vignettes collées sur le courrier ou collectionnées.
+stickers|Images ou étiquettes munies d'une surface adhésive.
+album|Livre ou collection destiné aux photos, cartes ou œuvres musicales.
+puzzles|Jeux où il faut assembler des pièces ou résoudre des indices.
+knits|Fabrique un tissu en entrelaçant du fil avec des aiguilles.
+repair|Remettre en état un objet endommagé.
+hobby|Activité pratiquée pour le plaisir pendant le temps libre.
+indoor|Qui se déroule ou se trouve à l'intérieur d'un bâtiment.
+relax|Se reposer et diminuer la tension.
+roll|Faire tourner ou avancer un objet ; lancer les dés.
+dice|Petits cubes marqués de points ou de nombres utilisés dans les jeux.
+forward|En direction de l'avant.
+spaces|Emplacements distincts ou zones libres sur un plateau.
+puzzle|Jeu ou problème qui demande de la réflexion.
+solved|A trouvé la réponse à un problème.
+riddle|Question ou phrase dont il faut découvrir la solution.
+memory|Capacité à se souvenir ; désigne aussi un jeu de mémoire.
+cards|Petits cartons imprimés utilisés dans les jeux.
+finishing|Action de mener une activité ou une tâche à son terme.
+player|Personne qui participe à un jeu.
+controls|Dirige le mouvement ou le fonctionnement de quelque chose.
+keyboard|Ensemble de touches servant à écrire ou à commander un appareil.
+level|Étape ou degré de difficulté dans un jeu ou une tâche.
+chatting|Discuter de manière informelle, parfois en ligne.
+strangers|Personnes que l'on ne connaît pas.
+break|Courte période de repos ; signifie aussi endommager.
+online|Connecté à Internet ou utilisant ce réseau.
+strategy|Plan organisé pour atteindre un objectif.
+challenge|Tâche difficile qui met les capacités à l'épreuve.
+instead|En remplacement ou comme autre possibilité.
+competing|Cherche à gagner face à d'autres personnes.
+guitar|Instrument à cordes dont on pince ou gratte les cordes.
+drummer|Musicien qui joue de la batterie.
+violin|Petit instrument à cordes frottées avec un archet.
+strings|Fils tendus sur un instrument ou un objet.
+choir|Groupe de personnes qui chantent ensemble.
+band|Groupe de musiciens qui jouent ensemble.
+performing|Présenter une musique, une pièce ou un spectacle devant un public.
+stage|Plateforme où se produisent les artistes ; aussi étape d'un processus.
+audience|Ensemble des personnes qui regardent ou écoutent un spectacle.
+claps|Frappe dans ses mains pour manifester son approbation.
+bought|Forme passée du verbe buy.
+ticket|Document donnant le droit d'entrer ou de voyager.
+concert|Spectacle musical présenté en direct.
+watching|Action de regarder quelque chose pendant un certain temps.
+comedy|Œuvre ou spectacle destiné à faire rire.
+hero|Personnage principal courageux ou admiré d'une histoire.
+film|Récit ou documentaire enregistré sous forme d'images animées.
+begins|Commence ou prend naissance.
+subtitles|Texte affiché à l'écran pour transcrire les paroles.
+ending|Dernière partie d'une histoire ou d'un événement.
+surprising|Inattendu et qui provoque l'étonnement.
+actors|Personnes qui interprètent des personnages au cinéma ou au théâtre.
+performed|A joué un rôle, de la musique ou présenté un spectacle.
+documentary|Film ou programme qui présente un sujet réel.
+animated|Réalisé avec des dessins ou des images qui semblent bouger.
+movies|Films présentés sous forme d'images animées.
+recommend|Conseiller quelque chose parce qu'on le juge bon ou approprié.
+soundtrack|Musique et sons enregistrés qui accompagnent un film ou spectacle.
+scene|Partie d'un film, d'une pièce ou d'un récit située à un moment ou un lieu.
+hours|Unités de temps de soixante minutes chacune.
+his|Déterminant possessif qui indique l’appartenance à un garçon, à un homme ou à un animal masculin.

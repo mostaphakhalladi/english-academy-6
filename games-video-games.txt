@@ -1,0 +1,32 @@
+# Jeux de société
+Let's play a board game together. — Jouons à un jeu de société ensemble.
+It is your turn to roll the dice. — C'est ton tour de lancer les dés.
+Move your piece forward two spaces. — Avance ton pion de deux cases.
+I won the game by one point. — J'ai gagné la partie par un point.
+We follow the instructions carefully. — Nous suivons attentivement les consignes.
+# Jeux de réflexion
+This puzzle is difficult but interesting. — Ce casse-tête est difficile, mais intéressant.
+Find the missing word in the sentence. — Trouve le mot manquant dans la phrase.
+I solved the riddle in two minutes. — J'ai résolu l'énigme en deux minutes.
+We play a memory game with cards. — Nous jouons à un jeu de mémoire avec des cartes.
+Think carefully before you choose. — Réfléchis bien avant de choisir.
+# Jeux vidéo
+I play video games after finishing my homework. — Je joue aux jeux vidéo après avoir terminé mes devoirs.
+My favorite game is an adventure game. — Mon jeu préféré est un jeu d'aventure.
+The player controls a character on the screen. — Le joueur contrôle un personnage à l'écran.
+Use the keyboard to move your character. — Utilise le clavier pour déplacer ton personnage.
+The next level is more challenging. — Le prochain niveau est plus difficile.
+# Jouer en ligne avec prudence
+Never share your password with other players. — Ne partage jamais ton mot de passe avec d'autres joueurs.
+Ask an adult before chatting with strangers. — Demande à un adulte avant de discuter avec des inconnus.
+Take a break after playing for a while. — Fais une pause après avoir joué un moment.
+Be respectful when you play online. — Sois respectueux lorsque tu joues en ligne.
+Stop playing when it is time for bed. — Arrête de jouer lorsqu'il est l'heure de dormir.
+# Stratégie et coopération
+We need a strategy to finish the level. — Nous avons besoin d'une stratégie pour terminer le niveau.
+My teammate helps me solve the challenge. — Mon coéquipier m'aide à relever le défi.
+Let's work together instead of competing. — Travaillons ensemble au lieu de nous faire concurrence.
+I learned from my mistake and tried again. — J'ai appris de mon erreur et j'ai réessayé.
+The goal is to have fun and learn. — Le but est de s'amuser et d'apprendre.
+## Commandes de jeu
+I use a controller to move my character. — J'utilise une manette pour déplacer mon personnage.

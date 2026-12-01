@@ -1,0 +1,3 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),rows=JSON.parse(fs.readFileSync('activity-definitions-source.json','utf8')),defs=require('./visual/definitions.json');
+assert.equal(rows.length,109);for(const r of rows){assert.equal(defs[r[0]].fr,r[4],r[0]+' French');assert.equal(defs[r[0]].en,r[2],r[0]+' English');assert.equal(defs[r[0]].ar,r[3],r[0]+' Arabic');}
+assert.match(defs.his.fr,/Déterminant possessif/);console.log('PASS French/English/Arabic mapping for',rows.length,'activity words + his');

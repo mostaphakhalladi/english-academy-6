@@ -1439,3 +1439,128 @@ build|construire
 snowman|bonhomme de neige
 snowfall|chute de neige
 season|saison
+practices|s'entraîne, pratique
+passes|passe
+scores|marque, inscrit
+goal|but, objectif
+win|gagner
+practise|pratiquer, s'entraîner
+swimming|natation
+community|communauté, collectivité
+pool|piscine ; bassin
+tennis|tennis
+lessons|cours, leçons
+rides|fait du vélo, monte
+bicycle|vélo, bicyclette
+trail|sentier, piste
+jogging|jogging, course lente
+skating|patinage
+coach|entraîneur, entraîneuse
+explains|explique
+speed|vitesse
+referee|arbitre
+blows|souffle ; siffle
+whistle|sifflet ; siffler
+players|joueurs, joueuses
+teams|équipes
+training|entraînement, formation
+winning|gagner ; victoire
+exciting|passionnant, excitant
+matters|compte, importe
+congratulate|féliciter
+effort|effort
+sketchbook|carnet de croquis
+paints|peint
+landscapes|paysages
+watercolors|aquarelles
+bracelets|bracelets
+colorful|coloré, multicolore
+beads|perles
+models|modèles, maquettes
+cardboard|carton
+photographs|photographies, photos
+adventure|aventure
+writes|écrit
+comics|bandes dessinées
+library|bibliothèque
+hiking|randonnée
+camping|camping
+fishing|pêche
+explore|explorer
+stamps|timbres
+stickers|autocollants
+album|album
+puzzles|casse-têtes, puzzles
+knits|tricote
+repair|réparer
+hobby|loisir, passe-temps
+indoor|à l'intérieur, intérieur
+relax|se détendre, se relaxer
+roll|lancer, faire rouler ; rouleau
+dice|dés
+forward|vers l'avant, en avant
+spaces|cases, espaces
+puzzle|casse-tête, énigme
+solved|a résolu
+riddle|énigme, devinette
+memory|mémoire
+cards|cartes
+finishing|terminer, en terminant
+player|joueur, joueuse
+controls|contrôle, commande
+keyboard|clavier
+level|niveau
+chatting|discuter, bavarder
+strangers|inconnus
+break|pause ; casser
+online|en ligne
+strategy|stratégie
+challenge|défi
+instead|à la place, plutôt
+competing|en compétition, en concurrence
+guitar|guitare
+drummer|batteur, batteuse
+violin|violon
+strings|cordes
+choir|chorale, chœur
+band|groupe, orchestre
+performing|en train de se produire
+stage|scène ; étape
+audience|public, spectateurs
+claps|applaudit, frappe dans ses mains
+bought|a acheté
+ticket|billet, ticket
+concert|concert
+watching|en train de regarder
+comedy|comédie
+hero|héros, héroïne
+film|film
+begins|commence
+subtitles|sous-titres
+ending|fin, conclusion
+surprising|surprenant
+actors|acteurs, actrices
+performed|a joué, a interprété
+documentary|documentaire
+animated|animé
+movies|films, cinéma
+recommend|recommander
+soundtrack|bande sonore
+scene|scène
+hours|heures
+his|son, sa, ses ; le sien
+enjoys|aime, apprécie
+builds|construit
+plays|joue
+medal|médaille
+trophy|trophée, coupe
+camera|appareil photo, caméra
+controller|manette, contrôleur
+drum|tambour, batterie
+microphone|microphone
+winner|gagnant, gagnante
+receives|reçoit
+holds|tient, détient
+beat|rythme ; battre
+singer|chanteur, chanteuse
+speaks|parle

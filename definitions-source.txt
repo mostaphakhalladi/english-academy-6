@@ -839,3 +839,128 @@ build|Make something by joining parts or materials.|يبني شيئًا بجمع
 snowman|A figure shaped like a person made of snow.|رجل ثلج مصنوع على شكل إنسان.
 snowfall|Snow falling from the sky or its amount.|تساقط الثلوج أو كميتها.
 season|A period of the year distinguished by climate.|فصل من فصول السنة.
+practices|Does an activity regularly to improve.|يتمرّن أو يمارس نشاطًا بانتظام لتحسين مهاراته.
+passes|Sends something to another person.|يمرّر شيئًا إلى شخص آخر.
+scores|Earns points or goals in a game.|يسجّل نقاطًا أو أهدافًا في لعبة.
+goal|A point scored in some sports; also something you aim to achieve.|هدف في الرياضة؛ أو غاية يسعى إليها الشخص.
+win|Be the winner of a game or competition.|يفوز بمباراة أو منافسة.
+practise|Do something repeatedly to improve a skill.|يمارس شيئًا مرارًا لتحسين مهارة.
+swimming|The activity or sport of moving through water.|السباحة؛ نشاط التحرك في الماء.
+community|People living in the same area or sharing something.|مجموعة أشخاص يعيشون في منطقة أو يتشاركون أمرًا.
+pool|A place or container filled with water for swimming.|مسبح أو حوض ماء.
+tennis|A sport in which players hit a ball over a net with rackets.|رياضة يضرب فيها اللاعبون كرة بمضارب فوق شبكة.
+lessons|Periods of teaching or instruction.|دروس أو حصص تعليمية.
+rides|Travels on a bicycle or on an animal or vehicle.|يركب دراجة أو حيوانًا أو مركبة.
+bicycle|A vehicle with two wheels powered by pedals.|دراجة ذات عجلتين تعمل بالدواسات.
+trail|A path through a natural area or countryside.|مسار أو ممر في الطبيعة.
+jogging|Running at a steady, gentle pace for exercise.|الركض بوتيرة هادئة بغرض التمرين.
+skating|The activity of moving on skates.|التزلج باستخدام أحذية ذات شفرات أو عجلات.
+coach|A person who trains and guides a sports team or player.|مدرّب يوجّه فريقًا أو لاعبًا.
+explains|Makes an idea or instruction easier to understand.|يوضّح فكرة أو تعليمات.
+speed|How fast something moves or happens.|سرعة حركة شيء أو حدوثه.
+referee|An official who makes sure players follow the rules.|حكم يتأكد من احترام اللاعبين للقواعد.
+blows|Pushes air out; a referee blows a whistle.|ينفخ؛ والحكم يطلق صفارة.
+whistle|A small device that makes a high sound when blown.|صفارة تصدر صوتًا حادًا عند النفخ فيها.
+players|People who take part in a game or sport.|أشخاص يشاركون في لعبة أو رياضة.
+teams|Groups of people playing or working together.|مجموعات من الأشخاص تلعب أو تعمل معًا.
+training|Practice that develops skills or fitness.|تدريب يطوّر المهارات أو اللياقة.
+winning|Being successful in a competition or game.|الفوز أو تحقيق الانتصار.
+exciting|Causing strong interest or enthusiasm.|مثير للاهتمام والحماس.
+matters|Is important or has an effect.|يكون مهمًا أو ذا تأثير.
+congratulate|Tell someone you are pleased about their success.|يهنئ شخصًا على نجاحه.
+effort|The energy used to do something difficult.|جهد أو طاقة تُبذل لإنجاز شيء.
+sketchbook|A book of blank pages for drawing.|دفتر صفحات فارغة للرسم والتخطيط.
+paints|Uses paint to make a picture or cover a surface.|يرسم أو يلوّن باستعمال الطلاء.
+landscapes|Views of natural or built surroundings.|مناظر طبيعية أو عمرانية.
+watercolors|Paints mixed with water, or pictures made with them.|ألوان مائية أو لوحات مرسومة بها.
+bracelets|Bands worn around the wrist as jewelry.|أساور تُلبس حول المعصم.
+colorful|Having many bright or different colors.|ذو ألوان كثيرة أو زاهية.
+beads|Small decorative pieces with holes for stringing.|خرز صغير مثقوب لصنع الزينة.
+models|Small or simplified copies of something.|نماذج أو مجسمات صغيرة لشيء ما.
+cardboard|Thick stiff paper used for boxes and crafts.|ورق مقوّى يُستخدم للصناديق والأشغال اليدوية.
+photographs|Pictures made with a camera.|صور ملتقطة بواسطة آلة photo.
+adventure|An unusual or exciting experience or journey.|مغامرة أو تجربة مثيرة وغير مألوفة.
+writes|Uses words to create text.|يستخدم الكلمات لكتابة نص.
+comics|Stories told through drawings and speech bubbles.|قصص تُروى بالرسوم وفقاعات الكلام.
+library|A place where people can read or borrow books.|مكان لقراءة الكتب أو استعارتها.
+hiking|Walking for pleasure on paths or in nature.|المشي لمسافات في الطبيعة للمتعة.
+camping|Staying outdoors, often in a tent.|الإقامة في الهواء الطلق غالبًا داخل خيمة.
+fishing|The activity of catching fish.|نشاط صيد الأسماك.
+explore|Travel through or examine a place to learn about it.|يستكشف مكانًا للتعرّف عليه.
+stamps|Small printed labels used on mail or collected as objects.|طوابع بريدية صغيرة تُلصق على الرسائل.
+stickers|Pictures or labels that stick to a surface.|ملصقات لها سطح لاصق.
+album|A book or collection for photographs, cards or music.|ألبوم للصور أو البطاقات أو الموسيقى.
+puzzles|Games in which pieces or clues must be fitted or solved.|ألغاز أو ألعاب تركيب تحتاج إلى حل.
+knits|Makes fabric by looping yarn with needles.|ينسج بالخيوط والإبر.
+repair|Fix something that is broken or damaged.|يصلح شيئًا مكسورًا أو تالفًا.
+hobby|An activity someone enjoys in free time.|نشاط يستمتع به الشخص في وقت الفراغ.
+indoor|Happening or located inside a building.|يحدث داخل مبنى أو يقع فيه.
+relax|Rest and become less tense.|يستريح ويخفف التوتر.
+roll|Move something by turning; roll the dice means throw them.|يدحرج شيئًا؛ وعبارة roll the dice تعني رمي النرد.
+dice|Small cubes marked with numbers or dots used in games.|مكعبات مرquées بأ points تُستخدم في الألعاب.
+forward|Toward the front or in the direction of movement.|نحو الأمام أو جهة الحركة.
+spaces|Empty areas or separate positions on a board.|فراغات أو خانات منفصلة على لوحة.
+puzzle|A game or problem that requires thought to solve.|لعبة أو مسألة تحتاج إلى التفكير لحلها.
+solved|Found the answer to a problem or puzzle.|وجد حلًا لمسألة أو لغز.
+riddle|A question or statement that requires clever thinking to answer.|سؤال أو عبارة تحتاج إلى التفكير للوصول إلى حل.
+memory|The ability to remember information; also a memory game.|القدرة على تذكر المعلومات؛ أو لعبة الذاكرة.
+cards|Small pieces of printed paper used in games.|قطع ورقية صغيرة مطبوعة تُستخدم في الألعاب.
+finishing|Bringing an activity or task to its end.|إنهاء نشاط أو مهمة.
+player|A person who takes part in a game.|شخص يشارك في لعبة.
+controls|Directs how something moves or works.|يتحكم في حركة شيء أو طريقة عمله.
+keyboard|A set of keys used to type or control a device.|مجموعة مفاتيح للكتابة أو التحكم بجهاز.
+level|A stage or degree of difficulty in a game or task.|مرحلة أو درجة صعوبة في لعبة أو مهمة.
+chatting|Talking informally, often online.|يتحدث بصورة غير رسمية، غالبًا عبر الإنترنت.
+strangers|People you do not know.|أشخاص لا تعرفهم.
+break|A short rest; also to damage something.|استراحة قصيرة؛ أو يكسر شيئًا.
+online|Connected to or using the internet.|متصل بالإنترنت أو يستخدمه.
+strategy|A plan for reaching a goal.|خطة للوصول إلى هدف.
+challenge|A difficult task that tests ability.|مهمة صعبة تختبر القدرة.
+instead|As an alternative or replacement.|بدلًا من شيء آخر أو عوضًا عنه.
+competing|Trying to win against someone else.|يتنافس مع شخص آخر للفوز.
+guitar|A stringed musical instrument played by plucking or strumming.|آلة موسيقية وترية تُعزف بالنقر أو الضرب على الأوتار.
+drummer|A musician who plays drums.|موسيقي يعزف على الطبول.
+violin|A small string instrument played with a bow.|آلة وترية صغيرة تُعزف بالقوس.
+strings|Thin lengths of material stretched on instruments or objects.|خيوط أو أوتار مشدودة على آلة أو جسم.
+choir|A group of people who sing together.|مجموعة أشخاص يغنون معًا.
+band|A group of musicians who play together.|مجموعة موسيقيين يعزفون معًا.
+performing|Presenting music, acting or another performance to an audience.|يؤدي عرضًا موسيقيًا أو تمثيليًا أمام الجمهور.
+stage|A raised area where performers appear; also a step in a process.|منصة للعروض؛ أو مرحلة من عملية.
+audience|People watching or listening to a performance.|أشخاص يشاهدون عرضًا أو يستمعون إليه.
+claps|Hits the hands together to show approval.|يصفق تعبيرًا عن الإعجاب.
+bought|Past form of buy.|صيغة الماضي من buy؛ اشترى.
+ticket|A document that gives permission to enter or travel.|وثيقة تسمح بالدخول أو السفر.
+concert|A live performance of music.|عرض موسيقي présenté en direct.
+watching|Looking at something attentively over time.|يشاهد أو يتابع شيئًا باهتمام.
+comedy|A story or performance intended to make people laugh.|عمل أو عرض يهدف إلى إضحاك الناس.
+hero|The main brave or admired character in a story.|الشخصية الرئيسية الشجاعة أو المحبوبة في قصة.
+film|A story or documentary recorded as moving images.|قصة أو وثائقي مسجل على شكل صور متحركة.
+begins|Starts or comes into existence.|يبدأ أو ينطلق.
+subtitles|Written words shown on screen to represent speech.|كلمات مكتوبة على الشاشة لعرض الحوار.
+ending|The final part of a story or event.|الجزء الأخير من قصة أو حدث.
+surprising|Unexpected and causing interest or astonishment.|غير متوقع ويسبب الدهشة.
+actors|People who play characters in a film or play.|أشخاص يؤدون أدوارًا في فيلم أو مسرحية.
+performed|Acted, played music or presented a performance.|أدى دورًا أو عزف أو قدم عرضًا.
+documentary|A factual film or program about a real subject.|فيلم أو برنامج يعرض موضوعًا حقيقيًا.
+animated|Made with drawings or computer images that appear to move.|مصنوع برسوم أو صور حاسوبية تبدو متحركة.
+movies|Films; stories shown as moving images.|أفلام تُعرض على شكل صور متحركة.
+recommend|Suggest something because you think it is good or suitable.|يقترح شيئًا لأنه يراه مناسبًا أو جيدًا.
+soundtrack|The music and recorded sounds used in a film or show.|الموسيقى والأصوات المسجلة المستخدمة في فيلم أو عرض.
+scene|A part of a film, play or story happening in one place or time.|جزء من فيلم أو مسرحية يقع في مكان أو وقت معين.
+hours|Units of time, each containing sixty minutes.|وحدات زمنية، كل منها ستون دقيقة.
+his|Belonging to or associated with a male person or animal.|خاصّ به؛ يعود على شخص أو حيوان مذكر.
+enjoys|Gets pleasure from an activity or experience.|يستمتع بنشاط أو تجربة.
+builds|Makes something by putting parts together.|يبني شيئًا بجمع أجزائه.
+plays|Takes part in a game or performs music or sport.|يلعب أو يعزف أو يمارس رياضة.
+medal|A small metal award given to recognize an achievement.|ميدالية معدنية صغيرة تُمنح تقديرًا لإنجاز.
+trophy|A prize, often a cup, given to the winner of a competition.|جائزة، غالبًا على شكل كأس، تُمنح للفائز بمسابقة.
+camera|A device used to take photographs or record video.|جهاز لالتقاط الصور أو تسجيل الفيديو.
+controller|A device used to control a video game or machine.|جهاز للتحكم في لعبة فيديو أو آلة.
+drum|A musical instrument played by striking a stretched surface.|آلة موسيقية تُعزف بضرب غشاء مشدود.
+microphone|A device that changes sound into an electrical signal for recording or amplification.|جهاز يحوّل الصوت إلى إشارة كهربائية لتسجيله أو تضخيمه.
+winner|The person or team that wins a competition.|الشخص أو الفريق الذي يفوز بالمنافسة.
+receives|Is given or gets something.|يتلقى أو يحصل على شيء.
+holds|Keeps something in the hands or in a position.|يمسك شيئًا أو يحافظ عليه في موضع.
+beat|A regular pulse in music; also to strike repeatedly.|إيقاع منتظم في الموسيقى؛ أو يضرب بشكل متكرر.
+singer|A person who sings songs.|شخص يغني الأغاني.
+speaks|Uses spoken words to communicate.|يستخدم الكلمات المنطوقة للتواصل.

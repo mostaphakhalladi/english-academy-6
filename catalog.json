@@ -8993,5 +8993,560 @@
         "section": "Les quatre saisons"
       }
     ]
+  },
+  {
+    "name": "Sports — Les sports",
+    "items": [
+      {
+        "en": "I play soccer with my friends after school.",
+        "fr": "Je joue au soccer avec mes amis après l'école.",
+        "section": "Sports d’équipe"
+      },
+      {
+        "en": "Our team practices twice a week.",
+        "fr": "Notre équipe s'entraîne deux fois par semaine.",
+        "section": "Sports d’équipe"
+      },
+      {
+        "en": "She passes the ball to her teammate.",
+        "fr": "Elle passe le ballon à sa coéquipière.",
+        "section": "Sports d’équipe"
+      },
+      {
+        "en": "He scores a goal in the last minute.",
+        "fr": "Il marque un but à la dernière minute.",
+        "section": "Sports d’équipe"
+      },
+      {
+        "en": "We need to work together to win.",
+        "fr": "Nous devons travailler ensemble pour gagner.",
+        "section": "Sports d’équipe"
+      },
+      {
+        "en": "I practise swimming at the community pool.",
+        "fr": "Je pratique la natation à la piscine municipale.",
+        "section": "Sports individuels"
+      },
+      {
+        "en": "My sister takes tennis lessons.",
+        "fr": "Ma sœur prend des cours de tennis.",
+        "section": "Sports individuels"
+      },
+      {
+        "en": "He rides his bicycle on the trail.",
+        "fr": "Il fait du vélo sur la piste.",
+        "section": "Sports individuels"
+      },
+      {
+        "en": "I go jogging with my father.",
+        "fr": "Je fais du jogging avec mon père.",
+        "section": "Sports individuels"
+      },
+      {
+        "en": "She enjoys skating in winter.",
+        "fr": "Elle aime patiner en hiver.",
+        "section": "Sports individuels"
+      },
+      {
+        "en": "Always warm up before exercising.",
+        "fr": "Échauffe-toi toujours avant de faire de l'exercice.",
+        "section": "Entraînement"
+      },
+      {
+        "en": "Stretch your legs after running.",
+        "fr": "Étire tes jambes après avoir couru.",
+        "section": "Entraînement"
+      },
+      {
+        "en": "The coach explains the next exercise.",
+        "fr": "L'entraîneur explique le prochain exercice.",
+        "section": "Entraînement"
+      },
+      {
+        "en": "We practise our skills every Tuesday.",
+        "fr": "Nous pratiquons nos habiletés chaque mardi.",
+        "section": "Entraînement"
+      },
+      {
+        "en": "I want to improve my speed.",
+        "fr": "Je veux améliorer ma vitesse.",
+        "section": "Entraînement"
+      },
+      {
+        "en": "The referee blows the whistle.",
+        "fr": "L'arbitre siffle.",
+        "section": "Règles et compétition"
+      },
+      {
+        "en": "The players must follow the rules.",
+        "fr": "Les joueurs doivent respecter les règles.",
+        "section": "Règles et compétition"
+      },
+      {
+        "en": "The match starts at three o'clock.",
+        "fr": "Le match commence à trois heures.",
+        "section": "Règles et compétition"
+      },
+      {
+        "en": "Our team won the final game.",
+        "fr": "Notre équipe a gagné le dernier match.",
+        "section": "Règles et compétition"
+      },
+      {
+        "en": "Both teams played very well.",
+        "fr": "Les deux équipes ont très bien joué.",
+        "section": "Règles et compétition"
+      },
+      {
+        "en": "Drink water during your training.",
+        "fr": "Bois de l'eau pendant ton entraînement.",
+        "section": "Santé et esprit sportif"
+      },
+      {
+        "en": "Wear a helmet when you ride a bicycle.",
+        "fr": "Porte un casque lorsque tu fais du vélo.",
+        "section": "Santé et esprit sportif"
+      },
+      {
+        "en": "Winning is exciting, but fair play matters.",
+        "fr": "Gagner est excitant, mais l'esprit sportif compte.",
+        "section": "Santé et esprit sportif"
+      },
+      {
+        "en": "I congratulate the other team.",
+        "fr": "Je félicite l'autre équipe.",
+        "section": "Santé et esprit sportif"
+      },
+      {
+        "en": "The most important thing is to have fun.",
+        "fr": "Le plus important est de s'amuser.",
+        "section": "Santé et esprit sportif"
+      },
+      {
+        "en": "I feel proud of my effort.",
+        "fr": "Je suis fier de mes efforts.",
+        "section": "Santé et esprit sportif"
+      },
+      {
+        "en": "The winner receives a medal.",
+        "fr": "Le gagnant reçoit une médaille.",
+        "section": "Récompenses et esprit d’équipe"
+      },
+      {
+        "en": "Our team holds the trophy after the final.",
+        "fr": "Notre équipe tient le trophée après la finale.",
+        "section": "Récompenses et esprit d’équipe"
+      }
+    ]
+  },
+  {
+    "name": "Hobbies — Les loisirs",
+    "items": [
+      {
+        "en": "I enjoy drawing animals in my sketchbook.",
+        "fr": "J'aime dessiner des animaux dans mon carnet de croquis.",
+        "section": "Activités créatives"
+      },
+      {
+        "en": "She paints landscapes with watercolors.",
+        "fr": "Elle peint des paysages à l'aquarelle.",
+        "section": "Activités créatives"
+      },
+      {
+        "en": "We make bracelets from colorful beads.",
+        "fr": "Nous fabriquons des bracelets avec des perles colorées.",
+        "section": "Activités créatives"
+      },
+      {
+        "en": "He builds small models from cardboard.",
+        "fr": "Il construit de petits modèles en carton.",
+        "section": "Activités créatives"
+      },
+      {
+        "en": "I like taking photographs of nature.",
+        "fr": "J'aime prendre des photos de la nature.",
+        "section": "Activités créatives"
+      },
+      {
+        "en": "I read adventure stories before bedtime.",
+        "fr": "Je lis des histoires d'aventure avant de dormir.",
+        "section": "Lire et apprendre"
+      },
+      {
+        "en": "My brother collects books about space.",
+        "fr": "Mon frère collectionne des livres sur l'espace.",
+        "section": "Lire et apprendre"
+      },
+      {
+        "en": "She writes short stories in a notebook.",
+        "fr": "Elle écrit de courtes histoires dans un cahier.",
+        "section": "Lire et apprendre"
+      },
+      {
+        "en": "We learn new words by reading comics.",
+        "fr": "Nous apprenons de nouveaux mots en lisant des bandes dessinées.",
+        "section": "Lire et apprendre"
+      },
+      {
+        "en": "I borrow books from the library.",
+        "fr": "J'emprunte des livres à la bibliothèque.",
+        "section": "Lire et apprendre"
+      },
+      {
+        "en": "We go hiking in the mountains.",
+        "fr": "Nous faisons de la randonnée dans les montagnes.",
+        "section": "Activités extérieures"
+      },
+      {
+        "en": "My family enjoys camping in summer.",
+        "fr": "Ma famille aime faire du camping en été.",
+        "section": "Activités extérieures"
+      },
+      {
+        "en": "I like fishing with my grandfather.",
+        "fr": "J'aime pêcher avec mon grand-père.",
+        "section": "Activités extérieures"
+      },
+      {
+        "en": "She grows flowers in the garden.",
+        "fr": "Elle fait pousser des fleurs dans le jardin.",
+        "section": "Activités extérieures"
+      },
+      {
+        "en": "We explore the park on weekends.",
+        "fr": "Nous explorons le parc la fin de semaine.",
+        "section": "Activités extérieures"
+      },
+      {
+        "en": "He collects stamps from different countries.",
+        "fr": "Il collectionne des timbres de différents pays.",
+        "section": "Collectionner et fabriquer"
+      },
+      {
+        "en": "I organize my stickers in an album.",
+        "fr": "Je range mes autocollants dans un album.",
+        "section": "Collectionner et fabriquer"
+      },
+      {
+        "en": "We build puzzles together.",
+        "fr": "Nous assemblons des casse-têtes ensemble.",
+        "section": "Collectionner et fabriquer"
+      },
+      {
+        "en": "She knits a warm scarf.",
+        "fr": "Elle tricote une écharpe chaude.",
+        "section": "Collectionner et fabriquer"
+      },
+      {
+        "en": "I repair old toys with my father.",
+        "fr": "Je répare de vieux jouets avec mon père.",
+        "section": "Collectionner et fabriquer"
+      },
+      {
+        "en": "I practise my hobby after homework.",
+        "fr": "Je pratique mon loisir après les devoirs.",
+        "section": "Temps libre"
+      },
+      {
+        "en": "How much time do you spend drawing?",
+        "fr": "Combien de temps passes-tu à dessiner ?",
+        "section": "Temps libre"
+      },
+      {
+        "en": "I prefer indoor activities when it rains.",
+        "fr": "Je préfère les activités à l'intérieur lorsqu'il pleut.",
+        "section": "Temps libre"
+      },
+      {
+        "en": "Trying something new can be fun.",
+        "fr": "Essayer quelque chose de nouveau peut être amusant.",
+        "section": "Temps libre"
+      },
+      {
+        "en": "Everyone needs time to relax.",
+        "fr": "Tout le monde a besoin de temps pour se détendre.",
+        "section": "Temps libre"
+      },
+      {
+        "en": "I use a camera to take photographs.",
+        "fr": "J'utilise un appareil photo pour prendre des photographies.",
+        "section": "Photographie"
+      }
+    ]
+  },
+  {
+    "name": "Games & Video Games — Les jeux et jeux vidéo",
+    "items": [
+      {
+        "en": "Let's play a board game together.",
+        "fr": "Jouons à un jeu de société ensemble.",
+        "section": "Jeux de société"
+      },
+      {
+        "en": "It is your turn to roll the dice.",
+        "fr": "C'est ton tour de lancer les dés.",
+        "section": "Jeux de société"
+      },
+      {
+        "en": "Move your piece forward two spaces.",
+        "fr": "Avance ton pion de deux cases.",
+        "section": "Jeux de société"
+      },
+      {
+        "en": "I won the game by one point.",
+        "fr": "J'ai gagné la partie par un point.",
+        "section": "Jeux de société"
+      },
+      {
+        "en": "We follow the instructions carefully.",
+        "fr": "Nous suivons attentivement les consignes.",
+        "section": "Jeux de société"
+      },
+      {
+        "en": "This puzzle is difficult but interesting.",
+        "fr": "Ce casse-tête est difficile, mais intéressant.",
+        "section": "Jeux de réflexion"
+      },
+      {
+        "en": "Find the missing word in the sentence.",
+        "fr": "Trouve le mot manquant dans la phrase.",
+        "section": "Jeux de réflexion"
+      },
+      {
+        "en": "I solved the riddle in two minutes.",
+        "fr": "J'ai résolu l'énigme en deux minutes.",
+        "section": "Jeux de réflexion"
+      },
+      {
+        "en": "We play a memory game with cards.",
+        "fr": "Nous jouons à un jeu de mémoire avec des cartes.",
+        "section": "Jeux de réflexion"
+      },
+      {
+        "en": "Think carefully before you choose.",
+        "fr": "Réfléchis bien avant de choisir.",
+        "section": "Jeux de réflexion"
+      },
+      {
+        "en": "I play video games after finishing my homework.",
+        "fr": "Je joue aux jeux vidéo après avoir terminé mes devoirs.",
+        "section": "Jeux vidéo"
+      },
+      {
+        "en": "My favorite game is an adventure game.",
+        "fr": "Mon jeu préféré est un jeu d'aventure.",
+        "section": "Jeux vidéo"
+      },
+      {
+        "en": "The player controls a character on the screen.",
+        "fr": "Le joueur contrôle un personnage à l'écran.",
+        "section": "Jeux vidéo"
+      },
+      {
+        "en": "Use the keyboard to move your character.",
+        "fr": "Utilise le clavier pour déplacer ton personnage.",
+        "section": "Jeux vidéo"
+      },
+      {
+        "en": "The next level is more challenging.",
+        "fr": "Le prochain niveau est plus difficile.",
+        "section": "Jeux vidéo"
+      },
+      {
+        "en": "Never share your password with other players.",
+        "fr": "Ne partage jamais ton mot de passe avec d'autres joueurs.",
+        "section": "Jouer en ligne avec prudence"
+      },
+      {
+        "en": "Ask an adult before chatting with strangers.",
+        "fr": "Demande à un adulte avant de discuter avec des inconnus.",
+        "section": "Jouer en ligne avec prudence"
+      },
+      {
+        "en": "Take a break after playing for a while.",
+        "fr": "Fais une pause après avoir joué un moment.",
+        "section": "Jouer en ligne avec prudence"
+      },
+      {
+        "en": "Be respectful when you play online.",
+        "fr": "Sois respectueux lorsque tu joues en ligne.",
+        "section": "Jouer en ligne avec prudence"
+      },
+      {
+        "en": "Stop playing when it is time for bed.",
+        "fr": "Arrête de jouer lorsqu'il est l'heure de dormir.",
+        "section": "Jouer en ligne avec prudence"
+      },
+      {
+        "en": "We need a strategy to finish the level.",
+        "fr": "Nous avons besoin d'une stratégie pour terminer le niveau.",
+        "section": "Stratégie et coopération"
+      },
+      {
+        "en": "My teammate helps me solve the challenge.",
+        "fr": "Mon coéquipier m'aide à relever le défi.",
+        "section": "Stratégie et coopération"
+      },
+      {
+        "en": "Let's work together instead of competing.",
+        "fr": "Travaillons ensemble au lieu de nous faire concurrence.",
+        "section": "Stratégie et coopération"
+      },
+      {
+        "en": "I learned from my mistake and tried again.",
+        "fr": "J'ai appris de mon erreur et j'ai réessayé.",
+        "section": "Stratégie et coopération"
+      },
+      {
+        "en": "The goal is to have fun and learn.",
+        "fr": "Le but est de s'amuser et d'apprendre.",
+        "section": "Stratégie et coopération"
+      },
+      {
+        "en": "I use a controller to move my character.",
+        "fr": "J'utilise une manette pour déplacer mon personnage.",
+        "section": "Commandes de jeu"
+      }
+    ]
+  },
+  {
+    "name": "Music & Movies — La musique et les films",
+    "items": [
+      {
+        "en": "I listen to music while I draw.",
+        "fr": "J'écoute de la musique pendant que je dessine.",
+        "section": "La musique"
+      },
+      {
+        "en": "My favorite song is easy to remember.",
+        "fr": "Ma chanson préférée est facile à retenir.",
+        "section": "La musique"
+      },
+      {
+        "en": "She plays the piano every evening.",
+        "fr": "Elle joue du piano chaque soir.",
+        "section": "La musique"
+      },
+      {
+        "en": "He is learning to play the guitar.",
+        "fr": "Il apprend à jouer de la guitare.",
+        "section": "La musique"
+      },
+      {
+        "en": "The drummer keeps the rhythm.",
+        "fr": "Le batteur garde le rythme.",
+        "section": "La musique"
+      },
+      {
+        "en": "The violin has four strings.",
+        "fr": "Le violon a quatre cordes.",
+        "section": "Instruments et concerts"
+      },
+      {
+        "en": "We sing together in the school choir.",
+        "fr": "Nous chantons ensemble dans la chorale de l'école.",
+        "section": "Instruments et concerts"
+      },
+      {
+        "en": "The band is performing on stage.",
+        "fr": "Le groupe joue sur scène.",
+        "section": "Instruments et concerts"
+      },
+      {
+        "en": "The audience claps after the song.",
+        "fr": "Le public applaudit après la chanson.",
+        "section": "Instruments et concerts"
+      },
+      {
+        "en": "I bought a ticket for the concert.",
+        "fr": "J'ai acheté un billet pour le concert.",
+        "section": "Instruments et concerts"
+      },
+      {
+        "en": "We are watching a comedy tonight.",
+        "fr": "Nous regardons une comédie ce soir.",
+        "section": "Films et cinéma"
+      },
+      {
+        "en": "The movie tells an exciting story.",
+        "fr": "Le film raconte une histoire passionnante.",
+        "section": "Films et cinéma"
+      },
+      {
+        "en": "My favorite character is the hero.",
+        "fr": "Mon personnage préféré est le héros.",
+        "section": "Films et cinéma"
+      },
+      {
+        "en": "The film begins at six thirty.",
+        "fr": "Le film commence à six heures trente.",
+        "section": "Films et cinéma"
+      },
+      {
+        "en": "Please turn on the subtitles.",
+        "fr": "Active les sous-titres, s'il te plaît.",
+        "section": "Films et cinéma"
+      },
+      {
+        "en": "The ending was surprising.",
+        "fr": "La fin était surprenante.",
+        "section": "Parler d’un film"
+      },
+      {
+        "en": "The actors performed very well.",
+        "fr": "Les acteurs ont très bien joué.",
+        "section": "Parler d’un film"
+      },
+      {
+        "en": "This documentary is about animals.",
+        "fr": "Ce documentaire porte sur les animaux.",
+        "section": "Parler d’un film"
+      },
+      {
+        "en": "I prefer animated movies.",
+        "fr": "Je préfère les films d'animation.",
+        "section": "Parler d’un film"
+      },
+      {
+        "en": "The story takes place in the future.",
+        "fr": "L'histoire se déroule dans le futur.",
+        "section": "Parler d’un film"
+      },
+      {
+        "en": "What kind of music do you like?",
+        "fr": "Quel genre de musique aimes-tu ?",
+        "section": "Opinions et recommandations"
+      },
+      {
+        "en": "I recommend this movie to my friends.",
+        "fr": "Je recommande ce film à mes amis.",
+        "section": "Opinions et recommandations"
+      },
+      {
+        "en": "The soundtrack makes the scene exciting.",
+        "fr": "La bande sonore rend la scène passionnante.",
+        "section": "Opinions et recommandations"
+      },
+      {
+        "en": "The show lasts about two hours.",
+        "fr": "Le spectacle dure environ deux heures.",
+        "section": "Opinions et recommandations"
+      },
+      {
+        "en": "Let's choose a movie for the weekend.",
+        "fr": "Choisissons un film pour la fin de semaine.",
+        "section": "Opinions et recommandations"
+      },
+      {
+        "en": "The drummer plays a drum to keep the beat.",
+        "fr": "Le batteur joue du tambour pour garder le rythme.",
+        "section": "Rythme et voix"
+      },
+      {
+        "en": "The singer speaks into a microphone.",
+        "fr": "Le chanteur parle dans un microphone.",
+        "section": "Rythme et voix"
+      }
+    ]
   }
 ]

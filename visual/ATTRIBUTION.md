@@ -17,3 +17,7 @@ Version 1.0 : 17 nouvelles formes illustrées depuis LexiArcade ; 49 autres via 
 Version 1.1 : 5 formes supplémentaires depuis LexiArcade et 75 formes via pictogrammes et dessins originaux English Academy 6. Illustrations anatomiques schématiques.
 
 Version 1.3 : 11 formes illustrées supplémentaires depuis LexiArcade ; 86 autres via OpenMoji et dessins vectoriels originaux English Academy 6.
+
+Version 1.4 : 4 illustrations originales supplémentaires importées de LexiArcade ; pictogrammes OpenMoji 17.0.0 et illustrations vectorielles originales English Academy 6.
+
+Version 1.4 complément : 6 formes supplémentaires illustrées par SVG originaux English Academy 6 et pictogrammes OpenMoji 17.0.0 ; données visuelles LexiArcade conservées à la révision épinglée.

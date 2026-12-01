@@ -2528,5 +2528,225 @@
     "src": "visual/custom/forecast.svg",
     "source": "English Academy 6",
     "kind": "illustration"
+  },
+  "bicycle": {
+    "src": "visual/lexiarcade/bicycle.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "guitar": {
+    "src": "visual/lexiarcade/guitar.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "keyboard": {
+    "src": "visual/lexiarcade/keyboard.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "violin": {
+    "src": "visual/lexiarcade/violin.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "tennis": {
+    "src": "visual/icons/1F3BE.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "swimming": {
+    "src": "visual/icons/1F3CA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "skating": {
+    "src": "visual/icons/26F8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "hiking": {
+    "src": "visual/icons/1F6B6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "camping": {
+    "src": "visual/icons/1F3D5.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "fishing": {
+    "src": "visual/icons/1F3A3.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "stamps": {
+    "src": "visual/icons/1F4EE.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "puzzle": {
+    "src": "visual/icons/1F9E9.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "puzzles": {
+    "src": "visual/icons/1F9E9.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "cards": {
+    "src": "visual/icons/1F0CF.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "dice": {
+    "src": "visual/icons/1F3B2.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "choir": {
+    "src": "visual/icons/1F3A4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "band": {
+    "src": "visual/icons/1F3B8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "concert": {
+    "src": "visual/icons/1F3A4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "ticket": {
+    "src": "visual/icons/1F3AB.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "film": {
+    "src": "visual/icons/1F3AC.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "whistle": {
+    "src": "visual/custom/whistle.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "sketchbook": {
+    "src": "visual/custom/sketchbook.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "watercolors": {
+    "src": "visual/custom/watercolors.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "trail": {
+    "src": "visual/custom/trail.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "album": {
+    "src": "visual/custom/album.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "stage": {
+    "src": "visual/custom/stage.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "soundtrack": {
+    "src": "visual/custom/soundtrack.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "rhythm": {
+    "src": "visual/custom/rhythm.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "memory": {
+    "src": "visual/custom/memory.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "riddle": {
+    "src": "visual/custom/riddle.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "players": {
+    "src": "visual/custom/players.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "coach": {
+    "src": "visual/custom/coach.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "audience": {
+    "src": "visual/custom/audience.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "comedy": {
+    "src": "visual/custom/comedy.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "sports": {
+    "src": "visual/custom/sports.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "trophy": {
+    "src": "visual/lexiarcade/trophy.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "medal": {
+    "src": "visual/icons/1F3C5.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "camera": {
+    "src": "visual/icons/1F4F7.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "controller": {
+    "src": "visual/icons/1F3AE.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "drum": {
+    "src": "visual/icons/1F941.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "microphone": {
+    "src": "visual/icons/1F3A4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bracelets": {
+    "src": "visual/custom/bracelets.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "strategy": {
+    "src": "visual/custom/strategy.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "challenge": {
+    "src": "visual/custom/challenge.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   }
 }
