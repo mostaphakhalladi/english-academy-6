@@ -14233,5 +14233,525 @@
         "section": "Comparer deux images"
       }
     ]
+  },
+  {
+    "name": "Personal Information — Renseignements personnels",
+    "items": [
+      {
+        "en": "My first name is Maya.",
+        "fr": "Mon prénom est Maya.",
+        "section": "Se présenter"
+      },
+      {
+        "en": "My last name is on the form.",
+        "fr": "Mon nom de famille est sur le formulaire.",
+        "section": "Se présenter"
+      },
+      {
+        "en": "I am twelve years old.",
+        "fr": "J’ai douze ans.",
+        "section": "Se présenter"
+      },
+      {
+        "en": "I was born in Canada.",
+        "fr": "Je suis né au Canada.",
+        "section": "Se présenter"
+      },
+      {
+        "en": "I live with my family.",
+        "fr": "Je vis avec ma famille.",
+        "section": "Se présenter"
+      },
+      {
+        "en": "Where were you born?",
+        "fr": "Où es-tu né ?",
+        "section": "Parler de ses origines"
+      },
+      {
+        "en": "I grew up in a small town.",
+        "fr": "J’ai grandi dans une petite ville.",
+        "section": "Parler de ses origines"
+      },
+      {
+        "en": "My parents speak two languages.",
+        "fr": "Mes parents parlent deux langues.",
+        "section": "Parler de ses origines"
+      },
+      {
+        "en": "I speak French at home.",
+        "fr": "Je parle français à la maison.",
+        "section": "Parler de ses origines"
+      },
+      {
+        "en": "I am learning English at school.",
+        "fr": "J’apprends l’anglais à l’école.",
+        "section": "Parler de ses origines"
+      },
+      {
+        "en": "I am a student in grade six.",
+        "fr": "Je suis élève en sixième année.",
+        "section": "Décrire son quotidien"
+      },
+      {
+        "en": "My school is near my house.",
+        "fr": "Mon école est près de chez moi.",
+        "section": "Décrire son quotidien"
+      },
+      {
+        "en": "I usually walk to school.",
+        "fr": "Je vais habituellement à l’école à pied.",
+        "section": "Décrire son quotidien"
+      },
+      {
+        "en": "My favourite activity is reading.",
+        "fr": "Mon activité préférée est la lecture.",
+        "section": "Décrire son quotidien"
+      },
+      {
+        "en": "I have a pet at home.",
+        "fr": "J’ai un animal de compagnie chez moi.",
+        "section": "Décrire son quotidien"
+      },
+      {
+        "en": "What are your interests?",
+        "fr": "Quels sont tes centres d’intérêt ?",
+        "section": "Parler de ses intérêts"
+      },
+      {
+        "en": "I like drawing and playing music.",
+        "fr": "J’aime dessiner et jouer de la musique.",
+        "section": "Parler de ses intérêts"
+      },
+      {
+        "en": "I would like to learn a new sport.",
+        "fr": "J’aimerais apprendre un nouveau sport.",
+        "section": "Parler de ses intérêts"
+      },
+      {
+        "en": "I spend time with my friends after school.",
+        "fr": "Je passe du temps avec mes amis après l’école.",
+        "section": "Parler de ses intérêts"
+      },
+      {
+        "en": "I enjoy learning about other countries.",
+        "fr": "J’aime découvrir d’autres pays.",
+        "section": "Parler de ses intérêts"
+      },
+      {
+        "en": "You do not have to answer every question.",
+        "fr": "Tu n’es pas obligé de répondre à chaque question.",
+        "section": "Respecter sa vie privée"
+      },
+      {
+        "en": "I prefer not to share that information.",
+        "fr": "Je préfère ne pas communiquer ce renseignement.",
+        "section": "Respecter sa vie privée"
+      },
+      {
+        "en": "I only share personal information with trusted adults.",
+        "fr": "Je communique mes renseignements personnels seulement à des adultes de confiance.",
+        "section": "Respecter sa vie privée"
+      },
+      {
+        "en": "Please ask me before taking my picture.",
+        "fr": "Demande-moi la permission avant de me prendre en photo.",
+        "section": "Respecter sa vie privée"
+      },
+      {
+        "en": "We can talk about our hobbies instead.",
+        "fr": "Nous pouvons plutôt parler de nos loisirs.",
+        "section": "Respecter sa vie privée"
+      }
+    ]
+  },
+  {
+    "name": "Talking About Abilities — Parler de ses capacités",
+    "items": [
+      {
+        "en": "I can swim across the pool.",
+        "fr": "Je sais traverser la piscine à la nage.",
+        "section": "Ce que je sais faire"
+      },
+      {
+        "en": "I can read a short story in English.",
+        "fr": "Je sais lire une courte histoire en anglais.",
+        "section": "Ce que je sais faire"
+      },
+      {
+        "en": "My brother can play the guitar.",
+        "fr": "Mon frère sait jouer de la guitare.",
+        "section": "Ce que je sais faire"
+      },
+      {
+        "en": "She can draw a picture without help.",
+        "fr": "Elle sait faire un dessin sans aide.",
+        "section": "Ce que je sais faire"
+      },
+      {
+        "en": "We can solve this problem together.",
+        "fr": "Nous pouvons résoudre ce problème ensemble.",
+        "section": "Ce que je sais faire"
+      },
+      {
+        "en": "I cannot ride a bike yet.",
+        "fr": "Je ne sais pas encore faire du vélo.",
+        "section": "Apprendre"
+      },
+      {
+        "en": "I am learning how to cook.",
+        "fr": "J’apprends à cuisiner.",
+        "section": "Apprendre"
+      },
+      {
+        "en": "He is getting better at math.",
+        "fr": "Il s’améliore en mathématiques.",
+        "section": "Apprendre"
+      },
+      {
+        "en": "I need more practice to speak English.",
+        "fr": "J’ai besoin de plus de pratique pour parler anglais.",
+        "section": "Apprendre"
+      },
+      {
+        "en": "We are able to work on our own.",
+        "fr": "Nous sommes capables de travailler seuls.",
+        "section": "Apprendre"
+      },
+      {
+        "en": "Can you play a musical instrument?",
+        "fr": "Sais-tu jouer d’un instrument de musique ?",
+        "section": "Poser des questions"
+      },
+      {
+        "en": "Can your sister skate?",
+        "fr": "Ta sœur sait-elle patiner ?",
+        "section": "Poser des questions"
+      },
+      {
+        "en": "Are you able to finish this exercise?",
+        "fr": "Es-tu capable de terminer cet exercice ?",
+        "section": "Poser des questions"
+      },
+      {
+        "en": "What can you do with a computer?",
+        "fr": "Que sais-tu faire avec un ordinateur ?",
+        "section": "Poser des questions"
+      },
+      {
+        "en": "Could you swim when you were five?",
+        "fr": "Savais-tu nager quand tu avais cinq ans ?",
+        "section": "Poser des questions"
+      },
+      {
+        "en": "I could not read this book last year.",
+        "fr": "Je ne pouvais pas lire ce livre l’année dernière.",
+        "section": "Décrire ses progrès"
+      },
+      {
+        "en": "Now I can understand most of the story.",
+        "fr": "Maintenant, je comprends la majeure partie de l’histoire.",
+        "section": "Décrire ses progrès"
+      },
+      {
+        "en": "I am proud of my progress.",
+        "fr": "Je suis fier de mes progrès.",
+        "section": "Décrire ses progrès"
+      },
+      {
+        "en": "I can do more than before.",
+        "fr": "Je peux en faire plus qu’avant.",
+        "section": "Décrire ses progrès"
+      },
+      {
+        "en": "With practice, I will be able to do it.",
+        "fr": "Avec de la pratique, je serai capable de le faire.",
+        "section": "Décrire ses progrès"
+      },
+      {
+        "en": "It is okay to make mistakes.",
+        "fr": "Ce n’est pas grave de faire des erreurs.",
+        "section": "S’encourager"
+      },
+      {
+        "en": "Everyone learns at a different speed.",
+        "fr": "Tout le monde apprend à un rythme différent.",
+        "section": "S’encourager"
+      },
+      {
+        "en": "You can try another way.",
+        "fr": "Tu peux essayer une autre méthode.",
+        "section": "S’encourager"
+      },
+      {
+        "en": "Let me show you what I can do.",
+        "fr": "Laisse-moi te montrer ce que je sais faire.",
+        "section": "S’encourager"
+      },
+      {
+        "en": "I will keep practising every day.",
+        "fr": "Je continuerai à m’exercer chaque jour.",
+        "section": "S’encourager"
+      }
+    ]
+  },
+  {
+    "name": "Conversation Reactions — Réagir et poursuivre une conversation",
+    "items": [
+      {
+        "en": "Really? That is interesting!",
+        "fr": "Vraiment ? C’est intéressant !",
+        "section": "Montrer son intérêt"
+      },
+      {
+        "en": "Tell me more about your trip.",
+        "fr": "Raconte-moi davantage ton voyage.",
+        "section": "Montrer son intérêt"
+      },
+      {
+        "en": "What happened after that?",
+        "fr": "Que s’est-il passé après cela ?",
+        "section": "Montrer son intérêt"
+      },
+      {
+        "en": "How did you feel about it?",
+        "fr": "Comment te sentais-tu à ce sujet ?",
+        "section": "Montrer son intérêt"
+      },
+      {
+        "en": "I would like to hear the rest of the story.",
+        "fr": "J’aimerais entendre la suite de l’histoire.",
+        "section": "Montrer son intérêt"
+      },
+      {
+        "en": "That is wonderful news!",
+        "fr": "C’est une excellente nouvelle !",
+        "section": "Réagir à une bonne nouvelle"
+      },
+      {
+        "en": "Congratulations on your success!",
+        "fr": "Félicitations pour ta réussite !",
+        "section": "Réagir à une bonne nouvelle"
+      },
+      {
+        "en": "I am happy for you.",
+        "fr": "Je suis content pour toi.",
+        "section": "Réagir à une bonne nouvelle"
+      },
+      {
+        "en": "You did a great job.",
+        "fr": "Tu as fait un excellent travail.",
+        "section": "Réagir à une bonne nouvelle"
+      },
+      {
+        "en": "That must have been fun.",
+        "fr": "Ça a dû être amusant.",
+        "section": "Réagir à une bonne nouvelle"
+      },
+      {
+        "en": "I am sorry to hear that.",
+        "fr": "Je suis désolé d’apprendre cela.",
+        "section": "Réagir avec attention"
+      },
+      {
+        "en": "Are you all right now?",
+        "fr": "Est-ce que tu vas bien maintenant ?",
+        "section": "Réagir avec attention"
+      },
+      {
+        "en": "That sounds difficult.",
+        "fr": "Cela semble difficile.",
+        "section": "Réagir avec attention"
+      },
+      {
+        "en": "Is there anything I can do to help?",
+        "fr": "Y a-t-il quelque chose que je puisse faire pour aider ?",
+        "section": "Réagir avec attention"
+      },
+      {
+        "en": "Thank you for telling me.",
+        "fr": "Merci de me l’avoir dit.",
+        "section": "Réagir avec attention"
+      },
+      {
+        "en": "What do you mean by that?",
+        "fr": "Que veux-tu dire par là ?",
+        "section": "Vérifier sa compréhension"
+      },
+      {
+        "en": "Do you mean the blue one?",
+        "fr": "Veux-tu dire celui qui est bleu ?",
+        "section": "Vérifier sa compréhension"
+      },
+      {
+        "en": "Let me make sure I understand.",
+        "fr": "Laisse-moi vérifier que je comprends bien.",
+        "section": "Vérifier sa compréhension"
+      },
+      {
+        "en": "Could you give me an example?",
+        "fr": "Pourrais-tu me donner un exemple ?",
+        "section": "Vérifier sa compréhension"
+      },
+      {
+        "en": "Oh, I see what you mean.",
+        "fr": "Ah, je vois ce que tu veux dire.",
+        "section": "Vérifier sa compréhension"
+      },
+      {
+        "en": "That reminds me of a story.",
+        "fr": "Cela me rappelle une histoire.",
+        "section": "Continuer à discuter"
+      },
+      {
+        "en": "What about your weekend?",
+        "fr": "Et ta fin de semaine ?",
+        "section": "Continuer à discuter"
+      },
+      {
+        "en": "I have a question about that.",
+        "fr": "J’ai une question à ce sujet.",
+        "section": "Continuer à discuter"
+      },
+      {
+        "en": "Let us talk about something else.",
+        "fr": "Parlons d’autre chose.",
+        "section": "Continuer à discuter"
+      },
+      {
+        "en": "It was great talking with you.",
+        "fr": "C’était très agréable de discuter avec toi.",
+        "section": "Continuer à discuter"
+      }
+    ]
+  },
+  {
+    "name": "Explaining & Reasoning — Expliquer et justifier",
+    "items": [
+      {
+        "en": "I chose this book because I like animals.",
+        "fr": "J’ai choisi ce livre parce que j’aime les animaux.",
+        "section": "Expliquer une raison"
+      },
+      {
+        "en": "We stayed inside because it was raining.",
+        "fr": "Nous sommes restés à l’intérieur parce qu’il pleuvait.",
+        "section": "Expliquer une raison"
+      },
+      {
+        "en": "I am wearing a coat because it is cold.",
+        "fr": "Je porte un manteau parce qu’il fait froid.",
+        "section": "Expliquer une raison"
+      },
+      {
+        "en": "The room is dark because the light is off.",
+        "fr": "La pièce est sombre parce que la lumière est éteinte.",
+        "section": "Expliquer une raison"
+      },
+      {
+        "en": "I need more time because this task is difficult.",
+        "fr": "J’ai besoin de plus de temps parce que cette tâche est difficile.",
+        "section": "Expliquer une raison"
+      },
+      {
+        "en": "It was late, so we went home.",
+        "fr": "Il était tard, alors nous sommes rentrés.",
+        "section": "Montrer une conséquence"
+      },
+      {
+        "en": "The bus was full, so we waited.",
+        "fr": "L’autobus était plein, alors nous avons attendu.",
+        "section": "Montrer une conséquence"
+      },
+      {
+        "en": "I finished my homework, so I can play now.",
+        "fr": "J’ai terminé mes devoirs, alors je peux jouer maintenant.",
+        "section": "Montrer une conséquence"
+      },
+      {
+        "en": "The sun is shining, so we can go outside.",
+        "fr": "Le soleil brille, alors nous pouvons sortir.",
+        "section": "Montrer une conséquence"
+      },
+      {
+        "en": "We worked together, so the task was easier.",
+        "fr": "Nous avons travaillé ensemble, alors la tâche était plus facile.",
+        "section": "Montrer une conséquence"
+      },
+      {
+        "en": "For example, we can use a blue pencil.",
+        "fr": "Par exemple, nous pouvons utiliser un crayon bleu.",
+        "section": "Donner un exemple"
+      },
+      {
+        "en": "A triangle is an example of a shape.",
+        "fr": "Un triangle est un exemple de forme.",
+        "section": "Donner un exemple"
+      },
+      {
+        "en": "There are many ways to answer this question.",
+        "fr": "Il y a plusieurs façons de répondre à cette question.",
+        "section": "Donner un exemple"
+      },
+      {
+        "en": "Let me give you another example.",
+        "fr": "Laisse-moi te donner un autre exemple.",
+        "section": "Donner un exemple"
+      },
+      {
+        "en": "This picture helps explain the idea.",
+        "fr": "Cette image aide à expliquer l’idée.",
+        "section": "Donner un exemple"
+      },
+      {
+        "en": "These two ideas are similar.",
+        "fr": "Ces deux idées se ressemblent.",
+        "section": "Comparer des idées"
+      },
+      {
+        "en": "The second answer is different from the first.",
+        "fr": "La deuxième réponse est différente de la première.",
+        "section": "Comparer des idées"
+      },
+      {
+        "en": "Both plans have good points.",
+        "fr": "Les deux projets ont de bons côtés.",
+        "section": "Comparer des idées"
+      },
+      {
+        "en": "I think this way is easier to follow.",
+        "fr": "Je pense que cette méthode est plus facile à suivre.",
+        "section": "Comparer des idées"
+      },
+      {
+        "en": "We can choose the best answer together.",
+        "fr": "Nous pouvons choisir la meilleure réponse ensemble.",
+        "section": "Comparer des idées"
+      },
+      {
+        "en": "The main idea is easy to understand.",
+        "fr": "L’idée principale est facile à comprendre.",
+        "section": "Résumer"
+      },
+      {
+        "en": "First, let us remember the important facts.",
+        "fr": "D’abord, rappelons-nous les faits importants.",
+        "section": "Résumer"
+      },
+      {
+        "en": "In other words, we need to work as a team.",
+        "fr": "Autrement dit, nous devons travailler en équipe.",
+        "section": "Résumer"
+      },
+      {
+        "en": "To sum up, we found a solution.",
+        "fr": "En résumé, nous avons trouvé une solution.",
+        "section": "Résumer"
+      },
+      {
+        "en": "Can you explain why you chose this answer?",
+        "fr": "Peux-tu expliquer pourquoi tu as choisi cette réponse ?",
+        "section": "Résumer"
+      }
+    ]
   }
 ]

@@ -1483,3 +1483,198 @@ washes|Cleans using water and sometimes soap.|ينظف باستخدام الما
 puts|Moves an object into a particular position.|يضع شيئًا في موضع معين.
 hangs|Attaches something to a support or remains suspended.|يعلق شيئًا بدعامة أو يبقى معلقًا.
 knows|Has information or is familiar with someone or something.|يعرف معلومة أو يكون على معرفة بشخص أو شيء.
+there|Indicates a place or introduces the existence of something.|يدل على مكان أو يستخدم للإشارة إلى وجود شيء.
+next|Coming immediately after something.|يأتي مباشرة بعد شيء.
+use|To employ something for a purpose.|استخدام شيء لتحقيق غرض.
+today|The present day.|اليوم الحالي.
+see|To perceive with the eyes or understand something.|إدراك شيء بالعينين أو فهم فكرة.
+together|With one or more other people or things.|مع شخص أو شيء آخر أو أكثر.
+one|The number representing a single unit.|العدد الذي يمثل وحدة واحدة.
+first|Coming before all others in an order.|يأتي قبل جميع العناصر الأخرى في ترتيب.
+turn|To change direction; also a person's chance in a sequence.|تغيير الاتجاه؛ ويعني أيضًا دور الشخص في ترتيب.
+more|Indicates a greater amount or degree.|يدل على كمية أو درجة أكبر.
+word|A unit of language that carries meaning.|وحدة لغوية تحمل معنى.
+everyone|All the people in a group.|جميع الأشخاص في مجموعة.
+play|To take part in a game or sport, or perform music.|المشاركة في لعبة أو رياضة أو عزف الموسيقى.
+try|To make an effort to do something.|بذل جهد لفعل شيء.
+let|To allow someone to do something.|السماح لشخص بفعل شيء.
+understand|To grasp the meaning of information or a situation.|فهم معنى معلومة أو موقف.
+two|The number representing two units.|العدد الذي يمثل وحدتين.
+new|Recently made or encountered for the first time.|حديث الصنع أو يتم التعرف عليه لأول مرة.
+keep|To retain something or continue an action.|الاحتفاظ بشيء أو مواصلة فعل.
+here|At the place where one is.|في المكان الذي يوجد فيه الشخص.
+little|Small in size or amount.|صغير الحجم أو قليل الكمية.
+near|At a short distance from something.|على مسافة قصيرة من شيء.
+look|To direct one's eyes toward something; to appear a certain way.|توجيه النظر إلى شيء؛ أو الظهور بصورة معينة.
+tomorrow|The day after today.|اليوم التالي لليوم الحالي.
+too|Means also, or indicates an excessive degree.|يعني أيضًا أو يدل على زيادة مفرطة.
+by|A preposition indicating means, agency or proximity, among other uses.|حرف جر يدل على الوسيلة أو الفاعل أو القرب من بين استعمالات أخرى.
+english|The English language, spoken in many countries.|اللغة الإنجليزية التي يتحدث بها الناس في بلدان عديدة.
+feel|To experience a sensation or emotion.|الشعور بإحساس أو عاطفة.
+morning|The part of the day before noon.|الفترة من اليوم التي تسبق الظهر.
+now|At the present moment.|في اللحظة الحالية.
+than|A word introducing the second part of a comparison.|كلمة تقدم العنصر الثاني في المقارنة.
+very|An adverb that intensifies an adjective or another adverb.|ظرف يقوي معنى صفة أو ظرف آخر.
+ask|To put a question to someone or request something.|طرح سؤال على شخص أو طلب شيء.
+every|Refers to each member of a group.|يشير إلى كل فرد من مجموعة.
+words|Units of language that carry meaning.|وحدات لغوية تحمل معنى.
+again|One more time.|مرة أخرى.
+ready|Prepared to begin or act.|مستعد للبدء أو التصرف.
+some|Indicates an unspecified amount or number.|يدل على كمية أو عدد غير محدد.
+story|An account of real or imaginary events.|سرد لأحداث حقيقية أو خيالية.
+another|One more or a different item.|عنصر إضافي أو مختلف.
+sit|To take or remain in a seated position.|اتخاذ وضعية الجلوس أو البقاء فيها.
+back|The rear part of the body; also indicates returning.|الجزء الخلفي من الجسم؛ ويدل أيضًا على العودة.
+clean|Free from dirt; to remove dirt.|خال من الأوساخ؛ أو إزالة الأوساخ.
+everything|All the things being considered.|جميع الأشياء المعنية.
+favorite|Preferred above others.|المفضل على غيره.
+five|The number representing five units.|العدد الذي يمثل خمس وحدات.
+forgot|Past tense of forget: failed to remember something.|الماضي من الفعل ينسى، أي لم يتذكر شيئًا.
+going|The -ing form of go; going to can introduce a plan.|صيغة الفعل go المنتهية بـ ing، وقد تستخدم للتعبير عن خطة.
+may|A modal verb for permission or possibility; also the month of May.|فعل مساعد يدل على الإذن أو الاحتمال؛ ويعني أيضًا شهر مايو.
+off|Indicates being switched off, separated or away, among other uses.|يدل على الإيقاف أو الانفصال أو الابتعاد من بين معان أخرى.
+something|A thing that is not specified.|شيء غير محدد.
+sure|Certain or confident about something.|متأكد أو واثق من شيء.
+tell|To communicate information or relate an event.|نقل معلومة أو سرد حدث.
+meet|To come together with someone, sometimes by arrangement.|الالتقاء بشخص، أحيانًا بناء على موعد.
+place|A location or space; to put something in a location.|مكان أو مساحة؛ أو وضع شيء في مكان.
+small|Little in size or amount.|صغير الحجم أو قليل الكمية.
+well|In a satisfactory way or in good health.|بطريقة مرضية أو بصحة جيدة.
+last|Coming at the end; to continue for a period of time.|يأتي في النهاية؛ أو يستمر مدة من الزمن.
+out|Indicates a position or movement outside.|يدل على موضع أو حركة نحو الخارج.
+share|To give a portion of something or use it jointly.|إعطاء جزء من شيء أو استخدامه بصورة مشتركة.
+three|The number representing three units.|العدد الذي يمثل ثلاث وحدات.
+enough|As much or as many as needed.|بالكمية أو العدد الكافي لتلبية حاجة.
+leave|To go away from a place or let something remain.|مغادرة مكان أو ترك شيء فيه.
+page|One side of a sheet in a book or document.|وجه من ورقة في كتاب أو مستند.
+show|To let someone see something.|جعل شخص يرى شيئًا.
+change|To make or become different.|جعل شيء مختلفًا أو التحول إلى حالة مختلفة.
+many|Indicates a large number of countable things.|يدل على عدد كبير من الأشياء القابلة للعد.
+part|A portion of a whole.|جزء من كل.
+say|To express something in words.|التعبير عن شيء بالكلمات.
+stay|To remain in a place or condition.|البقاء في مكان أو حالة.
+better|Of higher quality or in a more satisfactory way.|ذو جودة أعلى أو بطريقة أفضل.
+both|The two things or people being considered.|العنصران أو الشخصان المعنيان.
+call|To phone someone or call out to them.|الاتصال هاتفيًا بشخص أو مناداته.
+doing|The -ing form of do, often indicating an ongoing action.|صيغة الفعل do المنتهية بـ ing، وتدل غالبًا على عمل جار.
+made|Past tense and past participle of make.|الماضي واسم المفعول من الفعل يصنع.
+same|Identical or not different.|مطابق أو غير مختلف.
+start|To begin an action; also its beginning.|بدء عمل؛ ويعني أيضًا بدايته.
+works|Does work or functions properly.|يقوم بعمل أو يعمل بصورة صحيحة.
+evening|The part of the day between late afternoon and night.|الفترة بين أواخر بعد الظهر والليل.
+example|A specific case used to explain an idea.|حالة محددة تساعد على شرح فكرة.
+four|The number representing four units.|العدد الذي يمثل أربع وحدات.
+fun|Enjoyment experienced while doing something.|متعة يشعر بها الشخص أثناء فعل شيء.
+into|A preposition indicating movement inside or a change of state.|حرف جر يدل على الدخول إلى مكان أو التحول إلى حالة.
+lesson|An activity or material intended to teach something.|نشاط أو مادة تهدف إلى تعليم شيء.
+name|A word or expression identifying a person, place or thing.|كلمة أو عبارة تحدد شخصًا أو مكانًا أو شيئًا.
+nice|Pleasant, kind or agreeable.|لطيف أو محبب أو ممتع.
+playing|Taking part in a game or performing music.|المشاركة في لعبة أو عزف الموسيقى.
+ten|The number representing ten units.|العدد الذي يمثل عشر وحدات.
+thirty|The number representing three tens.|العدد الذي يمثل ثلاث عشرات.
+away|At a distance from a place or reference point.|على مسافة من مكان أو نقطة مرجعية.
+best|Of the highest quality among the things compared.|الأفضل جودة بين العناصر المقارنة.
+between|In the space or interval separating things.|في المساحة أو الفترة الفاصلة بين الأشياء.
+each|Considers every member of a group individually.|ينظر إلى كل فرد من المجموعة على حدة.
+end|The final part of something or the point when it finishes.|الجزء الأخير من شيء أو وقت انتهائه.
+important|Of great value or deserving special attention.|ذو قيمة كبيرة أو يستحق اهتمامًا خاصًا.
+later|At a time after the reference time.|في وقت يأتي بعد الوقت المرجعي.
+move|To change position or cause something to change position.|تغيير الموضع أو نقل شيء.
+night|The period between evening and morning.|الفترة بين المساء والصباح.
+other|Different from the one mentioned or additional.|مختلف عما ذكر أو إضافي.
+past|Time before the present; beyond a point.|الزمن الذي سبق الحاضر؛ أو تجاوز نقطة.
+born|Brought into the world through birth.|مولود في العالم.
+grew|Past tense of grow: increased in size or developed.|الماضي من الفعل ينمو، أي ازداد حجمًا أو تطور.
+adults|People who have reached adulthood.|أشخاص بلغوا سن الرشد.
+hobbies|Activities done for enjoyment in one's free time.|أنشطة تمارس للمتعة في وقت الفراغ.
+able|Having the ability to do something.|قادر على فعل شيء.
+musical|Relating to music.|متعلق بالموسيقى.
+skate|To move using skates; also a skate itself.|التزلج باستخدام الزلاجات؛ ويعني أيضًا زلاجة.
+learns|Gains knowledge or skills.|يكتسب معرفة أو مهارات.
+practising|Repeating an activity to improve a skill.|تكرار نشاط لتحسين مهارة.
+news|Information about recent events.|معلومات عن أحداث حديثة.
+congratulations|Words expressing happiness about someone's success.|كلمات تعبر عن الفرح بنجاح شخص.
+success|The achievement of a desired goal.|تحقيق هدف مرغوب.
+telling|Communicating information or relating a story.|نقل معلومة أو سرد قصة.
+waited|Stayed until something happened or someone arrived.|بقي منتظرًا حدوث شيء أو وصول شخص.
+facts|Pieces of information that correspond to reality.|معلومات تتوافق مع الواقع.
+reading|The activity of understanding written text.|نشاط فهم النص المكتوب.
+someone|A person whose identity is not specified.|شخص غير محدد الهوية.
+things|Objects, ideas or items being discussed.|أشياء أو أفكار أو عناصر يجري الحديث عنها.
+warm|At a comfortably high temperature; to make warmer.|ذو حرارة مرتفعة بشكل مريح؛ أو تدفئة شيء.
+almost|Very close to a limit without reaching it.|قريب جدًا من حد دون بلوغه.
+always|At all times or on every occasion.|في كل وقت أو في كل مناسبة.
+box|A usually rigid container, often with a lid.|وعاء صلب عادة وله غطاء في كثير من الأحيان.
+draw|To make a figure or picture with lines.|رسم شكل أو صورة باستخدام الخطوط.
+inside|Within the interior of a space or object.|داخل مساحة أو جسم.
+learned|Gained knowledge or skills.|اكتسب معرفة أو مهارات.
+main|The most important among the things considered.|الأهم بين العناصر المعنية.
+much|Indicates a large amount or a high degree.|يدل على كمية كبيرة أو درجة عالية.
+okay|Acceptable; an expression of agreement.|مقبول؛ أو تعبير عن الموافقة.
+questions|Requests for answers or information.|طلبات للحصول على إجابات أو معلومات.
+sorry|Feeling regret or expressing sympathy.|يشعر بالندم أو يعبر عن التعاطف.
+takes|Picks up, carries away or requires something.|يأخذ شيئًا أو يحمله أو يحتاج إليه.
+turns|Changes direction; also successive chances to act or play.|يغير الاتجاه؛ ويعني أيضًا أدوارًا متتالية للعب أو العمل.
+twenty|The number equal to two tens.|العدد الذي يساوي عشرتين.
+until|Indicates the time when an action or period ends.|يدل على الوقت الذي ينتهي فيه عمل أو فترة.
+working|Doing a task or functioning properly.|يقوم بمهمة أو يعمل بصورة صحيحة.
+afternoon|The part of the day between noon and evening.|الفترة من اليوم بين الظهر والمساء.
+brush|A tool with bristles; to clean or arrange using it.|أداة ذات شعيرات؛ أو التنظيف والترتيب باستخدامها.
+few|Indicates a small number of things.|يدل على عدد قليل من الأشياء.
+kind|Caring and considerate; also a type or category.|لطيف ومراع للآخرين؛ ويعني أيضًا نوعًا أو فئة.
+line|A long mark, a row or a sequence of written words.|خط ممتد أو صف أو سلسلة من الكلمات المكتوبة.
+makes|Creates, produces or causes something.|يصنع شيئًا أو ينتجه أو يتسبب فيه.
+never|Not at any time.|لا في أي وقت.
+number|A value representing a quantity or used as an identifier.|قيمة تمثل كمية أو تستخدم للتعريف.
+o'clock|An expression used after a number to indicate an exact hour.|تعبير يستخدم بعد عدد للدلالة على ساعة كاملة.
+old|Having existed for a long time or having a particular age.|موجود منذ زمن طويل أو له عمر معين.
+others|People or things different from those already mentioned.|أشخاص أو أشياء تختلف عما ذكر سابقًا.
+outside|Beyond the inside of a space or building.|خارج مساحة أو مبنى.
+seven|The number equal to six plus one.|العدد الذي يساوي ستة زائد واحد.
+speaking|Communicating using one's voice.|التواصل باستخدام الصوت.
+still|Indicates that a situation continues; can also mean motionless.|يدل على استمرار حالة؛ وقد يعني أيضًا ساكنًا.
+talk|To speak with someone or discuss a subject.|التحدث مع شخص أو مناقشة موضوع.
+text|Written words forming a message or account.|كلمات مكتوبة تشكل رسالة أو سردًا.
+tonight|During the evening or night of the current day.|خلال مساء أو ليلة اليوم الحالي.
+top|The highest part of an object or space.|أعلى جزء من جسم أو مساحة.
+any|Indicates any member of a group or an unspecified amount.|يدل على أي فرد من مجموعة أو كمية غير محددة.
+easy|Able to be done with little difficulty.|يمكن إنجازه بقليل من الصعوبة.
+great|Excellent or large in amount or degree.|ممتاز أو كبير في الكمية أو الدرجة.
+hurt|To cause or experience pain or injury.|التسبب في ألم أو إصابة أو الشعور بهما.
+live|To be alive or reside in a place.|أن يكون حيًا أو يسكن في مكان.
+looks|Directs one's eyes or gives a particular impression.|يوجه نظره أو يعطي انطباعًا معينًا.
+lost|Unable to be found; past tense of lose.|لا يمكن العثور عليه؛ والماضي من الفعل يفقد.
+maybe|Indicates that something is possible but uncertain.|يدل على أن شيئًا ممكن لكنه غير مؤكد.
+most|The largest part of a group or the highest degree.|أكبر جزء من مجموعة أو أعلى درجة.
+over|Above something; can also indicate that an activity has ended.|فوق شيء؛ وقد يدل أيضًا على انتهاء نشاط.
+own|Belonging to the person concerned; to possess.|خاص بالشخص المعني؛ أو امتلاك شيء.
+point|A specific location, small mark or idea being made.|موضع محدد أو علامة صغيرة أو فكرة مطروحة.
+really|In a real or genuine way; emphasizes a statement.|بطريقة حقيقية؛ ويؤكد عبارة.
+second|Coming after the first; also a unit of time.|يأتي بعد الأول؛ ويعني أيضًا وحدة زمنية.
+short|Small in length, height or duration.|قليل الطول أو الارتفاع أو المدة.
+six|The number equal to five plus one.|العدد الذي يساوي خمسة زائد واحد.
+smaller|Less in size than another thing.|أصغر حجمًا من شيء آخر.
+starts|Begins an activity or begins operating.|يبدأ نشاطًا أو يبدأ العمل.
+wants|Desires to obtain something or do an action.|يرغب في الحصول على شيء أو فعل شيء.
+way|A manner of doing something or a route to follow.|طريقة لفعل شيء أو مسار يجب اتباعه.
+while|During the time something happens; also a period of time.|أثناء حدوث شيء؛ ويعني أيضًا فترة زمنية.
+yesterday|The day before today.|اليوم السابق لليوم الحالي.
+all|The whole number or amount of things or people considered.|جميع الأشياء أو الأشخاص المعنيين.
+as|Indicates a role, comparison or simultaneous action, among other uses.|يدل على وظيفة أو مقارنة أو تزامن من بين استعمالات أخرى.
+bathroom|A room equipped for washing or using the toilet.|غرفة مجهزة للاغتسال أو استخدام المرحاض.
+begin|To start doing something or mark its beginning.|البدء في فعل شيء أو الإشارة إلى بدايته.
+big|Large in size or importance.|كبير الحجم أو الأهمية.
+clear|Easy to understand or see; free from obstruction.|سهل الفهم أو الرؤية؛ وخال من العوائق.
+early|Before the usual or expected time.|قبل الوقت المعتاد أو المتوقع.
+eating|Consuming food.|تناول الطعام.
+eight|The number equal to seven plus one.|العدد الذي يساوي سبعة زائد واحد.
+full|Containing as much as possible; having eaten enough.|ممتلئ إلى أقصى حد؛ أو شبعان بعد الأكل.
+grade|A school year or a mark given for work.|سنة دراسية أو درجة تعطى لعمل.
+grow|To increase in size or develop.|الزيادة في الحجم أو التطور.
+hard|Difficult to do; firm or requiring effort.|صعب الإنجاز؛ أو صلب أو يتطلب جهدًا.
+ideas|Thoughts, plans or solutions one imagines.|أفكار أو خطط أو حلول يتصورها المرء.
+job|Paid employment or a task to do.|عمل مدفوع الأجر أو مهمة يجب إنجازها.
+kitchen|A room where meals are prepared.|غرفة تعد فيها الوجبات.
+late|After the expected or usual time.|بعد الوقت المتوقع أو المعتاد.
+lot|A large amount in a lot; also a group of items.|كمية كبيرة في عبارة a lot؛ ويعني أيضًا مجموعة عناصر.
+monday|The day of the week between Sunday and Tuesday.|يوم الأسبوع الواقع بين الأحد والثلاثاء.

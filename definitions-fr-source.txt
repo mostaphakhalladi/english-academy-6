@@ -1482,3 +1482,198 @@ washes|Nettoie avec de l’eau, éventuellement du savon.
 puts|Déplace un objet vers une position donnée.
 hangs|Fixe quelque chose à un support ou reste suspendu.
 knows|Possède une information ou connaît une personne ou une chose.
+there|Indique un lieu éloigné ou sert à introduire l’existence de quelque chose.
+next|Qui vient immédiatement après.
+use|Employer quelque chose pour accomplir une tâche.
+today|Le jour où l’on se trouve.
+see|Percevoir avec les yeux ou comprendre une idée.
+together|Avec une ou plusieurs autres personnes ou choses.
+one|Nombre qui représente une seule unité.
+first|Qui occupe la première position dans un ordre.
+turn|Changer de direction ou prendre sa place dans une succession.
+more|Indique une quantité ou un degré supérieur.
+word|Unité de langue qui porte un sens.
+everyone|Toutes les personnes d’un groupe.
+play|Participer à un jeu, pratiquer un sport ou produire de la musique.
+try|Faire un effort pour accomplir quelque chose.
+let|Permettre à quelqu’un de faire quelque chose.
+understand|Saisir le sens d’une information ou d’une situation.
+two|Nombre qui représente deux unités.
+new|Qui vient d’apparaître ou que l’on découvre pour la première fois.
+keep|Conserver quelque chose ou continuer une action.
+here|À l’endroit où l’on se trouve.
+little|De petite taille ou en petite quantité.
+near|À une courte distance de quelque chose.
+look|Diriger les yeux vers quelque chose ; paraître d’une certaine manière.
+tomorrow|Le jour suivant le jour actuel.
+too|Indique aussi une addition ou un excès.
+by|Préposition qui indique notamment un moyen, un auteur ou une proximité.
+english|Langue anglaise parlée dans de nombreux pays.
+feel|Éprouver une sensation ou une émotion.
+morning|Partie de la journée qui précède midi.
+now|Au moment présent.
+than|Mot qui introduit le deuxième élément d’une comparaison.
+very|Adverbe qui renforce un adjectif ou un autre adverbe.
+ask|Poser une question ou demander quelque chose.
+every|Désigne chacun des membres d’un ensemble.
+words|Unités de langue qui portent un sens.
+again|Une nouvelle fois.
+ready|Préparé à commencer ou à agir.
+some|Indique une quantité ou un nombre non précisé.
+story|Récit d’événements réels ou imaginaires.
+another|Un élément supplémentaire ou différent.
+sit|Prendre ou garder une position assise.
+back|Partie arrière du corps ; indique aussi un retour.
+clean|Sans saleté ; enlever la saleté.
+everything|Toutes les choses considérées.
+favorite|Que l’on préfère aux autres.
+five|Nombre qui représente cinq unités.
+forgot|Passé de forget : ne s’est pas souvenu de quelque chose.
+going|Forme en -ing de go ; peut introduire un projet avec going to.
+may|Auxiliaire de permission ou de possibilité ; nom du mois de mai.
+off|Indique notamment l’arrêt, la séparation ou l’éloignement.
+something|Une chose dont l’identité n’est pas précisée.
+sure|Certain de quelque chose ou convaincu.
+tell|Communiquer une information ou raconter un événement.
+meet|Se trouver en présence de quelqu’un, parfois après un rendez-vous.
+place|Endroit ou espace ; mettre quelque chose à un endroit.
+small|De taille ou de quantité réduite.
+well|D’une manière satisfaisante ou en bonne santé.
+last|Qui vient à la fin ; continuer pendant une durée.
+out|Indique une position ou un mouvement vers l’extérieur.
+share|Donner une partie de quelque chose ou l’utiliser en commun.
+three|Nombre qui représente trois unités.
+enough|En quantité suffisante pour un besoin.
+leave|Quitter un endroit ou ne pas emporter quelque chose.
+page|Une surface d’une feuille de livre ou de document.
+show|Faire voir quelque chose à quelqu’un.
+change|Rendre différent ou devenir différent.
+many|Indique un grand nombre d’éléments dénombrables.
+part|Une portion d’un ensemble.
+say|Exprimer quelque chose à l’aide de mots.
+stay|Demeurer dans un endroit ou conserver un état.
+better|De meilleure qualité ou d’une manière plus satisfaisante.
+both|Les deux éléments ou personnes concernés.
+call|Téléphoner à quelqu’un ou l’interpeller.
+doing|Forme en -ing de do, qui indique notamment une action en cours.
+made|Passé et participe passé de make : fabriqué ou réalisé.
+same|Identique ou non différent.
+start|Commencer une action ou désigner son début.
+works|Accomplit un travail ou fonctionne correctement.
+evening|Partie de la journée entre la fin de l’après-midi et la nuit.
+example|Cas concret qui aide à expliquer une idée.
+four|Nombre qui représente quatre unités.
+fun|Plaisir que l’on éprouve en faisant quelque chose.
+into|Préposition indiquant une entrée dans un lieu ou une transformation.
+lesson|Activité ou contenu destiné à faire apprendre quelque chose.
+name|Mot ou expression qui identifie une personne, un lieu ou une chose.
+nice|Agréable, aimable ou plaisant.
+playing|Action de participer à un jeu ou de jouer de la musique.
+ten|Nombre qui représente dix unités.
+thirty|Nombre qui représente trois dizaines.
+away|À distance d’un lieu ou d’un point de référence.
+best|De la qualité la plus élevée parmi les éléments comparés.
+between|Dans l’espace ou l’intervalle qui sépare des éléments.
+each|Considère individuellement tous les membres d’un groupe.
+end|Dernière partie d’une chose ou moment où elle se termine.
+important|Qui a une grande valeur ou mérite une attention particulière.
+later|À un moment qui suit le moment de référence.
+move|Changer de position ou déplacer quelque chose.
+night|Période entre le soir et le matin.
+other|Différent de celui dont on parle ou supplémentaire.
+past|Temps qui a précédé le présent ; au-delà d’un point.
+born|Venu au monde.
+grew|Passé de grow : a augmenté en taille ou s’est développé.
+adults|Personnes ayant atteint l’âge adulte.
+hobbies|Activités pratiquées pour le plaisir pendant son temps libre.
+able|Qui possède la capacité de faire quelque chose.
+musical|Qui se rapporte à la musique.
+skate|Se déplacer sur des patins ; désigne aussi un patin.
+learns|Acquiert des connaissances ou des compétences.
+practising|Répéter une activité pour améliorer une compétence.
+news|Informations sur des événements récents.
+congratulations|Paroles exprimant la joie devant la réussite de quelqu’un.
+success|Fait d’atteindre un objectif souhaité.
+telling|Action de transmettre une information ou de raconter un récit.
+waited|Est resté en attendant quelque chose ou quelqu’un.
+facts|Informations qui correspondent à la réalité.
+reading|Action de comprendre un texte écrit.
+someone|Une personne dont l’identité n’est pas précisée.
+things|Objets, idées ou éléments dont on parle.
+warm|À une température agréablement élevée ; réchauffer.
+almost|Très près d’une limite sans l’atteindre.
+always|À tout moment ou à chaque occasion.
+box|Contenant généralement rigide, souvent muni d’un couvercle.
+draw|Tracer une figure ou une image.
+inside|Dans la partie intérieure d’un espace ou d’un objet.
+learned|A acquis des connaissances ou des compétences.
+main|Le plus important parmi les éléments concernés.
+much|Indique une grande quantité ou un degré élevé.
+okay|Acceptable ; expression d’accord.
+questions|Demandes destinées à obtenir des réponses.
+sorry|Qui éprouve du regret ou exprime de la sympathie.
+takes|Prend, emporte ou nécessite quelque chose.
+turns|Change de direction ; désigne aussi les occasions successives de jouer ou d’agir.
+twenty|Nombre égal à deux dizaines.
+until|Indique le moment où prend fin une action ou une période.
+working|En train d’accomplir une tâche ou en état de fonctionner.
+afternoon|Partie de la journée située entre midi et le soir.
+brush|Outil muni de poils ; nettoyer ou arranger avec cet outil.
+few|Indique un petit nombre d’éléments.
+kind|Aimable et attentionné ; désigne aussi une catégorie.
+line|Trait allongé, rangée ou suite de mots écrits.
+makes|Fabrique, produit ou provoque quelque chose.
+never|À aucun moment.
+number|Valeur qui représente une quantité ou sert d’identifiant.
+o'clock|Expression utilisée après un nombre pour indiquer une heure exacte.
+old|Qui existe depuis longtemps ou possède un certain âge.
+others|Personnes ou éléments différents de ceux déjà mentionnés.
+outside|À l’extérieur d’un espace ou d’un bâtiment.
+seven|Nombre égal à six plus un.
+speaking|Action de communiquer avec sa voix.
+still|Indique la continuation d’une situation ; peut aussi signifier immobile.
+talk|Échanger des paroles ou discuter d’un sujet.
+text|Ensemble de mots écrits qui forment un message ou un récit.
+tonight|Pendant la soirée ou la nuit du jour actuel.
+top|Partie la plus haute d’un objet ou d’un espace.
+any|Indique un élément quelconque ou une quantité non précisée.
+easy|Qui peut être accompli avec peu de difficulté.
+great|Excellent ou très important en quantité ou en degré.
+hurt|Causer ou éprouver une douleur ou une blessure.
+live|Être vivant ou habiter dans un endroit.
+looks|Dirige son regard ou donne une certaine impression.
+lost|Qui ne peut être retrouvé ; passé de lose.
+maybe|Indique qu’une chose est possible mais incertaine.
+most|La plus grande partie d’un ensemble ou le degré le plus élevé.
+over|Au-dessus de quelque chose ; peut aussi indiquer la fin d’une action.
+own|Qui appartient à la personne concernée ; posséder.
+point|Endroit précis, petite marque ou idée exprimée.
+really|D’une manière réelle ou véritable ; renforce une affirmation.
+second|Qui vient après le premier ; unité de temps.
+short|De faible longueur, hauteur ou durée.
+six|Nombre égal à cinq plus un.
+smaller|De taille inférieure à celle d’un autre élément.
+starts|Commence une activité ou se met en marche.
+wants|Désire obtenir quelque chose ou accomplir une action.
+way|Façon de faire quelque chose ou chemin à suivre.
+while|Pendant le temps où quelque chose se produit ; une période de temps.
+yesterday|Le jour précédant aujourd’hui.
+all|La totalité des éléments ou personnes considérés.
+as|Indique notamment une fonction, une comparaison ou une simultanéité.
+bathroom|Pièce équipée pour se laver ou utiliser les toilettes.
+begin|Se mettre à faire quelque chose ou marquer le début.
+big|De taille ou d’importance élevée.
+clear|Facile à comprendre ou à voir ; sans obstacle.
+early|Avant le moment habituel ou prévu.
+eating|Action de consommer de la nourriture.
+eight|Nombre égal à sept plus un.
+full|Qui contient autant que possible ; rassasié après avoir mangé.
+grade|Année scolaire ou résultat attribué à un travail.
+grow|Augmenter en taille ou se développer.
+hard|Difficile à faire ; solide ou qui demande un effort.
+ideas|Pensées, projets ou solutions que l’on imagine.
+job|Travail rémunéré ou tâche à accomplir.
+kitchen|Pièce où l’on prépare les repas.
+late|Après le moment prévu ou habituel.
+lot|Grande quantité dans a lot ; groupe d’éléments réunis.
+monday|Jour de la semaine situé entre dimanche et mardi.
