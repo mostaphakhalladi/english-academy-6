@@ -1,0 +1,924 @@
+a|un, une (article indéfini)
+about|au sujet de ; environ
+absent|absent, qui n'est pas là
+across|de l'autre côté de ; à travers
+adam|Adam (prénom)
+add|ajouter
+adjective|adjectif : mot qui décrit un nom
+afraid|qui a peur
+after|après
+afternoon|après-midi
+again|encore, de nouveau
+agenda|agenda, carnet de rendez-vous
+agree|être d'accord
+ahead|devant ; en avant
+alike|semblables
+all|tout, tous
+almost|presque
+alone|seul
+along|le long de ; en suivant
+aloud|à voix haute
+already|déjà
+always|toujours
+am|suis (être, avec I)
+an|un, une (devant un son de voyelle)
+and|et
+angry|en colère
+animal|animal
+another|un autre, une autre
+answer|réponse ; répondre
+answered|a répondu
+answers|réponses ; répond
+any|du, des ; n'importe quel
+anyone|quelqu'un, n'importe qui
+anything|quelque chose, n'importe quoi
+apple|pomme
+are|es, sommes, êtes ou sont (être)
+arm|bras
+art|art, arts
+as|comme ; en tant que
+ask|demander, poser une question
+at|à, au (lieu ou moment)
+attention|attention, concentration
+away|loin ; à sa place (put away)
+awesome|génial
+b|B (lettre de l'alphabet)
+back|dos ; arrière ; en retour
+backpack|sac à dos
+bag|sac
+ball|ballon, balle
+bathroom|salle de bain ; toilettes
+battery|pile, batterie
+be|être
+beautiful|beau, belle
+because|parce que
+bed|lit
+before|avant
+begin|commencer
+beginning|début
+believe|croire
+bell|cloche, sonnerie
+best|le meilleur
+better|meilleur ; mieux
+between|entre
+big|grand, gros
+bigger|plus grand
+bike|vélo
+birthday|anniversaire
+blank|vide ; espace à remplir
+blanks|espaces à remplir
+board|tableau (en classe)
+book|livre
+books|livres
+bored|qui s'ennuie
+borrow|emprunter
+both|les deux
+box|boîte ; encadré
+bread|pain
+breakfast|déjeuner (repas du matin)
+bring|apporter
+broken|cassé
+brother|frère
+brothers|frères
+brought|a apporté (passé de bring)
+brush|brosser ; brosse
+bus|autobus
+busy|occupé
+but|mais
+by|par ; près de
+call|appeler
+can|pouvoir, savoir faire
+can't|ne peux pas (cannot)
+canada|Canada (pays)
+capital|majuscule ; capitale
+care|se soucier de ; soin
+careful|prudent, attentif
+carefully|avec attention, soigneusement
+case|étui ; cas
+catch|attraper
+chairs|chaises
+change|changer ; changement
+changed|a changé
+changing|en train de changer
+character|personnage ; caractère
+charger|chargeur
+check|vérifier
+choose|choisir
+chose|a choisi (passé de choose)
+circle|entourer ; cercle
+class|classe ; cours
+classes|classes ; cours
+classmate|camarade de classe
+classroom|salle de classe
+clean|nettoyer ; propre
+clearer|plus clair, plus lisible
+clearly|clairement
+close|fermer ; proche, serré
+closely|attentivement, de près
+closer|plus proche
+cloudy|nuageux
+clues|indices
+coat|manteau
+cold|froid
+color|couleur ; colorier
+come|venir
+comfortable|à l'aise ; confortable
+coming|en train de venir
+compare|comparer
+complete|compléter ; complet
+completed|terminé, complété
+completely|complètement
+computer|ordinateur
+concentrate|se concentrer
+confident|qui a confiance en soi
+confused|perdu, confus
+confusing|difficile à comprendre
+continue|continuer
+conversation|conversation
+copy|copier ; copie
+correct|corriger ; correct
+correctly|correctement
+could|pourrait ; pouvait
+course|cours ; dans of course : bien sûr
+cross|traverser ; barrer (cross out)
+date|date
+day|jour, journée
+dead|mort ; déchargé (batterie)
+decision|décision
+delicious|délicieux
+depends|dépend
+describe|décrire
+desk|bureau, pupitre
+desks|bureaux, pupitres
+details|détails
+dialogue|dialogue
+dictionary|dictionnaire
+did|a fait ; auxiliaire du passé
+didn't|n'a pas (did not)
+difference|différence
+different|différent
+difficult|difficile
+dinner|souper (repas du soir)
+disagree|ne pas être d'accord
+dismiss|autoriser à partir ; renvoyer
+distracted|distrait
+divide|diviser, répartir
+do|faire ; auxiliaire de question
+does|fait ; auxiliaire avec he, she, it
+doesn't|ne fait pas ; auxiliaire négatif (does not)
+doing|en train de faire
+don't|ne fais pas ; auxiliaire négatif (do not)
+done|fait, terminé
+door|porte
+down|vers le bas
+downstairs|en bas, à l'étage inférieur
+draw|dessiner, tracer
+dressed|habillé
+dropped|a fait tomber
+due|à remettre ; arrivé à échéance
+each|chaque
+earlier|plus tôt
+early|tôt, en avance
+easy|facile
+eat|manger
+eating|en train de manger
+education|éducation
+eight|huit
+eighty|quatre-vingts
+eleven|onze
+else|d'autre ; autrement
+end|fin ; terminer
+english|anglais
+enjoy|aimer, apprécier
+enough|assez, suffisamment
+eraser|gomme à effacer
+evening|soir, soirée
+every|chaque, tous les
+everyone|tout le monde
+everything|tout, toutes les choses
+exactly|exactement
+example|exemple
+excellent|excellent
+excited|enthousiaste, impatient
+excuse|excuser
+exercise|exercice
+exercises|exercices
+expected|prévu, attendu
+expensive|cher (prix)
+explain|expliquer
+explained|a expliqué
+explaining|en train d'expliquer
+explanation|explication
+eyes|yeux
+fair|juste, équitable
+family|famille
+far|loin
+fast|rapide, vite
+father|père
+favorite|préféré
+feel|se sentir, ressentir
+fell|est tombé (passé de fall)
+few|quelques, peu
+fifteen|quinze
+figure|comprendre (figure out) ; figure
+fill|remplir
+final|final, dernier
+finally|enfin, finalement
+find|trouver
+fine|bien ; en bonne santé
+finish|terminer
+finished|terminé
+finishes|termine
+first|premier ; d'abord
+fits|convient, va bien (vêtement)
+five|cinq
+floor|plancher ; étage
+focus|se concentrer ; concentration
+follow|suivre
+food|nourriture
+football|football (sport)
+for|pour ; pendant
+forget|oublier
+forgot|a oublié
+form|forme ; former
+found|a trouvé
+four|quatre
+free|libre ; gratuit
+french|français
+friday|vendredi
+friend|ami, amie
+friends|amis
+from|de, depuis
+front|avant, devant
+full|plein ; rassasié
+fun|plaisir, amusement
+funny|drôle
+future|futur, avenir
+game|jeu
+games|jeux
+general|général
+geography|géographie
+get|obtenir ; devenir ; aller chercher
+getting|en train d'obtenir ou de devenir
+give|donner
+go|aller
+going|en train d'aller ; aller (futur proche)
+good|bon, bien
+goodbye|au revoir
+got|a obtenu ; a eu (passé de get)
+grade|année scolaire ; note
+grammar|grammaire
+great|super, excellent
+group|groupe
+groups|groupes
+guess|deviner ; supposer
+had|avait ; a eu (passé de have)
+hallway|corridor
+hand|main
+hands|mains
+handwriting|écriture manuscrite
+hang|accrocher
+happened|s'est passé, est arrivé
+happens|se passe, arrive
+happy|heureux, content
+hard|difficile ; dur ; avec effort
+has|a, possède
+hate|détester
+have|avoir ; devoir (have to)
+haven't|n'ai pas, n'avons pas (have not)
+having|en train d'avoir ; de prendre
+he|il
+headache|mal de tête
+hear|entendre
+heard|a entendu
+heart|cœur
+heavy|lourd
+hello|bonjour
+help|aider ; aide
+helping|en train d'aider
+here|ici
+hi|salut
+highlight|surligner, mettre en évidence
+hint|indice, petite aide
+history|histoire (matière)
+home|maison, chez soi
+homework|devoirs scolaires
+hope|espérer ; espoir
+hot|chaud ; piquant (nourriture)
+hour|heure (durée)
+house|maison, bâtiment
+how|comment
+how's|comment est ; comment va (how is)
+hungry|qui a faim
+hurry|se dépêcher
+hurt|faire mal, blesser
+hurts|fait mal
+i|je
+i'd|je voudrais ; j'avais (I would / I had)
+i'll|je vais ; je ferai (I will)
+i'm|je suis (I am)
+i've|j'ai (I have)
+idea|idée
+ideas|idées
+if|si
+important|important
+improve|améliorer
+improving|qui s'améliore
+in|dans, en
+include|inclure, ajouter
+incomplete|incomplet
+incorrect|incorrect
+incorrectly|de manière incorrecte
+information|information, renseignements
+inside|à l'intérieur
+instruction|consigne, instruction
+instructions|consignes
+interesting|intéressant
+internet|Internet, réseau mondial
+interrupt|interrompre
+into|dans (mouvement) ; en (transformation)
+introduce|présenter quelqu'un
+irregular|irrégulier
+is|est (être)
+isn't|n'est pas (is not)
+it|il, elle, cela (chose ou animal)
+it's|c'est ; il est (it is)
+job|travail, tâche
+join|rejoindre, se joindre à
+just|juste, seulement ; venir de
+keep|garder ; continuer
+keys|clés
+kind|gentil ; sorte, type
+kitchen|cuisine
+know|savoir, connaître
+languages|langues
+last|dernier ; durer
+lasts|dure
+late|tard, en retard
+later|plus tard
+leader|responsable, chef
+learn|apprendre
+learned|a appris
+learning|apprentissage ; en train d'apprendre
+leave|partir ; laisser
+left|gauche ; restant ; a quitté
+lesson|leçon, cours
+let|laisser, permettre
+let's|faisons… (let us, proposition)
+letter|lettre
+light|lumière ; léger
+lights|lumières
+like|aimer ; comme
+line|ligne
+list|liste ; énumérer
+listen|écouter
+listening|écoute ; en train d'écouter
+little|petit ; un peu
+live|habiter, vivre
+locker|casier
+log|se connecter (log in) ; journal
+look|regarder ; sembler
+looking|en train de regarder
+looks|regarde ; a l'air
+lost|perdu ; a perdu
+lot|beaucoup (a lot)
+loud|fort (son)
+louder|plus fort (son)
+love|adorer ; amour
+lunch|dîner (repas du midi)
+lunchtime|heure du dîner
+made|a fait ; fabriqué
+main|principal
+make|faire, fabriquer
+makes|fait, rend
+many|beaucoup de (choses comptables)
+map|carte
+mark|marque ; note ; marquer
+match|associer ; correspondre
+matching|correspondant
+materials|matériel, matériaux
+math|mathématiques
+matter|avoir de l'importance ; matière
+may|pouvoir (permission) ; mai
+maybe|peut-être
+me|moi, me
+mean|signifier, vouloir dire
+meaning|sens, signification
+meanings|significations
+meant|voulait dire (passé de mean)
+meet|rencontrer, se retrouver
+message|message
+messy|en désordre
+might|pourrait, il se peut
+mind|esprit ; avis (change one's mind)
+mine|le mien, la mienne
+minute|minute
+minutes|minutes
+missed|a manqué, a raté
+missing|manquant, absent
+mistake|erreur
+mistakes|erreurs
+monday|lundi
+montreal|Montréal (ville)
+more|plus, davantage
+morning|matin
+most|la plupart ; le plus
+mother|mère
+move|déplacer, bouger
+movie|film
+much|beaucoup de (quantité)
+music|musique
+must|devoir (obligation)
+my|mon, ma, mes
+name|nom ; nommer
+near|près de
+neatly|proprement, avec soin
+need|avoir besoin de
+needs|a besoin de
+negative|négatif
+neither|ni l'un ni l'autre ; non plus
+nervous|nerveux, inquiet
+never|jamais
+new|nouveau
+next|suivant, prochain
+nice|gentil, agréable
+night|nuit
+nine|neuf (nombre)
+no|non ; aucun
+not|ne… pas
+notebook|cahier
+notes|notes
+nouns|noms (grammaire)
+now|maintenant
+number|nombre, numéro
+nurse|infirmier, infirmière
+o'clock|heure pile (après un nombre)
+of|de, du
+off|éteint ; hors de ; enlever (take off)
+office|bureau ; secrétariat
+oh|oh (interjection)
+okay|d'accord
+old|vieux ; âgé
+older|plus âgé, plus vieux
+on|sur ; à (jour) ; allumé
+once|une fois
+one|un ; celui
+only|seulement
+open|ouvrir ; ouvert
+opinion|avis, opinion
+opposite|contraire, opposé
+or|ou
+order|ordre ; commander
+organize|organiser
+other|autre
+others|les autres
+our|notre, nos
+out|dehors ; hors de
+outside|dehors, à l'extérieur
+over|terminé ; au-dessus ; chez quelqu'un (come over)
+own|propre, à soi
+pace|rythme
+pack|ranger, préparer ses affaires
+page|page
+paper|papier, feuille
+paragraph|paragraphe
+parents|parents
+park|parc
+part|partie
+participate|participer
+participation|participation
+partner|partenaire
+pass|passer
+passage|passage, extrait
+password|mot de passe
+past|passé ; au-delà de
+pause|pause ; mettre en pause
+pay|payer ; prêter (attention)
+pen|stylo
+pencil|crayon
+pencils|crayons
+percent|pour cent
+perfectly|parfaitement
+period|point (ponctuation) ; période
+person|personne
+phone|téléphone
+physical|physique
+picking|en train de choisir ; chercher (pick up)
+picture|image
+pictures|images
+piece|morceau
+pizza|pizza
+place|endroit, place
+play|jouer ; faire jouer (un enregistrement)
+played|a joué
+please|s'il te plaît, s'il vous plaît
+plenty|beaucoup, en abondance
+plural|pluriel
+point|point ; argument
+points|points, idées principales
+possible|possible
+practice|pratiquer, s'entraîner ; pratique
+practicing|en train de s'entraîner
+prefer|préférer
+present|présent ; présenter
+presentation|présentation
+previous|précédent
+probably|probablement
+problem|problème
+progress|progrès
+project|projet
+pronoun|pronom : mot qui remplace un nom
+pronounce|prononcer
+pronunciation|prononciation
+proud|fier
+provided|prévu, fourni
+punctuation|ponctuation
+push|pousser
+put|mettre, poser
+question|question
+questions|questions
+quickly|rapidement
+quiet|silencieux, calme
+quietly|silencieusement
+quite|assez, plutôt
+raining|en train de pleuvoir
+raise|lever, augmenter
+rang|a sonné (passé de ring)
+read|lire ; a lu (selon le temps)
+reading|lecture ; en train de lire
+ready|prêt
+really|vraiment
+recess|récréation
+recording|enregistrement
+regular|régulier
+remember|se souvenir
+remembers|se souvient
+reminds|rappelle
+repeat|répéter
+respect|respecter ; respect
+respectful|respectueux
+review|réviser ; révision
+rewrite|réécrire
+ride|faire du vélo ou monter sur
+right|droite ; correct ; raison
+ringing|en train de sonner
+roles|rôles
+room|pièce, chambre
+round|rond
+ruler|règle (instrument de mesure)
+rules|règles
+run|courir ; fonctionner
+running|en train de courir
+rush|se précipiter
+sad|triste
+said|a dit (passé de say)
+salt|sel
+same|même, identique
+sandwich|sandwich
+say|dire
+scared|effrayé, qui a peur
+school|école
+science|sciences
+screen|écran
+seat|siège, place assise
+seats|sièges, places assises
+second|deuxième ; seconde (durée)
+see|voir
+send|envoyer
+sense|sens ; bon sens
+sentence|phrase
+sentences|phrases
+settle|se calmer (settle down) ; s'installer
+seven|sept
+share|partager
+sharpen|tailler, aiguiser
+sharpener|taille-crayon
+she|elle
+sheet|feuille
+shoes|chaussures
+short|court, petit
+should|devrait (conseil)
+shout|crier
+show|montrer
+sick|malade
+silent|silencieux ; muet
+silently|en silence
+similar|semblable
+simple|simple
+single|seul, unique
+sister|sœur
+sisters|sœurs
+sit|s'asseoir, être assis
+sits|s'assoit, est assis
+sixth|sixième
+skip|sauter, passer
+slowly|lentement
+small|petit
+smaller|plus petit
+snack|collation
+snowing|en train de neiger
+so|donc ; tellement ; ainsi
+soccer|soccer
+some|un peu de ; quelques
+someone|quelqu'un
+something|quelque chose
+soon|bientôt
+sorry|désolé
+sound|son ; avoir l'air
+sounds|sons ; a l'air
+space|espace
+speak|parler
+speaker|personne qui parle ; haut-parleur
+speaking|en train de parler
+specific|précis, spécifique
+spell|épeler, orthographier
+spelled|a épelé, orthographié
+spelling|orthographe
+spicy|épicé, piquant
+sport|sport
+spot|repérer ; endroit
+stand|se tenir debout
+start|commencer ; début
+started|a commencé
+starts|commence
+stay|rester
+step|étape ; pas
+still|encore, toujours
+stomach|ventre, estomac
+stop|arrêter
+store|magasin ; ranger
+story|histoire, récit
+straight|droit, tout droit
+street|rue
+students|élèves
+studied|a étudié
+study|étudier ; étude
+subject|matière scolaire ; sujet grammatical
+summarize|résumer
+sunday|dimanche
+sunny|ensoleillé
+supplies|fournitures, matériel
+supposed|censé (be supposed to)
+sure|sûr ; bien sûr
+swim|nager
+switch|échanger, changer
+syllables|syllabes
+table|table ; tableau
+tag|jeu du chat (tag)
+take|prendre
+takes|prend
+taking|en train de prendre
+talk|parler, discuter
+talking|en train de parler
+task|tâche
+tastes|a le goût de
+teacher|enseignant, enseignante
+teacher's|de l'enseignant (possession)
+team|équipe
+teeth|dents (pluriel de tooth)
+tell|dire, raconter
+ten|dix
+tense|temps verbal
+test|test, examen
+text|texte
+textbook|manuel scolaire
+than|que (comparaison)
+thank|remercier
+thanks|merci
+that|ce, cette, cela ; que
+that's|c'est, cela est (that is)
+the|le, la, les
+their|leur, leurs
+them|eux, elles, les
+there|là ; il y a (there is)
+these|ces, ceux-ci
+they|ils, elles
+they're|ils sont, elles sont (they are)
+thing|chose
+things|choses
+think|penser, réfléchir
+thirsty|qui a soif
+thirty|trente
+this|ce, cette, ceci
+three|trois
+throw|lancer
+tick|cocher
+time|temps ; heure ; fois
+times|fois
+tired|fatigué
+title|titre
+to|à, vers ; marque de l'infinitif
+today|aujourd'hui
+today's|d'aujourd'hui
+together|ensemble
+tomorrow|demain
+tonight|ce soir
+too|aussi ; trop
+took|a pris (passé de take)
+top|haut, sommet
+track|piste ; voie (on the right track)
+tried|a essayé
+trouble|difficulté, problème
+try|essayer
+trying|en train d'essayer
+tuesday|mardi
+turn|tour ; tourner
+turns|tours ; tourne
+tv|télévision
+twenty|vingt
+twice|deux fois
+two|deux
+underline|souligner
+understand|comprendre
+understood|a compris
+unfamiliar|inconnu, peu familier
+until|jusqu'à
+up|vers le haut
+upstairs|à l'étage supérieur
+us|nous
+use|utiliser ; usage
+used|a utilisé ; utilisé
+verb|verbe : mot d'action ou d'état
+very|très
+video|vidéo
+visit|rendre visite ; visiter
+vocabulary|vocabulaire
+volume|volume sonore
+wait|attendre
+waiting|en train d'attendre
+wake|se réveiller (wake up)
+want|vouloir
+wants|veut
+was|étais, était (passé de be)
+watch|regarder ; montre
+watched|a regardé
+water|eau
+way|façon ; chemin
+we|nous
+we'll|nous allons ; nous ferons (we will)
+we're|nous sommes (we are)
+weather|météo, temps qu'il fait
+week|semaine
+weekend|fin de semaine
+weird|bizarre
+welcome|bienvenue ; accueillir
+well|bien
+went|est allé (passé de go)
+what|quoi, que, quel
+what's|qu'est-ce que ; quel est (what is)
+when|quand
+where|où
+which|quel, lequel
+while|pendant que ; un moment
+who|qui
+who's|qui est (who is)
+whole|entier, tout
+whose|à qui, de qui
+why|pourquoi
+will|auxiliaire du futur
+window|fenêtre
+windy|venteux
+with|avec
+without|sans
+won|a gagné (passé de win)
+won't|ne fera pas (will not)
+wood|bois
+word|mot
+words|mots
+work|travailler ; travail ; fonctionner
+working|en train de travailler ; qui fonctionne
+works|travaille ; fonctionne
+worksheet|feuille d'exercices
+worksheets|feuilles d'exercices
+worried|inquiet
+worry|s'inquiéter
+would|auxiliaire du conditionnel (voudrais, pourrais)
+write|écrire
+writing|écriture ; en train d'écrire
+written|écrit (participe passé)
+wrong|faux, incorrect
+wrote|a écrit (passé de write)
+years|années
+yes|oui
+yesterday|hier
+yet|encore (not yet : pas encore)
+you|tu, vous
+you're|tu es, vous êtes (you are)
+you've|tu as, vous avez (you have)
+younger|plus jeune
+your|ton, ta, tes ; votre, vos
+yours|le tien, le vôtre
+yourself|toi-même, vous-même
+subjects|matières scolaires ; sujets
+challenging|exigeant, qui représente un défi
+interested|intéressé
+practical|pratique, concret
+activities|activités
+teaches|enseigne, apprend à quelqu'un
+useful|utile
+numbers|nombres
+subtract|soustraire
+twelve|douze
+multiply|multiplier
+six|six
+total|total, somme totale
+sum|somme (résultat d'une addition)
+calculate|calculer
+calculations|calculs
+solve|résoudre
+fraction|fraction : partie d'un tout
+fractions|fractions
+measure|mesurer ; mesure
+length|longueur
+rectangle|rectangle
+area|aire, superficie
+square|carré
+graph|graphique
+using|en utilisant
+data|données, informations
+studying|en train d'étudier
+solar|solaire, relatif au Soleil
+system|système, ensemble organisé
+earth|Terre ; terre, sol
+moves|bouge, se déplace
+around|autour de
+sun|soleil
+plants|plantes
+sunlight|lumière du soleil
+grow|grandir, pousser
+animals|animaux
+survive|survivre
+ice|glace
+observe|observer
+experiment|expérience scientifique
+predict|prédire, prévoir
+happen|arriver, se produire
+observations|observations
+results|résultats
+causes|causes ; provoque
+discovered|a découvert
+rule|règle
+identify|identifier, reconnaître
+synonym|synonyme : mot de sens proche
+antonym|antonyme : mot de sens opposé
+clear|clair, facile à comprendre
+setting|cadre, lieu et époque d'un récit
+locate|localiser, situer
+quebec|Québec (province canadienne)
+province|province
+city|ville
+countries|pays
+landscape|paysage
+river|rivière, fleuve
+events|événements
+chronological|chronologique : dans l'ordre du temps
+life|vie
+mix|mélanger
+blue|bleu
+yellow|jaune
+green|vert
+background|arrière-plan, fond
+shapes|formes
+drawing|dessin ; en train de dessiner
+cut|couper, découper
+glue|coller ; colle
+pieces|morceaux, pièces
+rhythm|rythme
+instrument|instrument
+sing|chanter
+song|chanson
+gym|gymnase ; éducation physique
+warm|chaud ; s'échauffer (warm up)
+jump|sauter
+high|haut, élevé
+balance|équilibre
+teammate|coéquipier, coéquipière
+drink|boire ; boisson
+exercising|en train de faire de l'exercice
+playing|en train de jouer
+sports|sports
+keeps|garde, maintient
+healthy|en bonne santé
+stretch|étirer
+muscles|muscles
+document|document
+create|créer
+file|fichier
+save|enregistrer ; sauver
+closing|en train de fermer
+program|programme
+search|chercher, rechercher
+reliable|fiable, digne de confiance
+image|image
+type|taper au clavier ; type
+slide|diapositive ; glisser
+topic|sujet, thème
+submitting|en train de remettre ou de soumettre
+prepare|préparer
+skills|compétences, habiletés
+multiplication|multiplication
+tables|tables, tableaux
+research|recherche
+easiest|le plus facile
+concept|concept, idée générale
+exam|examen

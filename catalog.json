@@ -5918,5 +5918,515 @@
         "section": "Terminer le cours"
       }
     ]
+  },
+  {
+    "name": "School Subjects — Les matières scolaires",
+    "items": [
+      {
+        "en": "What subjects do you study?",
+        "fr": "Quelles matières étudies-tu ?",
+        "section": "Les matières et les préférences"
+      },
+      {
+        "en": "We study many different subjects.",
+        "fr": "Nous étudions plusieurs matières différentes.",
+        "section": "Les matières et les préférences"
+      },
+      {
+        "en": "Which subject do you enjoy the most?",
+        "fr": "Quelle matière aimes-tu le plus ?",
+        "section": "Les matières et les préférences"
+      },
+      {
+        "en": "My favorite class is math.",
+        "fr": "Mon cours préféré est celui de mathématiques.",
+        "section": "Les matières et les préférences"
+      },
+      {
+        "en": "I enjoy learning new things.",
+        "fr": "J'aime apprendre de nouvelles choses.",
+        "section": "Les matières et les préférences"
+      },
+      {
+        "en": "I find this subject challenging.",
+        "fr": "Je trouve cette matière exigeante.",
+        "section": "Les matières et les préférences"
+      },
+      {
+        "en": "I am interested in science.",
+        "fr": "Je m'intéresse aux sciences.",
+        "section": "Les matières et les préférences"
+      },
+      {
+        "en": "I would like to learn more about history.",
+        "fr": "J'aimerais en apprendre davantage sur l'histoire.",
+        "section": "Les matières et les préférences"
+      },
+      {
+        "en": "I prefer practical activities.",
+        "fr": "Je préfère les activités pratiques.",
+        "section": "Les matières et les préférences"
+      },
+      {
+        "en": "Every subject teaches us something useful.",
+        "fr": "Chaque matière nous apprend quelque chose d'utile.",
+        "section": "Les matières et les préférences"
+      },
+      {
+        "en": "Add these two numbers.",
+        "fr": "Additionne ces deux nombres.",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "Subtract five from twelve.",
+        "fr": "Soustrais cinq de douze.",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "Multiply six by four.",
+        "fr": "Multiplie six par quatre.",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "Divide the total by three.",
+        "fr": "Divise le total par trois.",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "What is the sum?",
+        "fr": "Quelle est la somme ?",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "What is the difference between these numbers?",
+        "fr": "Quelle est la différence entre ces nombres ?",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "Calculate the answer.",
+        "fr": "Calcule la réponse.",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "Show your calculations.",
+        "fr": "Montre tes calculs.",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "Solve the problem step by step.",
+        "fr": "Résous le problème étape par étape.",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "Find the missing number.",
+        "fr": "Trouve le nombre manquant.",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "Write the answer as a fraction.",
+        "fr": "Écris la réponse sous forme de fraction.",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "Compare the two fractions.",
+        "fr": "Compare les deux fractions.",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "Measure the length of the rectangle.",
+        "fr": "Mesure la longueur du rectangle.",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "Find the area of the square.",
+        "fr": "Trouve l'aire du carré.",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "Draw a graph using the data.",
+        "fr": "Trace un graphique à partir des données.",
+        "section": "Mathématiques"
+      },
+      {
+        "en": "What are we studying in science?",
+        "fr": "Qu'étudions-nous en sciences ?",
+        "section": "Sciences"
+      },
+      {
+        "en": "We are learning about the solar system.",
+        "fr": "Nous étudions le système solaire.",
+        "section": "Sciences"
+      },
+      {
+        "en": "The Earth moves around the Sun.",
+        "fr": "La Terre tourne autour du Soleil.",
+        "section": "Sciences"
+      },
+      {
+        "en": "Plants need sunlight and water to grow.",
+        "fr": "Les plantes ont besoin de lumière du soleil et d'eau pour pousser.",
+        "section": "Sciences"
+      },
+      {
+        "en": "Animals need food to survive.",
+        "fr": "Les animaux ont besoin de nourriture pour survivre.",
+        "section": "Sciences"
+      },
+      {
+        "en": "Water can change into ice.",
+        "fr": "L'eau peut se transformer en glace.",
+        "section": "Sciences"
+      },
+      {
+        "en": "Let's observe the experiment.",
+        "fr": "Observons l'expérience.",
+        "section": "Sciences"
+      },
+      {
+        "en": "What do you predict will happen?",
+        "fr": "Que prévois-tu qu'il va se passer ?",
+        "section": "Sciences"
+      },
+      {
+        "en": "Write down your observations.",
+        "fr": "Note tes observations.",
+        "section": "Sciences"
+      },
+      {
+        "en": "Compare the results of the experiment.",
+        "fr": "Compare les résultats de l'expérience.",
+        "section": "Sciences"
+      },
+      {
+        "en": "What causes this change?",
+        "fr": "Qu'est-ce qui provoque ce changement ?",
+        "section": "Sciences"
+      },
+      {
+        "en": "Explain what you discovered.",
+        "fr": "Explique ce que tu as découvert.",
+        "section": "Sciences"
+      },
+      {
+        "en": "We are learning a new grammar rule.",
+        "fr": "Nous apprenons une nouvelle règle de grammaire.",
+        "section": "Anglais et français"
+      },
+      {
+        "en": "Can you identify the main idea?",
+        "fr": "Peux-tu identifier l'idée principale ?",
+        "section": "Anglais et français"
+      },
+      {
+        "en": "Find a synonym for this word.",
+        "fr": "Trouve un synonyme de ce mot.",
+        "section": "Anglais et français"
+      },
+      {
+        "en": "Find an antonym for this adjective.",
+        "fr": "Trouve un antonyme de cet adjectif.",
+        "section": "Anglais et français"
+      },
+      {
+        "en": "Use the correct punctuation.",
+        "fr": "Utilise la bonne ponctuation.",
+        "section": "Anglais et français"
+      },
+      {
+        "en": "Write a short story with a clear beginning.",
+        "fr": "Écris une courte histoire avec un début clair.",
+        "section": "Anglais et français"
+      },
+      {
+        "en": "Describe the setting of the story.",
+        "fr": "Décris le cadre de l'histoire.",
+        "section": "Anglais et français"
+      },
+      {
+        "en": "What is the message of the text?",
+        "fr": "Quel est le message du texte ?",
+        "section": "Anglais et français"
+      },
+      {
+        "en": "Explain your opinion with an example.",
+        "fr": "Explique ton opinion à l'aide d'un exemple.",
+        "section": "Anglais et français"
+      },
+      {
+        "en": "Improve your vocabulary by reading.",
+        "fr": "Améliore ton vocabulaire en lisant.",
+        "section": "Anglais et français"
+      },
+      {
+        "en": "Look at the map of Canada.",
+        "fr": "Regarde la carte du Canada.",
+        "section": "Histoire, géographie et univers social"
+      },
+      {
+        "en": "Locate Quebec on the map.",
+        "fr": "Localise le Québec sur la carte.",
+        "section": "Histoire, géographie et univers social"
+      },
+      {
+        "en": "Which province is this?",
+        "fr": "De quelle province s'agit-il ?",
+        "section": "Histoire, géographie et univers social"
+      },
+      {
+        "en": "What is the capital city of Canada?",
+        "fr": "Quelle est la capitale du Canada ?",
+        "section": "Histoire, géographie et univers social"
+      },
+      {
+        "en": "We are studying different countries.",
+        "fr": "Nous étudions différents pays.",
+        "section": "Histoire, géographie et univers social"
+      },
+      {
+        "en": "Describe the landscape in this picture.",
+        "fr": "Décris le paysage sur cette image.",
+        "section": "Histoire, géographie et univers social"
+      },
+      {
+        "en": "Find the river on the map.",
+        "fr": "Trouve la rivière sur la carte.",
+        "section": "Histoire, géographie et univers social"
+      },
+      {
+        "en": "What happened in the past?",
+        "fr": "Que s'est-il passé dans le passé ?",
+        "section": "Histoire, géographie et univers social"
+      },
+      {
+        "en": "Put these events in chronological order.",
+        "fr": "Place ces événements dans l'ordre chronologique.",
+        "section": "Histoire, géographie et univers social"
+      },
+      {
+        "en": "Compare life in the past with life today.",
+        "fr": "Compare la vie autrefois et la vie aujourd'hui.",
+        "section": "Histoire, géographie et univers social"
+      },
+      {
+        "en": "Draw a picture of your favorite place.",
+        "fr": "Dessine une image de ton endroit préféré.",
+        "section": "Arts plastiques et musique"
+      },
+      {
+        "en": "Mix blue and yellow to make green.",
+        "fr": "Mélange le bleu et le jaune pour obtenir du vert.",
+        "section": "Arts plastiques et musique"
+      },
+      {
+        "en": "Choose a color for the background.",
+        "fr": "Choisis une couleur pour l'arrière-plan.",
+        "section": "Arts plastiques et musique"
+      },
+      {
+        "en": "Use different shapes in your drawing.",
+        "fr": "Utilise différentes formes dans ton dessin.",
+        "section": "Arts plastiques et musique"
+      },
+      {
+        "en": "Cut the paper carefully.",
+        "fr": "Découpe le papier soigneusement.",
+        "section": "Arts plastiques et musique"
+      },
+      {
+        "en": "Glue the pieces together.",
+        "fr": "Colle les morceaux ensemble.",
+        "section": "Arts plastiques et musique"
+      },
+      {
+        "en": "Listen to the rhythm of the music.",
+        "fr": "Écoute le rythme de la musique.",
+        "section": "Arts plastiques et musique"
+      },
+      {
+        "en": "What instrument can you hear?",
+        "fr": "Quel instrument entends-tu ?",
+        "section": "Arts plastiques et musique"
+      },
+      {
+        "en": "Play the notes in the correct order.",
+        "fr": "Joue les notes dans le bon ordre.",
+        "section": "Arts plastiques et musique"
+      },
+      {
+        "en": "Sing the song with your group.",
+        "fr": "Chante la chanson avec ton groupe.",
+        "section": "Arts plastiques et musique"
+      },
+      {
+        "en": "We have gym class today.",
+        "fr": "Nous avons un cours d'éducation physique aujourd'hui.",
+        "section": "Éducation physique et santé"
+      },
+      {
+        "en": "Warm up before you exercise.",
+        "fr": "Échauffe-toi avant de faire de l'exercice.",
+        "section": "Éducation physique et santé"
+      },
+      {
+        "en": "Run around the gym.",
+        "fr": "Cours autour du gymnase.",
+        "section": "Éducation physique et santé"
+      },
+      {
+        "en": "Jump as high as you can.",
+        "fr": "Saute aussi haut que tu peux.",
+        "section": "Éducation physique et santé"
+      },
+      {
+        "en": "Keep your balance.",
+        "fr": "Garde ton équilibre.",
+        "section": "Éducation physique et santé"
+      },
+      {
+        "en": "Throw the ball to your teammate.",
+        "fr": "Lance le ballon à ton coéquipier.",
+        "section": "Éducation physique et santé"
+      },
+      {
+        "en": "Follow the rules of the game.",
+        "fr": "Respecte les règles du jeu.",
+        "section": "Éducation physique et santé"
+      },
+      {
+        "en": "Drink water after exercising.",
+        "fr": "Bois de l'eau après l'exercice.",
+        "section": "Éducation physique et santé"
+      },
+      {
+        "en": "Playing sports keeps us healthy.",
+        "fr": "Faire du sport nous aide à rester en santé.",
+        "section": "Éducation physique et santé"
+      },
+      {
+        "en": "Remember to stretch your muscles.",
+        "fr": "N'oublie pas d'étirer tes muscles.",
+        "section": "Éducation physique et santé"
+      },
+      {
+        "en": "Open the document on your computer.",
+        "fr": "Ouvre le document sur ton ordinateur.",
+        "section": "Technologie et projets"
+      },
+      {
+        "en": "Create a new file for your project.",
+        "fr": "Crée un nouveau fichier pour ton projet.",
+        "section": "Technologie et projets"
+      },
+      {
+        "en": "Save your work before closing the program.",
+        "fr": "Enregistre ton travail avant de fermer le programme.",
+        "section": "Technologie et projets"
+      },
+      {
+        "en": "Search for information on the Internet.",
+        "fr": "Recherche des renseignements sur Internet.",
+        "section": "Technologie et projets"
+      },
+      {
+        "en": "Check if the information is reliable.",
+        "fr": "Vérifie si les renseignements sont fiables.",
+        "section": "Technologie et projets"
+      },
+      {
+        "en": "Choose an image for your presentation.",
+        "fr": "Choisis une image pour ta présentation.",
+        "section": "Technologie et projets"
+      },
+      {
+        "en": "Type the title at the top of the page.",
+        "fr": "Tape le titre en haut de la page.",
+        "section": "Technologie et projets"
+      },
+      {
+        "en": "Make a slide about your topic.",
+        "fr": "Crée une diapositive sur ton sujet.",
+        "section": "Technologie et projets"
+      },
+      {
+        "en": "Share your project with the class.",
+        "fr": "Présente ton projet à la classe.",
+        "section": "Technologie et projets"
+      },
+      {
+        "en": "Always check your work before submitting it.",
+        "fr": "Vérifie toujours ton travail avant de le remettre.",
+        "section": "Technologie et projets"
+      },
+      {
+        "en": "Which subject should I study first?",
+        "fr": "Quelle matière devrais-je étudier en premier ?",
+        "section": "Révision et organisation"
+      },
+      {
+        "en": "I need to review my math notes.",
+        "fr": "Je dois réviser mes notes de mathématiques.",
+        "section": "Révision et organisation"
+      },
+      {
+        "en": "Let's prepare for the science test.",
+        "fr": "Préparons-nous pour l'examen de sciences.",
+        "section": "Révision et organisation"
+      },
+      {
+        "en": "I understand the lesson much better now.",
+        "fr": "Je comprends beaucoup mieux la leçon maintenant.",
+        "section": "Révision et organisation"
+      },
+      {
+        "en": "I learned how to solve this problem.",
+        "fr": "J'ai appris à résoudre ce problème.",
+        "section": "Révision et organisation"
+      },
+      {
+        "en": "I want to improve my reading skills.",
+        "fr": "Je veux améliorer mes compétences en lecture.",
+        "section": "Révision et organisation"
+      },
+      {
+        "en": "I need to practice my multiplication tables.",
+        "fr": "Je dois pratiquer mes tables de multiplication.",
+        "section": "Révision et organisation"
+      },
+      {
+        "en": "We have to complete our research project.",
+        "fr": "Nous devons terminer notre projet de recherche.",
+        "section": "Révision et organisation"
+      },
+      {
+        "en": "I will organize my notes by subject.",
+        "fr": "Je vais organiser mes notes par matière.",
+        "section": "Révision et organisation"
+      },
+      {
+        "en": "I am proud of what I learned today.",
+        "fr": "Je suis fier ou fière de ce que j'ai appris aujourd'hui.",
+        "section": "Révision et organisation"
+      },
+      {
+        "en": "Which lesson did you find the easiest?",
+        "fr": "Quelle leçon as-tu trouvée la plus facile ?",
+        "section": "Révision et organisation"
+      },
+      {
+        "en": "What did you learn in science today?",
+        "fr": "Qu'as-tu appris en sciences aujourd'hui ?",
+        "section": "Révision et organisation"
+      },
+      {
+        "en": "I can explain this concept to a friend.",
+        "fr": "Je peux expliquer ce concept à un ami.",
+        "section": "Révision et organisation"
+      },
+      {
+        "en": "We can review together before the exam.",
+        "fr": "Nous pouvons réviser ensemble avant l'examen.",
+        "section": "Révision et organisation"
+      }
+    ]
   }
 ]

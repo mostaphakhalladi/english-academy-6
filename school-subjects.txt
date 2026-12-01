@@ -1,0 +1,110 @@
+# Les matières et les préférences
+What subjects do you study? — Quelles matières étudies-tu ?
+We study many different subjects. — Nous étudions plusieurs matières différentes.
+Which subject do you enjoy the most? — Quelle matière aimes-tu le plus ?
+My favorite class is math. — Mon cours préféré est celui de mathématiques.
+I enjoy learning new things. — J'aime apprendre de nouvelles choses.
+I find this subject challenging. — Je trouve cette matière exigeante.
+I am interested in science. — Je m'intéresse aux sciences.
+I would like to learn more about history. — J'aimerais en apprendre davantage sur l'histoire.
+I prefer practical activities. — Je préfère les activités pratiques.
+Every subject teaches us something useful. — Chaque matière nous apprend quelque chose d'utile.
+# Mathématiques
+Add these two numbers. — Additionne ces deux nombres.
+Subtract five from twelve. — Soustrais cinq de douze.
+Multiply six by four. — Multiplie six par quatre.
+Divide the total by three. — Divise le total par trois.
+What is the sum? — Quelle est la somme ?
+What is the difference between these numbers? — Quelle est la différence entre ces nombres ?
+Calculate the answer. — Calcule la réponse.
+Show your calculations. — Montre tes calculs.
+Solve the problem step by step. — Résous le problème étape par étape.
+Find the missing number. — Trouve le nombre manquant.
+Write the answer as a fraction. — Écris la réponse sous forme de fraction.
+Compare the two fractions. — Compare les deux fractions.
+Measure the length of the rectangle. — Mesure la longueur du rectangle.
+Find the area of the square. — Trouve l'aire du carré.
+Draw a graph using the data. — Trace un graphique à partir des données.
+# Sciences
+What are we studying in science? — Qu'étudions-nous en sciences ?
+We are learning about the solar system. — Nous étudions le système solaire.
+The Earth moves around the Sun. — La Terre tourne autour du Soleil.
+Plants need sunlight and water to grow. — Les plantes ont besoin de lumière du soleil et d'eau pour pousser.
+Animals need food to survive. — Les animaux ont besoin de nourriture pour survivre.
+Water can change into ice. — L'eau peut se transformer en glace.
+Let's observe the experiment. — Observons l'expérience.
+What do you predict will happen? — Que prévois-tu qu'il va se passer ?
+Write down your observations. — Note tes observations.
+Compare the results of the experiment. — Compare les résultats de l'expérience.
+What causes this change? — Qu'est-ce qui provoque ce changement ?
+Explain what you discovered. — Explique ce que tu as découvert.
+# Anglais et français
+We are learning a new grammar rule. — Nous apprenons une nouvelle règle de grammaire.
+Can you identify the main idea? — Peux-tu identifier l'idée principale ?
+Find a synonym for this word. — Trouve un synonyme de ce mot.
+Find an antonym for this adjective. — Trouve un antonyme de cet adjectif.
+Use the correct punctuation. — Utilise la bonne ponctuation.
+Write a short story with a clear beginning. — Écris une courte histoire avec un début clair.
+Describe the setting of the story. — Décris le cadre de l'histoire.
+What is the message of the text? — Quel est le message du texte ?
+Explain your opinion with an example. — Explique ton opinion à l'aide d'un exemple.
+Improve your vocabulary by reading. — Améliore ton vocabulaire en lisant.
+# Histoire, géographie et univers social
+Look at the map of Canada. — Regarde la carte du Canada.
+Locate Quebec on the map. — Localise le Québec sur la carte.
+Which province is this? — De quelle province s'agit-il ?
+What is the capital city of Canada? — Quelle est la capitale du Canada ?
+We are studying different countries. — Nous étudions différents pays.
+Describe the landscape in this picture. — Décris le paysage sur cette image.
+Find the river on the map. — Trouve la rivière sur la carte.
+What happened in the past? — Que s'est-il passé dans le passé ?
+Put these events in chronological order. — Place ces événements dans l'ordre chronologique.
+Compare life in the past with life today. — Compare la vie autrefois et la vie aujourd'hui.
+# Arts plastiques et musique
+Draw a picture of your favorite place. — Dessine une image de ton endroit préféré.
+Mix blue and yellow to make green. — Mélange le bleu et le jaune pour obtenir du vert.
+Choose a color for the background. — Choisis une couleur pour l'arrière-plan.
+Use different shapes in your drawing. — Utilise différentes formes dans ton dessin.
+Cut the paper carefully. — Découpe le papier soigneusement.
+Glue the pieces together. — Colle les morceaux ensemble.
+Listen to the rhythm of the music. — Écoute le rythme de la musique.
+What instrument can you hear? — Quel instrument entends-tu ?
+Play the notes in the correct order. — Joue les notes dans le bon ordre.
+Sing the song with your group. — Chante la chanson avec ton groupe.
+# Éducation physique et santé
+We have gym class today. — Nous avons un cours d'éducation physique aujourd'hui.
+Warm up before you exercise. — Échauffe-toi avant de faire de l'exercice.
+Run around the gym. — Cours autour du gymnase.
+Jump as high as you can. — Saute aussi haut que tu peux.
+Keep your balance. — Garde ton équilibre.
+Throw the ball to your teammate. — Lance le ballon à ton coéquipier.
+Follow the rules of the game. — Respecte les règles du jeu.
+Drink water after exercising. — Bois de l'eau après l'exercice.
+Playing sports keeps us healthy. — Faire du sport nous aide à rester en santé.
+Remember to stretch your muscles. — N'oublie pas d'étirer tes muscles.
+# Technologie et projets
+Open the document on your computer. — Ouvre le document sur ton ordinateur.
+Create a new file for your project. — Crée un nouveau fichier pour ton projet.
+Save your work before closing the program. — Enregistre ton travail avant de fermer le programme.
+Search for information on the Internet. — Recherche des renseignements sur Internet.
+Check if the information is reliable. — Vérifie si les renseignements sont fiables.
+Choose an image for your presentation. — Choisis une image pour ta présentation.
+Type the title at the top of the page. — Tape le titre en haut de la page.
+Make a slide about your topic. — Crée une diapositive sur ton sujet.
+Share your project with the class. — Présente ton projet à la classe.
+Always check your work before submitting it. — Vérifie toujours ton travail avant de le remettre.
+# Révision et organisation
+Which subject should I study first? — Quelle matière devrais-je étudier en premier ?
+I need to review my math notes. — Je dois réviser mes notes de mathématiques.
+Let's prepare for the science test. — Préparons-nous pour l'examen de sciences.
+I understand the lesson much better now. — Je comprends beaucoup mieux la leçon maintenant.
+I learned how to solve this problem. — J'ai appris à résoudre ce problème.
+I want to improve my reading skills. — Je veux améliorer mes compétences en lecture.
+I need to practice my multiplication tables. — Je dois pratiquer mes tables de multiplication.
+We have to complete our research project. — Nous devons terminer notre projet de recherche.
+I will organize my notes by subject. — Je vais organiser mes notes par matière.
+I am proud of what I learned today. — Je suis fier ou fière de ce que j'ai appris aujourd'hui.
+Which lesson did you find the easiest? — Quelle leçon as-tu trouvée la plus facile ?
+What did you learn in science today? — Qu'as-tu appris en sciences aujourd'hui ?
+I can explain this concept to a friend. — Je peux expliquer ce concept à un ami.
+We can review together before the exam. — Nous pouvons réviser ensemble avant l'examen.
