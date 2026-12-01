@@ -8428,5 +8428,570 @@
         "section": "Habitudes de santé"
       }
     ]
+  },
+  {
+    "name": "Animals & Pets — Les animaux",
+    "items": [
+      {
+        "en": "My dog likes to play outside.",
+        "fr": "Mon chien aime jouer dehors.",
+        "section": "Animaux de compagnie"
+      },
+      {
+        "en": "The cat sleeps on the sofa.",
+        "fr": "Le chat dort sur le canapé.",
+        "section": "Animaux de compagnie"
+      },
+      {
+        "en": "I feed my rabbit every morning.",
+        "fr": "Je nourris mon lapin chaque matin.",
+        "section": "Animaux de compagnie"
+      },
+      {
+        "en": "The hamster is inside its cage.",
+        "fr": "Le hamster est dans sa cage.",
+        "section": "Animaux de compagnie"
+      },
+      {
+        "en": "My fish swims in a tank.",
+        "fr": "Mon poisson nage dans un aquarium.",
+        "section": "Animaux de compagnie"
+      },
+      {
+        "en": "The bird has yellow feathers.",
+        "fr": "L'oiseau a des plumes jaunes.",
+        "section": "Animaux de compagnie"
+      },
+      {
+        "en": "We clean the cage together.",
+        "fr": "Nous nettoyons la cage ensemble.",
+        "section": "Animaux de compagnie"
+      },
+      {
+        "en": "The puppy is learning to sit.",
+        "fr": "Le chiot apprend à s'asseoir.",
+        "section": "Animaux de compagnie"
+      },
+      {
+        "en": "The kitten is very curious.",
+        "fr": "Le chaton est très curieux.",
+        "section": "Animaux de compagnie"
+      },
+      {
+        "en": "I take my dog for a walk.",
+        "fr": "Je promène mon chien.",
+        "section": "Animaux de compagnie"
+      },
+      {
+        "en": "The cow eats grass.",
+        "fr": "La vache mange de l'herbe.",
+        "section": "À la ferme"
+      },
+      {
+        "en": "A horse can run very fast.",
+        "fr": "Un cheval peut courir très vite.",
+        "section": "À la ferme"
+      },
+      {
+        "en": "The sheep has thick wool.",
+        "fr": "Le mouton a une laine épaisse.",
+        "section": "À la ferme"
+      },
+      {
+        "en": "The goat is near the fence.",
+        "fr": "La chèvre est près de la clôture.",
+        "section": "À la ferme"
+      },
+      {
+        "en": "The pig is in the mud.",
+        "fr": "Le cochon est dans la boue.",
+        "section": "À la ferme"
+      },
+      {
+        "en": "The hen lays eggs.",
+        "fr": "La poule pond des œufs.",
+        "section": "À la ferme"
+      },
+      {
+        "en": "A duck swims in the pond.",
+        "fr": "Un canard nage dans l'étang.",
+        "section": "À la ferme"
+      },
+      {
+        "en": "The farmer feeds the animals.",
+        "fr": "Le fermier nourrit les animaux.",
+        "section": "À la ferme"
+      },
+      {
+        "en": "The barn is beside the field.",
+        "fr": "La grange est à côté du champ.",
+        "section": "À la ferme"
+      },
+      {
+        "en": "A rooster sings early in the morning.",
+        "fr": "Un coq chante tôt le matin.",
+        "section": "À la ferme"
+      },
+      {
+        "en": "The bear lives in the forest.",
+        "fr": "L'ours vit dans la forêt.",
+        "section": "Animaux sauvages"
+      },
+      {
+        "en": "The fox has a long tail.",
+        "fr": "Le renard a une longue queue.",
+        "section": "Animaux sauvages"
+      },
+      {
+        "en": "The wolf hunts in a group.",
+        "fr": "Le loup chasse en groupe.",
+        "section": "Animaux sauvages"
+      },
+      {
+        "en": "A deer is standing near the trees.",
+        "fr": "Un cerf se tient près des arbres.",
+        "section": "Animaux sauvages"
+      },
+      {
+        "en": "The squirrel climbs a tree.",
+        "fr": "L'écureuil grimpe dans un arbre.",
+        "section": "Animaux sauvages"
+      },
+      {
+        "en": "The owl can see well at night.",
+        "fr": "Le hibou voit bien la nuit.",
+        "section": "Animaux sauvages"
+      },
+      {
+        "en": "The eagle has powerful wings.",
+        "fr": "L'aigle a des ailes puissantes.",
+        "section": "Animaux sauvages"
+      },
+      {
+        "en": "A butterfly lands on a flower.",
+        "fr": "Un papillon se pose sur une fleur.",
+        "section": "Animaux sauvages"
+      },
+      {
+        "en": "A bee collects nectar.",
+        "fr": "Une abeille récolte du nectar.",
+        "section": "Animaux sauvages"
+      },
+      {
+        "en": "The frog jumps into the water.",
+        "fr": "La grenouille saute dans l'eau.",
+        "section": "Animaux sauvages"
+      },
+      {
+        "en": "A turtle has a hard shell.",
+        "fr": "Une tortue a une carapace dure.",
+        "section": "Décrire les animaux"
+      },
+      {
+        "en": "A snake moves without legs.",
+        "fr": "Un serpent se déplace sans pattes.",
+        "section": "Décrire les animaux"
+      },
+      {
+        "en": "The elephant has a long trunk.",
+        "fr": "L'éléphant a une longue trompe.",
+        "section": "Décrire les animaux"
+      },
+      {
+        "en": "The giraffe has a long neck.",
+        "fr": "La girafe a un long cou.",
+        "section": "Décrire les animaux"
+      },
+      {
+        "en": "The zebra has black and white stripes.",
+        "fr": "Le zèbre a des rayures noires et blanches.",
+        "section": "Décrire les animaux"
+      },
+      {
+        "en": "A lion has sharp teeth.",
+        "fr": "Un lion a des dents pointues.",
+        "section": "Décrire les animaux"
+      },
+      {
+        "en": "The monkey climbs quickly.",
+        "fr": "Le singe grimpe rapidement.",
+        "section": "Décrire les animaux"
+      },
+      {
+        "en": "A whale breathes air.",
+        "fr": "Une baleine respire de l'air.",
+        "section": "Décrire les animaux"
+      },
+      {
+        "en": "A dolphin swims in the ocean.",
+        "fr": "Un dauphin nage dans l'océan.",
+        "section": "Décrire les animaux"
+      },
+      {
+        "en": "What is your favorite animal?",
+        "fr": "Quel est ton animal préféré ?",
+        "section": "Décrire les animaux"
+      }
+    ]
+  },
+  {
+    "name": "Nature & Environment — La nature et l’environnement",
+    "items": [
+      {
+        "en": "We walk through the forest.",
+        "fr": "Nous marchons dans la forêt.",
+        "section": "Dans la nature"
+      },
+      {
+        "en": "A tall tree grows near the river.",
+        "fr": "Un grand arbre pousse près de la rivière.",
+        "section": "Dans la nature"
+      },
+      {
+        "en": "The leaves are green.",
+        "fr": "Les feuilles sont vertes.",
+        "section": "Dans la nature"
+      },
+      {
+        "en": "There are flowers beside the path.",
+        "fr": "Il y a des fleurs à côté du sentier.",
+        "section": "Dans la nature"
+      },
+      {
+        "en": "The roots grow under the ground.",
+        "fr": "Les racines poussent sous le sol.",
+        "section": "Dans la nature"
+      },
+      {
+        "en": "The mountain is covered with snow.",
+        "fr": "La montagne est couverte de neige.",
+        "section": "Dans la nature"
+      },
+      {
+        "en": "A small stream flows into the lake.",
+        "fr": "Un petit ruisseau se jette dans le lac.",
+        "section": "Dans la nature"
+      },
+      {
+        "en": "We sit on a rock.",
+        "fr": "Nous nous asseyons sur un rocher.",
+        "section": "Dans la nature"
+      },
+      {
+        "en": "The soil is wet after the rain.",
+        "fr": "Le sol est humide après la pluie.",
+        "section": "Dans la nature"
+      },
+      {
+        "en": "We can hear birds in the trees.",
+        "fr": "Nous entendons des oiseaux dans les arbres.",
+        "section": "Dans la nature"
+      },
+      {
+        "en": "A seed needs water to grow.",
+        "fr": "Une graine a besoin d'eau pour pousser.",
+        "section": "Les plantes"
+      },
+      {
+        "en": "Plants need sunlight.",
+        "fr": "Les plantes ont besoin de lumière du soleil.",
+        "section": "Les plantes"
+      },
+      {
+        "en": "The stem supports the flower.",
+        "fr": "La tige soutient la fleur.",
+        "section": "Les plantes"
+      },
+      {
+        "en": "The petals are yellow.",
+        "fr": "Les pétales sont jaunes.",
+        "section": "Les plantes"
+      },
+      {
+        "en": "We plant seeds in the garden.",
+        "fr": "Nous plantons des graines dans le jardin.",
+        "section": "Les plantes"
+      },
+      {
+        "en": "The tree produces fruit.",
+        "fr": "L'arbre produit des fruits.",
+        "section": "Les plantes"
+      },
+      {
+        "en": "The branches move in the wind.",
+        "fr": "Les branches bougent dans le vent.",
+        "section": "Les plantes"
+      },
+      {
+        "en": "Some plants grow in the shade.",
+        "fr": "Certaines plantes poussent à l'ombre.",
+        "section": "Les plantes"
+      },
+      {
+        "en": "The grass grows quickly in spring.",
+        "fr": "L'herbe pousse rapidement au printemps.",
+        "section": "Les plantes"
+      },
+      {
+        "en": "We water the plants every day.",
+        "fr": "Nous arrosons les plantes chaque jour.",
+        "section": "Les plantes"
+      },
+      {
+        "en": "Put the paper in the recycling bin.",
+        "fr": "Mets le papier dans le bac de recyclage.",
+        "section": "Protéger l’environnement"
+      },
+      {
+        "en": "We reuse our bags.",
+        "fr": "Nous réutilisons nos sacs.",
+        "section": "Protéger l’environnement"
+      },
+      {
+        "en": "Turn off the lights when you leave.",
+        "fr": "Éteins les lumières lorsque tu pars.",
+        "section": "Protéger l’environnement"
+      },
+      {
+        "en": "Do not waste water.",
+        "fr": "Ne gaspille pas l'eau.",
+        "section": "Protéger l’environnement"
+      },
+      {
+        "en": "We pick up litter in the park.",
+        "fr": "Nous ramassons les déchets dans le parc.",
+        "section": "Protéger l’environnement"
+      },
+      {
+        "en": "Plastic can pollute rivers.",
+        "fr": "Le plastique peut polluer les rivières.",
+        "section": "Protéger l’environnement"
+      },
+      {
+        "en": "Animals need a safe habitat.",
+        "fr": "Les animaux ont besoin d'un habitat sûr.",
+        "section": "Protéger l’environnement"
+      },
+      {
+        "en": "We protect the forest.",
+        "fr": "Nous protégeons la forêt.",
+        "section": "Protéger l’environnement"
+      },
+      {
+        "en": "Use a reusable water bottle.",
+        "fr": "Utilise une bouteille d'eau réutilisable.",
+        "section": "Protéger l’environnement"
+      },
+      {
+        "en": "We can help keep our planet clean.",
+        "fr": "Nous pouvons aider à garder notre planète propre.",
+        "section": "Protéger l’environnement"
+      },
+      {
+        "en": "The beach is near the ocean.",
+        "fr": "La plage est près de l'océan.",
+        "section": "Explorer les paysages"
+      },
+      {
+        "en": "The desert is very dry.",
+        "fr": "Le désert est très sec.",
+        "section": "Explorer les paysages"
+      },
+      {
+        "en": "There is a waterfall behind the rocks.",
+        "fr": "Il y a une chute d'eau derrière les rochers.",
+        "section": "Explorer les paysages"
+      },
+      {
+        "en": "The valley lies between mountains.",
+        "fr": "La vallée se trouve entre des montagnes.",
+        "section": "Explorer les paysages"
+      },
+      {
+        "en": "We see clouds above the hills.",
+        "fr": "Nous voyons des nuages au-dessus des collines.",
+        "section": "Explorer les paysages"
+      },
+      {
+        "en": "The island is surrounded by water.",
+        "fr": "L'île est entourée d'eau.",
+        "section": "Explorer les paysages"
+      },
+      {
+        "en": "The moon shines at night.",
+        "fr": "La lune brille la nuit.",
+        "section": "Explorer les paysages"
+      },
+      {
+        "en": "We can see stars in the sky.",
+        "fr": "Nous voyons des étoiles dans le ciel.",
+        "section": "Explorer les paysages"
+      },
+      {
+        "en": "The air is fresh in the morning.",
+        "fr": "L'air est frais le matin.",
+        "section": "Explorer les paysages"
+      },
+      {
+        "en": "Let us take care of nature.",
+        "fr": "Prenons soin de la nature.",
+        "section": "Explorer les paysages"
+      }
+    ]
+  },
+  {
+    "name": "Weather & Seasons — La météo et les saisons",
+    "items": [
+      {
+        "en": "The sky is clear today.",
+        "fr": "Le ciel est dégagé aujourd'hui.",
+        "section": "Observer la météo"
+      },
+      {
+        "en": "There are dark clouds in the sky.",
+        "fr": "Il y a des nuages sombres dans le ciel.",
+        "section": "Observer la météo"
+      },
+      {
+        "en": "It is raining outside.",
+        "fr": "Il pleut dehors.",
+        "section": "Observer la météo"
+      },
+      {
+        "en": "The wind is blowing hard.",
+        "fr": "Le vent souffle fort.",
+        "section": "Observer la météo"
+      },
+      {
+        "en": "The sun is shining brightly.",
+        "fr": "Le soleil brille intensément.",
+        "section": "Observer la météo"
+      },
+      {
+        "en": "There is fog this morning.",
+        "fr": "Il y a du brouillard ce matin.",
+        "section": "Observer la météo"
+      },
+      {
+        "en": "I can hear thunder.",
+        "fr": "J'entends le tonnerre.",
+        "section": "Observer la météo"
+      },
+      {
+        "en": "We can see lightning in the distance.",
+        "fr": "Nous voyons des éclairs au loin.",
+        "section": "Observer la météo"
+      },
+      {
+        "en": "A rainbow appears after the rain.",
+        "fr": "Un arc-en-ciel apparaît après la pluie.",
+        "section": "Observer la météo"
+      },
+      {
+        "en": "What is the weather like today?",
+        "fr": "Quel temps fait-il aujourd'hui ?",
+        "section": "Observer la météo"
+      },
+      {
+        "en": "It is warm this afternoon.",
+        "fr": "Il fait chaud cet après-midi.",
+        "section": "Température et prévisions"
+      },
+      {
+        "en": "The temperature is below zero.",
+        "fr": "La température est sous zéro.",
+        "section": "Température et prévisions"
+      },
+      {
+        "en": "It is freezing outside.",
+        "fr": "Il fait très froid dehors.",
+        "section": "Température et prévisions"
+      },
+      {
+        "en": "The forecast says it will rain.",
+        "fr": "Les prévisions annoncent de la pluie.",
+        "section": "Température et prévisions"
+      },
+      {
+        "en": "There may be a storm tonight.",
+        "fr": "Il pourrait y avoir un orage ce soir.",
+        "section": "Température et prévisions"
+      },
+      {
+        "en": "The snow is melting.",
+        "fr": "La neige fond.",
+        "section": "Température et prévisions"
+      },
+      {
+        "en": "The ground is slippery.",
+        "fr": "Le sol est glissant.",
+        "section": "Température et prévisions"
+      },
+      {
+        "en": "The air feels humid.",
+        "fr": "L'air semble humide.",
+        "section": "Température et prévisions"
+      },
+      {
+        "en": "It will be colder tomorrow.",
+        "fr": "Il fera plus froid demain.",
+        "section": "Température et prévisions"
+      },
+      {
+        "en": "Take your umbrella in case it rains.",
+        "fr": "Prends ton parapluie au cas où il pleuvrait.",
+        "section": "Température et prévisions"
+      },
+      {
+        "en": "Spring comes after winter.",
+        "fr": "Le printemps vient après l'hiver.",
+        "section": "Les quatre saisons"
+      },
+      {
+        "en": "Flowers bloom in spring.",
+        "fr": "Les fleurs fleurissent au printemps.",
+        "section": "Les quatre saisons"
+      },
+      {
+        "en": "The days get longer in summer.",
+        "fr": "Les journées deviennent plus longues en été.",
+        "section": "Les quatre saisons"
+      },
+      {
+        "en": "We swim in the lake in summer.",
+        "fr": "Nous nageons dans le lac en été.",
+        "section": "Les quatre saisons"
+      },
+      {
+        "en": "Autumn is another word for fall.",
+        "fr": "Autumn est un autre mot pour désigner l'automne.",
+        "section": "Les quatre saisons"
+      },
+      {
+        "en": "Leaves change color in the fall.",
+        "fr": "Les feuilles changent de couleur à l'automne.",
+        "section": "Les quatre saisons"
+      },
+      {
+        "en": "Winter is cold in Quebec.",
+        "fr": "L'hiver est froid au Québec.",
+        "section": "Les quatre saisons"
+      },
+      {
+        "en": "Snow covers the ground in winter.",
+        "fr": "La neige couvre le sol en hiver.",
+        "section": "Les quatre saisons"
+      },
+      {
+        "en": "We build a snowman after a snowfall.",
+        "fr": "Nous construisons un bonhomme de neige après une chute de neige.",
+        "section": "Les quatre saisons"
+      },
+      {
+        "en": "Which season do you like best?",
+        "fr": "Quelle saison préfères-tu ?",
+        "section": "Les quatre saisons"
+      }
+    ]
   }
 ]

@@ -2043,5 +2043,490 @@
     "src": "visual/custom/knee.svg",
     "source": "English Academy 6",
     "kind": "illustration"
+  },
+  "rain": {
+    "src": "visual/lexiarcade/rain.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "snow": {
+    "src": "visual/lexiarcade/snow.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "tree": {
+    "src": "visual/lexiarcade/tree.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "dog": {
+    "src": "visual/lexiarcade/dog.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "flower": {
+    "src": "visual/lexiarcade/flower.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "bird": {
+    "src": "visual/lexiarcade/bird.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "butterfly": {
+    "src": "visual/lexiarcade/butterfly.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "moon": {
+    "src": "visual/lexiarcade/moon.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "mountain": {
+    "src": "visual/lexiarcade/mountain.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "planet": {
+    "src": "visual/lexiarcade/planet.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "rabbit": {
+    "src": "visual/lexiarcade/rabbit.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "puppy": {
+    "src": "visual/icons/1F436.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "kitten": {
+    "src": "visual/icons/1F431.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "hamster": {
+    "src": "visual/icons/1F439.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "birds": {
+    "src": "visual/icons/1F426.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "feathers": {
+    "src": "visual/icons/1FAB6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "cow": {
+    "src": "visual/icons/1F404.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "horse": {
+    "src": "visual/icons/1F40E.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sheep": {
+    "src": "visual/icons/1F411.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "goat": {
+    "src": "visual/icons/1F410.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "pig": {
+    "src": "visual/icons/1F416.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "hen": {
+    "src": "visual/icons/1F414.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "duck": {
+    "src": "visual/icons/1F986.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "rooster": {
+    "src": "visual/icons/1F413.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "farmer": {
+    "src": "visual/icons/1F9D1-200D-1F33E.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bear": {
+    "src": "visual/icons/1F43B.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "fox": {
+    "src": "visual/icons/1F98A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "wolf": {
+    "src": "visual/icons/1F43A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "deer": {
+    "src": "visual/icons/1F98C.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "squirrel": {
+    "src": "visual/icons/1F43F.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "owl": {
+    "src": "visual/icons/1F989.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "eagle": {
+    "src": "visual/icons/1F985.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "wings": {
+    "src": "visual/icons/1FABD.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bee": {
+    "src": "visual/icons/1F41D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "frog": {
+    "src": "visual/icons/1F438.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "turtle": {
+    "src": "visual/icons/1F422.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "shell": {
+    "src": "visual/icons/1F41A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "snake": {
+    "src": "visual/icons/1F40D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "elephant": {
+    "src": "visual/icons/1F418.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "giraffe": {
+    "src": "visual/icons/1F992.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "zebra": {
+    "src": "visual/icons/1F993.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "lion": {
+    "src": "visual/icons/1F981.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "monkey": {
+    "src": "visual/icons/1F412.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "whale": {
+    "src": "visual/icons/1F40B.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "dolphin": {
+    "src": "visual/icons/1F42C.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "white": {
+    "src": "visual/icons/2B1C.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "trees": {
+    "src": "visual/icons/1F332.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "forest": {
+    "src": "visual/icons/1F332.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "flowers": {
+    "src": "visual/icons/1F490.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "leaves": {
+    "src": "visual/icons/1F343.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "plant": {
+    "src": "visual/icons/1FAB4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "seed": {
+    "src": "visual/icons/1F331.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "seeds": {
+    "src": "visual/icons/1F331.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "mountains": {
+    "src": "visual/icons/1F3D4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "rock": {
+    "src": "visual/icons/1FAA8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "rocks": {
+    "src": "visual/icons/1FAA8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "wind": {
+    "src": "visual/icons/1F32C.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "recycling": {
+    "src": "visual/icons/267B.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bags": {
+    "src": "visual/icons/1F6CD.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "litter": {
+    "src": "visual/icons/1F5D1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "beach": {
+    "src": "visual/icons/1F3D6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "desert": {
+    "src": "visual/icons/1F3DC.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "island": {
+    "src": "visual/icons/1F3DD.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "stars": {
+    "src": "visual/icons/1F31F.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "clouds": {
+    "src": "visual/icons/2601.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "fog": {
+    "src": "visual/icons/1F32B.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "lightning": {
+    "src": "visual/icons/26A1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "rainbow": {
+    "src": "visual/icons/1F308.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "freezing": {
+    "src": "visual/icons/1F976.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "storm": {
+    "src": "visual/icons/26C8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "snowman": {
+    "src": "visual/icons/2603.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "snowfall": {
+    "src": "visual/icons/1F328.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "spring": {
+    "src": "visual/icons/1F337.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "autumn": {
+    "src": "visual/icons/1F342.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "fall": {
+    "src": "visual/icons/1F342.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "cage": {
+    "src": "visual/custom/cage.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "tank": {
+    "src": "visual/custom/tank.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "grass": {
+    "src": "visual/custom/grass.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "fence": {
+    "src": "visual/custom/fence.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "barn": {
+    "src": "visual/custom/barn.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "field": {
+    "src": "visual/custom/field.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "pond": {
+    "src": "visual/custom/pond.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "lake": {
+    "src": "visual/custom/lake.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "stream": {
+    "src": "visual/custom/stream.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "waterfall": {
+    "src": "visual/custom/waterfall.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "valley": {
+    "src": "visual/custom/valley.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "hills": {
+    "src": "visual/custom/hills.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "soil": {
+    "src": "visual/custom/soil.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "roots": {
+    "src": "visual/custom/roots.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "stem": {
+    "src": "visual/custom/stem.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "petals": {
+    "src": "visual/custom/petals.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "branches": {
+    "src": "visual/custom/branches.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "ocean": {
+    "src": "visual/custom/ocean.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "thunder": {
+    "src": "visual/custom/thunder.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "sky": {
+    "src": "visual/custom/sky.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "melting": {
+    "src": "visual/custom/melting.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "forecast": {
+    "src": "visual/custom/forecast.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   }
 }

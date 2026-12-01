@@ -1,0 +1,33 @@
+# Observer la météo
+The sky is clear today. — Le ciel est dégagé aujourd'hui.
+There are dark clouds in the sky. — Il y a des nuages sombres dans le ciel.
+It is raining outside. — Il pleut dehors.
+The wind is blowing hard. — Le vent souffle fort.
+The sun is shining brightly. — Le soleil brille intensément.
+There is fog this morning. — Il y a du brouillard ce matin.
+I can hear thunder. — J'entends le tonnerre.
+We can see lightning in the distance. — Nous voyons des éclairs au loin.
+A rainbow appears after the rain. — Un arc-en-ciel apparaît après la pluie.
+What is the weather like today? — Quel temps fait-il aujourd'hui ?
+# Température et prévisions
+It is warm this afternoon. — Il fait chaud cet après-midi.
+The temperature is below zero. — La température est sous zéro.
+It is freezing outside. — Il fait très froid dehors.
+The forecast says it will rain. — Les prévisions annoncent de la pluie.
+There may be a storm tonight. — Il pourrait y avoir un orage ce soir.
+The snow is melting. — La neige fond.
+The ground is slippery. — Le sol est glissant.
+The air feels humid. — L'air semble humide.
+It will be colder tomorrow. — Il fera plus froid demain.
+Take your umbrella in case it rains. — Prends ton parapluie au cas où il pleuvrait.
+# Les quatre saisons
+Spring comes after winter. — Le printemps vient après l'hiver.
+Flowers bloom in spring. — Les fleurs fleurissent au printemps.
+The days get longer in summer. — Les journées deviennent plus longues en été.
+We swim in the lake in summer. — Nous nageons dans le lac en été.
+Autumn is another word for fall. — Autumn est un autre mot pour désigner l'automne.
+Leaves change color in the fall. — Les feuilles changent de couleur à l'automne.
+Winter is cold in Quebec. — L'hiver est froid au Québec.
+Snow covers the ground in winter. — La neige couvre le sol en hiver.
+We build a snowman after a snowfall. — Nous construisons un bonhomme de neige après une chute de neige.
+Which season do you like best? — Quelle saison préfères-tu ?

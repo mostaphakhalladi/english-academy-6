@@ -677,3 +677,165 @@ cover|To put something over a surface or protect it.|يغطي شيئًا أو ي
 tissue|Soft paper for wiping; also a group of cells in the body.|منديل ورقي؛ أو نسيج من خلايا الجسم.
 kinds|Different categories of things.|أنواع أو أصناف من الأشياء.
 helmet|A hard or protective covering worn on the head.|خوذة واقية تُلبس على الرأس.
+dog|A domesticated canine.|كلب أليف من الكلبيات.
+likes|Finds something pleasant.|يحب أو يستمتع بشيء.
+sleeps|Rests in a state of sleep.|ينام ويستريح.
+rabbit|A small mammal with long ears.|أرنب صغير ذو أذنين طويلتين.
+hamster|A small rodent often kept as a pet.|هامستر؛ قارض صغير أليف.
+cage|An enclosure with bars or mesh.|قفص ذو قضبان أو شبكة.
+swims|Moves through water.|يسبح في الماء.
+tank|A container for liquid or aquatic animals.|خزان للسائل أو حوض للأسماك.
+bird|An animal with feathers and a beak.|طائر له ريش ومنقار.
+feathers|Light structures covering a bird's body.|ريش يغطي جسم الطائر.
+puppy|A young dog.|جرو؛ كلب صغير.
+kitten|A young cat.|هريرة؛ قطة صغيرة.
+curious|Wanting to discover things.|فضولي يرغب في المعرفة.
+cow|An adult female bovine.|بقرة؛ أنثى الأبقار.
+eats|Consumes food.|يأكل الطعام.
+grass|Plants with narrow leaves often covering the ground.|عشب يغطي الأرض.
+horse|A large hoofed mammal often ridden by people.|حصان؛ حيوان كبير ذو حوافر.
+sheep|A farm animal with wool.|خروف؛ حيوان ذو صوف.
+thick|Having considerable thickness.|سميك؛ ذو سماكة كبيرة.
+goat|A hoofed animal often with horns.|ماعز ذو حوافر وقرون غالبًا.
+fence|A barrier enclosing an area.|سياج يحيط بمكان.
+pig|A farm animal with a broad snout.|خنزير ذو خطم عريض.
+mud|Wet earth mixed with water.|طين؛ تراب ممزوج بالماء.
+hen|An adult female chicken.|دجاجة بالغة.
+lays|Produces eggs or puts something down.|يبيض أو يضع شيئًا.
+duck|A water bird with a broad bill.|بطة؛ طائر مائي ذو منقار عريض.
+pond|A small body of still water.|بركة صغيرة من الماء الراكد.
+farmer|A person who grows crops or raises animals.|مزارع يزرع أو يربّي الحيوانات.
+feeds|Gives food to someone or an animal.|يطعم إنسانًا أو حيوانًا.
+barn|A farm building for crops or animals.|حظيرة أو مبنى لحفظ المحاصيل.
+field|An open area of land.|حقل أو أرض مفتوحة.
+rooster|An adult male chicken.|ديك؛ ذكر الدجاج.
+sings|Makes musical sounds with the voice.|يغنّي بصوته.
+bear|A large mammal with thick fur.|دبّ كبير ذو فراء كثيف.
+forest|A large area covered with trees.|غابة واسعة من الأشجار.
+fox|A wild canine with a bushy tail.|ثعلب بري ذو ذيل كثيف.
+tail|An extension at the rear of an animal's body.|ذيل في مؤخرة جسم الحيوان.
+wolf|A wild canine often living in packs.|ذئب بري يعيش غالبًا في جماعة.
+hunts|Pursues prey.|يصطاد ويطارد الفريسة.
+deer|A hoofed mammal often with antlers.|أيل ذو حوافر وقد يحمل قرونًا متشعبة.
+standing|Remaining upright on the feet.|واقف على قدميه.
+trees|Woody plants with trunks.|أشجار ذات جذوع خشبية.
+squirrel|A small rodent with a bushy tail.|سنجاب صغير ذو ذيل كثيف.
+climbs|Moves upward using limbs.|يتسلق إلى الأعلى.
+tree|A woody plant with a trunk and branches.|شجرة ذات جذع وأغصان.
+owl|A bird of prey often active at night.|بومة؛ طائر جارح ليلي غالبًا.
+eagle|A large bird of prey.|عقاب؛ طائر جارح كبير.
+powerful|Having great strength.|قوي ذو قدرة كبيرة.
+wings|Body parts used by many animals to fly.|أجنحة تُستخدم للطيران.
+butterfly|An insect with broad colorful wings.|فراشة ذات أجنحة ملونة.
+lands|Comes down onto a surface.|يهبط ويستقر على سطح.
+flower|The reproductive structure of a flowering plant.|زهرة؛ عضو التكاثر في النبات المزهر.
+bee|An insect that gathers nectar and pollen.|نحلة تجمع الرحيق واللقاح.
+collects|Gathers things together.|يجمع أشياء معًا.
+nectar|A sweet liquid produced by some flowers.|رحيق حلو تنتجه الأزهار.
+frog|An amphibian with strong hind legs.|ضفدع برمائي ذو ساقين خلفيتين قويتين.
+jumps|Pushes off the ground into the air.|يقفز من الأرض إلى الهواء.
+turtle|A reptile with a protective shell.|سلحفاة ذات درع واق.
+shell|A hard protective outer covering.|صدفة أو درع خارجي صلب.
+snake|A long reptile without legs.|ثعبان طويل بلا أرجل.
+elephant|A large mammal with a trunk.|فيل كبير له خرطوم.
+trunk|An elephant's long nose or a tree's main stem.|خرطوم الفيل أو جذع الشجرة.
+giraffe|A tall African mammal with a long neck.|زرافة طويلة العنق.
+zebra|An African animal with black and white stripes.|حمار وحشي بخطوط سوداء وبيضاء.
+white|The color of fresh snow.|أبيض؛ لون الثلج النقي.
+stripes|Long bands of contrasting color.|خطوط طويلة بألوان متباينة.
+lion|A large wild cat.|أسد؛ حيوان بري كبير.
+sharp|Having an edge or point that can cut or pierce.|حاد أو مدبب.
+monkey|A primate often able to climb trees.|قرد من الرئيسيات.
+whale|A large marine mammal breathing air.|حوت بحري يتنفس الهواء.
+breathes|Takes air in and out.|يتنفس الهواء.
+air|The mixture of gases around us.|هواء؛ خليط الغازات المحيطة بنا.
+dolphin|A marine mammal with a streamlined body.|دلفين بحري ذو جسم انسيابي.
+ocean|A vast body of salt water.|محيط واسع من المياه المالحة.
+through|From one side or part to another.|عبر شيء من جهة إلى أخرى.
+tall|Having a great height.|طويل أو مرتفع.
+grows|Increases in size or develops.|ينمو ويزداد حجمًا.
+leaves|Plant structures capturing light; also departs.|أوراق النبات؛ أو يغادر.
+flowers|Reproductive structures of flowering plants.|أزهار النباتات المزهرة.
+path|A route for walking or traveling.|مسار أو طريق للمشي.
+roots|Plant parts that anchor it and absorb water.|جذور تثبت النبات وتمتص الماء.
+ground|The surface of the earth.|سطح الأرض أو التربة.
+mountain|A large natural elevation of land.|جبل؛ ارتفاع طبيعي كبير.
+covered|Having something over its surface.|مغطّى بشيء.
+snow|Frozen water falling as flakes.|ثلج يتساقط على شكل رقائق.
+stream|A small flowing body of water.|جدول ماء صغير جار.
+flows|Moves continuously like a liquid.|يتدفق باستمرار مثل السائل.
+lake|A body of water surrounded by land.|بحيرة تحيط بها اليابسة.
+rock|A solid natural mass of minerals.|صخرة صلبة من المعادن.
+soil|Earth's upper layer where plants grow.|تربة تنمو فيها النباتات.
+rain|Water falling from clouds in drops.|مطر؛ قطرات ماء من السحب.
+birds|Animals with feathers and beaks.|طيور ذات ريش ومناقير.
+seed|A plant structure that can grow into a new plant.|بذرة تنمو منها نبتة جديدة.
+stem|The stalk supporting a plant's leaves or flowers.|ساق تدعم أوراق النبات وأزهاره.
+supports|Holds something up or helps it.|يسند أو يدعم شيئًا.
+petals|Often colorful parts around a flower's center.|بتلات ملونة حول مركز الزهرة.
+plant|A living organism typically using sunlight; also to put a plant in soil.|نبات؛ أو يغرس نباتًا.
+seeds|Structures from which plants can grow.|بذور تنمو منها نباتات جديدة.
+produces|Makes or creates something.|ينتج أو يصنع شيئًا.
+branches|Woody parts growing from a tree trunk.|أغصان تنمو من جذع الشجرة.
+wind|Moving air.|رياح؛ هواء متحرك.
+shade|An area protected from direct sunlight.|ظل يحمي من أشعة الشمس.
+spring|The season between winter and summer; also a coiled device.|الربيع؛ أو نابض.
+recycling|Processing materials so they can be used again.|إعادة تدوير المواد المستعملة.
+reuse|Use something again rather than discard it.|يعيد استخدام الشيء بدل رميه.
+bags|Flexible containers for carrying things.|أكياس أو حقائب لحمل الأشياء.
+waste|Use carelessly; also discarded material.|يهدر؛ أو نفايات.
+pick|Select or lift something; pick up means collect.|يختار أو يقطف أو يلتقط.
+litter|Waste left in public places.|نفايات متروكة في الأماكن العامة.
+plastic|A material made of polymers that can be shaped.|بلاستيك قابل للتشكيل.
+pollute|Make the environment dirty or harmful.|يلوّث البيئة بمواد ضارة.
+rivers|Natural flowing bodies of water.|أنهار؛ مجاري مياه طبيعية.
+safe|Protected from harm.|آمن ومحمي من الضرر.
+habitat|The natural home of an organism.|موطن طبيعي لكائن حي.
+reusable|Able to be used more than once.|قابل لإعادة الاستخدام.
+planet|A large celestial body orbiting a star.|كوكب يدور حول نجم.
+beach|Land of sand or stones beside water.|شاطئ رملي أو حصوي.
+desert|A region with very little precipitation.|صحراء قليلة الأمطار.
+waterfall|Water falling from a height in a stream.|شلال يسقط من مكان مرتفع.
+rocks|Solid natural masses of minerals.|صخور صلبة من المعادن.
+valley|Low land between hills or mountains.|واد بين التلال أو الجبال.
+lies|Is located somewhere; also tells an untruth.|يقع في مكان؛ أو يكذب.
+mountains|Large natural elevations of land.|جبال؛ ارتفاعات طبيعية كبيرة.
+clouds|Visible groups of water droplets or ice crystals in the sky.|سحب من قطرات الماء أو بلورات الثلج.
+hills|Rounded elevations of land.|تلال؛ ارتفاعات مستديرة.
+island|Land completely surrounded by water.|جزيرة يحيط بها الماء.
+surrounded|Having something on all sides.|محاط بشيء من جميع الجهات.
+moon|Earth's natural satellite.|القمر؛ تابع الأرض الطبيعي.
+shines|Gives off or reflects light.|يضيء أو يعكس الضوء.
+stars|Celestial bodies that produce light.|نجوم تنتج الضوء.
+sky|The region seen above Earth's surface.|سماء فوق سطح الأرض.
+nature|The physical world and living things.|الطبيعة والكائنات الحية.
+dark|Having little light or a deep color.|مظلم أو داكن اللون.
+blowing|Moving air, as wind does.|هبوب الهواء أو نفخه.
+shining|Giving off or reflecting light.|لامع أو مضيء.
+brightly|With much light or brightness.|بسطوع شديد.
+fog|Tiny water droplets suspended near the ground.|ضباب من قطرات الماء قرب الأرض.
+thunder|The sound caused by lightning.|رعد؛ صوت البرق.
+lightning|A sudden electrical discharge in the atmosphere.|برق؛ تفريغ كهربائي في الجو.
+distance|The space between two points.|مسافة بين نقطتين.
+rainbow|A band of colors formed by light in water droplets.|قوس قزح من الضوء وقطرات الماء.
+appears|Becomes visible or seems to be.|يظهر أو يبدو.
+below|At a lower position or value.|أسفل شيء أو أقل منه.
+zero|The number representing no quantity.|صفر؛ انعدام الكمية.
+freezing|Very cold or changing into ice.|شديد البرودة أو يتجمد.
+forecast|A prediction about future conditions.|توقع للظروف المستقبلية.
+says|Expresses something in words.|يقول شيئًا بالكلمات.
+storm|Severe weather with wind, rain or thunder.|عاصفة مع رياح أو مطر أو رعد.
+melting|Changing from solid to liquid.|انصهار من صلب إلى سائل.
+slippery|Difficult to stand on without sliding.|زلق يصعب الثبات عليه.
+feels|Experiences a sensation or seems a certain way.|يشعر أو يبدو على حال معينة.
+humid|Containing much moisture in the air.|رطب؛ هواء غني ببخار الماء.
+colder|Having a lower temperature.|أبرد؛ درجة حرارة أقل.
+comes|Moves toward a place or happens.|يأتي إلى مكان أو يحدث.
+bloom|Produce flowers or open into flower.|يزهر أو تتفتح أزهاره.
+longer|Having greater length or duration.|أطول في المسافة أو المدة.
+autumn|The season between summer and winter.|الخريف بين الصيف والشتاء.
+fall|Autumn; also move downward.|الخريف؛ أو يسقط.
+build|Make something by joining parts or materials.|يبني شيئًا بجمع المواد.
+snowman|A figure shaped like a person made of snow.|رجل ثلج مصنوع على شكل إنسان.
+snowfall|Snow falling from the sky or its amount.|تساقط الثلوج أو كميتها.
+season|A period of the year distinguished by climate.|فصل من فصول السنة.

@@ -676,3 +676,165 @@ cover|Placer quelque chose par-dessus une surface ou la protéger.
 tissue|Papier doux pour s'essuyer ; aussi ensemble de cellules.
 kinds|Catégories différentes d'éléments.
 helmet|Protection rigide ou renforcée portée sur la tête.
+dog|Canidé domestique.
+likes|Éprouve du plaisir ou de l'affection.
+sleeps|Se repose dans un état de sommeil.
+rabbit|Petit mammifère aux longues oreilles.
+hamster|Petit rongeur parfois domestique.
+cage|Enceinte fermée par des barreaux.
+swims|Se déplace dans l'eau.
+tank|Récipient contenant un liquide ou des poissons.
+bird|Animal muni de plumes et d'un bec.
+feathers|Structures légères couvrant le corps des oiseaux.
+puppy|Jeune chien.
+kitten|Jeune chat.
+curious|Qui souhaite découvrir ou comprendre.
+cow|Femelle adulte des bovins.
+eats|Consomme des aliments.
+grass|Plante à feuilles étroites couvrant souvent le sol.
+horse|Grand mammifère à sabots utilisé notamment comme monture.
+sheep|Animal d'élevage au pelage laineux.
+thick|Qui présente une grande épaisseur.
+goat|Animal à sabots souvent muni de cornes.
+fence|Barrière qui délimite un espace.
+pig|Animal d'élevage au groin large.
+mud|Mélange de terre et d'eau.
+hen|Femelle adulte du poulet.
+lays|Produit des œufs ou dépose un objet.
+duck|Oiseau aquatique au bec large.
+pond|Petite étendue d'eau stagnante.
+farmer|Personne qui cultive la terre ou élève des animaux.
+feeds|Donne de la nourriture.
+barn|Bâtiment agricole de stockage ou d'élevage.
+field|Terrain ouvert ou cultivé.
+rooster|Mâle adulte du poulet.
+sings|Produit des sons musicaux avec la voix.
+bear|Grand mammifère au pelage épais.
+forest|Vaste étendue couverte d'arbres.
+fox|Canidé sauvage à la queue touffue.
+tail|Prolongement à l'arrière du corps d'un animal.
+wolf|Canidé sauvage vivant souvent en groupe.
+hunts|Poursuit des proies pour les capturer.
+deer|Mammifère à sabots portant parfois des bois.
+standing|Qui se tient sur ses pieds.
+trees|Plantes ligneuses munies d'un tronc.
+squirrel|Petit rongeur souvent à queue touffue.
+climbs|Se déplace vers le haut en utilisant ses membres.
+tree|Plante ligneuse munie d'un tronc et de branches.
+owl|Oiseau de proie souvent nocturne aux grands yeux.
+eagle|Grand oiseau de proie.
+powerful|Qui possède une grande force.
+wings|Parties du corps permettant notamment le vol.
+butterfly|Insecte aux ailes larges souvent colorées.
+lands|Descend et se pose sur une surface.
+flower|Organe reproducteur d'une plante à fleurs.
+bee|Insecte qui récolte nectar et pollen.
+collects|Rassemble des éléments.
+nectar|Liquide sucré produit par certaines fleurs.
+frog|Amphibien aux pattes arrière puissantes.
+jumps|Quitte le sol en se propulsant.
+turtle|Reptile muni d'une carapace protectrice.
+shell|Enveloppe extérieure dure qui protège.
+snake|Reptile allongé dépourvu de pattes.
+elephant|Grand mammifère muni d'une trompe.
+trunk|Nez allongé de l'éléphant ou tige principale de l'arbre.
+giraffe|Grand mammifère africain au long cou.
+zebra|Animal africain aux rayures noires et blanches.
+white|Couleur de la neige fraîche.
+stripes|Bandes allongées de couleurs contrastées.
+lion|Grand félin sauvage.
+sharp|Muni d'une pointe ou d'un bord coupant.
+monkey|Animal de l'ordre des primates.
+whale|Grand mammifère marin respirant de l'air.
+breathes|Fait entrer et sortir l'air de son corps.
+air|Mélange de gaz qui nous entoure.
+dolphin|Mammifère marin au corps profilé.
+ocean|Vaste étendue d'eau salée.
+through|D'un côté ou d'une partie à l'autre.
+tall|Qui présente une grande hauteur.
+grows|Augmente de taille ou se développe.
+leaves|Parties végétales captant la lumière ; signifie aussi s'en va.
+flowers|Organes reproducteurs des plantes à fleurs.
+path|Voie destinée au déplacement.
+roots|Parties d'une plante qui l'ancrent et absorbent l'eau.
+ground|Surface de la terre.
+mountain|Grande élévation naturelle du terrain.
+covered|Qui porte quelque chose sur sa surface.
+snow|Eau gelée qui tombe en flocons.
+stream|Petit cours d'eau.
+flows|Se déplace continuellement comme un liquide.
+lake|Étendue d'eau entourée de terre.
+rock|Masse naturelle solide de minéraux.
+soil|Couche superficielle de la terre où poussent les plantes.
+rain|Eau qui tombe des nuages en gouttes.
+birds|Animaux munis de plumes et d'un bec.
+seed|Structure permettant de former une nouvelle plante.
+stem|Partie d'une plante soutenant ses feuilles ou fleurs.
+supports|Maintient en place ou apporte une aide.
+petals|Parties souvent colorées autour du centre d'une fleur.
+plant|Organisme vivant utilisant généralement la lumière ; aussi mettre en terre.
+seeds|Structures permettant de former de nouvelles plantes.
+produces|Fabrique ou crée quelque chose.
+branches|Parties ligneuses issues du tronc d'un arbre.
+wind|Air en mouvement.
+shade|Endroit protégé de la lumière directe du soleil.
+spring|Saison entre hiver et été ; aussi dispositif élastique.
+recycling|Transformation de matières usagées pour les réutiliser.
+reuse|Utiliser une nouvelle fois au lieu de jeter.
+bags|Contenants souples servant au transport.
+waste|Utiliser sans précaution ; aussi matières jetées.
+pick|Choisir ou soulever selon le contexte.
+litter|Déchets laissés dans les lieux publics.
+plastic|Matière composée de polymères et pouvant être façonnée.
+pollute|Rendre un milieu sale ou nocif.
+rivers|Cours d'eau naturels.
+safe|Protégé d'un danger.
+habitat|Milieu naturel où vit un organisme.
+reusable|Qui peut être utilisé plusieurs fois.
+planet|Grand corps céleste en orbite autour d'une étoile.
+beach|Terrain de sable ou de galets au bord de l'eau.
+desert|Région où les précipitations sont très faibles.
+waterfall|Eau qui tombe d'une hauteur dans un cours d'eau.
+rocks|Masses naturelles solides de minéraux.
+valley|Terrain bas entre collines ou montagnes.
+lies|Est situé quelque part ; aussi dit un mensonge.
+mountains|Grandes élévations naturelles du terrain.
+clouds|Ensembles visibles de gouttelettes ou cristaux de glace dans le ciel.
+hills|Élévations arrondies du terrain.
+island|Terre entièrement entourée d'eau.
+surrounded|Qui a quelque chose de tous les côtés.
+moon|Satellite naturel de la Terre.
+shines|Émet ou réfléchit de la lumière.
+stars|Astres qui produisent de la lumière.
+sky|Espace visible au-dessus de la surface terrestre.
+nature|Ensemble du monde physique et des êtres vivants.
+dark|Qui reçoit peu de lumière ou dont la couleur est foncée.
+blowing|Qui se déplace comme le vent ou projette de l'air.
+shining|Qui émet ou réfléchit de la lumière.
+brightly|Avec beaucoup de luminosité ou d'éclat.
+fog|Nuage de fines gouttelettes près du sol.
+thunder|Bruit produit par la foudre.
+lightning|Décharge électrique soudaine dans l'atmosphère.
+distance|Espace entre deux points.
+rainbow|Bande de couleurs formée par la lumière dans des gouttes d'eau.
+appears|Devient visible ou semble être.
+below|À une position ou valeur inférieure.
+zero|Nombre représentant une quantité nulle.
+freezing|Très froid ou qui se transforme en glace.
+forecast|Estimation des conditions à venir.
+says|Exprime quelque chose par des mots.
+storm|Phénomène météo violent avec vent, pluie ou tonnerre.
+melting|Qui passe de l'état solide à l'état liquide.
+slippery|Sur lequel il est difficile de tenir sans glisser.
+feels|Éprouve une sensation ou donne une impression.
+humid|Dont l'air contient beaucoup de vapeur d'eau.
+colder|Dont la température est inférieure.
+comes|Se déplace vers un lieu ou survient.
+bloom|Produire ou ouvrir des fleurs.
+longer|Dont la longueur ou la durée est supérieure.
+autumn|Saison entre été et hiver.
+fall|Saison d'automne ; aussi se déplacer vers le bas.
+build|Fabriquer en assemblant des matériaux.
+snowman|Figure humaine fabriquée avec de la neige.
+snowfall|Neige qui tombe du ciel ou quantité tombée.
+season|Période de l'année caractérisée par des conditions climatiques.

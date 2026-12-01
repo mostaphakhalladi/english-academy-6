@@ -44,40 +44,45 @@
     "ar": "لك؛ خاصتك.",
     "fr": "Déterminant qui indique que quelque chose appartient à la personne à qui l’on parle."
   },
-  "what": {
-    "en": "Asks about a thing or an action.",
-    "ar": "ماذا؟ أو ما؟",
-    "fr": "Mot interrogatif employé pour demander une information sur une chose ou une action."
-  },
-  "have": {
-    "en": "To own or possess something; also a helping verb.",
-    "ar": "يملك أو لديه؛ ويأتي فعلًا مساعدًا.",
-    "fr": "Exprime la possession ; sert aussi d’auxiliaire."
-  },
-  "this": {
-    "en": "A thing or person near us.",
-    "ar": "هذا أو هذه.",
-    "fr": "Désigne une personne ou une chose proche."
-  },
   "we": {
     "en": "The speaker and at least one other person.",
     "ar": "ضمير يدل على المتكلم ومعه شخص أو أكثر؛ نحن.",
     "fr": "Pronom désignant la personne qui parle et une ou plusieurs autres personnes."
-  },
-  "do": {
-    "en": "To perform an action; also helps make questions.",
-    "ar": "يفعل؛ ويُستعمل لصياغة الأسئلة.",
-    "fr": "Exprime l’action de faire ; sert aussi à construire des questions et des négations."
   },
   "in": {
     "en": "Inside a place or thing.",
     "ar": "في؛ داخل.",
     "fr": "Indique qu’une chose se trouve à l’intérieur d’un lieu ou d’un objet."
   },
+  "what": {
+    "en": "Asks about a thing or an action.",
+    "ar": "ماذا؟ أو ما؟",
+    "fr": "Mot interrogatif employé pour demander une information sur une chose ou une action."
+  },
+  "this": {
+    "en": "A thing or person near us.",
+    "ar": "هذا أو هذه.",
+    "fr": "Désigne une personne ou une chose proche."
+  },
+  "do": {
+    "en": "To perform an action; also helps make questions.",
+    "ar": "يفعل؛ ويُستعمل لصياغة الأسئلة.",
+    "fr": "Exprime l’action de faire ; sert aussi à construire des questions et des négations."
+  },
+  "have": {
+    "en": "To own or possess something; also a helping verb.",
+    "ar": "يملك أو لديه؛ ويأتي فعلًا مساعدًا.",
+    "fr": "Exprime la possession ; sert aussi d’auxiliaire."
+  },
   "it": {
     "en": "A thing, animal, idea, or situation.",
     "ar": "هو أو هي لغير العاقل؛ شيء أو حالة.",
     "fr": "Pronom désignant une chose, un animal ou une situation."
+  },
+  "are": {
+    "en": "A form of be used with you, we, and they.",
+    "ar": "صيغة من فعل الكينونة مع أنت ونحن وهم.",
+    "fr": "Forme du verbe être utilisée au présent avec you, we et they."
   },
   "i'm": {
     "en": "Short for I am.",
@@ -89,20 +94,15 @@
     "ar": "إيّاي؛ ضمير المفعول للمتكلم.",
     "fr": "Pronom désignant la personne qui parle lorsqu’elle reçoit une action."
   },
-  "are": {
-    "en": "A form of be used with you, we, and they.",
-    "ar": "صيغة من فعل الكينونة مع أنت ونحن وهم.",
-    "fr": "Forme du verbe être utilisée au présent avec you, we et they."
+  "on": {
+    "en": "On the surface of something.",
+    "ar": "حرف يدل غالبًا على وجود شيء فوق سطح شيء آخر.",
+    "fr": "Indique notamment qu’une chose se trouve sur une surface."
   },
   "answer": {
     "en": "A reply to a question; also to reply.",
     "ar": "إجابة؛ يجيب.",
     "fr": "Réponse donnée à une question ; signifie également répondre."
-  },
-  "on": {
-    "en": "On the surface of something.",
-    "ar": "حرف يدل غالبًا على وجود شيء فوق سطح شيء آخر.",
-    "fr": "Indique notamment qu’une chose se trouve sur une surface."
   },
   "for": {
     "en": "Shows purpose, recipient, or length of time.",
@@ -139,15 +139,15 @@
     "ar": "يحتاج.",
     "fr": "Avoir besoin de quelque chose de nécessaire."
   },
-  "don't": {
-    "en": "Short for do not.",
-    "ar": "اختصار do not؛ لا تفعل.",
-    "fr": "Contraction de do not, utilisée pour une négation."
-  },
   "like": {
     "en": "To enjoy something; also means similar to.",
     "ar": "يحب؛ وقد تعني مثل.",
     "fr": "Apprécier quelque chose ; peut aussi exprimer une ressemblance."
+  },
+  "don't": {
+    "en": "Short for do not.",
+    "ar": "اختصار do not؛ لا تفعل.",
+    "fr": "Contraction de do not, utilisée pour une négation."
   },
   "time": {
     "en": "When something happens or how long it lasts.",
@@ -169,6 +169,11 @@
     "ar": "أداة استفهام تُستخدم للسؤال عن الطريقة أو الحال.",
     "fr": "Mot interrogatif employé pour demander une manière ou une façon."
   },
+  "our": {
+    "en": "Belonging to us.",
+    "ar": "لنا؛ خاصتنا.",
+    "fr": "Déterminant qui indique une appartenance à nous."
+  },
   "good": {
     "en": "Nice, useful, or of high quality.",
     "ar": "جيد؛ حسن.",
@@ -189,15 +194,15 @@
     "ar": "فعل؛ صيغة الماضي.",
     "fr": "Forme passée de do ; auxiliaire des questions et négations au passé."
   },
-  "our": {
-    "en": "Belonging to us.",
-    "ar": "لنا؛ خاصتنا.",
-    "fr": "Déterminant qui indique une appartenance à nous."
-  },
   "write": {
     "en": "To make words using a pen, pencil, or keyboard.",
     "ar": "يكتب؛ يرسم الحروف والكلمات بالقلم أو لوحة المفاتيح.",
     "fr": "Produire des mots ou des signes à la main ou au clavier."
+  },
+  "not": {
+    "en": "Makes a word or sentence negative.",
+    "ar": "لا؛ ليس.",
+    "fr": "Mot servant à rendre une phrase ou une expression négative."
   },
   "work": {
     "en": "To do a task; also a job or activity.",
@@ -208,11 +213,6 @@
     "en": "To move from one place to another.",
     "ar": "ينتقل من مكان إلى مكان آخر؛ يذهب.",
     "fr": "Se déplacer vers un autre endroit."
-  },
-  "not": {
-    "en": "Makes a word or sentence negative.",
-    "ar": "لا؛ ليس.",
-    "fr": "Mot servant à rendre une phrase ou une expression négative."
   },
   "before": {
     "en": "Earlier than something else.",
@@ -234,10 +234,25 @@
     "ar": "مجموعة كلمات تعبّر عن فكرة تامة؛ جملة.",
     "fr": "Ensemble de mots exprimant une idée complète."
   },
+  "take": {
+    "en": "To pick up, carry, or accept something.",
+    "ar": "يمسك شيئًا أو يحمله أو يقبله؛ يأخذ.",
+    "fr": "Saisir, emporter ou accepter quelque chose."
+  },
   "about": {
     "en": "On the subject of something; approximately.",
     "ar": "عن؛ حوالي.",
     "fr": "Indique le sujet d’une discussion ou une quantité approximative."
+  },
+  "and": {
+    "en": "Joins two words or ideas.",
+    "ar": "و؛ حرف عطف.",
+    "fr": "Mot qui relie deux idées ou éléments."
+  },
+  "help": {
+    "en": "To make something easier for someone.",
+    "ar": "يساعد؛ مساعدة.",
+    "fr": "Faciliter une tâche à quelqu’un ; apporter du soutien."
   },
   "question": {
     "en": "Something you ask to get information.",
@@ -254,25 +269,25 @@
     "ar": "أداة نكرة قبل صوت متحرك.",
     "fr": "Article indéfini utilisé devant un son de voyelle."
   },
-  "and": {
-    "en": "Joins two words or ideas.",
-    "ar": "و؛ حرف عطف.",
-    "fr": "Mot qui relie deux idées ou éléments."
-  },
   "class": {
     "en": "A group of students or a lesson.",
     "ar": "صف؛ أو حصة دراسية.",
     "fr": "Groupe d’élèves ou période d’enseignement."
   },
-  "help": {
-    "en": "To make something easier for someone.",
-    "ar": "يساعد؛ مساعدة.",
-    "fr": "Faciliter une tâche à quelqu’un ; apporter du soutien."
-  },
   "get": {
     "en": "To receive, obtain, or become something.",
     "ar": "يحصل على؛ يصبح.",
     "fr": "Obtenir quelque chose, recevoir ou devenir."
+  },
+  "be": {
+    "en": "To exist or have a state or quality.",
+    "ar": "يكون؛ يدل على وجود أو حالة.",
+    "fr": "Verbe qui exprime l’existence, l’identité ou un état."
+  },
+  "has": {
+    "en": "Have with he, she, or it.",
+    "ar": "لديه أو لديها؛ صيغة المفرد.",
+    "fr": "Forme de have au présent avec he, she ou it."
   },
   "home": {
     "en": "The place where you live or feel you belong.",
@@ -284,15 +299,15 @@
     "ar": "يستمع.",
     "fr": "Prêter attention à un son ou à une personne qui parle."
   },
-  "take": {
-    "en": "To pick up, carry, or accept something.",
-    "ar": "يمسك شيئًا أو يحمله أو يقبله؛ يأخذ.",
-    "fr": "Saisir, emporter ou accepter quelque chose."
-  },
   "that's": {
     "en": "Short for that is or that has.",
     "ar": "اختصار that is أو that has.",
     "fr": "Contraction de that is ou that has."
+  },
+  "after": {
+    "en": "Later than something else.",
+    "ar": "يدل على أن حدثًا يقع في وقت لاحق لحدث آخر.",
+    "fr": "Indique qu’un événement arrive plus tard qu’un autre."
   },
   "i'll": {
     "en": "Short for I will.",
@@ -304,25 +319,25 @@
     "ar": "يصنع؛ يجعل.",
     "fr": "Fabriquer, créer ou provoquer quelque chose."
   },
+  "up": {
+    "en": "Toward a higher place.",
+    "ar": "إلى الأعلى.",
+    "fr": "Indique un mouvement ou une direction vers le haut."
+  },
+  "water": {
+    "en": "A clear liquid needed by living things.",
+    "ar": "ماء؛ سائل ضروري للحياة.",
+    "fr": "Liquide transparent essentiel à la vie."
+  },
   "where": {
     "en": "Asks about a place.",
     "ar": "أداة استفهام تُستخدم للسؤال عن المكان.",
     "fr": "Mot interrogatif employé pour demander un lieu."
   },
-  "be": {
-    "en": "To exist or have a state or quality.",
-    "ar": "يكون؛ يدل على وجود أو حالة.",
-    "fr": "Verbe qui exprime l’existence, l’identité ou un état."
-  },
   "does": {
     "en": "Do with he, she, or it.",
     "ar": "يفعل؛ صيغة المفرد.",
     "fr": "Forme de do au présent avec he, she ou it."
-  },
-  "up": {
-    "en": "Toward a higher place.",
-    "ar": "إلى الأعلى.",
-    "fr": "Indique un mouvement ou une direction vers le haut."
   },
   "want": {
     "en": "To wish to have or do something.",
@@ -349,6 +364,11 @@
     "ar": "هؤلاء أو هذه الأشياء.",
     "fr": "Désigne plusieurs personnes ou choses proches."
   },
+  "when": {
+    "en": "Asks about a time.",
+    "ar": "أداة استفهام تُستخدم للسؤال عن الوقت.",
+    "fr": "Mot interrogatif employé pour demander un moment."
+  },
   "who": {
     "en": "Asks about a person.",
     "ar": "أداة استفهام تُستخدم للسؤال عن شخص.",
@@ -358,16 +378,6 @@
     "en": "A tool with graphite used to write or draw.",
     "ar": "قلم رصاص للكتابة أو الرسم.",
     "fr": "Instrument muni d’une mine de graphite pour écrire ou dessiner."
-  },
-  "when": {
-    "en": "Asks about a time.",
-    "ar": "أداة استفهام تُستخدم للسؤال عن الوقت.",
-    "fr": "Mot interrogatif employé pour demander un moment."
-  },
-  "after": {
-    "en": "Later than something else.",
-    "ar": "يدل على أن حدثًا يقع في وقت لاحق لحدث آخر.",
-    "fr": "Indique qu’un événement arrive plus tard qu’un autre."
   },
   "am": {
     "en": "A form of be used with I.",
@@ -393,6 +403,11 @@
     "en": "An activity that checks knowledge or ability.",
     "ar": "اختبار؛ امتحان.",
     "fr": "Activité qui permet de vérifier des connaissances ou des capacités."
+  },
+  "which": {
+    "en": "Asks someone to choose.",
+    "ar": "أداة استفهام تُستخدم للاختيار بين عدة أشياء.",
+    "fr": "Mot interrogatif qui sert à demander un choix."
   },
   "would": {
     "en": "Used for polite requests or imagined situations.",
@@ -424,16 +439,6 @@
     "ar": "يتكلم.",
     "fr": "Utiliser sa voix pour prononcer des mots."
   },
-  "water": {
-    "en": "A clear liquid needed by living things.",
-    "ar": "ماء؛ سائل ضروري للحياة.",
-    "fr": "Liquide transparent essentiel à la vie."
-  },
-  "which": {
-    "en": "Asks someone to choose.",
-    "ar": "أداة استفهام تُستخدم للاختيار بين عدة أشياء.",
-    "fr": "Mot interrogatif qui sert à demander un choix."
-  },
   "could": {
     "en": "Past ability, possibility, or a polite request.",
     "ar": "استطاع؛ أو يمكن؛ أو طلب مهذب.",
@@ -464,11 +469,6 @@
     "ar": "اختصار you are؛ أنت.",
     "fr": "Contraction de you are."
   },
-  "has": {
-    "en": "Have with he, she, or it.",
-    "ar": "لديه أو لديها؛ صيغة المفرد.",
-    "fr": "Forme de have au présent avec he, she ou it."
-  },
   "open": {
     "en": "To make a space accessible; not closed.",
     "ar": "يفتح؛ مفتوح.",
@@ -498,6 +498,11 @@
     "en": "Shows where something begins or comes.",
     "ar": "حرف يدل على الأصل أو نقطة الانطلاق؛ من.",
     "fr": "Indique une origine, un point de départ."
+  },
+  "hear": {
+    "en": "To notice sound with your ears.",
+    "ar": "يدرك الأصوات بواسطة الأذن؛ يسمع.",
+    "fr": "Percevoir un son à l’aide des oreilles."
   },
   "idea": {
     "en": "A thought, suggestion, or plan.",
@@ -584,6 +589,11 @@
     "ar": "اختصار what is أو what has؛ ما؟",
     "fr": "Contraction de what is ou what has."
   },
+  "beside": {
+    "en": "Next to someone or something.",
+    "ar": "بجانب شخص أو شيء.",
+    "fr": "À proximité immédiate de quelqu'un ou de quelque chose."
+  },
   "board": {
     "en": "A large surface used to write in class.",
     "ar": "سبورة؛ سطح للكتابة في الصف.",
@@ -608,11 +618,6 @@
     "en": "Things that people or animals eat.",
     "ar": "مواد يأكلها الإنسان أو الحيوان للحصول على الغذاء.",
     "fr": "Ce que les êtres vivants mangent pour se nourrir."
-  },
-  "hear": {
-    "en": "To notice sound with your ears.",
-    "ar": "يدرك الأصوات بواسطة الأذن؛ يسمع.",
-    "fr": "Percevoir un son à l’aide des oreilles."
   },
   "learn": {
     "en": "To gain knowledge or a skill.",
@@ -639,10 +644,20 @@
     "ar": "لذلك؛ وقد تعني جدًا.",
     "fr": "Mot qui introduit une conséquence ; peut aussi renforcer un adjectif."
   },
+  "teeth": {
+    "en": "Hard structures in the mouth used to bite and chew.",
+    "ar": "أسنان.",
+    "fr": "Structures dures de la bouche utilisées pour couper et mâcher les aliments."
+  },
   "we're": {
     "en": "Short for we are.",
     "ar": "اختصار we are؛ نحن.",
     "fr": "Contraction de we are."
+  },
+  "will": {
+    "en": "Used to talk about the future.",
+    "ar": "سوف؛ للمستقبل.",
+    "fr": "Auxiliaire souvent utilisé pour parler d’une action future."
   },
   "birthday": {
     "en": "The anniversary of the day you were born.",
@@ -658,6 +673,16 @@
     "en": "An outer piece of clothing that keeps you warm.",
     "ar": "لباس يُرتدى فوق الملابس للحماية من البرد؛ معطف.",
     "fr": "Vêtement que l’on porte par-dessus d’autres vêtements pour se protéger."
+  },
+  "cold": {
+    "en": "Having a low temperature.",
+    "ar": "درجة حرارته منخفضة؛ بارد.",
+    "fr": "Qui a une température basse."
+  },
+  "color": {
+    "en": "The appearance of something such as red or blue.",
+    "ar": "صفة بصرية للشيء، مثل الأحمر أو الأزرق؛ لون.",
+    "fr": "Aspect visuel d’un objet, tel que le rouge, le bleu ou le vert."
   },
   "didn't": {
     "en": "Short for did not.",
@@ -684,6 +709,11 @@
     "ar": "حرف عطف يدل على الاختيار بين احتمالين أو أكثر.",
     "fr": "Mot qui présente un choix entre plusieurs possibilités."
   },
+  "paper": {
+    "en": "Thin material for writing or drawing.",
+    "ar": "مادة رقيقة تُستخدم للكتابة والرسم والطباعة؛ ورق.",
+    "fr": "Matière mince utilisée pour écrire, dessiner ou imprimer."
+  },
   "repeat": {
     "en": "To say or do something again.",
     "ar": "يقول أو يفعل شيئًا مرة أخرى؛ يكرر.",
@@ -699,40 +729,50 @@
     "ar": "أحذية.",
     "fr": "Objets que l’on porte aux pieds pour les protéger."
   },
-  "teeth": {
-    "en": "Hard structures in the mouth used to bite and chew.",
-    "ar": "أسنان.",
-    "fr": "Structures dures de la bouche utilisées pour couper et mâcher les aliments."
+  "sofa": {
+    "en": "A comfortable seat for several people.",
+    "ar": "أريكة؛ مقعد مريح لعدة أشخاص.",
+    "fr": "Siège confortable pour plusieurs personnes."
+  },
+  "summer": {
+    "en": "The warmest season of the year in many places.",
+    "ar": "الصيف؛ فصل حار من فصول السنة.",
+    "fr": "Saison généralement la plus chaude de l'année."
+  },
+  "us": {
+    "en": "The speaker and others, receiving an action.",
+    "ar": "إيّانا؛ نحن في موقع المفعول.",
+    "fr": "Pronom complément désignant la personne qui parle et d’autres personnes."
+  },
+  "walk": {
+    "en": "To move on foot without running.",
+    "ar": "يمشي على قدميه دون ركض.",
+    "fr": "Se déplacer à pied sans courir."
   },
   "window": {
     "en": "An opening with glass that lets in light.",
     "ar": "نافذة.",
     "fr": "Ouverture vitrée qui permet de voir dehors et de laisser entrer la lumière."
   },
+  "above": {
+    "en": "Higher than something.",
+    "ar": "فوق شيء أو أعلى منه.",
+    "fr": "À une position plus élevée qu'un élément."
+  },
   "ball": {
     "en": "A round object used in games or sports.",
     "ar": "جسم مستدير يُستخدم في الألعاب والرياضة؛ كرة.",
     "fr": "Objet généralement rond utilisé dans différents jeux et sports."
   },
-  "beside": {
-    "en": "Next to someone or something.",
-    "ar": "بجانب شخص أو شيء.",
-    "fr": "À proximité immédiate de quelqu'un ou de quelque chose."
-  },
-  "cold": {
-    "en": "Having a low temperature.",
-    "ar": "درجة حرارته منخفضة؛ بارد.",
-    "fr": "Qui a une température basse."
-  },
-  "color": {
-    "en": "The appearance of something such as red or blue.",
-    "ar": "صفة بصرية للشيء، مثل الأحمر أو الأزرق؛ لون.",
-    "fr": "Aspect visuel d’un objet, tel que le rouge, le bleu ou le vert."
-  },
   "computer": {
     "en": "An electronic device that processes information.",
     "ar": "حاسوب.",
     "fr": "Appareil électronique permettant de traiter des informations et d’utiliser des programmes."
+  },
+  "days": {
+    "en": "More than one day.",
+    "ar": "أيام؛ جمع يوم.",
+    "fr": "Plusieurs périodes d'une journée."
   },
   "dishes": {
     "en": "Containers used to serve or eat food; also prepared meals.",
@@ -764,6 +804,11 @@
     "ar": "ضوء؛ وقد تعني خفيف.",
     "fr": "Ce qui permet de voir ; le mot peut également qualifier un objet peu lourd."
   },
+  "long": {
+    "en": "Having a great length or duration.",
+    "ar": "طويل؛ ذو امتداد أو مدة كبيرة.",
+    "fr": "Qui a une grande longueur ou durée."
+  },
   "map": {
     "en": "A drawing showing where places are.",
     "ar": "خريطة.",
@@ -784,50 +829,55 @@
     "ar": "دفتر للكتابة.",
     "fr": "Cahier de pages souvent lignées où l’on écrit."
   },
-  "paper": {
-    "en": "Thin material for writing or drawing.",
-    "ar": "مادة رقيقة تُستخدم للكتابة والرسم والطباعة؛ ورق.",
-    "fr": "Matière mince utilisée pour écrire, dessiner ou imprimer."
+  "park": {
+    "en": "An outdoor area for relaxation or play.",
+    "ar": "حديقة عامة.",
+    "fr": "Espace souvent public et aménagé pour les loisirs."
   },
   "pictures": {
     "en": "Drawings or photographs.",
     "ar": "رسوم أو صور فوتوغرافية تمثل أشخاصًا أو أشياء.",
     "fr": "Plusieurs photographies, dessins ou illustrations."
   },
-  "sofa": {
-    "en": "A comfortable seat for several people.",
-    "ar": "أريكة؛ مقعد مريح لعدة أشخاص.",
-    "fr": "Siège confortable pour plusieurs personnes."
+  "plants": {
+    "en": "Living things that usually grow using light.",
+    "ar": "نباتات.",
+    "fr": "Êtres vivants qui utilisent généralement la lumière pour grandir."
+  },
+  "run": {
+    "en": "To move quickly on your feet; also to operate.",
+    "ar": "يركض؛ أو يشغّل.",
+    "fr": "Se déplacer rapidement à pied ; peut aussi signifier faire fonctionner."
   },
   "teacher": {
     "en": "A person who helps students learn.",
     "ar": "معلّم أو معلّمة.",
     "fr": "Personne dont le métier est d’aider les élèves à apprendre."
   },
-  "us": {
-    "en": "The speaker and others, receiving an action.",
-    "ar": "إيّانا؛ نحن في موقع المفعول.",
-    "fr": "Pronom complément désignant la personne qui parle et d’autres personnes."
-  },
   "why": {
     "en": "Asks for a reason.",
     "ar": "لماذا؟",
     "fr": "Mot interrogatif employé pour demander une raison."
   },
-  "will": {
-    "en": "Used to talk about the future.",
-    "ar": "سوف؛ للمستقبل.",
-    "fr": "Auxiliaire souvent utilisé pour parler d’une action future."
+  "winter": {
+    "en": "The coldest season in many places.",
+    "ar": "الشتاء؛ أبرد فصول السنة في مناطق كثيرة.",
+    "fr": "Saison généralement la plus froide."
   },
-  "above": {
-    "en": "Higher than something.",
-    "ar": "فوق شيء أو أعلى منه.",
-    "fr": "À une position plus élevée qu'un élément."
+  "air": {
+    "en": "The mixture of gases around us.",
+    "ar": "هواء؛ خليط الغازات المحيطة بنا.",
+    "fr": "Mélange de gaz qui nous entoure."
   },
   "alarm": {
     "en": "A device or sound that tells you when to wake up or warns of danger.",
     "ar": "منبّه يوقظك أو إنذار يحذّرك من خطر.",
     "fr": "Appareil ou signal sonore qui réveille ou avertit d'un danger."
+  },
+  "animals": {
+    "en": "Living creatures that are not plants.",
+    "ar": "حيوانات.",
+    "fr": "Plusieurs êtres vivants appartenant au règne animal."
   },
   "arm": {
     "en": "The body part from the shoulder to the hand.",
@@ -838,6 +888,11 @@
     "en": "Gives the reason for something.",
     "ar": "أداة تُستخدم لتوضيح سبب حدث أو فعل.",
     "fr": "Mot qui introduit la raison d’une action ou d’un événement."
+  },
+  "behind": {
+    "en": "At the back of something.",
+    "ar": "خلف شيء أو وراءه.",
+    "fr": "À l'arrière de quelque chose."
   },
   "blue": {
     "en": "The colour of a clear daytime sky.",
@@ -854,6 +909,11 @@
     "ar": "عدة كتب تتكون من صفحات مجمّعة للقراءة.",
     "fr": "Plusieurs ouvrages composés de pages assemblées."
   },
+  "bottle": {
+    "en": "A container with a narrow opening for liquids.",
+    "ar": "زجاجة أو قارورة لحفظ السوائل.",
+    "fr": "Récipient à ouverture étroite destiné aux liquides."
+  },
   "canada": {
     "en": "A country in North America.",
     "ar": "كندا؛ دولة في أمريكا الشمالية.",
@@ -869,20 +929,25 @@
     "ar": "يقطع؛ يقص.",
     "fr": "Séparer ou découper à l’aide d’un outil tranchant."
   },
-  "days": {
-    "en": "More than one day.",
-    "ar": "أيام؛ جمع يوم.",
-    "fr": "Plusieurs périodes d'une journée."
-  },
   "dirty": {
     "en": "Not clean.",
     "ar": "متّسخ؛ غير نظيف.",
     "fr": "Qui n'est pas propre."
   },
+  "dry": {
+    "en": "To remove water; also describes something without moisture.",
+    "ar": "يجفّف؛ أو جافّ غير رطب.",
+    "fr": "Enlever l'humidité ; qualifie aussi ce qui n'est pas mouillé."
+  },
   "during": {
     "en": "At some time within a period or event.",
     "ar": "أثناء فترة أو حدث معيّن.",
     "fr": "À un moment compris dans une période ou un événement."
+  },
+  "eggs": {
+    "en": "Objects laid by birds and other animals, often used as food.",
+    "ar": "بيض تضعه الطيور وحيوانات أخرى ويُستخدم غذاءً.",
+    "fr": "Produits pondus par les oiseaux ou d'autres animaux, parfois consommés."
   },
   "eyes": {
     "en": "Body parts that allow us to see.",
@@ -899,6 +964,16 @@
     "ar": "قدمان؛ جمع قدم.",
     "fr": "Pluriel du mot foot."
   },
+  "forest": {
+    "en": "A large area covered with trees.",
+    "ar": "غابة واسعة من الأشجار.",
+    "fr": "Vaste étendue couverte d'arbres."
+  },
+  "fruit": {
+    "en": "An edible plant product usually containing seeds.",
+    "ar": "فاكهة أو ثمرة نباتية غالبًا تحتوي على بذور.",
+    "fr": "Produit végétal comestible contenant généralement des graines."
+  },
   "games": {
     "en": "Activities with rules played for fun.",
     "ar": "ألعاب.",
@@ -908,6 +983,11 @@
     "en": "A drinking container, or the hard transparent material.",
     "ar": "كأس للشرب؛ أو مادة زجاجية شفافة.",
     "fr": "Récipient pour boire ou matière dure et transparente."
+  },
+  "ground": {
+    "en": "The surface of the earth.",
+    "ar": "سطح الأرض أو التربة.",
+    "fr": "Surface de la terre."
   },
   "happy": {
     "en": "Feeling pleased or joyful.",
@@ -939,30 +1019,45 @@
     "ar": "حرف؛ أو رسالة.",
     "fr": "Symbole de l’alphabet ; peut également désigner un message écrit envoyé à quelqu’un."
   },
+  "lights": {
+    "en": "Sources of light.",
+    "ar": "أضواء؛ مصابيح.",
+    "fr": "Sources lumineuses permettant d’éclairer un endroit."
+  },
+  "lives": {
+    "en": "Present form of live with he, she, or it; also plural of life.",
+    "ar": "يعيش أو يسكن؛ وقد تكون جمع كلمة حياة.",
+    "fr": "Forme de live au présent à la troisième personne ; aussi pluriel de life."
+  },
   "milk": {
     "en": "A white liquid produced by mammals, or a similar drink.",
     "ar": "حليب؛ سائل أبيض تنتجه الثدييات.",
     "fr": "Liquide blanc produit par les mammifères ou boisson semblable."
+  },
+  "neck": {
+    "en": "The part joining the head and torso.",
+    "ar": "العنق؛ الجزء الذي يصل الرأس بالجذع.",
+    "fr": "Partie reliant la tête au tronc."
   },
   "nurse": {
     "en": "A health professional who provides care.",
     "ar": "ممرض أو ممرضة.",
     "fr": "Professionnel de la santé qui prodigue des soins aux patients."
   },
-  "park": {
-    "en": "An outdoor area for relaxation or play.",
-    "ar": "حديقة عامة.",
-    "fr": "Espace souvent public et aménagé pour les loisirs."
-  },
-  "run": {
-    "en": "To move quickly on your feet; also to operate.",
-    "ar": "يركض؛ أو يشغّل.",
-    "fr": "Se déplacer rapidement à pied ; peut aussi signifier faire fonctionner."
+  "rain": {
+    "en": "Water falling from clouds in drops.",
+    "ar": "مطر؛ قطرات ماء من السحب.",
+    "fr": "Eau qui tombe des nuages en gouttes."
   },
   "sandwich": {
     "en": "Food placed between pieces of bread.",
     "ar": "شطيرة.",
     "fr": "Aliment constitué d’une garniture entre des morceaux de pain."
+  },
+  "sky": {
+    "en": "The region seen above Earth's surface.",
+    "ar": "سماء فوق سطح الأرض.",
+    "fr": "Espace visible au-dessus de la surface terrestre."
   },
   "sleep": {
     "en": "To rest in a natural state with reduced awareness.",
@@ -973,6 +1068,11 @@
     "en": "A small amount of food between meals.",
     "ar": "وجبة خفيفة.",
     "fr": "Petite quantité de nourriture consommée entre les repas."
+  },
+  "snow": {
+    "en": "Frozen water falling as flakes.",
+    "ar": "ثلج يتساقط على شكل رقائق.",
+    "fr": "Eau gelée qui tombe en flocons."
   },
   "soccer": {
     "en": "A team sport where players kick a ball into a goal.",
@@ -994,15 +1094,25 @@
     "ar": "حساء؛ طعام سائل يُطهى بالماء أو المرق.",
     "fr": "Aliment liquide préparé avec de l'eau ou du bouillon."
   },
-  "summer": {
-    "en": "The warmest season of the year in many places.",
-    "ar": "الصيف؛ فصل حار من فصول السنة.",
-    "fr": "Saison généralement la plus chaude de l'année."
+  "spring": {
+    "en": "The season between winter and summer; also a coiled device.",
+    "ar": "الربيع؛ أو نابض.",
+    "fr": "Saison entre hiver et été ; aussi dispositif élastique."
   },
   "sweater": {
     "en": "A warm knitted garment for the upper body.",
     "ar": "سترة محبوكة دافئة للجزء العلوي من الجسم.",
     "fr": "Vêtement tricoté qui tient chaud."
+  },
+  "swim": {
+    "en": "To move through water using your body.",
+    "ar": "يتحرك في الماء باستعمال حركات الجسم؛ يسبح.",
+    "fr": "Se déplacer dans l’eau grâce aux mouvements du corps."
+  },
+  "swims": {
+    "en": "Moves through water.",
+    "ar": "يسبح في الماء.",
+    "fr": "Se déplace dans l'eau."
   },
   "thanks": {
     "en": "A short way to express gratitude.",
@@ -1014,20 +1124,40 @@
     "ar": "يلمس؛ اتصال أو تواصل مع شخص.",
     "fr": "Entrer en contact physique ; dans in touch, rester en contact."
   },
+  "tree": {
+    "en": "A woody plant with a trunk and branches.",
+    "ar": "شجرة ذات جذع وأغصان.",
+    "fr": "Plante ligneuse munie d'un tronc et de branches."
+  },
+  "under": {
+    "en": "Below something else.",
+    "ar": "تحت شيء آخر.",
+    "fr": "En dessous d'un autre élément."
+  },
   "vegetables": {
     "en": "Edible parts of plants used as food.",
     "ar": "خضروات؛ أجزاء نباتية صالحة للأكل.",
     "fr": "Parties comestibles de plantes utilisées comme aliments."
   },
-  "walk": {
-    "en": "To move on foot without running.",
-    "ar": "يمشي على قدميه دون ركض.",
-    "fr": "Se déplacer à pied sans courir."
-  },
   "we'll": {
     "en": "Short for we will.",
     "ar": "اختصار we will؛ سوف نفعل.",
     "fr": "Contraction de we will."
+  },
+  "weather": {
+    "en": "The conditions outdoors, such as rain or sunshine.",
+    "ar": "حالة الجو في مكان وزمان معينين؛ طقس.",
+    "fr": "État de l’atmosphère à un moment et un lieu donnés."
+  },
+  "yellow": {
+    "en": "The colour often associated with the Sun.",
+    "ar": "لون يرتبط غالبًا بالشمس في الرسومات؛ أصفر.",
+    "fr": "Couleur souvent associée au soleil dans les dessins."
+  },
+  "animal": {
+    "en": "A living creature that is not a plant.",
+    "ar": "حيوان.",
+    "fr": "Être vivant appartenant au règne animal."
   },
   "ankle": {
     "en": "The joint connecting the foot and leg.",
@@ -1064,11 +1194,6 @@
     "ar": "غرفة النوم.",
     "fr": "Pièce destinée au sommeil."
   },
-  "behind": {
-    "en": "At the back of something.",
-    "ar": "خلف شيء أو وراءه.",
-    "fr": "À l'arrière de quelque chose."
-  },
   "bend": {
     "en": "To make something curve or change its angle.",
     "ar": "يثني شيئًا أو يغيّر زاويته.",
@@ -1079,15 +1204,20 @@
     "ar": "دراجة هوائية.",
     "fr": "Véhicule à deux roues que l’on fait avancer en pédalant."
   },
+  "bin": {
+    "en": "A container for waste or storage.",
+    "ar": "سلّة مهملات أو حاوية للتخزين.",
+    "fr": "Récipient servant aux déchets ou au rangement."
+  },
+  "black": {
+    "en": "The darkest color.",
+    "ar": "أسود؛ أحلك الألوان.",
+    "fr": "Couleur la plus sombre."
+  },
   "blanket": {
     "en": "A thick cover used to keep warm.",
     "ar": "بطانية؛ غطاء سميك للتدفئة.",
     "fr": "Pièce de tissu épaisse utilisée pour se tenir au chaud."
-  },
-  "bottle": {
-    "en": "A container with a narrow opening for liquids.",
-    "ar": "زجاجة أو قارورة لحفظ السوائل.",
-    "fr": "Récipient à ouverture étroite destiné aux liquides."
   },
   "bowl": {
     "en": "A round, deep dish for food.",
@@ -1104,6 +1234,16 @@
     "ar": "حرف عطف يدل على الاستدراك أو التعارض؛ لكن.",
     "fr": "Mot qui introduit une opposition ou une différence."
   },
+  "cage": {
+    "en": "An enclosure with bars or mesh.",
+    "ar": "قفص ذو قضبان أو شبكة.",
+    "fr": "Enceinte fermée par des barreaux."
+  },
+  "cat": {
+    "en": "A small domesticated feline animal.",
+    "ar": "قطّ؛ حيوان أليف من السنوريات.",
+    "fr": "Petit animal domestique de la famille des félins."
+  },
   "city": {
     "en": "A large town where many people live.",
     "ar": "مدينة.",
@@ -1113,6 +1253,11 @@
     "en": "Students in the same class.",
     "ar": "زملاء الصف؛ طلاب في الصف نفسه.",
     "fr": "Élèves qui fréquentent la même classe."
+  },
+  "climbs": {
+    "en": "Moves upward using limbs.",
+    "ar": "يتسلق إلى الأعلى.",
+    "fr": "Se déplace vers le haut en utilisant ses membres."
   },
   "closet": {
     "en": "A storage space for clothes or other items.",
@@ -1149,6 +1294,11 @@
     "ar": "اختصار does not؛ لا يفعل.",
     "fr": "Contraction de does not, utilisée au présent avec he, she ou it."
   },
+  "dog": {
+    "en": "A domesticated canine.",
+    "ar": "كلب أليف من الكلبيات.",
+    "fr": "Canidé domestique."
+  },
   "drawer": {
     "en": "A sliding storage compartment in furniture.",
     "ar": "درج؛ جزء من الأثاث يُسحب للتخزين.",
@@ -1159,35 +1309,55 @@
     "ar": "فستان؛ أو ارتداء الملابس.",
     "fr": "Vêtement couvrant le buste et descendant sur les jambes ; aussi s'habiller."
   },
-  "dry": {
-    "en": "To remove water; also describes something without moisture.",
-    "ar": "يجفّف؛ أو جافّ غير رطب.",
-    "fr": "Enlever l'humidité ; qualifie aussi ce qui n'est pas mouillé."
+  "fall": {
+    "en": "Autumn; also move downward.",
+    "ar": "الخريف؛ أو يسقط.",
+    "fr": "Saison d'automne ; aussi se déplacer vers le bas."
   },
-  "eggs": {
-    "en": "Objects laid by birds and other animals, often used as food.",
-    "ar": "بيض تضعه الطيور وحيوانات أخرى ويُستخدم غذاءً.",
-    "fr": "Produits pondus par les oiseaux ou d'autres animaux, parfois consommés."
+  "feed": {
+    "en": "To give food to a person or animal.",
+    "ar": "يطعم إنسانًا أو حيوانًا.",
+    "fr": "Donner de la nourriture à un être vivant."
   },
   "fingers": {
     "en": "The digits of the hand.",
     "ar": "أصابع اليد.",
     "fr": "Extrémités articulées de la main."
   },
+  "fish": {
+    "en": "An animal living in water, or its flesh as food.",
+    "ar": "سمك؛ حيوان مائي أو لحمه للأكل.",
+    "fr": "Animal aquatique ou sa chair consommée."
+  },
+  "flower": {
+    "en": "The reproductive structure of a flowering plant.",
+    "ar": "زهرة؛ عضو التكاثر في النبات المزهر.",
+    "fr": "Organe reproducteur d'une plante à fleurs."
+  },
+  "flowers": {
+    "en": "Reproductive structures of flowering plants.",
+    "ar": "أزهار النباتات المزهرة.",
+    "fr": "Organes reproducteurs des plantes à fleurs."
+  },
   "fold": {
     "en": "To bend something so one part lies over another.",
     "ar": "يطوي شيئًا بحيث ينطبق جزء على آخر.",
     "fr": "Rabattre une partie sur une autre."
+  },
+  "fresh": {
+    "en": "Recently made or picked; not stale.",
+    "ar": "طازج؛ حديث التحضير أو القطف.",
+    "fr": "Récemment préparé ou récolté."
   },
   "fridge": {
     "en": "An appliance that keeps food cold.",
     "ar": "ثلاجة؛ جهاز يحفظ الطعام باردًا.",
     "fr": "Appareil qui conserve les aliments au froid."
   },
-  "fruit": {
-    "en": "An edible plant product usually containing seeds.",
-    "ar": "فاكهة أو ثمرة نباتية غالبًا تحتوي على بذور.",
-    "fr": "Produit végétal comestible contenant généralement des graines."
+  "garden": {
+    "en": "A place where plants are grown.",
+    "ar": "حديقة؛ مكان تُزرع فيه النباتات.",
+    "fr": "Lieu où l'on cultive des plantes."
   },
   "grandfather": {
     "en": "The father of one of your parents.",
@@ -1203,6 +1373,21 @@
     "en": "The parents of your parents.",
     "ar": "الأجداد والجدّات؛ والدا الأب أو الأم.",
     "fr": "Parents de tes parents."
+  },
+  "grass": {
+    "en": "Plants with narrow leaves often covering the ground.",
+    "ar": "عشب يغطي الأرض.",
+    "fr": "Plante à feuilles étroites couvrant souvent le sol."
+  },
+  "green": {
+    "en": "The colour of many leaves and plants.",
+    "ar": "لون كثير من أوراق النباتات؛ أخضر.",
+    "fr": "Couleur de nombreuses feuilles et plantes."
+  },
+  "grows": {
+    "en": "Increases in size or develops.",
+    "ar": "ينمو ويزداد حجمًا.",
+    "fr": "Augmente de taille ou se développe."
   },
   "hair": {
     "en": "Thin strands growing on the head or body.",
@@ -1254,6 +1439,11 @@
     "ar": "الإنترنت.",
     "fr": "Réseau mondial qui relie des ordinateurs et permet d’échanger des informations."
   },
+  "its": {
+    "en": "Belonging to a thing or animal previously mentioned.",
+    "ar": "خاصّ به أو بها؛ يدل على الملكية لشيء أو حيوان.",
+    "fr": "Déterminant possessif renvoyant à une chose ou un animal."
+  },
   "juice": {
     "en": "Liquid obtained from fruit or vegetables.",
     "ar": "عصير يستخرج من الفواكه أو الخضروات.",
@@ -1269,20 +1459,25 @@
     "ar": "ركبة؛ مفصل بين الفخذ والساق.",
     "fr": "Articulation entre la cuisse et la jambe."
   },
+  "lake": {
+    "en": "A body of water surrounded by land.",
+    "ar": "بحيرة تحيط بها اليابسة.",
+    "fr": "Étendue d'eau entourée de terre."
+  },
   "lamp": {
     "en": "A device that produces light.",
     "ar": "مصباح؛ جهاز يصدر الضوء.",
     "fr": "Appareil qui produit de la lumière."
   },
-  "lights": {
-    "en": "Sources of light.",
-    "ar": "أضواء؛ مصابيح.",
-    "fr": "Sources lumineuses permettant d’éclairer un endroit."
+  "leaves": {
+    "en": "Plant structures capturing light; also departs.",
+    "ar": "أوراق النبات؛ أو يغادر.",
+    "fr": "Parties végétales captant la lumière ; signifie aussi s'en va."
   },
-  "lives": {
-    "en": "Present form of live with he, she, or it; also plural of life.",
-    "ar": "يعيش أو يسكن؛ وقد تكون جمع كلمة حياة.",
-    "fr": "Forme de live au présent à la troisième personne ; aussi pluriel de life."
+  "legs": {
+    "en": "Lower limbs used for standing and moving.",
+    "ar": "ساقان؛ طرفان سفليان للوقوف والحركة.",
+    "fr": "Membres inférieurs du corps."
   },
   "living": {
     "en": "Being alive; in living room, a room for relaxing.",
@@ -1324,15 +1519,15 @@
     "ar": "يجب؛ لا بدّ من.",
     "fr": "Indique une nécessité ou une obligation."
   },
-  "neck": {
-    "en": "The part joining the head and torso.",
-    "ar": "العنق؛ الجزء الذي يصل الرأس بالجذع.",
-    "fr": "Partie reliant la tête au tronc."
-  },
   "numbers": {
     "en": "Symbols or words used to count or measure.",
     "ar": "أعداد.",
     "fr": "Symboles ou mots qui permettent de compter, mesurer ou comparer."
+  },
+  "ocean": {
+    "en": "A vast body of salt water.",
+    "ar": "محيط واسع من المياه المالحة.",
+    "fr": "Vaste étendue d'eau salée."
   },
   "often": {
     "en": "Many times or regularly.",
@@ -1373,6 +1568,16 @@
     "en": "A device for calling or sending messages.",
     "ar": "جهاز يُستخدم للاتصال بالآخرين وإرسال الرسائل.",
     "fr": "Appareil permettant de téléphoner et souvent d’envoyer des messages."
+  },
+  "raining": {
+    "en": "Water is falling from clouds.",
+    "ar": "تمطر؛ نزول المطر.",
+    "fr": "De l’eau tombe des nuages sous forme de pluie."
+  },
+  "rains": {
+    "en": "Water falls from clouds.",
+    "ar": "تمطر؛ يسقط الماء من السحب.",
+    "fr": "Forme du verbe rain : il pleut."
   },
   "red": {
     "en": "The color of a ripe tomato.",
@@ -1434,6 +1639,11 @@
     "ar": "طلاب؛ تلاميذ.",
     "fr": "Personnes qui étudient ou suivent des cours."
   },
+  "sun": {
+    "en": "The star that gives Earth light and warmth.",
+    "ar": "الشمس.",
+    "fr": "Étoile qui fournit à la Terre sa lumière et une grande partie de sa chaleur."
+  },
   "sunny": {
     "en": "With lots of sunshine.",
     "ar": "حالة جوية تسطع فيها الشمس؛ مشمس.",
@@ -1443,11 +1653,6 @@
     "en": "Having a taste like sugar.",
     "ar": "حلو المذاق مثل السكر.",
     "fr": "Qui a un goût de sucre."
-  },
-  "swim": {
-    "en": "To move through water using your body.",
-    "ar": "يتحرك في الماء باستعمال حركات الجسم؛ يسبح.",
-    "fr": "Se déplacer dans l’eau grâce aux mouvements du corps."
   },
   "taste": {
     "en": "To notice flavor with the tongue; a flavor.",
@@ -1469,10 +1674,15 @@
     "ar": "منشفة أو قطعة قماش للتجفيف.",
     "fr": "Morceau de tissu absorbant utilisé pour sécher."
   },
-  "under": {
-    "en": "Below something else.",
-    "ar": "تحت شيء آخر.",
-    "fr": "En dessous d'un autre élément."
+  "trees": {
+    "en": "Woody plants with trunks.",
+    "ar": "أشجار ذات جذوع خشبية.",
+    "fr": "Plantes ligneuses munies d'un tronc."
+  },
+  "umbrella": {
+    "en": "A folding cover held above the head against rain.",
+    "ar": "مظلّة قابلة للطي تحمي من المطر.",
+    "fr": "Abri pliant tenu au-dessus de la tête."
   },
   "video": {
     "en": "Moving images, often with sound.",
@@ -1484,20 +1694,30 @@
     "ar": "جدار؛ حاجز عمودي يفصل مكانًا أو يحيط به.",
     "fr": "Structure verticale qui délimite un espace."
   },
-  "weather": {
-    "en": "The conditions outdoors, such as rain or sunshine.",
-    "ar": "حالة الجو في مكان وزمان معينين؛ طقس.",
-    "fr": "État de l’atmosphère à un moment et un lieu donnés."
-  },
   "weekends": {
     "en": "The usual days at the end of each week.",
     "ar": "عطلات نهاية الأسبوع.",
     "fr": "Jours situés à la fin de la semaine."
   },
+  "wet": {
+    "en": "Covered or soaked with liquid.",
+    "ar": "مبلّل؛ مغطّى بسائل أو مشبع به.",
+    "fr": "Couvert ou imbibé de liquide."
+  },
+  "wind": {
+    "en": "Moving air.",
+    "ar": "رياح؛ هواء متحرك.",
+    "fr": "Air en mouvement."
+  },
   "windows": {
     "en": "Openings in walls, usually with glass, for light and views.",
     "ar": "نوافذ؛ فتحات غالبًا زجاجية تسمح بدخول الضوء.",
     "fr": "Ouvertures souvent vitrées permettant l'entrée de lumière."
+  },
+  "without": {
+    "en": "Not having or using something.",
+    "ar": "يدل على غياب شيء أو عدم استعماله؛ بدون.",
+    "fr": "Indique l’absence de quelque chose."
   },
   "youngest": {
     "en": "Having the lowest age in a group.",
@@ -1523,16 +1743,6 @@
     "en": "Feeling strong displeasure.",
     "ar": "يشعر بالغضب بسبب أمر مزعج؛ غاضب.",
     "fr": "Qui ressent une forte colère."
-  },
-  "animal": {
-    "en": "A living creature that is not a plant.",
-    "ar": "حيوان.",
-    "fr": "Être vivant appartenant au règne animal."
-  },
-  "animals": {
-    "en": "Living creatures that are not plants.",
-    "ar": "حيوانات.",
-    "fr": "Plusieurs êtres vivants appartenant au règne animal."
   },
   "apartment": {
     "en": "A home consisting of rooms in a building.",
@@ -1564,10 +1774,20 @@
     "ar": "عمّة أو خالة؛ وقد تكون زوجة العم أو الخال.",
     "fr": "Sœur d'un parent ou conjointe d'un oncle ou d'une tante."
   },
+  "autumn": {
+    "en": "The season between summer and winter.",
+    "ar": "الخريف بين الصيف والشتاء.",
+    "fr": "Saison entre été et hiver."
+  },
   "baby": {
     "en": "A very young child.",
     "ar": "رضيع؛ طفل صغير جدًا.",
     "fr": "Enfant très jeune."
+  },
+  "bags": {
+    "en": "Flexible containers for carrying things.",
+    "ar": "أكياس أو حقائب لحمل الأشياء.",
+    "fr": "Contenants souples servant au transport."
   },
   "bake": {
     "en": "To cook food using dry heat in an oven.",
@@ -1579,6 +1799,11 @@
     "ar": "شرفة؛ منصة خارجية متصلة بطابق علوي.",
     "fr": "Plateforme extérieure rattachée à un étage."
   },
+  "barn": {
+    "en": "A farm building for crops or animals.",
+    "ar": "حظيرة أو مبنى لحفظ المحاصيل.",
+    "fr": "Bâtiment agricole de stockage ou d'élevage."
+  },
   "basement": {
     "en": "A level of a building partly or fully below ground.",
     "ar": "قبو أو طابق يقع تحت مستوى الأرض.",
@@ -1589,10 +1814,20 @@
     "ar": "حمّام؛ غسل الجسم في حوض ماء.",
     "fr": "Action de se laver dans une baignoire."
   },
+  "beach": {
+    "en": "Land of sand or stones beside water.",
+    "ar": "شاطئ رملي أو حصوي.",
+    "fr": "Terrain de sable ou de galets au bord de l'eau."
+  },
   "beans": {
     "en": "Seeds or pods of certain plants eaten as food.",
     "ar": "فاصولياء؛ بذور أو قرون نباتية صالحة للأكل.",
     "fr": "Graines ou gousses de certaines plantes consommées."
+  },
+  "bear": {
+    "en": "A large mammal with thick fur.",
+    "ar": "دبّ كبير ذو فراء كثيف.",
+    "fr": "Grand mammifère au pelage épais."
   },
   "became": {
     "en": "Past form of become.",
@@ -1604,6 +1839,16 @@
     "ar": "غرف نوم مخصصة للنوم.",
     "fr": "Pièces destinées au sommeil."
   },
+  "bee": {
+    "en": "An insect that gathers nectar and pollen.",
+    "ar": "نحلة تجمع الرحيق واللقاح.",
+    "fr": "Insecte qui récolte nectar et pollen."
+  },
+  "below": {
+    "en": "At a lower position or value.",
+    "ar": "أسفل شيء أو أقل منه.",
+    "fr": "À une position ou valeur inférieure."
+  },
   "belt": {
     "en": "A band worn around the waist.",
     "ar": "حزام يُلبس حول الخصر.",
@@ -1614,20 +1859,20 @@
     "ar": "دراجات هوائية ذات عجلتين ودواسات.",
     "fr": "Véhicules à deux roues munis de pédales."
   },
-  "bin": {
-    "en": "A container for waste or storage.",
-    "ar": "سلّة مهملات أو حاوية للتخزين.",
-    "fr": "Récipient servant aux déchets ou au rangement."
+  "bird": {
+    "en": "An animal with feathers and a beak.",
+    "ar": "طائر له ريش ومنقار.",
+    "fr": "Animal muni de plumes et d'un bec."
+  },
+  "birds": {
+    "en": "Animals with feathers and beaks.",
+    "ar": "طيور ذات ريش ومناقير.",
+    "fr": "Animaux munis de plumes et d'un bec."
   },
   "birthdays": {
     "en": "Anniversaries of the days people were born.",
     "ar": "أعياد الميلاد؛ ذكرى أيام الولادة.",
     "fr": "Dates anniversaires de la naissance de personnes."
-  },
-  "black": {
-    "en": "The darkest color.",
-    "ar": "أسود؛ أحلك الألوان.",
-    "fr": "Couleur la plus sombre."
   },
   "blood": {
     "en": "The liquid circulating through the body in blood vessels.",
@@ -1659,10 +1904,25 @@
     "ar": "دماغ؛ عضو يعالج المعلومات ويتحكم في وظائف كثيرة للجسم.",
     "fr": "Organe de la tête qui traite l'information et contrôle de nombreuses fonctions."
   },
+  "branches": {
+    "en": "Woody parts growing from a tree trunk.",
+    "ar": "أغصان تنمو من جذع الشجرة.",
+    "fr": "Parties ligneuses issues du tronc d'un arbre."
+  },
+  "build": {
+    "en": "Make something by joining parts or materials.",
+    "ar": "يبني شيئًا بجمع المواد.",
+    "fr": "Fabriquer en assemblant des matériaux."
+  },
   "butter": {
     "en": "A food made from milk fat.",
     "ar": "زبدة مصنوعة من دهن الحليب.",
     "fr": "Aliment fabriqué à partir de la matière grasse du lait."
+  },
+  "butterfly": {
+    "en": "An insect with broad colorful wings.",
+    "ar": "فراشة ذات أجنحة ملونة.",
+    "fr": "Insecte aux ailes larges souvent colorées."
   },
   "buttons": {
     "en": "Small objects used to fasten clothing or control devices.",
@@ -1703,11 +1963,6 @@
     "en": "Root vegetables often orange in color.",
     "ar": "جزر؛ خضار جذرية غالبًا برتقالية اللون.",
     "fr": "Légumes-racines souvent orange."
-  },
-  "cat": {
-    "en": "A small domesticated feline animal.",
-    "ar": "قطّ؛ حيوان أليف من السنوريات.",
-    "fr": "Petit animal domestique de la famille des félins."
   },
   "chairs": {
     "en": "Seats for one person.",
@@ -1759,6 +2014,16 @@
     "ar": "ساعة؛ جهاز يبيّن الوقت.",
     "fr": "Appareil qui indique l'heure."
   },
+  "colder": {
+    "en": "Having a lower temperature.",
+    "ar": "أبرد؛ درجة حرارة أقل.",
+    "fr": "Dont la température est inférieure."
+  },
+  "comes": {
+    "en": "Moves toward a place or happens.",
+    "ar": "يأتي إلى مكان أو يحدث.",
+    "fr": "Se déplace vers un lieu ou survient."
+  },
   "common": {
     "en": "Shared by several people, or frequently found.",
     "ar": "مشترك؛ أو شائع ومتكرر.",
@@ -1783,6 +2048,11 @@
     "en": "To put something over a surface or protect it.",
     "ar": "يغطي شيئًا أو يحميه.",
     "fr": "Placer quelque chose par-dessus une surface ou la protéger."
+  },
+  "cow": {
+    "en": "An adult female bovine.",
+    "ar": "بقرة؛ أنثى الأبقار.",
+    "fr": "Femelle adulte des bovins."
   },
   "cozy": {
     "en": "Comfortable and pleasantly warm.",
@@ -1819,6 +2089,21 @@
     "ar": "وسائد محشوّة تُستعمل للراحة.",
     "fr": "Objets rembourrés utilisés pour le confort."
   },
+  "dark": {
+    "en": "Having little light or a deep color.",
+    "ar": "مظلم أو داكن اللون.",
+    "fr": "Qui reçoit peu de lumière ou dont la couleur est foncée."
+  },
+  "deer": {
+    "en": "A hoofed mammal often with antlers.",
+    "ar": "أيل ذو حوافر وقد يحمل قرونًا متشعبة.",
+    "fr": "Mammifère à sabots portant parfois des bois."
+  },
+  "desert": {
+    "en": "A region with very little precipitation.",
+    "ar": "صحراء قليلة الأمطار.",
+    "fr": "Région où les précipitations sont très faibles."
+  },
   "desks": {
     "en": "More than one desk.",
     "ar": "مكاتب؛ طاولات الدراسة.",
@@ -1834,15 +2119,40 @@
     "ar": "يشعر بالدوار أو عدم التوازن.",
     "fr": "Qui ressent une impression de rotation ou d'instabilité."
   },
+  "dolphin": {
+    "en": "A marine mammal with a streamlined body.",
+    "ar": "دلفين بحري ذو جسم انسيابي.",
+    "fr": "Mammifère marin au corps profilé."
+  },
+  "duck": {
+    "en": "A water bird with a broad bill.",
+    "ar": "بطة؛ طائر مائي ذو منقار عريض.",
+    "fr": "Oiseau aquatique au bec large."
+  },
+  "eagle": {
+    "en": "A large bird of prey.",
+    "ar": "عقاب؛ طائر جارح كبير.",
+    "fr": "Grand oiseau de proie."
+  },
   "ears": {
     "en": "Body parts used for hearing.",
     "ar": "آذان؛ أعضاء السمع.",
     "fr": "Organes qui permettent d'entendre."
   },
+  "eats": {
+    "en": "Consumes food.",
+    "ar": "يأكل الطعام.",
+    "fr": "Consomme des aliments."
+  },
   "elbow": {
     "en": "The joint between the upper arm and forearm.",
     "ar": "مرفق؛ مفصل يصل العضد بالساعد.",
     "fr": "Articulation entre le bras et l'avant-bras."
+  },
+  "elephant": {
+    "en": "A large mammal with a trunk.",
+    "ar": "فيل كبير له خرطوم.",
+    "fr": "Grand mammifère muni d'une trompe."
   },
   "empty": {
     "en": "Containing nothing.",
@@ -1864,20 +2174,40 @@
     "ar": "وجه؛ الجزء الأمامي من الرأس.",
     "fr": "Partie avant de la tête."
   },
-  "feed": {
-    "en": "To give food to a person or animal.",
+  "farmer": {
+    "en": "A person who grows crops or raises animals.",
+    "ar": "مزارع يزرع أو يربّي الحيوانات.",
+    "fr": "Personne qui cultive la terre ou élève des animaux."
+  },
+  "feathers": {
+    "en": "Light structures covering a bird's body.",
+    "ar": "ريش يغطي جسم الطائر.",
+    "fr": "Structures légères couvrant le corps des oiseaux."
+  },
+  "feeds": {
+    "en": "Gives food to someone or an animal.",
     "ar": "يطعم إنسانًا أو حيوانًا.",
-    "fr": "Donner de la nourriture à un être vivant."
+    "fr": "Donne de la nourriture."
   },
   "feelings": {
     "en": "Emotions or sensations a person experiences.",
     "ar": "مشاعر وأحاسيس يختبرها الشخص.",
     "fr": "Émotions ou sensations éprouvées par une personne."
   },
+  "fence": {
+    "en": "A barrier enclosing an area.",
+    "ar": "سياج يحيط بمكان.",
+    "fr": "Barrière qui délimite un espace."
+  },
   "fever": {
     "en": "A body temperature higher than normal.",
     "ar": "حمّى؛ ارتفاع حرارة الجسم عن المعتاد.",
     "fr": "Température corporelle supérieure à la normale."
+  },
+  "field": {
+    "en": "An open area of land.",
+    "ar": "حقل أو أرض مفتوحة.",
+    "fr": "Terrain ouvert ou cultivé."
   },
   "file": {
     "en": "A stored document or collection of information.",
@@ -1889,11 +2219,6 @@
     "ar": "إصبع من أصابع اليد.",
     "fr": "Une extrémité articulée de la main."
   },
-  "fish": {
-    "en": "An animal living in water, or its flesh as food.",
-    "ar": "سمك؛ حيوان مائي أو لحمه للأكل.",
-    "fr": "Animal aquatique ou sa chair consommée."
-  },
   "flat": {
     "en": "Level or without a raised surface.",
     "ar": "مسطّح أو مستوٍ دون نتوءات.",
@@ -1903,6 +2228,11 @@
     "en": "Powder made by grinding grain.",
     "ar": "دقيق؛ مسحوق ينتج عن طحن الحبوب.",
     "fr": "Poudre obtenue en broyant des grains."
+  },
+  "fog": {
+    "en": "Tiny water droplets suspended near the ground.",
+    "ar": "ضباب من قطرات الماء قرب الأرض.",
+    "fr": "Nuage de fines gouttelettes près du sol."
   },
   "foot": {
     "en": "The body part at the end of the leg.",
@@ -1919,20 +2249,25 @@
     "ar": "شوكات للطعام لها عدة أسنان.",
     "fr": "Ustensiles à plusieurs dents servant à manger."
   },
-  "fresh": {
-    "en": "Recently made or picked; not stale.",
-    "ar": "طازج؛ حديث التحضير أو القطف.",
-    "fr": "Récemment préparé ou récolté."
+  "fox": {
+    "en": "A wild canine with a bushy tail.",
+    "ar": "ثعلب بري ذو ذيل كثيف.",
+    "fr": "Canidé sauvage à la queue touffue."
+  },
+  "frog": {
+    "en": "An amphibian with strong hind legs.",
+    "ar": "ضفدع برمائي ذو ساقين خلفيتين قويتين.",
+    "fr": "Amphibien aux pattes arrière puissantes."
   },
   "garage": {
     "en": "A place to keep vehicles.",
     "ar": "مرآب؛ مكان لحفظ المركبات.",
     "fr": "Lieu où l'on range des véhicules."
   },
-  "garden": {
-    "en": "A place where plants are grown.",
-    "ar": "حديقة؛ مكان تُزرع فيه النباتات.",
-    "fr": "Lieu où l'on cultive des plantes."
+  "giraffe": {
+    "en": "A tall African mammal with a long neck.",
+    "ar": "زرافة طويلة العنق.",
+    "fr": "Grand mammifère africain au long cou."
   },
   "glad": {
     "en": "Feeling pleased about something.",
@@ -1949,6 +2284,11 @@
     "ar": "غراء؛ يلصق.",
     "fr": "Substance qui sert à coller deux objets ; signifie aussi coller."
   },
+  "goat": {
+    "en": "A hoofed animal often with horns.",
+    "ar": "ماعز ذو حوافر وقرون غالبًا.",
+    "fr": "Animal à sabots souvent muni de cornes."
+  },
   "goes": {
     "en": "The present form of go with he, she, or it.",
     "ar": "يذهب؛ صيغة المضارع مع المفرد.",
@@ -1964,15 +2304,15 @@
     "ar": "عنب؛ ثمار صغيرة تنمو في عناقيد.",
     "fr": "Petits fruits qui poussent en grappes."
   },
-  "green": {
-    "en": "The colour of many leaves and plants.",
-    "ar": "لون كثير من أوراق النباتات؛ أخضر.",
-    "fr": "Couleur de nombreuses feuilles et plantes."
-  },
   "had": {
     "en": "Past form of have.",
     "ar": "كان لديه؛ ماضي have.",
     "fr": "Forme passée de have."
+  },
+  "hamster": {
+    "en": "A small rodent often kept as a pet.",
+    "ar": "هامستر؛ قارض صغير أليف.",
+    "fr": "Petit rongeur parfois domestique."
   },
   "hat": {
     "en": "A covering worn on the head.",
@@ -1994,6 +2334,11 @@
     "ar": "خوذة واقية تُلبس على الرأس.",
     "fr": "Protection rigide ou renforcée portée sur la tête."
   },
+  "hen": {
+    "en": "An adult female chicken.",
+    "ar": "دجاجة بالغة.",
+    "fr": "Femelle adulte du poulet."
+  },
   "her": {
     "en": "Belonging to a female person, or referring to her as an object.",
     "ar": "لها أو خاصّتها؛ ضمير يعود على المؤنث.",
@@ -2008,6 +2353,11 @@
     "en": "Keeping oneself or something out of sight.",
     "ar": "الاختباء أو إخفاء شيء عن الأنظار.",
     "fr": "Action de se soustraire à la vue ou de dissimuler."
+  },
+  "hills": {
+    "en": "Rounded elevations of land.",
+    "ar": "تلال؛ ارتفاعات مستديرة.",
+    "fr": "Élévations arrondies du terrain."
   },
   "hold": {
     "en": "To keep something in your hand or in place.",
@@ -2028,6 +2378,11 @@
     "en": "A part of a garment covering the head.",
     "ar": "غطاء للرأس متصل بقطعة من الملابس.",
     "fr": "Partie d'un vêtement qui couvre la tête."
+  },
+  "horse": {
+    "en": "A large hoofed mammal often ridden by people.",
+    "ar": "حصان؛ حيوان كبير ذو حوافر.",
+    "fr": "Grand mammifère à sabots utilisé notamment comme monture."
   },
   "hospital": {
     "en": "A place where ill or injured people receive care.",
@@ -2054,10 +2409,10 @@
     "ar": "يدعو شخصًا إلى مكان أو مناسبة.",
     "fr": "Demander à quelqu'un de venir à un endroit ou à un événement."
   },
-  "its": {
-    "en": "Belonging to a thing or animal previously mentioned.",
-    "ar": "خاصّ به أو بها؛ يدل على الملكية لشيء أو حيوان.",
-    "fr": "Déterminant possessif renvoyant à une chose ou un animal."
+  "island": {
+    "en": "Land completely surrounded by water.",
+    "ar": "جزيرة يحيط بها الماء.",
+    "fr": "Terre entièrement entourée d'eau."
   },
   "jeans": {
     "en": "Trousers made of denim.",
@@ -2069,10 +2424,20 @@
     "ar": "يدفع نفسه إلى أعلى بعيدًا عن الأرض؛ يقفز.",
     "fr": "Quitter brièvement le sol en poussant avec les jambes."
   },
+  "jumps": {
+    "en": "Pushes off the ground into the air.",
+    "ar": "يقفز من الأرض إلى الهواء.",
+    "fr": "Quitte le sol en se propulsant."
+  },
   "kinds": {
     "en": "Different categories of things.",
     "ar": "أنواع أو أصناف من الأشياء.",
     "fr": "Catégories différentes d'éléments."
+  },
+  "kitten": {
+    "en": "A young cat.",
+    "ar": "هريرة؛ قطة صغيرة.",
+    "fr": "Jeune chat."
   },
   "knees": {
     "en": "Joints between the thigh and lower leg.",
@@ -2094,11 +2459,6 @@
     "ar": "ساق؛ طرف سفلي للوقوف والحركة.",
     "fr": "Membre inférieur servant à se déplacer."
   },
-  "legs": {
-    "en": "Lower limbs used for standing and moving.",
-    "ar": "ساقان؛ طرفان سفليان للوقوف والحركة.",
-    "fr": "Membres inférieurs du corps."
-  },
   "lemon": {
     "en": "A yellow citrus fruit with a sour taste.",
     "ar": "ليمون؛ ثمرة حمضية صفراء حامضة المذاق.",
@@ -2114,6 +2474,16 @@
     "ar": "خسّ؛ خضار ورقي يُستعمل في السلطة.",
     "fr": "Légume à feuilles souvent utilisé en salade."
   },
+  "likes": {
+    "en": "Finds something pleasant.",
+    "ar": "يحب أو يستمتع بشيء.",
+    "fr": "Éprouve du plaisir ou de l'affection."
+  },
+  "lion": {
+    "en": "A large wild cat.",
+    "ar": "أسد؛ حيوان بري كبير.",
+    "fr": "Grand félin sauvage."
+  },
   "lips": {
     "en": "The soft edges of the mouth.",
     "ar": "شفاه؛ الحواف اللينة للفم.",
@@ -2124,10 +2494,10 @@
     "ar": "يستمع؛ صيغة المضارع مع المفرد.",
     "fr": "Forme de listen au présent à la troisième personne."
   },
-  "long": {
-    "en": "Having a great length or duration.",
-    "ar": "طويل؛ ذو امتداد أو مدة كبيرة.",
-    "fr": "Qui a une grande longueur ou durée."
+  "longer": {
+    "en": "Having greater length or duration.",
+    "ar": "أطول في المسافة أو المدة.",
+    "fr": "Dont la longueur ou la durée est supérieure."
   },
   "loose": {
     "en": "Not fitting tightly or not firmly attached.",
@@ -2184,6 +2554,31 @@
     "ar": "يشتاق إلى شخص؛ أو يفوّت شيئًا.",
     "fr": "Ressentir l'absence d'une personne ou ne pas réussir à atteindre quelque chose."
   },
+  "monkey": {
+    "en": "A primate often able to climb trees.",
+    "ar": "قرد من الرئيسيات.",
+    "fr": "Animal de l'ordre des primates."
+  },
+  "moon": {
+    "en": "Earth's natural satellite.",
+    "ar": "القمر؛ تابع الأرض الطبيعي.",
+    "fr": "Satellite naturel de la Terre."
+  },
+  "mountain": {
+    "en": "A large natural elevation of land.",
+    "ar": "جبل؛ ارتفاع طبيعي كبير.",
+    "fr": "Grande élévation naturelle du terrain."
+  },
+  "mud": {
+    "en": "Wet earth mixed with water.",
+    "ar": "طين؛ تراب ممزوج بالماء.",
+    "fr": "Mélange de terre et d'eau."
+  },
+  "nature": {
+    "en": "The physical world and living things.",
+    "ar": "الطبيعة والكائنات الحية.",
+    "fr": "Ensemble du monde physique et des êtres vivants."
+  },
   "nearby": {
     "en": "Not far from a place.",
     "ar": "قريب؛ على مسافة قصيرة.",
@@ -2204,6 +2599,11 @@
     "ar": "مكتب؛ إدارة.",
     "fr": "Pièce ou lieu où des personnes travaillent ou gèrent des tâches administratives."
   },
+  "owl": {
+    "en": "A bird of prey often active at night.",
+    "ar": "بومة؛ طائر جارح ليلي غالبًا.",
+    "fr": "Oiseau de proie souvent nocturne aux grands yeux."
+  },
   "pain": {
     "en": "An unpleasant physical or emotional sensation.",
     "ar": "ألم؛ إحساس جسدي أو نفسي مزعج.",
@@ -2223,6 +2623,11 @@
     "en": "Food made from dough and usually boiled.",
     "ar": "معكرونة؛ عجين يُشكّل ويُسلق عادةً.",
     "fr": "Aliment préparé à partir de pâte généralement bouillie."
+  },
+  "path": {
+    "en": "A route for walking or traveling.",
+    "ar": "مسار أو طريق للمشي.",
+    "fr": "Voie destinée au déplacement."
   },
   "patient": {
     "en": "Able to wait calmly; also a person receiving medical care.",
@@ -2259,6 +2664,16 @@
     "ar": "بيانو؛ آلة موسيقية ذات مفاتيح.",
     "fr": "Instrument de musique muni d'un clavier."
   },
+  "pick": {
+    "en": "Select or lift something; pick up means collect.",
+    "ar": "يختار أو يقطف أو يلتقط.",
+    "fr": "Choisir ou soulever selon le contexte."
+  },
+  "pig": {
+    "en": "A farm animal with a broad snout.",
+    "ar": "خنزير ذو خطم عريض.",
+    "fr": "Animal d'élevage au groin large."
+  },
   "pillow": {
     "en": "A soft support for the head when sleeping.",
     "ar": "وسادة توضع تحت الرأس أثناء النوم.",
@@ -2269,10 +2684,20 @@
     "ar": "بيتزا.",
     "fr": "Plat composé d’une pâte garnie et cuite au four."
   },
-  "plants": {
-    "en": "Living things that usually grow using light.",
-    "ar": "نباتات.",
-    "fr": "Êtres vivants qui utilisent généralement la lumière pour grandir."
+  "planet": {
+    "en": "A large celestial body orbiting a star.",
+    "ar": "كوكب يدور حول نجم.",
+    "fr": "Grand corps céleste en orbite autour d'une étoile."
+  },
+  "plant": {
+    "en": "A living organism typically using sunlight; also to put a plant in soil.",
+    "ar": "نبات؛ أو يغرس نباتًا.",
+    "fr": "Organisme vivant utilisant généralement la lumière ; aussi mettre en terre."
+  },
+  "plastic": {
+    "en": "A material made of polymers that can be shaped.",
+    "ar": "بلاستيك قابل للتشكيل.",
+    "fr": "Matière composée de polymères et pouvant être façonnée."
   },
   "plate": {
     "en": "A flat dish used for serving food.",
@@ -2289,6 +2714,11 @@
     "ar": "جيوب صغيرة في الملابس لحفظ الأشياء.",
     "fr": "Petits compartiments cousus dans un vêtement."
   },
+  "pond": {
+    "en": "A small body of still water.",
+    "ar": "بركة صغيرة من الماء الراكد.",
+    "fr": "Petite étendue d'eau stagnante."
+  },
   "pot": {
     "en": "A deep container used for cooking or holding things.",
     "ar": "قدر للطبخ أو وعاء لحفظ الأشياء.",
@@ -2304,20 +2734,25 @@
     "ar": "يسكب سائلًا من وعاء إلى آخر.",
     "fr": "Faire couler un liquide d'un récipient à un autre."
   },
+  "puppy": {
+    "en": "A young dog.",
+    "ar": "جرو؛ كلب صغير.",
+    "fr": "Jeune chien."
+  },
   "quick": {
     "en": "Done in a short time.",
     "ar": "سريع؛ يتم في وقت قصير.",
     "fr": "Qui se fait en peu de temps."
   },
-  "raining": {
-    "en": "Water is falling from clouds.",
-    "ar": "تمطر؛ نزول المطر.",
-    "fr": "De l’eau tombe des nuages sous forme de pluie."
+  "rabbit": {
+    "en": "A small mammal with long ears.",
+    "ar": "أرنب صغير ذو أذنين طويلتين.",
+    "fr": "Petit mammifère aux longues oreilles."
   },
-  "rains": {
-    "en": "Water falls from clouds.",
-    "ar": "تمطر؛ يسقط الماء من السحب.",
-    "fr": "Forme du verbe rain : il pleut."
+  "rainbow": {
+    "en": "A band of colors formed by light in water droplets.",
+    "ar": "قوس قزح من الضوء وقطرات الماء.",
+    "fr": "Bande de couleurs formée par la lumière dans des gouttes d'eau."
   },
   "remote": {
     "en": "A device that controls equipment from a distance; also far away.",
@@ -2333,6 +2768,26 @@
     "en": "Small grains cooked and eaten as food.",
     "ar": "أرز؛ حبوب صغيرة تُطهى للأكل.",
     "fr": "Petits grains que l'on cuit pour les manger."
+  },
+  "rock": {
+    "en": "A solid natural mass of minerals.",
+    "ar": "صخرة صلبة من المعادن.",
+    "fr": "Masse naturelle solide de minéraux."
+  },
+  "rocks": {
+    "en": "Solid natural masses of minerals.",
+    "ar": "صخور صلبة من المعادن.",
+    "fr": "Masses naturelles solides de minéraux."
+  },
+  "rooster": {
+    "en": "An adult male chicken.",
+    "ar": "ديك؛ ذكر الدجاج.",
+    "fr": "Mâle adulte du poulet."
+  },
+  "roots": {
+    "en": "Plant parts that anchor it and absorb water.",
+    "ar": "جذور تثبت النبات وتمتص الماء.",
+    "fr": "Parties d'une plante qui l'ancrent et absorbent l'eau."
   },
   "routine": {
     "en": "A series of actions regularly repeated.",
@@ -2353,6 +2808,11 @@
     "en": "Feeling unhappy.",
     "ar": "يشعر بالحزن وعدم السعادة؛ حزين.",
     "fr": "Qui éprouve de la tristesse."
+  },
+  "safe": {
+    "en": "Protected from harm.",
+    "ar": "آمن ومحمي من الضرر.",
+    "fr": "Protégé d'un danger."
   },
   "salad": {
     "en": "A dish often made of mixed vegetables.",
@@ -2394,15 +2854,45 @@
     "ar": "سطح يعرض الصور أو المعلومات؛ شاشة.",
     "fr": "Surface qui affiche des images ou des informations."
   },
+  "season": {
+    "en": "A period of the year distinguished by climate.",
+    "ar": "فصل من فصول السنة.",
+    "fr": "Période de l'année caractérisée par des conditions climatiques."
+  },
   "secret": {
     "en": "Information known by only a few people.",
     "ar": "سرّ؛ معلومة لا يعرفها إلا عدد قليل من الناس.",
     "fr": "Information connue seulement de quelques personnes."
   },
+  "seed": {
+    "en": "A plant structure that can grow into a new plant.",
+    "ar": "بذرة تنمو منها نبتة جديدة.",
+    "fr": "Structure permettant de former une nouvelle plante."
+  },
+  "seeds": {
+    "en": "Structures from which plants can grow.",
+    "ar": "بذور تنمو منها نباتات جديدة.",
+    "fr": "Structures permettant de former de nouvelles plantes."
+  },
+  "shade": {
+    "en": "An area protected from direct sunlight.",
+    "ar": "ظل يحمي من أشعة الشمس.",
+    "fr": "Endroit protégé de la lumière directe du soleil."
+  },
+  "sheep": {
+    "en": "A farm animal with wool.",
+    "ar": "خروف؛ حيوان ذو صوف.",
+    "fr": "Animal d'élevage au pelage laineux."
+  },
   "shelf": {
     "en": "A flat surface used to hold objects.",
     "ar": "رفّ؛ سطح لحمل الأشياء.",
     "fr": "Surface horizontale servant à déposer des objets."
+  },
+  "shell": {
+    "en": "A hard protective outer covering.",
+    "ar": "صدفة أو درع خارجي صلب.",
+    "fr": "Enveloppe extérieure dure qui protège."
   },
   "shirts": {
     "en": "Garments worn on the upper body.",
@@ -2429,6 +2919,11 @@
     "ar": "يعاني من مرض أو لا يشعر بأنه بخير؛ مريض.",
     "fr": "Qui souffre d’une maladie ou se sent mal."
   },
+  "sings": {
+    "en": "Makes musical sounds with the voice.",
+    "ar": "يغنّي بصوته.",
+    "fr": "Produit des sons musicaux avec la voix."
+  },
   "size": {
     "en": "How big or small something is.",
     "ar": "حجم أو مقاس شيء.",
@@ -2444,10 +2939,20 @@
     "ar": "تنورة؛ لباس يتدلّى من الخصر.",
     "fr": "Vêtement qui descend à partir de la taille."
   },
+  "sleeps": {
+    "en": "Rests in a state of sleep.",
+    "ar": "ينام ويستريح.",
+    "fr": "Se repose dans un état de sommeil."
+  },
   "smell": {
     "en": "To notice or give off an odor.",
     "ar": "يشمّ أو تنبعث منه رائحة؛ رائحة.",
     "fr": "Percevoir ou dégager une odeur."
+  },
+  "snake": {
+    "en": "A long reptile without legs.",
+    "ar": "ثعبان طويل بلا أرجل.",
+    "fr": "Reptile allongé dépourvu de pattes."
   },
   "sneakers": {
     "en": "Casual shoes with flexible soles, often used for sports.",
@@ -2459,6 +2964,11 @@
     "ar": "تتساقط الثلوج.",
     "fr": "Des flocons de neige tombent du ciel."
   },
+  "snowman": {
+    "en": "A figure shaped like a person made of snow.",
+    "ar": "رجل ثلج مصنوع على شكل إنسان.",
+    "fr": "Figure humaine fabriquée avec de la neige."
+  },
   "soda": {
     "en": "A fizzy non-alcoholic drink.",
     "ar": "مشروب غازي غير كحولي.",
@@ -2468,6 +2978,11 @@
     "en": "Pleasant to touch or easily pressed.",
     "ar": "ناعم الملمس أو لين.",
     "fr": "Agréable au toucher ou facile à comprimer."
+  },
+  "soil": {
+    "en": "Earth's upper layer where plants grow.",
+    "ar": "تربة تنمو فيها النباتات.",
+    "fr": "Couche superficielle de la terre où poussent les plantes."
   },
   "song": {
     "en": "A piece of music with words to sing.",
@@ -2499,6 +3014,26 @@
     "ar": "ملاعق ذات طرف مقعّر لتناول الطعام.",
     "fr": "Ustensiles à extrémité creuse servant à manger."
   },
+  "squirrel": {
+    "en": "A small rodent with a bushy tail.",
+    "ar": "سنجاب صغير ذو ذيل كثيف.",
+    "fr": "Petit rongeur souvent à queue touffue."
+  },
+  "standing": {
+    "en": "Remaining upright on the feet.",
+    "ar": "واقف على قدميه.",
+    "fr": "Qui se tient sur ses pieds."
+  },
+  "stars": {
+    "en": "Celestial bodies that produce light.",
+    "ar": "نجوم تنتج الضوء.",
+    "fr": "Astres qui produisent de la lumière."
+  },
+  "stem": {
+    "en": "The stalk supporting a plant's leaves or flowers.",
+    "ar": "ساق تدعم أوراق النبات وأزهاره.",
+    "fr": "Partie d'une plante soutenant ses feuilles ou fleurs."
+  },
   "store": {
     "en": "A place where things are sold; also to keep things.",
     "ar": "متجر؛ ويعني أيضًا يخزن.",
@@ -2514,6 +3049,11 @@
     "ar": "موقد؛ جهاز لطهي الطعام أو تسخينه.",
     "fr": "Appareil servant à cuire ou réchauffer."
   },
+  "stream": {
+    "en": "A small flowing body of water.",
+    "ar": "جدول ماء صغير جار.",
+    "fr": "Petit cours d'eau."
+  },
   "street": {
     "en": "A road in a town or city.",
     "ar": "طريق داخل مدينة أو قرية؛ شارع.",
@@ -2524,11 +3064,6 @@
     "ar": "سكر؛ مادة حلوة تُستعمل في الطعام والشراب.",
     "fr": "Substance sucrée utilisée dans les aliments et boissons."
   },
-  "sun": {
-    "en": "The star that gives Earth light and warmth.",
-    "ar": "الشمس.",
-    "fr": "Étoile qui fournit à la Terre sa lumière et une grande partie de sa chaleur."
-  },
   "sundays": {
     "en": "More than one Sunday, or every Sunday.",
     "ar": "أيام الأحد؛ كل يوم أحد.",
@@ -2538,6 +3073,21 @@
     "en": "To clean a floor using a broom.",
     "ar": "يكنس الأرض باستعمال مكنسة.",
     "fr": "Nettoyer le sol avec un balai."
+  },
+  "tail": {
+    "en": "An extension at the rear of an animal's body.",
+    "ar": "ذيل في مؤخرة جسم الحيوان.",
+    "fr": "Prolongement à l'arrière du corps d'un animal."
+  },
+  "tall": {
+    "en": "Having a great height.",
+    "ar": "طويل أو مرتفع.",
+    "fr": "Qui présente une grande hauteur."
+  },
+  "tank": {
+    "en": "A container for liquid or aquatic animals.",
+    "ar": "خزان للسائل أو حوض للأسماك.",
+    "fr": "Récipient contenant un liquide ou des poissons."
   },
   "tap": {
     "en": "A device controlling water flow; also a light touch.",
@@ -2579,15 +3129,30 @@
     "ar": "اختصار they are؛ هم.",
     "fr": "Contraction de they are."
   },
+  "thick": {
+    "en": "Having considerable thickness.",
+    "ar": "سميك؛ ذو سماكة كبيرة.",
+    "fr": "Qui présente une grande épaisseur."
+  },
   "throat": {
     "en": "The passage behind the mouth involved in swallowing and breathing.",
     "ar": "حلق؛ ممر خلف الفم يشارك في البلع والتنفس.",
     "fr": "Passage derrière la bouche intervenant dans la déglutition et la respiration."
   },
+  "through": {
+    "en": "From one side or part to another.",
+    "ar": "عبر شيء من جهة إلى أخرى.",
+    "fr": "D'un côté ou d'une partie à l'autre."
+  },
   "thumb": {
     "en": "The short thick digit on the side of the hand.",
     "ar": "إبهام؛ الإصبع القصير السميك في اليد.",
     "fr": "Doigt court situé sur le côté de la main."
+  },
+  "thunder": {
+    "en": "The sound caused by lightning.",
+    "ar": "رعد؛ صوت البرق.",
+    "fr": "Bruit produit par la foudre."
   },
   "tie": {
     "en": "To fasten with a knot; also a neck accessory.",
@@ -2644,20 +3209,30 @@
     "ar": "يسافر من مكان إلى آخر؛ سفر.",
     "fr": "Se déplacer d'un lieu à un autre, souvent éloigné."
   },
+  "trunk": {
+    "en": "An elephant's long nose or a tree's main stem.",
+    "ar": "خرطوم الفيل أو جذع الشجرة.",
+    "fr": "Nez allongé de l'éléphant ou tige principale de l'arbre."
+  },
+  "turtle": {
+    "en": "A reptile with a protective shell.",
+    "ar": "سلحفاة ذات درع واق.",
+    "fr": "Reptile muni d'une carapace protectrice."
+  },
   "tv": {
     "en": "Short for television.",
     "ar": "تلفاز.",
     "fr": "Abréviation de television, appareil ou service qui diffuse des programmes audiovisuels."
   },
-  "umbrella": {
-    "en": "A folding cover held above the head against rain.",
-    "ar": "مظلّة قابلة للطي تحمي من المطر.",
-    "fr": "Abri pliant tenu au-dessus de la tête."
-  },
   "uncle": {
     "en": "A brother of a parent or the husband of an aunt or uncle.",
     "ar": "عمّ أو خال؛ وقد يكون زوج العمّة أو الخالة.",
     "fr": "Frère d'un parent ou conjoint d'une tante ou d'un oncle."
+  },
+  "waste": {
+    "en": "Use carelessly; also discarded material.",
+    "ar": "يهدر؛ أو نفايات.",
+    "fr": "Utiliser sans précaution ; aussi matières jetées."
   },
   "weak": {
     "en": "Having little strength or energy.",
@@ -2669,10 +3244,15 @@
     "ar": "يرتدي ملابس أو إكسسوارات.",
     "fr": "Action de porter un vêtement ou un accessoire."
   },
-  "wet": {
-    "en": "Covered or soaked with liquid.",
-    "ar": "مبلّل؛ مغطّى بسائل أو مشبع به.",
-    "fr": "Couvert ou imbibé de liquide."
+  "whale": {
+    "en": "A large marine mammal breathing air.",
+    "ar": "حوت بحري يتنفس الهواء.",
+    "fr": "Grand mammifère marin respirant de l'air."
+  },
+  "white": {
+    "en": "The color of fresh snow.",
+    "ar": "أبيض؛ لون الثلج النقي.",
+    "fr": "Couleur de la neige fraîche."
   },
   "who's": {
     "en": "Short for who is or who has.",
@@ -2684,20 +3264,20 @@
     "ar": "عاصف؛ كثير الرياح.",
     "fr": "Se dit d’un temps où le vent souffle."
   },
-  "winter": {
-    "en": "The coldest season in many places.",
-    "ar": "الشتاء؛ أبرد فصول السنة في مناطق كثيرة.",
-    "fr": "Saison généralement la plus froide."
+  "wings": {
+    "en": "Body parts used by many animals to fly.",
+    "ar": "أجنحة تُستخدم للطيران.",
+    "fr": "Parties du corps permettant notamment le vol."
   },
   "wish": {
     "en": "To hope for something or express a hope.",
     "ar": "يتمنّى شيئًا؛ أمنية.",
     "fr": "Exprimer un espoir ou un désir."
   },
-  "without": {
-    "en": "Not having or using something.",
-    "ar": "يدل على غياب شيء أو عدم استعماله؛ بدون.",
-    "fr": "Indique l’absence de quelque chose."
+  "wolf": {
+    "en": "A wild canine often living in packs.",
+    "ar": "ذئب بري يعيش غالبًا في جماعة.",
+    "fr": "Canidé sauvage vivant souvent en groupe."
   },
   "won't": {
     "en": "Short for will not.",
@@ -2719,11 +3299,6 @@
     "ar": "سنة؛ مدة اثني عشر شهرًا.",
     "fr": "Période de douze mois."
   },
-  "yellow": {
-    "en": "The colour often associated with the Sun.",
-    "ar": "لون يرتبط غالبًا بالشمس في الرسومات؛ أصفر.",
-    "fr": "Couleur souvent associée au soleil dans les dessins."
-  },
   "yogurt": {
     "en": "Food made by fermenting milk.",
     "ar": "لبن رائب أو زبادي؛ غذاء من الحليب المخمّر.",
@@ -2733,6 +3308,16 @@
     "en": "Short for you have.",
     "ar": "اختصار you have؛ لديك أو قد فعلت.",
     "fr": "Contraction de you have."
+  },
+  "zebra": {
+    "en": "An African animal with black and white stripes.",
+    "ar": "حمار وحشي بخطوط سوداء وبيضاء.",
+    "fr": "Animal africain aux rayures noires et blanches."
+  },
+  "zero": {
+    "en": "The number representing no quantity.",
+    "ar": "صفر؛ انعدام الكمية.",
+    "fr": "Nombre représentant une quantité nulle."
   },
   "correct": {
     "en": "Right or without mistakes; also to fix a mistake.",
@@ -2799,6 +3384,16 @@
     "ar": "حبوب تؤكل غالبًا في وجبة الإفطار.",
     "fr": "Aliment à base de grains souvent consommé au déjeuner."
   },
+  "clouds": {
+    "en": "Visible groups of water droplets or ice crystals in the sky.",
+    "ar": "سحب من قطرات الماء أو بلورات الثلج.",
+    "fr": "Ensembles visibles de gouttelettes ou cristaux de glace dans le ciel."
+  },
+  "covers": {
+    "en": "Lies over a surface.",
+    "ar": "يغطي سطحًا أو يكسوه.",
+    "fr": "Se trouve par-dessus une surface."
+  },
   "curtains": {
     "en": "Pieces of fabric hung over a window.",
     "ar": "ستائر تغطي النافذة.",
@@ -2824,15 +3419,45 @@
     "ar": "طقم ملابس يُرتدى معًا.",
     "fr": "Ensemble de vêtements portés ensemble."
   },
+  "protect": {
+    "en": "To keep someone or something safe from harm.",
+    "ar": "يحمي شخصًا أو شيئًا من الضرر.",
+    "fr": "Préserver quelqu'un ou quelque chose d'un danger."
+  },
+  "river": {
+    "en": "A natural flow of water across land.",
+    "ar": "مجرى طبيعي للماء يجري على اليابسة؛ نهر.",
+    "fr": "Cours d’eau naturel qui s’écoule sur le sol."
+  },
   "speaker": {
     "en": "A person speaking, or a device that plays sound.",
     "ar": "متحدث؛ أو مكبر صوت.",
     "fr": "Personne qui parle ; peut aussi désigner un appareil qui diffuse le son."
   },
+  "sunlight": {
+    "en": "Light coming from the Sun.",
+    "ar": "ضوء الشمس.",
+    "fr": "Lumière provenant du Soleil."
+  },
+  "temperature": {
+    "en": "A measure of how hot or cold something is.",
+    "ar": "درجة الحرارة؛ مقياس السخونة أو البرودة.",
+    "fr": "Mesure du degré de chaleur ou de froid."
+  },
   "tidy": {
     "en": "To put things in order; also describes a neat place.",
     "ar": "يرتّب الأشياء؛ أو مكان مرتّب.",
     "fr": "Mettre des objets en ordre ; qualifie aussi un lieu ordonné."
+  },
+  "wool": {
+    "en": "A fiber from sheep or other animals used in textiles.",
+    "ar": "صوف؛ ألياف من الأغنام أو حيوانات أخرى لصنع النسيج.",
+    "fr": "Fibre provenant notamment du mouton, utilisée en textile."
+  },
+  "appears": {
+    "en": "Becomes visible or seems to be.",
+    "ar": "يظهر أو يبدو.",
+    "fr": "Devient visible ou semble être."
   },
   "appointment": {
     "en": "An arrangement to meet at a particular time.",
@@ -2853,6 +3478,26 @@
     "en": "The usual time to go to bed.",
     "ar": "وقت الذهاب إلى الفراش.",
     "fr": "Moment habituel où l'on va se coucher."
+  },
+  "bloom": {
+    "en": "Produce flowers or open into flower.",
+    "ar": "يزهر أو تتفتح أزهاره.",
+    "fr": "Produire ou ouvrir des fleurs."
+  },
+  "blowing": {
+    "en": "Moving air, as wind does.",
+    "ar": "هبوب الهواء أو نفخه.",
+    "fr": "Qui se déplace comme le vent ou projette de l'air."
+  },
+  "breathes": {
+    "en": "Takes air in and out.",
+    "ar": "يتنفس الهواء.",
+    "fr": "Fait entrer et sortir l'air de son corps."
+  },
+  "brightly": {
+    "en": "With much light or brightness.",
+    "ar": "بسطوع شديد.",
+    "fr": "Avec beaucoup de luminosité ou d'éclat."
   },
   "bruise": {
     "en": "A discolored area caused by blood leaking under the skin.",
@@ -2884,6 +3529,11 @@
     "ar": "حالة جوية تكثر فيها الغيوم في السماء؛ غائم.",
     "fr": "Se dit d’un ciel couvert de nuages."
   },
+  "collects": {
+    "en": "Gathers things together.",
+    "ar": "يجمع أشياء معًا.",
+    "fr": "Rassemble des éléments."
+  },
   "comb": {
     "en": "To arrange hair with a toothed tool; the tool itself.",
     "ar": "يمشّط الشعر؛ مشط ذو أسنان.",
@@ -2914,15 +3564,20 @@
     "ar": "قطن؛ ألياف نباتية ناعمة لصنع القماش.",
     "fr": "Fibre végétale douce utilisée pour fabriquer des tissus."
   },
-  "covers": {
-    "en": "Lies over a surface.",
-    "ar": "يغطي سطحًا أو يكسوه.",
-    "fr": "Se trouve par-dessus une surface."
+  "covered": {
+    "en": "Having something over its surface.",
+    "ar": "مغطّى بشيء.",
+    "fr": "Qui porte quelque chose sur sa surface."
   },
   "crackers": {
     "en": "Thin crisp baked biscuits, usually savory.",
     "ar": "بسكويت رقيق ومقرمش غالبًا مالح.",
     "fr": "Biscuits secs, minces et croquants."
+  },
+  "curious": {
+    "en": "Wanting to discover things.",
+    "ar": "فضولي يرغب في المعرفة.",
+    "fr": "Qui souhaite découvrir ou comprendre."
   },
   "digest": {
     "en": "To break food down into substances the body can absorb.",
@@ -2933,6 +3588,11 @@
     "en": "A machine that washes dishes.",
     "ar": "غسالة صحون؛ آلة لتنظيف الأواني.",
     "fr": "Appareil qui lave la vaisselle."
+  },
+  "distance": {
+    "en": "The space between two points.",
+    "ar": "مسافة بين نقطتين.",
+    "fr": "Espace entre deux points."
   },
   "document": {
     "en": "Written or digital information saved as a record.",
@@ -2964,10 +3624,25 @@
     "ar": "حاجبان؛ شعر فوق العينين.",
     "fr": "Lignes de poils au-dessus des yeux."
   },
+  "feels": {
+    "en": "Experiences a sensation or seems a certain way.",
+    "ar": "يشعر أو يبدو على حال معينة.",
+    "fr": "Éprouve une sensation ou donne une impression."
+  },
   "fingernails": {
     "en": "Hard coverings at the tips of fingers.",
     "ar": "أظافر؛ أغلفة صلبة عند أطراف الأصابع.",
     "fr": "Plaques dures situées au bout des doigts."
+  },
+  "flows": {
+    "en": "Moves continuously like a liquid.",
+    "ar": "يتدفق باستمرار مثل السائل.",
+    "fr": "Se déplace continuellement comme un liquide."
+  },
+  "forecast": {
+    "en": "A prediction about future conditions.",
+    "ar": "توقع للظروف المستقبلية.",
+    "fr": "Estimation des conditions à venir."
   },
   "forehead": {
     "en": "The part of the face above the eyebrows.",
@@ -2979,10 +3654,20 @@
     "ar": "يسامح شخصًا على خطأ أو أذى.",
     "fr": "Cesser de reprocher une faute ou un tort à quelqu'un."
   },
+  "freezing": {
+    "en": "Very cold or changing into ice.",
+    "ar": "شديد البرودة أو يتجمد.",
+    "fr": "Très froid ou qui se transforme en glace."
+  },
   "gardening": {
     "en": "Growing and caring for plants in a garden.",
     "ar": "البستنة؛ زراعة النباتات والعناية بها.",
     "fr": "Activité consistant à cultiver et entretenir des plantes dans un jardin."
+  },
+  "habitat": {
+    "en": "The natural home of an organism.",
+    "ar": "موطن طبيعي لكائن حي.",
+    "fr": "Milieu naturel où vit un organisme."
   },
   "headache": {
     "en": "Pain in your head.",
@@ -2999,10 +3684,20 @@
     "ar": "أعمال منزلية لتنظيف البيت وترتيبه.",
     "fr": "Travaux qui servent à entretenir et ranger la maison."
   },
+  "humid": {
+    "en": "Containing much moisture in the air.",
+    "ar": "رطب؛ هواء غني ببخار الماء.",
+    "fr": "Dont l'air contient beaucoup de vapeur d'eau."
+  },
   "humor": {
     "en": "The quality of finding or making things funny.",
     "ar": "فكاهة؛ القدرة على رؤية الجانب المضحك.",
     "fr": "Capacité à percevoir ou créer ce qui fait rire."
+  },
+  "hunts": {
+    "en": "Pursues prey.",
+    "ar": "يصطاد ويطارد الفريسة.",
+    "fr": "Poursuit des proies pour les capturer."
   },
   "ingredients": {
     "en": "The substances used to make a dish.",
@@ -3024,6 +3719,16 @@
     "ar": "مثير للحكة؛ يدفع إلى الحك.",
     "fr": "Qui donne envie de se gratter."
   },
+  "lands": {
+    "en": "Comes down onto a surface.",
+    "ar": "يهبط ويستقر على سطح.",
+    "fr": "Descend et se pose sur une surface."
+  },
+  "lays": {
+    "en": "Produces eggs or puts something down.",
+    "ar": "يبيض أو يضع شيئًا.",
+    "fr": "Produit des œufs ou dépose un objet."
+  },
   "leaving": {
     "en": "Moving away from a place.",
     "ar": "مغادرة مكان أو الرحيل عنه.",
@@ -3034,15 +3739,40 @@
     "ar": "المسافة بين طرفي شيء؛ طول.",
     "fr": "Distance entre deux extrémités."
   },
+  "lies": {
+    "en": "Is located somewhere; also tells an untruth.",
+    "ar": "يقع في مكان؛ أو يكذب.",
+    "fr": "Est situé quelque part ; aussi dit un mensonge."
+  },
+  "lightning": {
+    "en": "A sudden electrical discharge in the atmosphere.",
+    "ar": "برق؛ تفريغ كهربائي في الجو.",
+    "fr": "Décharge électrique soudaine dans l'atmosphère."
+  },
+  "litter": {
+    "en": "Waste left in public places.",
+    "ar": "نفايات متروكة في الأماكن العامة.",
+    "fr": "Déchets laissés dans les lieux publics."
+  },
   "medicine": {
     "en": "A substance used to treat or prevent illness; also the field of medicine.",
     "ar": "دواء لعلاج مرض أو الوقاية منه؛ أو الطب.",
     "fr": "Substance utilisée pour traiter ou prévenir une maladie ; aussi médecine."
   },
+  "melting": {
+    "en": "Changing from solid to liquid.",
+    "ar": "انصهار من صلب إلى سائل.",
+    "fr": "Qui passe de l'état solide à l'état liquide."
+  },
   "microwave": {
     "en": "An appliance that heats food using microwaves.",
     "ar": "فرن ميكروويف؛ جهاز يسخّن الطعام بالموجات الدقيقة.",
     "fr": "Appareil qui chauffe les aliments par micro-ondes."
+  },
+  "mountains": {
+    "en": "Large natural elevations of land.",
+    "ar": "جبال؛ ارتفاعات طبيعية كبيرة.",
+    "fr": "Grandes élévations naturelles du terrain."
   },
   "muddy": {
     "en": "Covered in wet earth.",
@@ -3053,6 +3783,11 @@
     "en": "Feeling as if you might vomit.",
     "ar": "يشعر بالغثيان وكأنه قد يتقيأ.",
     "fr": "Qui éprouve une sensation de nausée."
+  },
+  "nectar": {
+    "en": "A sweet liquid produced by some flowers.",
+    "ar": "رحيق حلو تنتجه الأزهار.",
+    "fr": "Liquide sucré produit par certaines fleurs."
   },
   "opinions": {
     "en": "Personal views or beliefs about something.",
@@ -3074,15 +3809,30 @@
     "ar": "يقشّر ثمرة أو خضارًا؛ القشرة.",
     "fr": "Enlever la peau extérieure d'un fruit ou légume."
   },
+  "petals": {
+    "en": "Often colorful parts around a flower's center.",
+    "ar": "بتلات ملونة حول مركز الزهرة.",
+    "fr": "Parties souvent colorées autour du centre d'une fleur."
+  },
+  "pollute": {
+    "en": "Make the environment dirty or harmful.",
+    "ar": "يلوّث البيئة بمواد ضارة.",
+    "fr": "Rendre un milieu sale ou nocif."
+  },
   "portion": {
     "en": "An amount of food served to one person.",
     "ar": "حصّة؛ كمية طعام تُقدّم لشخص.",
     "fr": "Quantité de nourriture servie à une personne."
   },
-  "protect": {
-    "en": "To keep someone or something safe from harm.",
-    "ar": "يحمي شخصًا أو شيئًا من الضرر.",
-    "fr": "Préserver quelqu'un ou quelque chose d'un danger."
+  "powerful": {
+    "en": "Having great strength.",
+    "ar": "قوي ذو قدرة كبيرة.",
+    "fr": "Qui possède une grande force."
+  },
+  "produces": {
+    "en": "Makes or creates something.",
+    "ar": "ينتج أو يصنع شيئًا.",
+    "fr": "Fabrique ou crée quelque chose."
   },
   "pumps": {
     "en": "Moves liquid or gas by pressure.",
@@ -3094,6 +3844,11 @@
     "ar": "معطف واقٍ من المطر.",
     "fr": "Manteau conçu pour protéger de la pluie."
   },
+  "recycling": {
+    "en": "Processing materials so they can be used again.",
+    "ar": "إعادة تدوير المواد المستعملة.",
+    "fr": "Transformation de matières usagées pour les réutiliser."
+  },
   "relatives": {
     "en": "People related to you by family ties.",
     "ar": "أقارب تربطهم بك صلة عائلية.",
@@ -3104,10 +3859,20 @@
     "ar": "لقاء أشخاص بعد فترة من الفراق.",
     "fr": "Rencontre de personnes après une période de séparation."
   },
-  "river": {
-    "en": "A natural flow of water across land.",
-    "ar": "مجرى طبيعي للماء يجري على اليابسة؛ نهر.",
-    "fr": "Cours d’eau naturel qui s’écoule sur le sol."
+  "reusable": {
+    "en": "Able to be used more than once.",
+    "ar": "قابل لإعادة الاستخدام.",
+    "fr": "Qui peut être utilisé plusieurs fois."
+  },
+  "reuse": {
+    "en": "Use something again rather than discard it.",
+    "ar": "يعيد استخدام الشيء بدل رميه.",
+    "fr": "Utiliser une nouvelle fois au lieu de jeter."
+  },
+  "rivers": {
+    "en": "Natural flowing bodies of water.",
+    "ar": "أنهار؛ مجاري مياه طبيعية.",
+    "fr": "Cours d'eau naturels."
   },
   "ruler": {
     "en": "A straight tool used to measure or draw lines.",
@@ -3119,15 +3884,35 @@
     "ar": "يسيل؛ يفرز سائلًا.",
     "fr": "Qui laisse s'écouler un liquide."
   },
+  "says": {
+    "en": "Expresses something in words.",
+    "ar": "يقول شيئًا بالكلمات.",
+    "fr": "Exprime quelque chose par des mots."
+  },
   "search": {
     "en": "To look for something.",
     "ar": "يحاول العثور على شيء أو معلومة؛ يبحث.",
     "fr": "Chercher une chose ou une information."
   },
+  "sharp": {
+    "en": "Having an edge or point that can cut or pierce.",
+    "ar": "حاد أو مدبب.",
+    "fr": "Muni d'une pointe ou d'un bord coupant."
+  },
   "sharpener": {
     "en": "A tool that makes a pencil point sharp.",
     "ar": "مبراة الأقلام.",
     "fr": "Petit outil qui sert à tailler la pointe d’un crayon."
+  },
+  "shines": {
+    "en": "Gives off or reflects light.",
+    "ar": "يضيء أو يعكس الضوء.",
+    "fr": "Émet ou réfléchit de la lumière."
+  },
+  "shining": {
+    "en": "Giving off or reflecting light.",
+    "ar": "لامع أو مضيء.",
+    "fr": "Qui émet ou réfléchit de la lumière."
   },
   "shoelaces": {
     "en": "Cords used to fasten shoes.",
@@ -3139,10 +3924,20 @@
     "ar": "شرائح؛ قطع رقيقة ومسطّحة.",
     "fr": "Morceaux minces et plats découpés."
   },
+  "slippery": {
+    "en": "Difficult to stand on without sliding.",
+    "ar": "زلق يصعب الثبات عليه.",
+    "fr": "Sur lequel il est difficile de tenir sans glisser."
+  },
   "smoothie": {
     "en": "A thick drink made by blending fruit or other ingredients.",
     "ar": "عصير كثيف يُحضّر بخلط الفواكه أو مكونات أخرى.",
     "fr": "Boisson épaisse faite d'ingrédients mixés."
+  },
+  "snowfall": {
+    "en": "Snow falling from the sky or its amount.",
+    "ar": "تساقط الثلوج أو كميتها.",
+    "fr": "Neige qui tombe du ciel ou quantité tombée."
   },
   "solution": {
     "en": "A way to solve a problem.",
@@ -3154,25 +3949,40 @@
     "ar": "مربع؛ له أربعة أضلاع متساوية وزوايا قائمة.",
     "fr": "Quadrilatère qui possède quatre côtés égaux et quatre angles droits."
   },
+  "storm": {
+    "en": "Severe weather with wind, rain or thunder.",
+    "ar": "عاصفة مع رياح أو مطر أو رعد.",
+    "fr": "Phénomène météo violent avec vent, pluie ou tonnerre."
+  },
   "striped": {
     "en": "Having a pattern of long parallel bands.",
     "ar": "مخطّط بخطوط طويلة متوازية.",
     "fr": "Qui présente des bandes parallèles."
+  },
+  "stripes": {
+    "en": "Long bands of contrasting color.",
+    "ar": "خطوط طويلة بألوان متباينة.",
+    "fr": "Bandes allongées de couleurs contrastées."
   },
   "stuffy": {
     "en": "Blocked, making airflow difficult.",
     "ar": "مسدود؛ يصعب مرور الهواء فيه.",
     "fr": "Obstrué, ce qui gêne le passage de l'air."
   },
-  "sunlight": {
-    "en": "Light coming from the Sun.",
-    "ar": "ضوء الشمس.",
-    "fr": "Lumière provenant du Soleil."
-  },
   "support": {
     "en": "To hold something up or help someone.",
     "ar": "يسند شيئًا أو يساعد شخصًا.",
     "fr": "Maintenir quelque chose ou aider quelqu'un."
+  },
+  "supports": {
+    "en": "Holds something up or helps it.",
+    "ar": "يسند أو يدعم شيئًا.",
+    "fr": "Maintient en place ou apporte une aide."
+  },
+  "surrounded": {
+    "en": "Having something on all sides.",
+    "ar": "محاط بشيء من جميع الجهات.",
+    "fr": "Qui a quelque chose de tous les côtés."
   },
   "swallow": {
     "en": "To move food or liquid from the mouth toward the stomach.",
@@ -3183,11 +3993,6 @@
     "en": "Larger than usual due to swelling.",
     "ar": "متورّم؛ أكبر من المعتاد بسبب انتفاخ.",
     "fr": "Augmenté de volume en raison d'un gonflement."
-  },
-  "temperature": {
-    "en": "A measure of how hot or cold something is.",
-    "ar": "درجة الحرارة؛ مقياس السخونة أو البرودة.",
-    "fr": "Mesure du degré de chaleur ou de froid."
   },
   "toothache": {
     "en": "Pain in or around a tooth.",
@@ -3204,15 +4009,20 @@
     "ar": "منزعج أو حزين أو مضطرب.",
     "fr": "Qui ressent du chagrin, de l'inquiétude ou de la contrariété."
   },
+  "valley": {
+    "en": "Low land between hills or mountains.",
+    "ar": "واد بين التلال أو الجبال.",
+    "fr": "Terrain bas entre collines ou montagnes."
+  },
   "volume": {
     "en": "How loud a sound is; also the space something occupies.",
     "ar": "مستوى الصوت؛ أو حجم.",
     "fr": "Intensité sonore ou espace occupé par un objet."
   },
-  "wool": {
-    "en": "A fiber from sheep or other animals used in textiles.",
-    "ar": "صوف؛ ألياف من الأغنام أو حيوانات أخرى لصنع النسيج.",
-    "fr": "Fibre provenant notamment du mouton, utilisée en textile."
+  "waterfall": {
+    "en": "Water falling from a height in a stream.",
+    "ar": "شلال يسقط من مكان مرتفع.",
+    "fr": "Eau qui tombe d'une hauteur dans un cours d'eau."
   },
   "worried": {
     "en": "Feeling concerned about something.",

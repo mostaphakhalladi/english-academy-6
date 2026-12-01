@@ -1277,3 +1277,165 @@ cover|couvrir ; couverture
 tissue|mouchoir en papier ; tissu biologique
 kinds|sortes, types
 helmet|casque
+dog|chien
+likes|aime, apprécie
+sleeps|dort
+rabbit|lapin
+hamster|hamster
+cage|cage
+swims|nage
+tank|réservoir, aquarium
+bird|oiseau
+feathers|plumes
+puppy|chiot
+kitten|chaton
+curious|curieux
+cow|vache
+eats|mange
+grass|herbe, gazon
+horse|cheval
+sheep|mouton
+thick|épais
+goat|chèvre
+fence|clôture
+pig|cochon
+mud|boue
+hen|poule
+lays|pond, dépose
+duck|canard
+pond|étang
+farmer|fermier, agriculteur
+feeds|nourrit
+barn|grange
+field|champ, terrain
+rooster|coq
+sings|chante
+bear|ours
+forest|forêt
+fox|renard
+tail|queue
+wolf|loup
+hunts|chasse
+deer|cerf, cervidé
+standing|debout
+trees|arbres
+squirrel|écureuil
+climbs|grimpe
+tree|arbre
+owl|hibou, chouette
+eagle|aigle
+powerful|puissant
+wings|ailes
+butterfly|papillon
+lands|se pose, atterrit
+flower|fleur
+bee|abeille
+collects|récolte, rassemble
+nectar|nectar
+frog|grenouille
+jumps|saute
+turtle|tortue
+shell|carapace, coquille
+snake|serpent
+elephant|éléphant
+trunk|trompe, tronc
+giraffe|girafe
+zebra|zèbre
+white|blanc
+stripes|rayures
+lion|lion
+sharp|pointu, tranchant
+monkey|singe
+whale|baleine
+breathes|respire
+air|air
+dolphin|dauphin
+ocean|océan
+through|à travers
+tall|grand, haut
+grows|pousse, grandit
+leaves|feuilles ; quitte
+flowers|fleurs
+path|sentier, chemin
+roots|racines
+ground|sol, terre
+mountain|montagne
+covered|couvert
+snow|neige
+stream|ruisseau, cours d’eau
+flows|coule, s’écoule
+lake|lac
+rock|rocher, roche
+soil|sol, terre
+rain|pluie ; pleuvoir
+birds|oiseaux
+seed|graine
+stem|tige
+supports|soutient
+petals|pétales
+plant|plante ; planter
+seeds|graines
+produces|produit
+branches|branches
+wind|vent
+shade|ombre, ombrage
+spring|printemps ; ressort
+recycling|recyclage
+reuse|réutiliser
+bags|sacs
+waste|gaspiller ; déchets
+pick|ramasser, choisir, cueillir
+litter|déchets abandonnés
+plastic|plastique
+pollute|polluer
+rivers|rivières, fleuves
+safe|sûr, sans danger
+habitat|habitat, milieu de vie
+reusable|réutilisable
+planet|planète
+beach|plage
+desert|désert
+waterfall|chute d’eau
+rocks|rochers, roches
+valley|vallée
+lies|se trouve ; ment
+mountains|montagnes
+clouds|nuages
+hills|collines
+island|île
+surrounded|entouré
+moon|lune
+shines|brille
+stars|étoiles
+sky|ciel
+nature|nature
+dark|sombre, foncé
+blowing|soufflant
+shining|brillant, qui brille
+brightly|intensément, avec éclat
+fog|brouillard
+thunder|tonnerre
+lightning|éclair, foudre
+distance|distance, éloignement
+rainbow|arc-en-ciel
+appears|apparaît
+below|en dessous de
+zero|zéro
+freezing|glacial ; en train de geler
+forecast|prévision
+says|dit
+storm|tempête, orage
+melting|qui fond, fusion
+slippery|glissant
+feels|semble, ressent
+humid|humide
+colder|plus froid
+comes|vient
+bloom|fleurir, floraison
+longer|plus long
+autumn|automne
+fall|automne ; tomber
+build|construire
+snowman|bonhomme de neige
+snowfall|chute de neige
+season|saison

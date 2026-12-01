@@ -1,0 +1,44 @@
+# Animaux de compagnie
+My dog likes to play outside. — Mon chien aime jouer dehors.
+The cat sleeps on the sofa. — Le chat dort sur le canapé.
+I feed my rabbit every morning. — Je nourris mon lapin chaque matin.
+The hamster is inside its cage. — Le hamster est dans sa cage.
+My fish swims in a tank. — Mon poisson nage dans un aquarium.
+The bird has yellow feathers. — L'oiseau a des plumes jaunes.
+We clean the cage together. — Nous nettoyons la cage ensemble.
+The puppy is learning to sit. — Le chiot apprend à s'asseoir.
+The kitten is very curious. — Le chaton est très curieux.
+I take my dog for a walk. — Je promène mon chien.
+# À la ferme
+The cow eats grass. — La vache mange de l'herbe.
+A horse can run very fast. — Un cheval peut courir très vite.
+The sheep has thick wool. — Le mouton a une laine épaisse.
+The goat is near the fence. — La chèvre est près de la clôture.
+The pig is in the mud. — Le cochon est dans la boue.
+The hen lays eggs. — La poule pond des œufs.
+A duck swims in the pond. — Un canard nage dans l'étang.
+The farmer feeds the animals. — Le fermier nourrit les animaux.
+The barn is beside the field. — La grange est à côté du champ.
+A rooster sings early in the morning. — Un coq chante tôt le matin.
+# Animaux sauvages
+The bear lives in the forest. — L'ours vit dans la forêt.
+The fox has a long tail. — Le renard a une longue queue.
+The wolf hunts in a group. — Le loup chasse en groupe.
+A deer is standing near the trees. — Un cerf se tient près des arbres.
+The squirrel climbs a tree. — L'écureuil grimpe dans un arbre.
+The owl can see well at night. — Le hibou voit bien la nuit.
+The eagle has powerful wings. — L'aigle a des ailes puissantes.
+A butterfly lands on a flower. — Un papillon se pose sur une fleur.
+A bee collects nectar. — Une abeille récolte du nectar.
+The frog jumps into the water. — La grenouille saute dans l'eau.
+# Décrire les animaux
+A turtle has a hard shell. — Une tortue a une carapace dure.
+A snake moves without legs. — Un serpent se déplace sans pattes.
+The elephant has a long trunk. — L'éléphant a une longue trompe.
+The giraffe has a long neck. — La girafe a un long cou.
+The zebra has black and white stripes. — Le zèbre a des rayures noires et blanches.
+A lion has sharp teeth. — Un lion a des dents pointues.
+The monkey climbs quickly. — Le singe grimpe rapidement.
+A whale breathes air. — Une baleine respire de l'air.
+A dolphin swims in the ocean. — Un dauphin nage dans l'océan.
+What is your favorite animal? — Quel est ton animal préféré ?

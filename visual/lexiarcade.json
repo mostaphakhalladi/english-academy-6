@@ -56,39 +56,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "what": [
-      {
-        "id": "p006:what",
-        "fr": "quoi",
-        "pos": "pronom",
-        "theme": "Fondations",
-        "example": "What did you see?",
-        "translation": "Qu'as-tu vu ?",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "have": [
-      {
-        "id": "p006:have",
-        "fr": "avoir",
-        "pos": "verbe",
-        "theme": "Fondations",
-        "example": "I have a question.",
-        "translation": "J'ai une question.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "this": [
-      {
-        "id": "p006:this",
-        "fr": "ce",
-        "pos": "déterminant",
-        "theme": "Fondations",
-        "example": "This book is new.",
-        "translation": "Ce livre est neuf.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
     "we": [
       {
         "id": "p006:we",
@@ -97,17 +64,6 @@
         "theme": "Fondations",
         "example": "We are ready.",
         "translation": "Nous sommes prêts.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "do": [
-      {
-        "id": "p006:do",
-        "fr": "faire",
-        "pos": "verbe",
-        "theme": "Fondations",
-        "example": "What should I do?",
-        "translation": "Que dois-je faire ?",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -122,6 +78,50 @@
         "source": "LexiArcade · exemples pédagogiques originaux P010"
       }
     ],
+    "what": [
+      {
+        "id": "p006:what",
+        "fr": "quoi",
+        "pos": "pronom",
+        "theme": "Fondations",
+        "example": "What did you see?",
+        "translation": "Qu'as-tu vu ?",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "this": [
+      {
+        "id": "p006:this",
+        "fr": "ce",
+        "pos": "déterminant",
+        "theme": "Fondations",
+        "example": "This book is new.",
+        "translation": "Ce livre est neuf.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "do": [
+      {
+        "id": "p006:do",
+        "fr": "faire",
+        "pos": "verbe",
+        "theme": "Fondations",
+        "example": "What should I do?",
+        "translation": "Que dois-je faire ?",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "have": [
+      {
+        "id": "p006:have",
+        "fr": "avoir",
+        "pos": "verbe",
+        "theme": "Fondations",
+        "example": "I have a question.",
+        "translation": "J'ai une question.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "me": [
       {
         "id": "p006:me",
@@ -130,17 +130,6 @@
         "theme": "Fondations",
         "example": "Come with me.",
         "translation": "Viens avec moi.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "answer": [
-      {
-        "id": "p006:answer",
-        "fr": "répondre",
-        "pos": "verbe",
-        "theme": "Communication",
-        "example": "Please answer the question.",
-        "translation": "Réponds à la question, s'il te plaît.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -153,6 +142,17 @@
         "example": "The book is on the table.",
         "translation": "Le livre est sur la table.",
         "source": "LexiArcade · exemples pédagogiques originaux P010"
+      }
+    ],
+    "answer": [
+      {
+        "id": "p006:answer",
+        "fr": "répondre",
+        "pos": "verbe",
+        "theme": "Communication",
+        "example": "Please answer the question.",
+        "translation": "Réponds à la question, s'il te plaît.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "for": [
@@ -265,6 +265,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
+    "our": [
+      {
+        "id": "p006:our",
+        "fr": "notre",
+        "pos": "déterminant",
+        "theme": "Fondations",
+        "example": "This is our classroom.",
+        "translation": "C'est notre salle de classe.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "good": [
       {
         "id": "p006:good",
@@ -287,6 +298,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
+    "there": [
+      {
+        "id": "p006:there",
+        "fr": "là",
+        "pos": "adverbe",
+        "theme": "Lieu",
+        "example": "The bus stops there.",
+        "translation": "Le bus s'arrête là.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "think": [
       {
         "id": "p006:think",
@@ -295,17 +317,6 @@
         "theme": "Communication",
         "example": "Think carefully about it.",
         "translation": "Penses-y bien.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "our": [
-      {
-        "id": "p006:our",
-        "fr": "notre",
-        "pos": "déterminant",
-        "theme": "Fondations",
-        "example": "This is our classroom.",
-        "translation": "C'est notre salle de classe.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -318,6 +329,17 @@
         "example": "Write your name here.",
         "translation": "Écris ton nom ici.",
         "source": "Échantillon pédagogique original"
+      }
+    ],
+    "not": [
+      {
+        "id": "p010:not",
+        "fr": "ne… pas",
+        "pos": "adverbe",
+        "theme": "Fondations",
+        "example": "I do not know.",
+        "translation": "Je ne sais pas.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010"
       }
     ],
     "work": [
@@ -342,15 +364,26 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "not": [
+    "see": [
       {
-        "id": "p010:not",
-        "fr": "ne… pas",
-        "pos": "adverbe",
-        "theme": "Fondations",
-        "example": "I do not know.",
-        "translation": "Je ne sais pas.",
-        "source": "LexiArcade · exemples pédagogiques originaux P010"
+        "id": "p006:see",
+        "fr": "voir",
+        "pos": "verbe",
+        "theme": "Perception",
+        "example": "I can see the mountains.",
+        "translation": "Je peux voir les montagnes.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "word": [
+      {
+        "id": "p008:word",
+        "fr": "mot",
+        "pos": "nom",
+        "theme": "Éducation",
+        "example": "I need a word.",
+        "translation": "J'ai besoin d'un mot.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
     "before": [
@@ -375,17 +408,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "word": [
-      {
-        "id": "p008:word",
-        "fr": "mot",
-        "pos": "nom",
-        "theme": "Éducation",
-        "example": "I need a word.",
-        "translation": "J'ai besoin d'un mot.",
-        "source": "LexiArcade · exemple original sur gabarit P008"
-      }
-    ],
     "sentence": [
       {
         "id": "p008:sentence",
@@ -397,15 +419,37 @@
         "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
-    "there": [
+    "take": [
       {
-        "id": "p006:there",
-        "fr": "là",
-        "pos": "adverbe",
-        "theme": "Lieu",
-        "example": "The bus stops there.",
-        "translation": "Le bus s'arrête là.",
+        "id": "p006:take",
+        "fr": "prendre",
+        "pos": "verbe",
+        "theme": "Actions",
+        "example": "Take your umbrella.",
+        "translation": "Prends ton parapluie.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "turn": [
+      {
+        "id": "p007:turn",
+        "fr": "tourner",
+        "pos": "verbe",
+        "theme": "Actions",
+        "example": "Turn the handle.",
+        "translation": "Tourne la poignée.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "use": [
+      {
+        "id": "p011p:use",
+        "fr": "se servir de",
+        "pos": "verbe",
+        "theme": "Actions et communication",
+        "example": "You can use this ruler to measure the line.",
+        "translation": "Tu peux te servir de cette règle pour mesurer la ligne.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
       }
     ],
     "about": [
@@ -419,6 +463,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P010"
       }
     ],
+    "and": [
+      {
+        "id": "p006:and",
+        "fr": "et",
+        "pos": "conjonction",
+        "theme": "Fondations",
+        "example": "Tea and bread, please.",
+        "translation": "Du thé et du pain, s'il te plaît.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "first": [
       {
         "id": "p006:first",
@@ -428,6 +483,17 @@
         "example": "This is my first visit.",
         "translation": "C'est ma première visite.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "help": [
+      {
+        "id": 20,
+        "fr": "aider",
+        "pos": "verbe",
+        "theme": "Communication",
+        "example": "Can you help me?",
+        "translation": "Peux-tu m'aider ?",
+        "source": "Échantillon pédagogique original"
       }
     ],
     "one": [
@@ -463,6 +529,17 @@
         "source": "Échantillon pédagogique original"
       }
     ],
+    "together": [
+      {
+        "id": "p006:together",
+        "fr": "ensemble",
+        "pos": "adverbe",
+        "theme": "Communication",
+        "example": "We work together.",
+        "translation": "Nous travaillons ensemble.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "try": [
       {
         "id": "p006:try",
@@ -472,28 +549,6 @@
         "example": "Try again.",
         "translation": "Essaie encore.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "turn": [
-      {
-        "id": "p007:turn",
-        "fr": "tourner",
-        "pos": "verbe",
-        "theme": "Actions",
-        "example": "Turn the handle.",
-        "translation": "Tourne la poignée.",
-        "source": "LexiArcade · exemples pédagogiques originaux P007"
-      }
-    ],
-    "use": [
-      {
-        "id": "p011p:use",
-        "fr": "se servir de",
-        "pos": "verbe",
-        "theme": "Actions et communication",
-        "example": "You can use this ruler to measure the line.",
-        "translation": "Tu peux te servir de cette règle pour mesurer la ligne.",
-        "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
       }
     ],
     "an": [
@@ -507,17 +562,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P010"
       }
     ],
-    "and": [
-      {
-        "id": "p006:and",
-        "fr": "et",
-        "pos": "conjonction",
-        "theme": "Fondations",
-        "example": "Tea and bread, please.",
-        "translation": "Du thé et du pain, s'il te plaît.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
     "class": [
       {
         "id": "p012a:class",
@@ -529,15 +573,15 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
       }
     ],
-    "help": [
+    "get": [
       {
-        "id": 20,
-        "fr": "aider",
+        "id": "p006:get",
+        "fr": "obtenir",
         "pos": "verbe",
-        "theme": "Communication",
-        "example": "Can you help me?",
-        "translation": "Peux-tu m'aider ?",
-        "source": "Échantillon pédagogique original"
+        "theme": "Actions",
+        "example": "You can get a ticket online.",
+        "translation": "Tu peux obtenir un billet en ligne.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "more": [
@@ -551,36 +595,14 @@
         "source": "LexiArcade · exemples pédagogiques originaux P010"
       }
     ],
-    "see": [
+    "be": [
       {
-        "id": "p006:see",
-        "fr": "voir",
+        "id": "p006:be",
+        "fr": "être",
         "pos": "verbe",
-        "theme": "Perception",
-        "example": "I can see the mountains.",
-        "translation": "Je peux voir les montagnes.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "together": [
-      {
-        "id": "p006:together",
-        "fr": "ensemble",
-        "pos": "adverbe",
-        "theme": "Communication",
-        "example": "We work together.",
-        "translation": "Nous travaillons ensemble.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "get": [
-      {
-        "id": "p006:get",
-        "fr": "obtenir",
-        "pos": "verbe",
-        "theme": "Actions",
-        "example": "You can get a ticket online.",
-        "translation": "Tu peux obtenir un billet en ligne.",
+        "theme": "Fondations",
+        "example": "I want to be ready.",
+        "translation": "Je veux être prêt.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -606,17 +628,6 @@
         "source": "Échantillon pédagogique original"
       }
     ],
-    "take": [
-      {
-        "id": "p006:take",
-        "fr": "prendre",
-        "pos": "verbe",
-        "theme": "Actions",
-        "example": "Take your umbrella.",
-        "translation": "Prends ton parapluie.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
     "understand": [
       {
         "id": 17,
@@ -625,6 +636,17 @@
         "theme": "Communication",
         "example": "I understand the question.",
         "translation": "Je comprends la question.",
+        "source": "Échantillon pédagogique original"
+      }
+    ],
+    "after": [
+      {
+        "id": 43,
+        "fr": "après",
+        "pos": "préposition",
+        "theme": "Temps",
+        "example": "Come after lunch.",
+        "translation": "Viens après le déjeuner.",
         "source": "Échantillon pédagogique original"
       }
     ],
@@ -661,6 +683,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
+    "water": [
+      {
+        "id": 5,
+        "fr": "eau",
+        "pos": "nom",
+        "theme": "Alimentation",
+        "example": "A glass of water, please.",
+        "translation": "Un verre d'eau, s'il vous plaît.",
+        "source": "Échantillon pédagogique original"
+      }
+    ],
     "where": [
       {
         "id": "p006:where",
@@ -672,14 +705,14 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "be": [
+    "play": [
       {
-        "id": "p006:be",
-        "fr": "être",
+        "id": "p006:play",
+        "fr": "jouer",
         "pos": "verbe",
-        "theme": "Fondations",
-        "example": "I want to be ready.",
-        "translation": "Je veux être prêt.",
+        "theme": "Loisirs",
+        "example": "The children play outside.",
+        "translation": "Les enfants jouent dehors.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -716,17 +749,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "play": [
-      {
-        "id": "p006:play",
-        "fr": "jouer",
-        "pos": "verbe",
-        "theme": "Loisirs",
-        "example": "The children play outside.",
-        "translation": "Les enfants jouent dehors.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
     "ready": [
       {
         "id": "p006:ready",
@@ -746,6 +768,28 @@
         "theme": "Éducation",
         "example": "Your answer is right.",
         "translation": "Ta réponse est correcte.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "sit": [
+      {
+        "id": "p011p:sit",
+        "fr": "être assis",
+        "pos": "verbe",
+        "theme": "Actions et communication",
+        "example": "He likes to sit by the window.",
+        "translation": "Il aime être assis près de la fenêtre.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
+      }
+    ],
+    "when": [
+      {
+        "id": "p006:when",
+        "fr": "quand",
+        "pos": "adverbe",
+        "theme": "Communication",
+        "example": "When will you arrive?",
+        "translation": "Quand arriveras-tu ?",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -782,47 +826,14 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
-    "when": [
+    "very": [
       {
-        "id": "p006:when",
-        "fr": "quand",
+        "id": "p006:very",
+        "fr": "très",
         "pos": "adverbe",
-        "theme": "Communication",
-        "example": "When will you arrive?",
-        "translation": "Quand arriveras-tu ?",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "after": [
-      {
-        "id": 43,
-        "fr": "après",
-        "pos": "préposition",
-        "theme": "Temps",
-        "example": "Come after lunch.",
-        "translation": "Viens après le déjeuner.",
-        "source": "Échantillon pédagogique original"
-      }
-    ],
-    "sit": [
-      {
-        "id": "p011p:sit",
-        "fr": "être assis",
-        "pos": "verbe",
-        "theme": "Actions et communication",
-        "example": "He likes to sit by the window.",
-        "translation": "Il aime être assis près de la fenêtre.",
-        "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
-      }
-    ],
-    "again": [
-      {
-        "id": "p006:again",
-        "fr": "encore",
-        "pos": "adverbe",
-        "theme": "Temps",
-        "example": "Please say it again.",
-        "translation": "Redis-le, s'il te plaît.",
+        "theme": "Fondations",
+        "example": "It is very cold.",
+        "translation": "Il fait très froid.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -848,6 +859,50 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
       }
     ],
+    "some": [
+      {
+        "id": "p006:some",
+        "fr": "quelques",
+        "pos": "déterminant",
+        "theme": "Fondations",
+        "example": "I have some questions.",
+        "translation": "J'ai quelques questions.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "tomorrow": [
+      {
+        "id": 41,
+        "fr": "demain",
+        "pos": "adverbe",
+        "theme": "Temps",
+        "example": "See you tomorrow.",
+        "translation": "À demain.",
+        "source": "Échantillon pédagogique original"
+      }
+    ],
+    "again": [
+      {
+        "id": "p006:again",
+        "fr": "encore",
+        "pos": "adverbe",
+        "theme": "Temps",
+        "example": "Please say it again.",
+        "translation": "Redis-le, s'il te plaît.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "day": [
+      {
+        "id": "p006:day",
+        "fr": "jour",
+        "pos": "nom",
+        "theme": "Temps",
+        "example": "Have a nice day.",
+        "translation": "Passe une bonne journée.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "know": [
       {
         "id": "p006:know",
@@ -870,17 +925,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "some": [
-      {
-        "id": "p006:some",
-        "fr": "quelques",
-        "pos": "déterminant",
-        "theme": "Fondations",
-        "example": "I have some questions.",
-        "translation": "J'ai quelques questions.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
     "test": [
       {
         "id": "p009:test",
@@ -892,15 +936,15 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
-    "tomorrow": [
+    "which": [
       {
-        "id": 41,
-        "fr": "demain",
-        "pos": "adverbe",
-        "theme": "Temps",
-        "example": "See you tomorrow.",
-        "translation": "À demain.",
-        "source": "Échantillon pédagogique original"
+        "id": "p010:which",
+        "fr": "lequel",
+        "pos": "pronom",
+        "theme": "Communication",
+        "example": "Which do you prefer?",
+        "translation": "Lequel préfères-tu ?",
+        "source": "LexiArcade · exemples pédagogiques originaux P010"
       }
     ],
     "yes": [
@@ -914,6 +958,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
+    "clean": [
+      {
+        "id": "p006:clean",
+        "fr": "nettoyer",
+        "pos": "verbe",
+        "theme": "Maison",
+        "example": "Clean the kitchen.",
+        "translation": "Nettoie la cuisine.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "come": [
       {
         "id": "p006:come",
@@ -922,17 +977,6 @@
         "theme": "Actions",
         "example": "Please come here.",
         "translation": "Viens ici, s'il te plaît.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "day": [
-      {
-        "id": "p006:day",
-        "fr": "jour",
-        "pos": "nom",
-        "theme": "Temps",
-        "example": "Have a nice day.",
-        "translation": "Passe une bonne journée.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -969,6 +1013,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
+    "morning": [
+      {
+        "id": "p006:morning",
+        "fr": "matin",
+        "pos": "nom",
+        "theme": "Temps",
+        "example": "I work in the morning.",
+        "translation": "Je travaille le matin.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "speak": [
       {
         "id": 16,
@@ -980,37 +1035,26 @@
         "source": "Échantillon pédagogique original"
       }
     ],
-    "very": [
+    "another": [
       {
-        "id": "p006:very",
-        "fr": "très",
-        "pos": "adverbe",
+        "id": "p006:another",
+        "fr": "un autre",
+        "pos": "déterminant",
         "theme": "Fondations",
-        "example": "It is very cold.",
-        "translation": "Il fait très froid.",
+        "example": "Give me another pen.",
+        "translation": "Donne-moi un autre stylo.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "water": [
+    "every": [
       {
-        "id": 5,
-        "fr": "eau",
-        "pos": "nom",
-        "theme": "Alimentation",
-        "example": "A glass of water, please.",
-        "translation": "Un verre d'eau, s'il vous plaît.",
-        "source": "Échantillon pédagogique original"
-      }
-    ],
-    "which": [
-      {
-        "id": "p010:which",
-        "fr": "lequel",
-        "pos": "pronom",
-        "theme": "Communication",
-        "example": "Which do you prefer?",
-        "translation": "Lequel préfères-tu ?",
-        "source": "LexiArcade · exemples pédagogiques originaux P010"
+        "id": "p006:every",
+        "fr": "chaque",
+        "pos": "déterminant",
+        "theme": "Fondations",
+        "example": "I study every day.",
+        "translation": "J'étudie chaque jour.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "friend": [
@@ -1033,6 +1077,17 @@
         "example": "Give me the key.",
         "translation": "Donne-moi la clé.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "let": [
+      {
+        "id": "p011p:let",
+        "fr": "laisser",
+        "pos": "verbe",
+        "theme": "Actions et communication",
+        "example": "Let the paint dry before touching it.",
+        "translation": "Laisse sécher la peinture avant de la toucher.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
       }
     ],
     "new": [
@@ -1112,17 +1167,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "another": [
-      {
-        "id": "p006:another",
-        "fr": "un autre",
-        "pos": "déterminant",
-        "theme": "Fondations",
-        "example": "Give me another pen.",
-        "translation": "Donne-moi un autre stylo.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
     "back": [
       {
         "id": "p011q:back",
@@ -1143,17 +1187,6 @@
         "example": "We found a better route.",
         "translation": "Nous avons trouvé un meilleur itinéraire.",
         "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
-      }
-    ],
-    "clean": [
-      {
-        "id": "p006:clean",
-        "fr": "nettoyer",
-        "pos": "verbe",
-        "theme": "Maison",
-        "example": "Clean the kitchen.",
-        "translation": "Nettoie la cuisine.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "example": [
@@ -1198,17 +1231,6 @@
         "example": "The lesson begins at nine.",
         "translation": "La leçon commence à neuf heures.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "let": [
-      {
-        "id": "p011p:let",
-        "fr": "laisser",
-        "pos": "verbe",
-        "theme": "Actions et communication",
-        "example": "Let the paint dry before touching it.",
-        "translation": "Laisse sécher la peinture avant de la toucher.",
-        "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
       }
     ],
     "open": [
@@ -1288,14 +1310,14 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "every": [
+    "change": [
       {
-        "id": "p006:every",
-        "fr": "chaque",
-        "pos": "déterminant",
-        "theme": "Fondations",
-        "example": "I study every day.",
-        "translation": "J'étudie chaque jour.",
+        "id": "p006:change",
+        "fr": "changer",
+        "pos": "verbe",
+        "theme": "Actions",
+        "example": "Change your password.",
+        "translation": "Change ton mot de passe.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -1307,6 +1329,17 @@
         "theme": "Fondations",
         "example": "I come from Montreal.",
         "translation": "Je viens de Montréal.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "hear": [
+      {
+        "id": "p006:hear",
+        "fr": "entendre",
+        "pos": "verbe",
+        "theme": "Perception",
+        "example": "I can hear the rain.",
+        "translation": "J'entends la pluie.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -1329,6 +1362,17 @@
         "theme": "Nombres",
         "example": "Take the last bus.",
         "translation": "Prends le dernier autobus.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "near": [
+      {
+        "id": "p006:near",
+        "fr": "près de",
+        "pos": "préposition",
+        "theme": "Lieu",
+        "example": "The school is near my house.",
+        "translation": "L'école est près de ma maison.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -1387,17 +1431,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
-    "change": [
-      {
-        "id": "p006:change",
-        "fr": "changer",
-        "pos": "verbe",
-        "theme": "Actions",
-        "example": "Change your password.",
-        "translation": "Change ton mot de passe.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
     "close": [
       {
         "id": "p006:close",
@@ -1440,17 +1473,6 @@
         "example": "We meet new people at school.",
         "translation": "Nous rencontrons de nouvelles personnes à l'école.",
         "source": "LexiArcade · exemples pédagogiques originaux P007"
-      }
-    ],
-    "morning": [
-      {
-        "id": "p006:morning",
-        "fr": "matin",
-        "pos": "nom",
-        "theme": "Temps",
-        "example": "I work in the morning.",
-        "translation": "Je travaille le matin.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "no": [
@@ -1585,6 +1607,17 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P011Q"
       }
     ],
+    "beside": [
+      {
+        "id": "p007:beside",
+        "fr": "à côté de",
+        "pos": "préposition",
+        "theme": "Lieu",
+        "example": "Sit beside me.",
+        "translation": "Assieds-toi à côté de moi.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
     "board": [
       {
         "id": "p008:board",
@@ -1629,17 +1662,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "hear": [
-      {
-        "id": "p006:hear",
-        "fr": "entendre",
-        "pos": "verbe",
-        "theme": "Perception",
-        "example": "I can hear the rain.",
-        "translation": "J'entends la pluie.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
     "later": [
       {
         "id": "p007:later",
@@ -1659,6 +1681,39 @@
         "theme": "Éducation",
         "example": "I want to learn English.",
         "translation": "Je veux apprendre l'anglais.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "leave": [
+      {
+        "id": "p007:leave",
+        "fr": "quitter",
+        "pos": "verbe",
+        "theme": "Actions",
+        "example": "Leave the room quietly.",
+        "translation": "Quitte la pièce en silence.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "may": [
+      {
+        "id": "p010:may",
+        "fr": "mai",
+        "pos": "nom",
+        "theme": "Temps",
+        "example": "Flowers grow in May.",
+        "translation": "Les fleurs poussent en mai.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010"
+      }
+    ],
+    "move": [
+      {
+        "id": "p006:move",
+        "fr": "déplacer",
+        "pos": "verbe",
+        "theme": "Actions",
+        "example": "Move the chair.",
+        "translation": "Déplace la chaise.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -1682,6 +1737,17 @@
         "example": "The receptionist was very nice.",
         "translation": "La réceptionniste était très aimable.",
         "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
+      }
+    ],
+    "outside": [
+      {
+        "id": "p006:outside",
+        "fr": "à l'extérieur de",
+        "pos": "préposition",
+        "theme": "Lieu",
+        "example": "Wait outside the building.",
+        "translation": "Attends à l'extérieur du bâtiment.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "really": [
@@ -1728,6 +1794,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
+    "small": [
+      {
+        "id": "p006:small",
+        "fr": "petit",
+        "pos": "adjectif",
+        "theme": "Description",
+        "example": "I have a small bag.",
+        "translation": "J'ai un petit sac.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "than": [
       {
         "id": "p011q:than",
@@ -1737,6 +1814,39 @@
         "example": "The blue bag is heavier than the red one.",
         "translation": "Le sac bleu est plus lourd que le rouge.",
         "source": "LexiArcade — exemples et cadres bilingues originaux P011Q"
+      }
+    ],
+    "warm": [
+      {
+        "id": "p009:warm",
+        "fr": "tiède",
+        "pos": "adjectif",
+        "theme": "Description et nuances",
+        "example": "The milk is warm.",
+        "translation": "Le lait est tiède.",
+        "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
+    "will": [
+      {
+        "id": "p011p:will",
+        "fr": "testament",
+        "pos": "nom",
+        "theme": "Vie quotidienne et société",
+        "example": "She updated her will last year.",
+        "translation": "Elle a mis à jour son testament l'année dernière.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
+      }
+    ],
+    "between": [
+      {
+        "id": 45,
+        "fr": "entre",
+        "pos": "préposition",
+        "theme": "Maison",
+        "example": "Sit between us.",
+        "translation": "Assieds-toi entre nous.",
+        "source": "Échantillon pédagogique original"
       }
     ],
     "birthday": [
@@ -1783,6 +1893,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
+    "cold": [
+      {
+        "id": "p006:cold",
+        "fr": "froid",
+        "pos": "adjectif",
+        "theme": "Description",
+        "example": "The water is cold.",
+        "translation": "L'eau est froide.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "door": [
       {
         "id": 22,
@@ -1792,17 +1913,6 @@
         "example": "Close the door, please.",
         "translation": "Ferme la porte, s'il te plaît.",
         "source": "Échantillon pédagogique original"
-      }
-    ],
-    "leave": [
-      {
-        "id": "p007:leave",
-        "fr": "quitter",
-        "pos": "verbe",
-        "theme": "Actions",
-        "example": "Leave the room quietly.",
-        "translation": "Quitte la pièce en silence.",
-        "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
     "live": [
@@ -1827,28 +1937,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "may": [
-      {
-        "id": "p010:may",
-        "fr": "mai",
-        "pos": "nom",
-        "theme": "Temps",
-        "example": "Flowers grow in May.",
-        "translation": "Les fleurs poussent en mai.",
-        "source": "LexiArcade · exemples pédagogiques originaux P010"
-      }
-    ],
-    "move": [
-      {
-        "id": "p006:move",
-        "fr": "déplacer",
-        "pos": "verbe",
-        "theme": "Actions",
-        "example": "Move the chair.",
-        "translation": "Déplace la chaise.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
     "name": [
       {
         "id": "p010:name",
@@ -1860,6 +1948,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P010"
       }
     ],
+    "night": [
+      {
+        "id": "p006:night",
+        "fr": "nuit",
+        "pos": "nom",
+        "theme": "Temps",
+        "example": "It is quiet at night.",
+        "translation": "C'est calme la nuit.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "or": [
       {
         "id": "p006:or",
@@ -1868,6 +1967,17 @@
         "theme": "Fondations",
         "example": "Tea or coffee?",
         "translation": "Du thé ou du café ?",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "paper": [
+      {
+        "id": "p006:paper",
+        "fr": "papier",
+        "pos": "nom",
+        "theme": "Éducation",
+        "example": "Write on the paper.",
+        "translation": "Écris sur le papier.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -1937,14 +2047,14 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "small": [
+    "summer": [
       {
-        "id": "p006:small",
-        "fr": "petit",
-        "pos": "adjectif",
-        "theme": "Description",
-        "example": "I have a small bag.",
-        "translation": "J'ai un petit sac.",
+        "id": "p006:summer",
+        "fr": "été",
+        "pos": "nom",
+        "theme": "Temps",
+        "example": "It is warm in summer.",
+        "translation": "Il fait chaud en été.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -1959,15 +2069,15 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
       }
     ],
-    "warm": [
+    "walk": [
       {
-        "id": "p009:warm",
-        "fr": "tiède",
-        "pos": "adjectif",
-        "theme": "Description et nuances",
-        "example": "The milk is warm.",
-        "translation": "Le lait est tiède.",
-        "source": "LexiArcade · exemples pédagogiques originaux P009"
+        "id": 10,
+        "fr": "marcher",
+        "pos": "verbe",
+        "theme": "Actions",
+        "example": "We walk to school.",
+        "translation": "Nous allons à l'école à pied.",
+        "source": "Échantillon pédagogique original"
       }
     ],
     "window": [
@@ -1979,6 +2089,17 @@
         "example": "Open the window.",
         "translation": "Ouvre la fenêtre.",
         "source": "Échantillon pédagogique original"
+      }
+    ],
+    "above": [
+      {
+        "id": "p006:above",
+        "fr": "au-dessus de",
+        "pos": "préposition",
+        "theme": "Lieu",
+        "example": "The picture is above the bed.",
+        "translation": "L'image est au-dessus du lit.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "all": [
@@ -2022,39 +2143,6 @@
         "theme": "Maison",
         "example": "Where is the bathroom?",
         "translation": "Où est la salle de bain ?",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "beside": [
-      {
-        "id": "p007:beside",
-        "fr": "à côté de",
-        "pos": "préposition",
-        "theme": "Lieu",
-        "example": "Sit beside me.",
-        "translation": "Assieds-toi à côté de moi.",
-        "source": "LexiArcade · exemples pédagogiques originaux P007"
-      }
-    ],
-    "between": [
-      {
-        "id": 45,
-        "fr": "entre",
-        "pos": "préposition",
-        "theme": "Maison",
-        "example": "Sit between us.",
-        "translation": "Assieds-toi entre nous.",
-        "source": "Échantillon pédagogique original"
-      }
-    ],
-    "cold": [
-      {
-        "id": "p006:cold",
-        "fr": "froid",
-        "pos": "adjectif",
-        "theme": "Description",
-        "example": "The water is cold.",
-        "translation": "L'eau est froide.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -2190,6 +2278,28 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
       }
     ],
+    "group": [
+      {
+        "id": "p012p:group",
+        "fr": "groupe",
+        "pos": "nom",
+        "theme": "Fondations",
+        "example": "A group waited at the entrance.",
+        "translation": "Un groupe attendait à l'entrée.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P012P"
+      }
+    ],
+    "grow": [
+      {
+        "id": "p007:grow",
+        "fr": "grandir",
+        "pos": "verbe",
+        "theme": "Nature",
+        "example": "Children grow quickly.",
+        "translation": "Les enfants grandissent vite.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
     "hand": [
       {
         "id": "p006:hand",
@@ -2199,6 +2309,17 @@
         "example": "Raise your hand.",
         "translation": "Lève la main.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "hard": [
+      {
+        "id": "p007:hard",
+        "fr": "dur",
+        "pos": "adjectif",
+        "theme": "Description",
+        "example": "The stone is hard.",
+        "translation": "La pierre est dure.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
     "hot": [
@@ -2234,6 +2355,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
+    "inside": [
+      {
+        "id": "p006:inside",
+        "fr": "à l'intérieur de",
+        "pos": "préposition",
+        "theme": "Lieu",
+        "example": "The key is inside the box.",
+        "translation": "La clé est à l'intérieur de la boîte.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "kitchen": [
       {
         "id": "p006:kitchen",
@@ -2265,6 +2397,17 @@
         "example": "Turn on the light.",
         "translation": "Allume la lumière.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "long": [
+      {
+        "id": "p007:long",
+        "fr": "long",
+        "pos": "adjectif",
+        "theme": "Description",
+        "example": "It is a long journey.",
+        "translation": "C'est un long voyage.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
     "main": [
@@ -2309,17 +2452,6 @@
         "example": "My mother is here.",
         "translation": "Ma mère est ici.",
         "source": "Échantillon pédagogique original"
-      }
-    ],
-    "near": [
-      {
-        "id": "p006:near",
-        "fr": "près de",
-        "pos": "préposition",
-        "theme": "Lieu",
-        "example": "The school is near my house.",
-        "translation": "L'école est près de ma maison.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "nose": [
@@ -2377,15 +2509,26 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P012M"
       }
     ],
-    "paper": [
+    "park": [
       {
-        "id": "p006:paper",
-        "fr": "papier",
+        "id": "p007:park",
+        "fr": "parc",
         "pos": "nom",
-        "theme": "Éducation",
-        "example": "Write on the paper.",
-        "translation": "Écris sur le papier.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
+        "theme": "Loisirs",
+        "example": "We play in the park.",
+        "translation": "Nous jouons dans le parc.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "run": [
+      {
+        "id": 9,
+        "fr": "courir",
+        "pos": "verbe",
+        "theme": "Actions",
+        "example": "I run every morning.",
+        "translation": "Je cours chaque matin.",
+        "source": "Échantillon pédagogique original"
       }
     ],
     "sorry": [
@@ -2432,15 +2575,15 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "will": [
+    "winter": [
       {
-        "id": "p011p:will",
-        "fr": "testament",
+        "id": "p006:winter",
+        "fr": "hiver",
         "pos": "nom",
-        "theme": "Vie quotidienne et société",
-        "example": "She updated her will last year.",
-        "translation": "Elle a mis à jour son testament l'année dernière.",
-        "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
+        "theme": "Temps",
+        "example": "It snows in winter.",
+        "translation": "Il neige en hiver.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "worry": [
@@ -2476,15 +2619,15 @@
         "source": "LexiArcade · exemples pédagogiques originaux P010"
       }
     ],
-    "above": [
+    "air": [
       {
-        "id": "p006:above",
-        "fr": "au-dessus de",
-        "pos": "préposition",
-        "theme": "Lieu",
-        "example": "The picture is above the bed.",
-        "translation": "L'image est au-dessus du lit.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
+        "id": "p010b:air",
+        "fr": "air",
+        "pos": "nom",
+        "theme": "Vie quotidienne et société",
+        "example": "Open the window for fresh air.",
+        "translation": "Ouvre la fenêtre pour avoir de l'air frais.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010B"
       }
     ],
     "alarm": [
@@ -2531,6 +2674,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
+    "behind": [
+      {
+        "id": "p006:behind",
+        "fr": "derrière",
+        "pos": "préposition",
+        "theme": "Lieu",
+        "example": "The garden is behind the house.",
+        "translation": "Le jardin est derrière la maison.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "big": [
       {
         "id": "p006:big",
@@ -2562,6 +2716,17 @@
         "example": "Swimming exercises the whole body.",
         "translation": "La natation fait travailler tout le corps.",
         "source": "LexiArcade — exemples et cadres bilingues originaux P011Q"
+      }
+    ],
+    "bottle": [
+      {
+        "id": "p007:bottle",
+        "fr": "bouteille",
+        "pos": "nom",
+        "theme": "Maison",
+        "example": "Close the water bottle.",
+        "translation": "Ferme la bouteille d'eau.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
     "box": [
@@ -2641,6 +2806,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
+    "dry": [
+      {
+        "id": "p007:dry",
+        "fr": "sec",
+        "pos": "adjectif",
+        "theme": "Description",
+        "example": "The towel is dry.",
+        "translation": "La serviette est sèche.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
     "during": [
       {
         "id": "p007:during",
@@ -2661,6 +2837,17 @@
         "example": "Each has a ticket.",
         "translation": "Chacun a un billet.",
         "source": "LexiArcade · exemples pédagogiques originaux P010"
+      }
+    ],
+    "early": [
+      {
+        "id": "p006:early",
+        "fr": "tôt",
+        "pos": "adverbe",
+        "theme": "Temps",
+        "example": "I wake up early.",
+        "translation": "Je me réveille tôt.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "eight": [
@@ -2685,6 +2872,17 @@
         "source": "Échantillon pédagogique original"
       }
     ],
+    "forest": [
+      {
+        "id": "p007:forest",
+        "fr": "forêt",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "We walk through the forest.",
+        "translation": "Nous marchons dans la forêt.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
     "free": [
       {
         "id": "p009:free",
@@ -2694,6 +2892,17 @@
         "example": "The course is free.",
         "translation": "Le cours est gratuit.",
         "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
+    "fruit": [
+      {
+        "id": "p010:fruit",
+        "fr": "fruit",
+        "pos": "nom",
+        "theme": "Alimentation",
+        "example": "She eats fruit every morning.",
+        "translation": "Elle mange des fruits chaque matin.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010"
       }
     ],
     "full": [
@@ -2718,14 +2927,14 @@
         "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
-    "group": [
+    "ground": [
       {
-        "id": "p012p:group",
-        "fr": "groupe",
+        "id": "p012p:ground",
+        "fr": "sol",
         "pos": "nom",
-        "theme": "Fondations",
-        "example": "A group waited at the entrance.",
-        "translation": "Un groupe attendait à l'entrée.",
+        "theme": "Lieu",
+        "example": "The ball fell to the ground.",
+        "translation": "Le ballon est tombé sur le sol.",
         "source": "LexiArcade — exemples et cadres bilingues originaux P012P"
       }
     ],
@@ -2760,17 +2969,6 @@
         "example": "If you need help, ask me.",
         "translation": "Si tu as besoin d'aide, demande-moi.",
         "source": "LexiArcade · exemples pédagogiques originaux P010"
-      }
-    ],
-    "inside": [
-      {
-        "id": "p006:inside",
-        "fr": "à l'intérieur de",
-        "pos": "préposition",
-        "theme": "Lieu",
-        "example": "The key is inside the box.",
-        "translation": "La clé est à l'intérieur de la boîte.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "jacket": [
@@ -2817,6 +3015,17 @@
         "source": "Échantillon pédagogique original"
       }
     ],
+    "neck": [
+      {
+        "id": "p007:neck",
+        "fr": "cou",
+        "pos": "nom",
+        "theme": "Corps",
+        "example": "Move your neck gently.",
+        "translation": "Bouge doucement ton cou.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
     "never": [
       {
         "id": 39,
@@ -2826,17 +3035,6 @@
         "example": "I never drink coffee at night.",
         "translation": "Je ne bois jamais de café le soir.",
         "source": "Échantillon pédagogique original"
-      }
-    ],
-    "night": [
-      {
-        "id": "p006:night",
-        "fr": "nuit",
-        "pos": "nom",
-        "theme": "Temps",
-        "example": "It is quiet at night.",
-        "translation": "C'est calme la nuit.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "nurse": [
@@ -2872,28 +3070,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
-    "outside": [
-      {
-        "id": "p006:outside",
-        "fr": "à l'extérieur de",
-        "pos": "préposition",
-        "theme": "Lieu",
-        "example": "Wait outside the building.",
-        "translation": "Attends à l'extérieur du bâtiment.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "park": [
-      {
-        "id": "p007:park",
-        "fr": "parc",
-        "pos": "nom",
-        "theme": "Loisirs",
-        "example": "We play in the park.",
-        "translation": "Nous jouons dans le parc.",
-        "source": "LexiArcade · exemples pédagogiques originaux P007"
-      }
-    ],
     "pass": [
       {
         "id": "p011p:pass",
@@ -2916,15 +3092,15 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
-    "run": [
+    "rain": [
       {
-        "id": 9,
-        "fr": "courir",
-        "pos": "verbe",
-        "theme": "Actions",
-        "example": "I run every morning.",
-        "translation": "Je cours chaque matin.",
-        "source": "Échantillon pédagogique original"
+        "id": "p006:rain",
+        "fr": "pluie",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The rain has stopped.",
+        "translation": "La pluie a cessé.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "sandwich": [
@@ -2949,6 +3125,17 @@
         "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
+    "sky": [
+      {
+        "id": "p007:sky",
+        "fr": "ciel",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The sky is clear.",
+        "translation": "Le ciel est dégagé.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
     "sleep": [
       {
         "id": 12,
@@ -2958,6 +3145,17 @@
         "example": "I need to sleep.",
         "translation": "J'ai besoin de dormir.",
         "source": "Échantillon pédagogique original"
+      }
+    ],
+    "snow": [
+      {
+        "id": "p006:snow",
+        "fr": "neige",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The snow is deep.",
+        "translation": "La neige est épaisse.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "sometimes": [
@@ -3004,14 +3202,14 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
-    "summer": [
+    "spring": [
       {
-        "id": "p006:summer",
-        "fr": "été",
+        "id": "p006:spring",
+        "fr": "printemps",
         "pos": "nom",
         "theme": "Temps",
-        "example": "It is warm in summer.",
-        "translation": "Il fait chaud en été.",
+        "example": "Flowers bloom in spring.",
+        "translation": "Les fleurs poussent au printemps.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -3024,6 +3222,17 @@
         "example": "I am wearing a warm sweater.",
         "translation": "Je porte un chandail chaud.",
         "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
+    "swim": [
+      {
+        "id": "p006:swim",
+        "fr": "nager",
+        "pos": "verbe",
+        "theme": "Sport",
+        "example": "I swim on Sundays.",
+        "translation": "Je nage le dimanche.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "ten": [
@@ -3059,6 +3268,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
+    "tree": [
+      {
+        "id": "p006:tree",
+        "fr": "arbre",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "There is a tall tree.",
+        "translation": "Il y a un grand arbre.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "twenty": [
       {
         "id": "p012a:twenty",
@@ -3068,6 +3288,17 @@
         "example": "There are twenty chairs in the room.",
         "translation": "Il y a vingt chaises dans la salle.",
         "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
+      }
+    ],
+    "under": [
+      {
+        "id": 44,
+        "fr": "sous",
+        "pos": "préposition",
+        "theme": "Maison",
+        "example": "The cat is under the table.",
+        "translation": "Le chat est sous la table.",
+        "source": "Échantillon pédagogique original"
       }
     ],
     "until": [
@@ -3092,17 +3323,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
-    "walk": [
-      {
-        "id": 10,
-        "fr": "marcher",
-        "pos": "verbe",
-        "theme": "Actions",
-        "example": "We walk to school.",
-        "translation": "Nous allons à l'école à pied.",
-        "source": "Échantillon pédagogique original"
-      }
-    ],
     "watch": [
       {
         "id": "p008:watch",
@@ -3123,6 +3343,17 @@
         "example": "There is another way to solve the problem.",
         "translation": "Il existe une autre manière de résoudre le problème.",
         "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
+      }
+    ],
+    "weather": [
+      {
+        "id": "p007:weather",
+        "fr": "météo",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "Check the weather before leaving.",
+        "translation": "Vérifie la météo avant de partir.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
     "week": [
@@ -3147,6 +3378,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
+    "yellow": [
+      {
+        "id": "p006:yellow",
+        "fr": "jaune",
+        "pos": "adjectif",
+        "theme": "Couleurs",
+        "example": "The flower is yellow.",
+        "translation": "La fleur est jaune.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "yet": [
       {
         "id": "p011q:yet",
@@ -3167,6 +3409,17 @@
         "example": "We are already here.",
         "translation": "Nous sommes déjà ici.",
         "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "animal": [
+      {
+        "id": "p012a:animal",
+        "fr": "animal",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "An animal crossed the path.",
+        "translation": "Un animal a traversé le sentier.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
       }
     ],
     "ankle": [
@@ -3257,17 +3510,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "behind": [
-      {
-        "id": "p006:behind",
-        "fr": "derrière",
-        "pos": "préposition",
-        "theme": "Lieu",
-        "example": "The garden is behind the house.",
-        "translation": "Le jardin est derrière la maison.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
     "bend": [
       {
         "id": "p009:bend",
@@ -3277,6 +3519,17 @@
         "example": "Bend your knee.",
         "translation": "Plie le genou.",
         "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
+    "black": [
+      {
+        "id": "p006:black",
+        "fr": "noir",
+        "pos": "adjectif",
+        "theme": "Couleurs",
+        "example": "He wears a black coat.",
+        "translation": "Il porte un manteau noir.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "blanket": [
@@ -3299,17 +3552,6 @@
         "example": "Both are ready.",
         "translation": "Les deux sont prêts.",
         "source": "LexiArcade · exemples pédagogiques originaux P010"
-      }
-    ],
-    "bottle": [
-      {
-        "id": "p007:bottle",
-        "fr": "bouteille",
-        "pos": "nom",
-        "theme": "Maison",
-        "example": "Close the water bottle.",
-        "translation": "Ferme la bouteille d'eau.",
-        "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
     "bowl": [
@@ -3345,6 +3587,28 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
+    "cage": [
+      {
+        "id": "p012a:cage",
+        "fr": "cage",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "The bird flew out of its cage.",
+        "translation": "L'oiseau s'est envolé hors de sa cage.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
+      }
+    ],
+    "cat": [
+      {
+        "id": "p006:cat",
+        "fr": "chat",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "The cat is on the chair.",
+        "translation": "Le chat est sur la chaise.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "catch": [
       {
         "id": "p007:catch",
@@ -3365,6 +3629,17 @@
         "example": "This city is beautiful.",
         "translation": "Cette ville est belle.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "clear": [
+      {
+        "id": "p009:clear",
+        "fr": "clair",
+        "pos": "adjectif",
+        "theme": "Description et nuances",
+        "example": "The explanation is clear.",
+        "translation": "L'explication est claire.",
+        "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
     "cook": [
@@ -3411,6 +3686,17 @@
         "source": "Échantillon pédagogique original"
       }
     ],
+    "dog": [
+      {
+        "id": "p006:dog",
+        "fr": "chien",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "The dog is sleeping.",
+        "translation": "Le chien dort.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "drawer": [
       {
         "id": "p008:drawer",
@@ -3430,28 +3716,6 @@
         "theme": "Vêtements",
         "example": "This dress is new.",
         "translation": "Cette robe est neuve.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "dry": [
-      {
-        "id": "p007:dry",
-        "fr": "sec",
-        "pos": "adjectif",
-        "theme": "Description",
-        "example": "The towel is dry.",
-        "translation": "La serviette est sèche.",
-        "source": "LexiArcade · exemples pédagogiques originaux P007"
-      }
-    ],
-    "early": [
-      {
-        "id": "p006:early",
-        "fr": "tôt",
-        "pos": "adverbe",
-        "theme": "Temps",
-        "example": "I wake up early.",
-        "translation": "Je me réveille tôt.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -3475,6 +3739,61 @@
         "example": "We need a fair rule.",
         "translation": "Nous avons besoin d'une règle équitable.",
         "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
+    "fall": [
+      {
+        "id": "p006:fall",
+        "fr": "automne",
+        "pos": "nom",
+        "theme": "Temps",
+        "example": "Leaves change color in the fall.",
+        "translation": "Les feuilles changent de couleur en automne.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "fast": [
+      {
+        "id": "p006:fast",
+        "fr": "rapide",
+        "pos": "adjectif",
+        "theme": "Description",
+        "example": "That train is fast.",
+        "translation": "Ce train est rapide.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "feed": [
+      {
+        "id": "p009:feed",
+        "fr": "nourrir",
+        "pos": "verbe",
+        "theme": "Actions et communication",
+        "example": "Feed the cat.",
+        "translation": "Nourris le chat.",
+        "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
+    "fish": [
+      {
+        "id": "p006:fish",
+        "fr": "poisson",
+        "pos": "nom",
+        "theme": "Alimentation",
+        "example": "The fish is fresh.",
+        "translation": "Le poisson est frais.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "flower": [
+      {
+        "id": "p006:flower",
+        "fr": "fleur",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "She bought a flower.",
+        "translation": "Elle a acheté une fleur.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "fold": [
@@ -3510,6 +3829,17 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P012Q"
       }
     ],
+    "fresh": [
+      {
+        "id": "p009:fresh",
+        "fr": "frais",
+        "pos": "adjectif",
+        "theme": "Description et nuances",
+        "example": "The bread is fresh.",
+        "translation": "Le pain est frais.",
+        "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
     "fridge": [
       {
         "id": "p008:fridge",
@@ -3521,17 +3851,6 @@
         "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
-    "fruit": [
-      {
-        "id": "p010:fruit",
-        "fr": "fruit",
-        "pos": "nom",
-        "theme": "Alimentation",
-        "example": "She eats fruit every morning.",
-        "translation": "Elle mange des fruits chaque matin.",
-        "source": "LexiArcade · exemples pédagogiques originaux P010"
-      }
-    ],
     "funny": [
       {
         "id": "p009:funny",
@@ -3541,6 +3860,17 @@
         "example": "He tells a funny story.",
         "translation": "Il raconte une histoire drôle.",
         "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
+    "garden": [
+      {
+        "id": "p006:garden",
+        "fr": "jardin",
+        "pos": "nom",
+        "theme": "Maison",
+        "example": "The garden is green.",
+        "translation": "Le jardin est vert.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "grandfather": [
@@ -3565,6 +3895,28 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
+    "grass": [
+      {
+        "id": "p007:grass",
+        "fr": "herbe",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The grass is wet.",
+        "translation": "L'herbe est mouillée.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "green": [
+      {
+        "id": "p006:green",
+        "fr": "vert",
+        "pos": "adjectif",
+        "theme": "Couleurs",
+        "example": "The grass is green.",
+        "translation": "L'herbe est verte.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "hair": [
       {
         "id": "p011p:hair",
@@ -3574,17 +3926,6 @@
         "example": "Her hair was wet after swimming.",
         "translation": "Ses cheveux étaient mouillés après la baignade.",
         "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
-      }
-    ],
-    "hard": [
-      {
-        "id": "p007:hard",
-        "fr": "dur",
-        "pos": "adjectif",
-        "theme": "Description",
-        "example": "The stone is hard.",
-        "translation": "La pierre est dure.",
-        "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
     "he": [
@@ -3694,6 +4035,17 @@
         "theme": "Corps",
         "example": "Bend your knee.",
         "translation": "Plie le genou.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "lake": [
+      {
+        "id": "p007:lake",
+        "fr": "lac",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The lake is calm.",
+        "translation": "Le lac est calme.",
         "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
@@ -3807,17 +4159,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P010"
       }
     ],
-    "neck": [
-      {
-        "id": "p007:neck",
-        "fr": "cou",
-        "pos": "nom",
-        "theme": "Corps",
-        "example": "Move your neck gently.",
-        "translation": "Bouge doucement ton cou.",
-        "source": "LexiArcade · exemples pédagogiques originaux P007"
-      }
-    ],
     "nine": [
       {
         "id": "p006:nine",
@@ -3827,6 +4168,17 @@
         "example": "Nine students are here.",
         "translation": "Neuf étudiants sont ici.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "ocean": [
+      {
+        "id": "p007:ocean",
+        "fr": "océan",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The ocean is vast.",
+        "translation": "L'océan est immense.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
     "often": [
@@ -4093,6 +4445,17 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
       }
     ],
+    "sun": [
+      {
+        "id": "p006:sun",
+        "fr": "soleil",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The sun is shining.",
+        "translation": "Le soleil brille.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "sunny": [
       {
         "id": "p009:sunny",
@@ -4113,17 +4476,6 @@
         "example": "The fruit is sweet.",
         "translation": "Le fruit est sucré.",
         "source": "LexiArcade · exemples pédagogiques originaux P009"
-      }
-    ],
-    "swim": [
-      {
-        "id": "p006:swim",
-        "fr": "nager",
-        "pos": "verbe",
-        "theme": "Sport",
-        "example": "I swim on Sundays.",
-        "translation": "Je nage le dimanche.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "taste": [
@@ -4214,15 +4566,15 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
-    "under": [
+    "umbrella": [
       {
-        "id": 44,
-        "fr": "sous",
-        "pos": "préposition",
-        "theme": "Maison",
-        "example": "The cat is under the table.",
-        "translation": "Le chat est sous la table.",
-        "source": "Échantillon pédagogique original"
+        "id": "p012a:umbrella",
+        "fr": "parapluie",
+        "pos": "nom",
+        "theme": "Voyage",
+        "example": "Take an umbrella with you.",
+        "translation": "Emporte un parapluie.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
       }
     ],
     "wall": [
@@ -4236,14 +4588,14 @@
         "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
-    "weather": [
+    "wet": [
       {
-        "id": "p007:weather",
-        "fr": "météo",
-        "pos": "nom",
-        "theme": "Nature",
-        "example": "Check the weather before leaving.",
-        "translation": "Vérifie la météo avant de partir.",
+        "id": "p007:wet",
+        "fr": "mouillé",
+        "pos": "adjectif",
+        "theme": "Description",
+        "example": "My shoes are wet.",
+        "translation": "Mes chaussures sont mouillées.",
         "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
@@ -4267,6 +4619,28 @@
         "example": "Read the whole story.",
         "translation": "Lis l'histoire entière.",
         "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
+    "wind": [
+      {
+        "id": "p006:wind",
+        "fr": "vent",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The wind is strong.",
+        "translation": "Le vent est fort.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "without": [
+      {
+        "id": 47,
+        "fr": "sans",
+        "pos": "préposition",
+        "theme": "Communication",
+        "example": "Coffee without sugar, please.",
+        "translation": "Un café sans sucre, s'il vous plaît.",
+        "source": "Échantillon pédagogique original"
       }
     ],
     "adult": [
@@ -4311,17 +4685,6 @@
         "example": "She is angry about the mistake.",
         "translation": "Elle est en colère à cause de l'erreur.",
         "source": "LexiArcade · exemples pédagogiques originaux P009"
-      }
-    ],
-    "animal": [
-      {
-        "id": "p012a:animal",
-        "fr": "animal",
-        "pos": "nom",
-        "theme": "Animaux",
-        "example": "An animal crossed the path.",
-        "translation": "Un animal a traversé le sentier.",
-        "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
       }
     ],
     "apartment": [
@@ -4423,6 +4786,50 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
       }
     ],
+    "beach": [
+      {
+        "id": "p007:beach",
+        "fr": "plage",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "We walk on the beach.",
+        "translation": "Nous marchons sur la plage.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "bear": [
+      {
+        "id": "p008:bear",
+        "fr": "ours",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a bear.",
+        "translation": "Je peux voir un ours.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
+    "bee": [
+      {
+        "id": "p008:bee",
+        "fr": "abeille",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a bee.",
+        "translation": "Je peux voir une abeille.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
+    "below": [
+      {
+        "id": "p006:below",
+        "fr": "en dessous de",
+        "pos": "préposition",
+        "theme": "Lieu",
+        "example": "The shelf is below the window.",
+        "translation": "L'étagère est en dessous de la fenêtre.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "belt": [
       {
         "id": "p008:belt",
@@ -4434,14 +4841,14 @@
         "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
-    "black": [
+    "bird": [
       {
-        "id": "p006:black",
-        "fr": "noir",
-        "pos": "adjectif",
-        "theme": "Couleurs",
-        "example": "He wears a black coat.",
-        "translation": "Il porte un manteau noir.",
+        "id": "p006:bird",
+        "fr": "oiseau",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "A bird is singing.",
+        "translation": "Un oiseau chante.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
@@ -4489,6 +4896,17 @@
         "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
+    "build": [
+      {
+        "id": "p007:build",
+        "fr": "construire",
+        "pos": "verbe",
+        "theme": "Actions",
+        "example": "They build houses.",
+        "translation": "Ils construisent des maisons.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
     "busy": [
       {
         "id": "p006:busy",
@@ -4509,6 +4927,17 @@
         "example": "Put butter on the bread.",
         "translation": "Mets du beurre sur le pain.",
         "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "butterfly": [
+      {
+        "id": "p008:butterfly",
+        "fr": "papillon",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a butterfly.",
+        "translation": "Je peux voir un papillon.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
     "cake": [
@@ -4542,17 +4971,6 @@
         "example": "The picture shows a carpet.",
         "translation": "L'image montre un tapis.",
         "source": "LexiArcade · exemple original sur gabarit P008"
-      }
-    ],
-    "cat": [
-      {
-        "id": "p006:cat",
-        "fr": "chat",
-        "pos": "nom",
-        "theme": "Animaux",
-        "example": "The cat is on the chair.",
-        "translation": "Le chat est sur la chaise.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "cheese": [
@@ -4597,17 +5015,6 @@
         "example": "The picture shows a chin.",
         "translation": "L'image montre un menton.",
         "source": "LexiArcade · exemple original sur gabarit P008"
-      }
-    ],
-    "clear": [
-      {
-        "id": "p009:clear",
-        "fr": "clair",
-        "pos": "adjectif",
-        "theme": "Description et nuances",
-        "example": "The explanation is clear.",
-        "translation": "L'explication est claire.",
-        "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
     "clinic": [
@@ -4665,6 +5072,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
+    "cow": [
+      {
+        "id": "p008:cow",
+        "fr": "vache",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a cow.",
+        "translation": "Je peux voir une vache.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
     "cucumber": [
       {
         "id": "p007:cucumber",
@@ -4698,6 +5116,72 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P012H"
       }
     ],
+    "dark": [
+      {
+        "id": "p009:dark",
+        "fr": "sombre",
+        "pos": "adjectif",
+        "theme": "Description et nuances",
+        "example": "The hallway is dark.",
+        "translation": "Le couloir est sombre.",
+        "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
+    "deer": [
+      {
+        "id": "p008:deer",
+        "fr": "cerf",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a deer.",
+        "translation": "Je peux voir un cerf.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
+    "desert": [
+      {
+        "id": "p008:desert",
+        "fr": "désert",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The picture shows a desert.",
+        "translation": "L'image montre un désert.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
+    "dolphin": [
+      {
+        "id": "p008:dolphin",
+        "fr": "dauphin",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a dolphin.",
+        "translation": "Je peux voir un dauphin.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
+    "duck": [
+      {
+        "id": "p008:duck",
+        "fr": "canard",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a duck.",
+        "translation": "Je peux voir un canard.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
+    "eagle": [
+      {
+        "id": "p008:eagle",
+        "fr": "aigle",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see an eagle.",
+        "translation": "Je peux voir un aigle.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
     "elbow": [
       {
         "id": "p008:elbow",
@@ -4706,6 +5190,17 @@
         "theme": "Corps",
         "example": "The picture shows an elbow.",
         "translation": "L'image montre un coude.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
+    "elephant": [
+      {
+        "id": "p008:elephant",
+        "fr": "éléphant",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see an elephant.",
+        "translation": "Je peux voir un éléphant.",
         "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
@@ -4753,26 +5248,26 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P012Q"
       }
     ],
-    "fast": [
+    "farmer": [
       {
-        "id": "p006:fast",
-        "fr": "rapide",
-        "pos": "adjectif",
-        "theme": "Description",
-        "example": "That train is fast.",
-        "translation": "Ce train est rapide.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
+        "id": "p007:farmer",
+        "fr": "agriculteur",
+        "pos": "nom",
+        "theme": "Métiers",
+        "example": "The farmer grows vegetables.",
+        "translation": "L'agriculteur cultive des légumes.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
-    "feed": [
+    "fence": [
       {
-        "id": "p009:feed",
-        "fr": "nourrir",
-        "pos": "verbe",
-        "theme": "Actions et communication",
-        "example": "Feed the cat.",
-        "translation": "Nourris le chat.",
-        "source": "LexiArcade · exemples pédagogiques originaux P009"
+        "id": "p010e:fence",
+        "fr": "clôture",
+        "pos": "nom",
+        "theme": "Maison",
+        "example": "The fence surrounds the garden.",
+        "translation": "La clôture entoure le jardin.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010E"
       }
     ],
     "fever": [
@@ -4784,6 +5279,17 @@
         "example": "The child has a fever.",
         "translation": "L'enfant a de la fièvre.",
         "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "field": [
+      {
+        "id": "p010b:field",
+        "fr": "champ",
+        "pos": "nom",
+        "theme": "Vie quotidienne et société",
+        "example": "The farmer walks across the field.",
+        "translation": "L'agriculteur traverse le champ.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010B"
       }
     ],
     "fifteen": [
@@ -4819,17 +5325,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
-    "fish": [
-      {
-        "id": "p006:fish",
-        "fr": "poisson",
-        "pos": "nom",
-        "theme": "Alimentation",
-        "example": "The fish is fresh.",
-        "translation": "Le poisson est frais.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
     "flat": [
       {
         "id": "p009:flat",
@@ -4850,6 +5345,17 @@
         "example": "We need flour to bake bread.",
         "translation": "Nous avons besoin de farine pour faire du pain.",
         "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "fog": [
+      {
+        "id": "p008:fog",
+        "fr": "brouillard",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The picture shows some fog.",
+        "translation": "L'image montre du brouillard.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
     "foot": [
@@ -4874,15 +5380,15 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P012P"
       }
     ],
-    "fresh": [
+    "fox": [
       {
-        "id": "p009:fresh",
-        "fr": "frais",
-        "pos": "adjectif",
-        "theme": "Description et nuances",
-        "example": "The bread is fresh.",
-        "translation": "Le pain est frais.",
-        "source": "LexiArcade · exemples pédagogiques originaux P009"
+        "id": "p008:fox",
+        "fr": "renard",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a fox.",
+        "translation": "Je peux voir un renard.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
     "friday": [
@@ -4896,6 +5402,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P010"
       }
     ],
+    "frog": [
+      {
+        "id": "p008:frog",
+        "fr": "grenouille",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a frog.",
+        "translation": "Je peux voir une grenouille.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
     "garage": [
       {
         "id": "p010b:garage",
@@ -4907,15 +5424,15 @@
         "source": "LexiArcade · exemples pédagogiques originaux P010B"
       }
     ],
-    "garden": [
+    "giraffe": [
       {
-        "id": "p006:garden",
-        "fr": "jardin",
+        "id": "p008:giraffe",
+        "fr": "girafe",
         "pos": "nom",
-        "theme": "Maison",
-        "example": "The garden is green.",
-        "translation": "Le jardin est vert.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
+        "theme": "Animaux",
+        "example": "I can see a giraffe.",
+        "translation": "Je peux voir une girafe.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
     "glad": [
@@ -4951,26 +5468,15 @@
         "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
-    "green": [
+    "goat": [
       {
-        "id": "p006:green",
-        "fr": "vert",
-        "pos": "adjectif",
-        "theme": "Couleurs",
-        "example": "The grass is green.",
-        "translation": "L'herbe est verte.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
-    "grow": [
-      {
-        "id": "p007:grow",
-        "fr": "grandir",
-        "pos": "verbe",
-        "theme": "Nature",
-        "example": "Children grow quickly.",
-        "translation": "Les enfants grandissent vite.",
-        "source": "LexiArcade · exemples pédagogiques originaux P007"
+        "id": "p008:goat",
+        "fr": "chèvre",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a goat.",
+        "translation": "Je peux voir une chèvre.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
     "hat": [
@@ -5083,6 +5589,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
+    "horse": [
+      {
+        "id": "p006:horse",
+        "fr": "cheval",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "The horse runs fast.",
+        "translation": "Le cheval court vite.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
     "hospital": [
       {
         "id": "p006:hospital",
@@ -5124,6 +5641,17 @@
         "theme": "Communication",
         "example": "Invite your friends.",
         "translation": "Invite tes amis.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "island": [
+      {
+        "id": "p007:island",
+        "fr": "île",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "They live on a small island.",
+        "translation": "Ils habitent sur une petite île.",
         "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
@@ -5204,6 +5732,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P010B"
       }
     ],
+    "lion": [
+      {
+        "id": "p008:lion",
+        "fr": "lion",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a lion.",
+        "translation": "Je peux voir un lion.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
     "list": [
       {
         "id": "p010:list",
@@ -5213,17 +5752,6 @@
         "example": "Make a list of questions.",
         "translation": "Fais une liste de questions.",
         "source": "LexiArcade · exemples pédagogiques originaux P010"
-      }
-    ],
-    "long": [
-      {
-        "id": "p007:long",
-        "fr": "long",
-        "pos": "adjectif",
-        "theme": "Description",
-        "example": "It is a long journey.",
-        "translation": "C'est un long voyage.",
-        "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
     "loose": [
@@ -5292,6 +5820,61 @@
         "source": "LexiArcade · exemples pédagogiques originaux P010B"
       }
     ],
+    "monkey": [
+      {
+        "id": "p008:monkey",
+        "fr": "singe",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a monkey.",
+        "translation": "Je peux voir un singe.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
+    "moon": [
+      {
+        "id": "p007:moon",
+        "fr": "lune",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "We can see the moon tonight.",
+        "translation": "Nous pouvons voir la lune ce soir.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "mountain": [
+      {
+        "id": "p006:mountain",
+        "fr": "montagne",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The mountain is high.",
+        "translation": "La montagne est haute.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "mud": [
+      {
+        "id": "p012a:mud",
+        "fr": "boue",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "Our boots were covered in mud.",
+        "translation": "Nos bottes étaient couvertes de boue.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
+      }
+    ],
+    "nature": [
+      {
+        "id": "p010b:nature",
+        "fr": "nature",
+        "pos": "nom",
+        "theme": "Vie quotidienne et société",
+        "example": "We spend time in nature.",
+        "translation": "Nous passons du temps dans la nature.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010B"
+      }
+    ],
     "nearby": [
       {
         "id": "p009:nearby",
@@ -5347,6 +5930,17 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P012M"
       }
     ],
+    "owl": [
+      {
+        "id": "p008:owl",
+        "fr": "hibou",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see an owl.",
+        "translation": "Je peux voir un hibou.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
     "pain": [
       {
         "id": 51,
@@ -5378,6 +5972,17 @@
         "example": "We can buy some pasta.",
         "translation": "Nous pouvons acheter des pâtes.",
         "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
+    "path": [
+      {
+        "id": "p010:path",
+        "fr": "sentier",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "Follow the path.",
+        "translation": "Suis le sentier.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010"
       }
     ],
     "patient": [
@@ -5435,6 +6040,28 @@
         "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
+    "pick": [
+      {
+        "id": "p007:pick",
+        "fr": "cueillir",
+        "pos": "verbe",
+        "theme": "Actions",
+        "example": "We pick apples in September.",
+        "translation": "Nous cueillons des pommes en septembre.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "pig": [
+      {
+        "id": "p008:pig",
+        "fr": "cochon",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a pig.",
+        "translation": "Je peux voir un cochon.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
     "pillow": [
       {
         "id": "p007:pillow",
@@ -5446,6 +6073,28 @@
         "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
+    "planet": [
+      {
+        "id": "p010f:planet",
+        "fr": "planète",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "Mars is a planet.",
+        "translation": "Mars est une planète.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010F"
+      }
+    ],
+    "plant": [
+      {
+        "id": "p009:plant",
+        "fr": "planter",
+        "pos": "verbe",
+        "theme": "Actions et communication",
+        "example": "Plant a tree in the garden.",
+        "translation": "Plante un arbre dans le jardin.",
+        "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
     "plate": [
       {
         "id": "p007:plate",
@@ -5455,6 +6104,17 @@
         "example": "Put the food on the plate.",
         "translation": "Mets la nourriture dans l'assiette.",
         "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "pond": [
+      {
+        "id": "p008:pond",
+        "fr": "étang",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The picture shows a pond.",
+        "translation": "L'image montre un étang.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
     "pot": [
@@ -5477,6 +6137,28 @@
         "example": "Pour the milk into a cup.",
         "translation": "Verse le lait dans une tasse.",
         "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
+    "rabbit": [
+      {
+        "id": "p006:rabbit",
+        "fr": "lapin",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "The rabbit eats a carrot.",
+        "translation": "Le lapin mange une carotte.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "rainbow": [
+      {
+        "id": "p008:rainbow",
+        "fr": "arc-en-ciel",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The picture shows a rainbow.",
+        "translation": "L'image montre un arc-en-ciel.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
     "remote": [
@@ -5510,6 +6192,28 @@
         "example": "I cook rice.",
         "translation": "Je prépare du riz.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "rock": [
+      {
+        "id": "p011p:rock",
+        "fr": "rocher",
+        "pos": "nom",
+        "theme": "Vie quotidienne et société",
+        "example": "A bird landed on a rock.",
+        "translation": "Un oiseau s'est posé sur un rocher.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
+      }
+    ],
+    "rooster": [
+      {
+        "id": "p012b:rooster",
+        "fr": "coq",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "The rooster crowed at dawn.",
+        "translation": "Le coq a chanté à l'aube.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P012B"
       }
     ],
     "round": [
@@ -5565,6 +6269,17 @@
         "example": "He feels sad today.",
         "translation": "Il se sent triste aujourd'hui.",
         "source": "Échantillon pédagogique original"
+      }
+    ],
+    "safe": [
+      {
+        "id": "p006:safe",
+        "fr": "sûr",
+        "pos": "adjectif",
+        "theme": "Description",
+        "example": "This place is safe.",
+        "translation": "Cet endroit est sûr.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "salad": [
@@ -5644,6 +6359,17 @@
         "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
+    "season": [
+      {
+        "id": "p010b:season",
+        "fr": "saison",
+        "pos": "nom",
+        "theme": "Vie quotidienne et société",
+        "example": "Winter is my favorite season.",
+        "translation": "L'hiver est ma saison préférée.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010B"
+      }
+    ],
     "secret": [
       {
         "id": "p011p:secret",
@@ -5655,6 +6381,17 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
       }
     ],
+    "seed": [
+      {
+        "id": "p007:seed",
+        "fr": "graine",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "Plant a seed in the soil.",
+        "translation": "Plante une graine dans la terre.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
     "send": [
       {
         "id": "p006:send",
@@ -5664,6 +6401,17 @@
         "example": "Send me a message.",
         "translation": "Envoie-moi un message.",
         "source": "LexiArcade · exemples pédagogiques originaux P006"
+      }
+    ],
+    "sheep": [
+      {
+        "id": "p008:sheep",
+        "fr": "mouton",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a sheep.",
+        "translation": "Je peux voir un mouton.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
     "shelf": [
@@ -5743,6 +6491,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
+    "snake": [
+      {
+        "id": "p008:snake",
+        "fr": "serpent",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a snake.",
+        "translation": "Je peux voir un serpent.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
     "sneakers": [
       {
         "id": "p008:sneakers",
@@ -5762,6 +6521,17 @@
         "theme": "Description",
         "example": "The blanket is soft.",
         "translation": "La couverture est douce.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "soil": [
+      {
+        "id": "p007:soil",
+        "fr": "terre",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The soil is dry.",
+        "translation": "La terre est sèche.",
         "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
@@ -5842,6 +6612,17 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
       }
     ],
+    "squirrel": [
+      {
+        "id": "p008:squirrel",
+        "fr": "écureuil",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a squirrel.",
+        "translation": "Je peux voir un écureuil.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
     "store": [
       {
         "id": "p006:store",
@@ -5862,6 +6643,17 @@
         "example": "The pot is on the stove.",
         "translation": "La casserole est sur la cuisinière.",
         "source": "LexiArcade — exemples et cadres bilingues originaux P012H"
+      }
+    ],
+    "stream": [
+      {
+        "id": "p008:stream",
+        "fr": "ruisseau",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The picture shows a stream.",
+        "translation": "L'image montre un ruisseau.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
     "street": [
@@ -5886,17 +6678,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "sun": [
-      {
-        "id": "p006:sun",
-        "fr": "soleil",
-        "pos": "nom",
-        "theme": "Nature",
-        "example": "The sun is shining.",
-        "translation": "Le soleil brille.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
     "sunday": [
       {
         "id": "p010:sunday",
@@ -5917,6 +6698,17 @@
         "example": "Sweep the kitchen floor.",
         "translation": "Balaie le plancher de la cuisine.",
         "source": "LexiArcade · exemples pédagogiques originaux P010B"
+      }
+    ],
+    "tail": [
+      {
+        "id": "p012a:tail",
+        "fr": "queue",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "The fox has a bushy tail.",
+        "translation": "Le renard a une queue touffue.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
       }
     ],
     "tap": [
@@ -5996,6 +6788,28 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
+    "thick": [
+      {
+        "id": "p007:thick",
+        "fr": "épais",
+        "pos": "adjectif",
+        "theme": "Description",
+        "example": "The blanket is thick.",
+        "translation": "La couverture est épaisse.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "through": [
+      {
+        "id": "p007:through",
+        "fr": "à travers",
+        "pos": "préposition",
+        "theme": "Lieu",
+        "example": "Light comes through the window.",
+        "translation": "La lumière passe à travers la fenêtre.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
     "thumb": [
       {
         "id": "p008:thumb",
@@ -6005,6 +6819,17 @@
         "example": "The picture shows a thumb.",
         "translation": "L'image montre un pouce.",
         "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
+    "thunder": [
+      {
+        "id": "p010f:thunder",
+        "fr": "tonnerre",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "We hear thunder in the distance.",
+        "translation": "Nous entendons le tonnerre au loin.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010F"
       }
     ],
     "tie": [
@@ -6073,6 +6898,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
+    "trunk": [
+      {
+        "id": "p008:trunk",
+        "fr": "tronc",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The picture shows a trunk.",
+        "translation": "L'image montre un tronc.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
     "tuesday": [
       {
         "id": "p010:tuesday",
@@ -6084,6 +6920,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P010"
       }
     ],
+    "turtle": [
+      {
+        "id": "p008:turtle",
+        "fr": "tortue",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a turtle.",
+        "translation": "Je peux voir une tortue.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
     "twelve": [
       {
         "id": "p012a:twelve",
@@ -6092,17 +6939,6 @@
         "theme": "Nombres",
         "example": "There are twelve months in a year.",
         "translation": "Il y a douze mois dans une année.",
-        "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
-      }
-    ],
-    "umbrella": [
-      {
-        "id": "p012a:umbrella",
-        "fr": "parapluie",
-        "pos": "nom",
-        "theme": "Voyage",
-        "example": "Take an umbrella with you.",
-        "translation": "Emporte un parapluie.",
         "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
       }
     ],
@@ -6128,6 +6964,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
+    "waste": [
+      {
+        "id": "p010b:waste",
+        "fr": "gaspiller",
+        "pos": "verbe",
+        "theme": "Actions et communication",
+        "example": "Do not waste water.",
+        "translation": "Ne gaspille pas l'eau.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010B"
+      }
+    ],
     "weak": [
       {
         "id": "p006:weak",
@@ -6139,15 +6986,26 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "wet": [
+    "whale": [
       {
-        "id": "p007:wet",
-        "fr": "mouillé",
+        "id": "p008:whale",
+        "fr": "baleine",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a whale.",
+        "translation": "Je peux voir une baleine.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
+    "white": [
+      {
+        "id": "p006:white",
+        "fr": "blanc",
         "pos": "adjectif",
-        "theme": "Description",
-        "example": "My shoes are wet.",
-        "translation": "Mes chaussures sont mouillées.",
-        "source": "LexiArcade · exemples pédagogiques originaux P007"
+        "theme": "Couleurs",
+        "example": "The walls are white.",
+        "translation": "Les murs sont blancs.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "whose": [
@@ -6172,17 +7030,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
-    "winter": [
-      {
-        "id": "p006:winter",
-        "fr": "hiver",
-        "pos": "nom",
-        "theme": "Temps",
-        "example": "It snows in winter.",
-        "translation": "Il neige en hiver.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
     "wish": [
       {
         "id": "p011p:wish",
@@ -6194,15 +7041,15 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
       }
     ],
-    "without": [
+    "wolf": [
       {
-        "id": 47,
-        "fr": "sans",
-        "pos": "préposition",
-        "theme": "Communication",
-        "example": "Coffee without sugar, please.",
-        "translation": "Un café sans sucre, s'il vous plaît.",
-        "source": "Échantillon pédagogique original"
+        "id": "p008:wolf",
+        "fr": "loup",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a wolf.",
+        "translation": "Je peux voir un loup.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
     "wonderful": [
@@ -6238,17 +7085,6 @@
         "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
-    "yellow": [
-      {
-        "id": "p006:yellow",
-        "fr": "jaune",
-        "pos": "adjectif",
-        "theme": "Couleurs",
-        "example": "The flower is yellow.",
-        "translation": "La fleur est jaune.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
-      }
-    ],
     "yogurt": [
       {
         "id": "p007:yogurt",
@@ -6269,6 +7105,28 @@
         "example": "Is this umbrella yours?",
         "translation": "Ce parapluie est-il le vôtre ?",
         "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
+      }
+    ],
+    "zebra": [
+      {
+        "id": "p008:zebra",
+        "fr": "zèbre",
+        "pos": "nom",
+        "theme": "Animaux",
+        "example": "I can see a zebra.",
+        "translation": "Je peux voir un zèbre.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
+    "zero": [
+      {
+        "id": "p012a:zero",
+        "fr": "zéro",
+        "pos": "numéral",
+        "theme": "Nombres",
+        "example": "The temperature fell to zero.",
+        "translation": "La température est descendue à zéro.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
       }
     ],
     "correct": [
@@ -6656,6 +7514,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
+    "quickly": [
+      {
+        "id": 36,
+        "fr": "rapidement",
+        "pos": "adverbe",
+        "theme": "Actions",
+        "example": "Come here quickly.",
+        "translation": "Viens ici rapidement.",
+        "source": "Échantillon pédagogique original"
+      }
+    ],
     "slowly": [
       {
         "id": 37,
@@ -6852,6 +7721,28 @@
         "example": "The company needs more capital.",
         "translation": "L'entreprise a besoin de plus de capital.",
         "source": "LexiArcade — exemples et cadres bilingues originaux P012E"
+      }
+    ],
+    "care": [
+      {
+        "id": "p011p:care",
+        "fr": "se soucier de",
+        "pos": "verbe",
+        "theme": "Actions et communication",
+        "example": "She cares about her neighbors.",
+        "translation": "Elle se soucie de ses voisins.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
+      }
+    ],
+    "case": [
+      {
+        "id": "p011p:case",
+        "fr": "cas",
+        "pos": "nom",
+        "theme": "Vie quotidienne et société",
+        "example": "This is an unusual case.",
+        "translation": "C'est un cas inhabituel.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
       }
     ],
     "completely": [
@@ -7052,15 +7943,26 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
-    "quickly": [
+    "protect": [
       {
-        "id": 36,
-        "fr": "rapidement",
-        "pos": "adverbe",
-        "theme": "Actions",
-        "example": "Come here quickly.",
-        "translation": "Viens ici rapidement.",
-        "source": "Échantillon pédagogique original"
+        "id": "p009:protect",
+        "fr": "protéger",
+        "pos": "verbe",
+        "theme": "Actions et communication",
+        "example": "Protect your eyes from the sun.",
+        "translation": "Protège tes yeux du soleil.",
+        "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
+    "quebec": [
+      {
+        "id": "p012d:quebec",
+        "fr": "Québec",
+        "pos": "nom propre",
+        "theme": "Voyage",
+        "example": "The atlas contains a map of Quebec.",
+        "translation": "L'atlas contient une carte du Québec.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P012D"
       }
     ],
     "respect": [
@@ -7072,6 +7974,17 @@
         "example": "Respect the rules.",
         "translation": "Respecte les règles.",
         "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
+    "river": [
+      {
+        "id": "p006:river",
+        "fr": "rivière",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "We walked by the river.",
+        "translation": "Nous avons marché près de la rivière.",
+        "source": "LexiArcade · exemples pédagogiques originaux P006"
       }
     ],
     "similar": [
@@ -7140,6 +8053,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
+    "temperature": [
+      {
+        "id": "p007:temperature",
+        "fr": "température",
+        "pos": "nom",
+        "theme": "Santé",
+        "example": "The nurse checks the temperature.",
+        "translation": "L'infirmière vérifie la température.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
     "tidy": [
       {
         "id": "p010d:tidy",
@@ -7149,6 +8073,17 @@
         "example": "The room is tidy.",
         "translation": "La pièce est bien rangée.",
         "source": "LexiArcade · exemples pédagogiques originaux P010D"
+      }
+    ],
+    "wool": [
+      {
+        "id": "p010g:wool",
+        "fr": "laine",
+        "pos": "nom",
+        "theme": "Vêtements",
+        "example": "The sweater is made of wool.",
+        "translation": "Le chandail est fait de laine.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010G"
       }
     ],
     "absent": [
@@ -7281,28 +8216,6 @@
         "example": "I can see a bruise.",
         "translation": "Je peux voir une ecchymose.",
         "source": "LexiArcade · exemple original sur gabarit P008"
-      }
-    ],
-    "care": [
-      {
-        "id": "p011p:care",
-        "fr": "se soucier de",
-        "pos": "verbe",
-        "theme": "Actions et communication",
-        "example": "She cares about her neighbors.",
-        "translation": "Elle se soucie de ses voisins.",
-        "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
-      }
-    ],
-    "case": [
-      {
-        "id": "p011p:case",
-        "fr": "cas",
-        "pos": "nom",
-        "theme": "Vie quotidienne et société",
-        "example": "This is an unusual case.",
-        "translation": "C'est un cas inhabituel.",
-        "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
       }
     ],
     "celebrate": [
@@ -7459,6 +8372,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
+    "curious": [
+      {
+        "id": "p009:curious",
+        "fr": "curieux",
+        "pos": "adjectif",
+        "theme": "Description et nuances",
+        "example": "The child is curious.",
+        "translation": "L'enfant est curieux.",
+        "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
     "digest": [
       {
         "id": "p011q:digest",
@@ -7490,6 +8414,17 @@
         "example": "The picture shows a dishwasher.",
         "translation": "L'image montre un lave-vaisselle.",
         "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
+    "distance": [
+      {
+        "id": "p010b:distance",
+        "fr": "distance",
+        "pos": "nom",
+        "theme": "Vie quotidienne et société",
+        "example": "Measure the distance between the trees.",
+        "translation": "Mesure la distance entre les arbres.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010B"
       }
     ],
     "document": [
@@ -7591,6 +8526,17 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P012Q"
       }
     ],
+    "forecast": [
+      {
+        "id": "p010b:forecast",
+        "fr": "prévoir",
+        "pos": "verbe",
+        "theme": "Actions et communication",
+        "example": "They forecast rain for tomorrow.",
+        "translation": "Ils prévoient de la pluie pour demain.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010B"
+      }
+    ],
     "forehead": [
       {
         "id": "p008:forehead",
@@ -7657,6 +8603,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
+    "habitat": [
+      {
+        "id": "p010f:habitat",
+        "fr": "habitat",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The forest is the owl's habitat.",
+        "translation": "La forêt est l'habitat de la chouette.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010F"
+      }
+    ],
     "happen": [
       {
         "id": "p009:happen",
@@ -7665,6 +8622,17 @@
         "theme": "Actions et communication",
         "example": "Accidents can happen.",
         "translation": "Des accidents peuvent se produire.",
+        "source": "LexiArcade · exemples pédagogiques originaux P009"
+      }
+    ],
+    "humid": [
+      {
+        "id": "p009:humid",
+        "fr": "humide",
+        "pos": "adjectif",
+        "theme": "Description et nuances",
+        "example": "The air is humid.",
+        "translation": "L'air est humide.",
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
@@ -7710,6 +8678,17 @@
         "example": "Measure the length of the rope.",
         "translation": "Mesure la longueur de la corde.",
         "source": "LexiArcade · exemples pédagogiques originaux P010B"
+      }
+    ],
+    "lightning": [
+      {
+        "id": "p010f:lightning",
+        "fr": "éclair",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "Lightning illuminates the sky.",
+        "translation": "Un éclair illumine le ciel.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010F"
       }
     ],
     "mark": [
@@ -7844,6 +8823,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
+    "powerful": [
+      {
+        "id": "p011p:powerful",
+        "fr": "puissant",
+        "pos": "adjectif",
+        "theme": "Description et nuances",
+        "example": "The machine has a powerful motor.",
+        "translation": "La machine possède un moteur puissant.",
+        "source": "LexiArcade — exemples et cadres bilingues originaux P011P"
+      }
+    ],
     "practical": [
       {
         "id": "p009:practical",
@@ -7866,17 +8856,6 @@
         "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
-    "protect": [
-      {
-        "id": "p009:protect",
-        "fr": "protéger",
-        "pos": "verbe",
-        "theme": "Actions et communication",
-        "example": "Protect your eyes from the sun.",
-        "translation": "Protège tes yeux du soleil.",
-        "source": "LexiArcade · exemples pédagogiques originaux P009"
-      }
-    ],
     "push": [
       {
         "id": "p007:push",
@@ -7886,17 +8865,6 @@
         "example": "Push the door gently.",
         "translation": "Pousse doucement la porte.",
         "source": "LexiArcade · exemples pédagogiques originaux P007"
-      }
-    ],
-    "quebec": [
-      {
-        "id": "p012d:quebec",
-        "fr": "Québec",
-        "pos": "nom propre",
-        "theme": "Voyage",
-        "example": "The atlas contains a map of Quebec.",
-        "translation": "L'atlas contient une carte du Québec.",
-        "source": "LexiArcade — exemples et cadres bilingues originaux P012D"
       }
     ],
     "quietly": [
@@ -7954,15 +8922,26 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P011Q"
       }
     ],
-    "river": [
+    "reusable": [
       {
-        "id": "p006:river",
-        "fr": "rivière",
-        "pos": "nom",
-        "theme": "Nature",
-        "example": "We walked by the river.",
-        "translation": "Nous avons marché près de la rivière.",
-        "source": "LexiArcade · exemples pédagogiques originaux P006"
+        "id": "p011h:reusable",
+        "fr": "réutilisable",
+        "pos": "adjectif",
+        "theme": "Descriptions",
+        "example": "The bag is reusable.",
+        "translation": "Le sac est réutilisable.",
+        "source": "LexiArcade · exemples pédagogiques originaux P011H"
+      }
+    ],
+    "reuse": [
+      {
+        "id": "p010b:reuse",
+        "fr": "réutiliser",
+        "pos": "verbe",
+        "theme": "Actions et communication",
+        "example": "Reuse the empty jar.",
+        "translation": "Réutilise le pot vide.",
+        "source": "LexiArcade · exemples pédagogiques originaux P010B"
       }
     ],
     "ruler": [
@@ -8007,6 +8986,17 @@
         "example": "They settle their disagreement.",
         "translation": "Ils résolvent leur différend.",
         "source": "LexiArcade · exemples pédagogiques originaux P010B"
+      }
+    ],
+    "sharp": [
+      {
+        "id": "p009:sharp",
+        "fr": "tranchant",
+        "pos": "adjectif",
+        "theme": "Description et nuances",
+        "example": "The knife is sharp.",
+        "translation": "Le couteau est tranchant.",
+        "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
     "sharpen": [
@@ -8075,6 +9065,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P010B"
       }
     ],
+    "slippery": [
+      {
+        "id": "p011c:slippery",
+        "fr": "glissant",
+        "pos": "adjectif",
+        "theme": "Descriptions",
+        "example": "The pavement is slippery.",
+        "translation": "Le trottoir est glissant.",
+        "source": "LexiArcade · exemples pédagogiques originaux P011C"
+      }
+    ],
     "solution": [
       {
         "id": "p010:solution",
@@ -8105,6 +9106,17 @@
         "theme": "Ville",
         "example": "We meet in the town square.",
         "translation": "Nous nous retrouvons sur la place publique.",
+        "source": "LexiArcade · exemples pédagogiques originaux P007"
+      }
+    ],
+    "storm": [
+      {
+        "id": "p007:storm",
+        "fr": "tempête",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "A storm is coming.",
+        "translation": "Une tempête approche.",
         "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
@@ -8161,17 +9173,6 @@
         "example": "Complete the task before lunch.",
         "translation": "Termine la tâche avant le dîner.",
         "source": "LexiArcade · exemples pédagogiques originaux P010B"
-      }
-    ],
-    "temperature": [
-      {
-        "id": "p007:temperature",
-        "fr": "température",
-        "pos": "nom",
-        "theme": "Santé",
-        "example": "The nurse checks the temperature.",
-        "translation": "L'infirmière vérifie la température.",
-        "source": "LexiArcade · exemples pédagogiques originaux P007"
       }
     ],
     "tick": [
@@ -8240,6 +9241,17 @@
         "source": "LexiArcade · exemples pédagogiques originaux P009"
       }
     ],
+    "valley": [
+      {
+        "id": "p008:valley",
+        "fr": "vallée",
+        "pos": "nom",
+        "theme": "Nature",
+        "example": "The picture shows a valley.",
+        "translation": "L'image montre une vallée.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
+      }
+    ],
     "volume": [
       {
         "id": "p012a:volume",
@@ -8251,15 +9263,15 @@
         "source": "LexiArcade — exemples et cadres bilingues originaux P012A"
       }
     ],
-    "wool": [
+    "waterfall": [
       {
-        "id": "p010g:wool",
-        "fr": "laine",
+        "id": "p008:waterfall",
+        "fr": "cascade",
         "pos": "nom",
-        "theme": "Vêtements",
-        "example": "The sweater is made of wool.",
-        "translation": "Le chandail est fait de laine.",
-        "source": "LexiArcade · exemples pédagogiques originaux P010G"
+        "theme": "Nature",
+        "example": "The picture shows a waterfall.",
+        "translation": "L'image montre une cascade.",
+        "source": "LexiArcade · exemple original sur gabarit P008"
       }
     ],
     "worried": [
