@@ -6793,5 +6793,515 @@
         "section": "Fréquence et habitudes"
       }
     ]
+  },
+  {
+    "name": "Family — La famille",
+    "items": [
+      {
+        "en": "This is a picture of my family.",
+        "fr": "Voici une photo de ma famille.",
+        "section": "Présenter sa famille"
+      },
+      {
+        "en": "There are five people in my family.",
+        "fr": "Il y a cinq personnes dans ma famille.",
+        "section": "Présenter sa famille"
+      },
+      {
+        "en": "These are my parents.",
+        "fr": "Voici mes parents.",
+        "section": "Présenter sa famille"
+      },
+      {
+        "en": "My mother works in a hospital.",
+        "fr": "Ma mère travaille dans un hôpital.",
+        "section": "Présenter sa famille"
+      },
+      {
+        "en": "My father works from home.",
+        "fr": "Mon père travaille à la maison.",
+        "section": "Présenter sa famille"
+      },
+      {
+        "en": "I have an older brother.",
+        "fr": "J'ai un frère aîné.",
+        "section": "Présenter sa famille"
+      },
+      {
+        "en": "I have a younger sister.",
+        "fr": "J'ai une sœur cadette.",
+        "section": "Présenter sa famille"
+      },
+      {
+        "en": "I am the oldest child.",
+        "fr": "Je suis l'enfant le plus âgé.",
+        "section": "Présenter sa famille"
+      },
+      {
+        "en": "My brother is the youngest child.",
+        "fr": "Mon frère est le plus jeune enfant.",
+        "section": "Présenter sa famille"
+      },
+      {
+        "en": "I am an only child.",
+        "fr": "Je suis enfant unique.",
+        "section": "Présenter sa famille"
+      },
+      {
+        "en": "My grandmother lives nearby.",
+        "fr": "Ma grand-mère habite tout près.",
+        "section": "La famille élargie"
+      },
+      {
+        "en": "My grandfather tells funny stories.",
+        "fr": "Mon grand-père raconte des histoires drôles.",
+        "section": "La famille élargie"
+      },
+      {
+        "en": "I visit my grandparents on Sundays.",
+        "fr": "Je rends visite à mes grands-parents le dimanche.",
+        "section": "La famille élargie"
+      },
+      {
+        "en": "My aunt lives in another city.",
+        "fr": "Ma tante habite dans une autre ville.",
+        "section": "La famille élargie"
+      },
+      {
+        "en": "My uncle has two children.",
+        "fr": "Mon oncle a deux enfants.",
+        "section": "La famille élargie"
+      },
+      {
+        "en": "My cousin is my age.",
+        "fr": "Mon cousin a mon âge.",
+        "section": "La famille élargie"
+      },
+      {
+        "en": "I have three cousins.",
+        "fr": "J'ai trois cousins.",
+        "section": "La famille élargie"
+      },
+      {
+        "en": "My niece is still a baby.",
+        "fr": "Ma nièce est encore un bébé.",
+        "section": "La famille élargie"
+      },
+      {
+        "en": "My nephew is learning to walk.",
+        "fr": "Mon neveu apprend à marcher.",
+        "section": "La famille élargie"
+      },
+      {
+        "en": "We have a family reunion every summer.",
+        "fr": "Nous avons une réunion de famille chaque été.",
+        "section": "La famille élargie"
+      },
+      {
+        "en": "We eat dinner together.",
+        "fr": "Nous soupons ensemble.",
+        "section": "La vie en famille"
+      },
+      {
+        "en": "We talk about our day at the table.",
+        "fr": "Nous parlons de notre journée à table.",
+        "section": "La vie en famille"
+      },
+      {
+        "en": "My sister helps me with math.",
+        "fr": "Ma sœur m'aide en mathématiques.",
+        "section": "La vie en famille"
+      },
+      {
+        "en": "My brother and I share a room.",
+        "fr": "Mon frère et moi partageons une chambre.",
+        "section": "La vie en famille"
+      },
+      {
+        "en": "We take turns doing the dishes.",
+        "fr": "Nous faisons la vaisselle à tour de rôle.",
+        "section": "La vie en famille"
+      },
+      {
+        "en": "My parents teach me how to cook.",
+        "fr": "Mes parents m'apprennent à cuisiner.",
+        "section": "La vie en famille"
+      },
+      {
+        "en": "We visit our relatives during the holidays.",
+        "fr": "Nous rendons visite à nos proches pendant les vacances.",
+        "section": "La vie en famille"
+      },
+      {
+        "en": "We play board games on weekends.",
+        "fr": "Nous jouons à des jeux de société la fin de semaine.",
+        "section": "La vie en famille"
+      },
+      {
+        "en": "We sometimes watch a movie together.",
+        "fr": "Nous regardons parfois un film ensemble.",
+        "section": "La vie en famille"
+      },
+      {
+        "en": "Everyone helps with the housework.",
+        "fr": "Tout le monde aide aux tâches ménagères.",
+        "section": "La vie en famille"
+      },
+      {
+        "en": "My mother is very patient.",
+        "fr": "Ma mère est très patiente.",
+        "section": "Décrire les liens et les personnes"
+      },
+      {
+        "en": "My father has a good sense of humor.",
+        "fr": "Mon père a un bon sens de l'humour.",
+        "section": "Décrire les liens et les personnes"
+      },
+      {
+        "en": "My sister looks like my mother.",
+        "fr": "Ma sœur ressemble à ma mère.",
+        "section": "Décrire les liens et les personnes"
+      },
+      {
+        "en": "My brother has curly hair.",
+        "fr": "Mon frère a les cheveux bouclés.",
+        "section": "Décrire les liens et les personnes"
+      },
+      {
+        "en": "My grandmother is kind and caring.",
+        "fr": "Ma grand-mère est gentille et attentionnée.",
+        "section": "Décrire les liens et les personnes"
+      },
+      {
+        "en": "My grandfather loves gardening.",
+        "fr": "Mon grand-père adore jardiner.",
+        "section": "Décrire les liens et les personnes"
+      },
+      {
+        "en": "We have the same last name.",
+        "fr": "Nous avons le même nom de famille.",
+        "section": "Décrire les liens et les personnes"
+      },
+      {
+        "en": "My cousin and I have a lot in common.",
+        "fr": "Mon cousin et moi avons beaucoup de choses en commun.",
+        "section": "Décrire les liens et les personnes"
+      },
+      {
+        "en": "I get along well with my family.",
+        "fr": "Je m'entends bien avec ma famille.",
+        "section": "Décrire les liens et les personnes"
+      },
+      {
+        "en": "Every family is different.",
+        "fr": "Chaque famille est différente.",
+        "section": "Décrire les liens et les personnes"
+      },
+      {
+        "en": "Who is the person in this picture?",
+        "fr": "Qui est la personne sur cette photo ?",
+        "section": "Questions et conversations"
+      },
+      {
+        "en": "How many people are in your family?",
+        "fr": "Combien de personnes y a-t-il dans ta famille ?",
+        "section": "Questions et conversations"
+      },
+      {
+        "en": "Are you the oldest or the youngest?",
+        "fr": "Es-tu l'aîné ou le plus jeune ?",
+        "section": "Questions et conversations"
+      },
+      {
+        "en": "Do your grandparents live close to you?",
+        "fr": "Tes grands-parents habitent-ils près de chez toi ?",
+        "section": "Questions et conversations"
+      },
+      {
+        "en": "How often do you see your cousins?",
+        "fr": "À quelle fréquence vois-tu tes cousins ?",
+        "section": "Questions et conversations"
+      },
+      {
+        "en": "What do you enjoy doing with your family?",
+        "fr": "Qu'aimes-tu faire avec ta famille ?",
+        "section": "Questions et conversations"
+      },
+      {
+        "en": "Does your family have a special tradition?",
+        "fr": "Ta famille a-t-elle une tradition particulière ?",
+        "section": "Questions et conversations"
+      },
+      {
+        "en": "We celebrate birthdays together.",
+        "fr": "Nous fêtons les anniversaires ensemble.",
+        "section": "Questions et conversations"
+      },
+      {
+        "en": "I miss my family when I travel.",
+        "fr": "Ma famille me manque lorsque je voyage.",
+        "section": "Questions et conversations"
+      },
+      {
+        "en": "I am proud of my family.",
+        "fr": "Je suis fier ou fière de ma famille.",
+        "section": "Questions et conversations"
+      }
+    ]
+  },
+  {
+    "name": "Friends — Les amis",
+    "items": [
+      {
+        "en": "Would you like to be my friend?",
+        "fr": "Aimerais-tu être mon ami ?",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "Can I sit beside you?",
+        "fr": "Puis-je m'asseoir à côté de toi ?",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "We met at school last year.",
+        "fr": "Nous nous sommes rencontrés à l'école l'année dernière.",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "We are classmates and good friends.",
+        "fr": "Nous sommes camarades de classe et de bons amis.",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "What do you enjoy doing after school?",
+        "fr": "Qu'aimes-tu faire après l'école ?",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "We have similar interests.",
+        "fr": "Nous avons des intérêts semblables.",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "Do you want to spend time together?",
+        "fr": "Veux-tu passer du temps ensemble ?",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "I would like you to meet my friend.",
+        "fr": "J'aimerais que tu rencontres mon ami.",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "We became friends during summer camp.",
+        "fr": "Nous sommes devenus amis au camp d'été.",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "It is nice to make new friends.",
+        "fr": "C'est agréable de se faire de nouveaux amis.",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "Are you free this afternoon?",
+        "fr": "Es-tu libre cet après-midi ?",
+        "section": "Inviter et organiser une activité"
+      },
+      {
+        "en": "Would you like to come to my house?",
+        "fr": "Aimerais-tu venir chez moi ?",
+        "section": "Inviter et organiser une activité"
+      },
+      {
+        "en": "Let's meet at the park.",
+        "fr": "Retrouvons-nous au parc.",
+        "section": "Inviter et organiser une activité"
+      },
+      {
+        "en": "What time should we meet?",
+        "fr": "À quelle heure devrions-nous nous retrouver ?",
+        "section": "Inviter et organiser une activité"
+      },
+      {
+        "en": "Can we play soccer together?",
+        "fr": "Pouvons-nous jouer au soccer ensemble ?",
+        "section": "Inviter et organiser une activité"
+      },
+      {
+        "en": "Let's invite our classmates.",
+        "fr": "Invitons nos camarades de classe.",
+        "section": "Inviter et organiser une activité"
+      },
+      {
+        "en": "We can bring a ball and some snacks.",
+        "fr": "Nous pouvons apporter un ballon et des collations.",
+        "section": "Inviter et organiser une activité"
+      },
+      {
+        "en": "I'll ask my parents first.",
+        "fr": "Je vais d'abord demander à mes parents.",
+        "section": "Inviter et organiser une activité"
+      },
+      {
+        "en": "I hope you can come.",
+        "fr": "J'espère que tu pourras venir.",
+        "section": "Inviter et organiser une activité"
+      },
+      {
+        "en": "Thanks for inviting me.",
+        "fr": "Merci de m'avoir invité.",
+        "section": "Inviter et organiser une activité"
+      },
+      {
+        "en": "A good friend listens carefully.",
+        "fr": "Un bon ami écoute attentivement.",
+        "section": "Être un bon ami"
+      },
+      {
+        "en": "I try to be honest with my friends.",
+        "fr": "J'essaie d'être honnête avec mes amis.",
+        "section": "Être un bon ami"
+      },
+      {
+        "en": "You can count on me.",
+        "fr": "Tu peux compter sur moi.",
+        "section": "Être un bon ami"
+      },
+      {
+        "en": "I will keep your secret.",
+        "fr": "Je garderai ton secret.",
+        "section": "Être un bon ami"
+      },
+      {
+        "en": "We respect each other's opinions.",
+        "fr": "Nous respectons les opinions de l'autre.",
+        "section": "Être un bon ami"
+      },
+      {
+        "en": "I always try to include everyone.",
+        "fr": "J'essaie toujours d'inclure tout le monde.",
+        "section": "Être un bon ami"
+      },
+      {
+        "en": "Let's share our snacks.",
+        "fr": "Partageons nos collations.",
+        "section": "Être un bon ami"
+      },
+      {
+        "en": "I am glad you are here.",
+        "fr": "Je suis content que tu sois ici.",
+        "section": "Être un bon ami"
+      },
+      {
+        "en": "I can help you if you need me.",
+        "fr": "Je peux t'aider si tu as besoin de moi.",
+        "section": "Être un bon ami"
+      },
+      {
+        "en": "We encourage each other.",
+        "fr": "Nous nous encourageons mutuellement.",
+        "section": "Être un bon ami"
+      },
+      {
+        "en": "Are you upset with me?",
+        "fr": "Es-tu contrarié contre moi ?",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "I did not mean to hurt your feelings.",
+        "fr": "Je ne voulais pas te blesser.",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "I'm sorry for what I said.",
+        "fr": "Je suis désolé de ce que j'ai dit.",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "Can we talk about what happened?",
+        "fr": "Pouvons-nous parler de ce qui s'est passé ?",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "Let's find a solution together.",
+        "fr": "Trouvons une solution ensemble.",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "I understand how you feel.",
+        "fr": "Je comprends ce que tu ressens.",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "We do not have to agree on everything.",
+        "fr": "Nous n'avons pas à être d'accord sur tout.",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "Please give me a little space.",
+        "fr": "Laisse-moi un peu d'espace, s'il te plaît.",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "I forgive you.",
+        "fr": "Je te pardonne.",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "Let's start again.",
+        "fr": "Recommençons.",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "We laughed a lot yesterday.",
+        "fr": "Nous avons beaucoup ri hier.",
+        "section": "Partager des moments"
+      },
+      {
+        "en": "That was a wonderful afternoon.",
+        "fr": "C'était un merveilleux après-midi.",
+        "section": "Partager des moments"
+      },
+      {
+        "en": "I enjoyed spending time with you.",
+        "fr": "J'ai aimé passer du temps avec toi.",
+        "section": "Partager des moments"
+      },
+      {
+        "en": "We took pictures at the park.",
+        "fr": "Nous avons pris des photos au parc.",
+        "section": "Partager des moments"
+      },
+      {
+        "en": "We made a birthday card for our friend.",
+        "fr": "Nous avons fabriqué une carte d'anniversaire pour notre ami.",
+        "section": "Partager des moments"
+      },
+      {
+        "en": "I wish you a happy birthday.",
+        "fr": "Je te souhaite un joyeux anniversaire.",
+        "section": "Partager des moments"
+      },
+      {
+        "en": "Good luck with your game!",
+        "fr": "Bonne chance pour ton match !",
+        "section": "Partager des moments"
+      },
+      {
+        "en": "I am happy for you.",
+        "fr": "Je suis content pour toi.",
+        "section": "Partager des moments"
+      },
+      {
+        "en": "Let's stay in touch.",
+        "fr": "Restons en contact.",
+        "section": "Partager des moments"
+      },
+      {
+        "en": "See you at school tomorrow!",
+        "fr": "À demain à l'école !",
+        "section": "Partager des moments"
+      }
+    ]
   }
 ]

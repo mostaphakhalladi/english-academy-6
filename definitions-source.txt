@@ -375,3 +375,78 @@ her|Belonging to a female person, or referring to her as an object.|لها أو 
 weekends|The usual days at the end of each week.|عطلات نهاية الأسبوع.
 saturday|The day between Friday and Sunday.|السبت؛ اليوم بين الجمعة والأحد.
 routine|A series of actions regularly repeated.|روتين؛ مجموعة أفعال تتكرر بانتظام.
+people|Human beings; more than one person.|أشخاص؛ جمع شخص.
+hospital|A place where ill or injured people receive care.|مستشفى؛ مكان لعلاج المرضى والمصابين.
+oldest|Having the greatest age in a group.|الأكبر سنًا في المجموعة.
+child|A young person; a person's son or daughter.|طفل؛ ابن أو ابنة.
+youngest|Having the lowest age in a group.|الأصغر سنًا في المجموعة.
+grandmother|The mother of one of your parents.|جدّة؛ أمّ أحد الوالدين.
+lives|Present form of live with he, she, or it; also plural of life.|يعيش أو يسكن؛ وقد تكون جمع كلمة حياة.
+nearby|Not far from a place.|قريب؛ على مسافة قصيرة.
+grandfather|The father of one of your parents.|جدّ؛ أب أحد الوالدين.
+tells|Present form of tell with he, she, or it.|يروي أو يخبر؛ صيغة المضارع مع المفرد.
+stories|Accounts of real or imagined events.|قصص عن أحداث حقيقية أو خيالية.
+grandparents|The parents of your parents.|الأجداد والجدّات؛ والدا الأب أو الأم.
+sundays|More than one Sunday, or every Sunday.|أيام الأحد؛ كل يوم أحد.
+aunt|A sister of a parent or the wife of an uncle or aunt.|عمّة أو خالة؛ وقد تكون زوجة العم أو الخال.
+uncle|A brother of a parent or the husband of an aunt or uncle.|عمّ أو خال؛ وقد يكون زوج العمّة أو الخالة.
+children|Plural of child.|أطفال؛ جمع طفل.
+cousin|A child of your aunt or uncle.|ابن أو ابنة العمّ أو العمّة أو الخال أو الخالة.
+age|How long a person or thing has existed.|عمر؛ مدة حياة شخص أو وجود شيء.
+cousins|More than one cousin.|أبناء وبنات الأعمام والعمّات والأخوال والخالات.
+niece|A daughter of your sibling or of your partner's sibling.|ابنة الأخ أو الأخت؛ وقد تكون من عائلة الزوج أو الزوجة.
+baby|A very young child.|رضيع؛ طفل صغير جدًا.
+nephew|A son of your sibling or of your partner's sibling.|ابن الأخ أو الأخت؛ وقد يكون من عائلة الزوج أو الزوجة.
+reunion|A gathering of people who have been apart.|لقاء أشخاص بعد فترة من الفراق.
+summer|The warmest season of the year in many places.|الصيف؛ فصل حار من فصول السنة.
+helps|Present form of help with he, she, or it.|يساعد؛ صيغة المضارع مع المفرد.
+teach|To help someone learn knowledge or skills.|يعلّم شخصًا معرفة أو مهارة.
+cook|To prepare food, often using heat; also a person who cooks.|يطبخ الطعام؛ أو شخص يعمل في الطبخ.
+relatives|People related to you by family ties.|أقارب تربطهم بك صلة عائلية.
+during|At some time within a period or event.|أثناء فترة أو حدث معيّن.
+holidays|Days off work or school, or periods for a break.|عطلات؛ أيام راحة من العمل أو الدراسة.
+housework|Tasks needed to keep a home clean and organized.|أعمال منزلية لتنظيف البيت وترتيبه.
+patient|Able to wait calmly; also a person receiving medical care.|صبور؛ أو مريض يتلقّى الرعاية الطبية.
+humor|The quality of finding or making things funny.|فكاهة؛ القدرة على رؤية الجانب المضحك.
+curly|Having hair or a shape that forms curls.|مجعّد؛ يتكوّن من خصل أو أشكال ملتفّة.
+caring|Showing kindness and concern for others.|حنون؛ يهتم بالآخرين ويراعيهم.
+loves|Present form of love with he, she, or it.|يحبّ كثيرًا؛ صيغة المضارع مع المفرد.
+gardening|Growing and caring for plants in a garden.|البستنة؛ زراعة النباتات والعناية بها.
+common|Shared by several people, or frequently found.|مشترك؛ أو شائع ومتكرر.
+special|Different from ordinary things in an important way.|مميّز أو خاصّ؛ يختلف عن المعتاد.
+tradition|A custom passed down or repeated by a group.|تقليد أو عادة تتوارثها جماعة.
+celebrate|To do something joyful to mark an event.|يحتفل بمناسبة أو حدث سعيد.
+birthdays|Anniversaries of the days people were born.|أعياد الميلاد؛ ذكرى أيام الولادة.
+miss|To feel someone's absence, or fail to catch or reach something.|يشتاق إلى شخص؛ أو يفوّت شيئًا.
+travel|To go from one place to another, often far away.|يسافر من مكان إلى آخر؛ سفر.
+beside|Next to someone or something.|بجانب شخص أو شيء.
+met|Past form of meet.|التقى؛ صيغة الماضي من meet.
+year|A period of twelve months.|سنة؛ مدة اثني عشر شهرًا.
+classmates|Students in the same class.|زملاء الصف؛ طلاب في الصف نفسه.
+interests|Things someone enjoys or wants to know about.|اهتمامات؛ أشياء يستمتع بها الشخص أو يرغب في معرفتها.
+spend|To use time or money.|يقضي وقتًا أو ينفق مالًا.
+became|Past form of become.|أصبح؛ صيغة الماضي من become.
+camp|A place for temporary stays and organized activities.|مخيّم للإقامة المؤقتة والأنشطة.
+invite|To ask someone to come to an event or place.|يدعو شخصًا إلى مكان أو مناسبة.
+snacks|Small amounts of food eaten between meals.|وجبات خفيفة بين الوجبات الرئيسية.
+inviting|Asking someone to come or take part.|دعوة شخص للحضور أو المشاركة.
+listens|Present form of listen with he, she, or it.|يستمع؛ صيغة المضارع مع المفرد.
+honest|Telling the truth and acting fairly.|صادق وأمين في القول والتصرف.
+count|To find how many things there are; to rely on someone in count on.|يعدّ الأشياء؛ ويعتمد على شخص في عبارة count on.
+secret|Information known by only a few people.|سرّ؛ معلومة لا يعرفها إلا عدد قليل من الناس.
+other's|Belonging to another person or thing.|خاصّ بالآخر؛ يدل على ملكية شخص آخر.
+opinions|Personal views or beliefs about something.|آراء أو وجهات نظر شخصية.
+glad|Feeling pleased about something.|مسرور أو سعيد بأمر ما.
+encourage|To give someone support or confidence.|يشجّع شخصًا ويدعمه ويمنحه الثقة.
+upset|Feeling unhappy, worried, or disturbed.|منزعج أو حزين أو مضطرب.
+feelings|Emotions or sensations a person experiences.|مشاعر وأحاسيس يختبرها الشخص.
+solution|A way to solve a problem.|حلّ؛ طريقة لمعالجة مشكلة.
+forgive|To stop blaming someone for a mistake or harm.|يسامح شخصًا على خطأ أو أذى.
+laughed|Past form of laugh.|ضحك؛ صيغة الماضي من laugh.
+wonderful|Very good or enjoyable.|رائع؛ جميل أو ممتع جدًا.
+enjoyed|Past form of enjoy.|استمتع؛ صيغة الماضي من enjoy.
+spending|Using time or money.|قضاء الوقت أو إنفاق المال.
+card|A small piece of thick paper used for messages or games.|بطاقة صغيرة للرسائل أو الألعاب.
+wish|To hope for something or express a hope.|يتمنّى شيئًا؛ أمنية.
+luck|Good or bad things that happen by chance.|حظّ؛ ما يحدث بالمصادفة من خير أو سوء.
+touch|To make physical contact; in touch means staying in contact.|يلمس؛ اتصال أو تواصل مع شخص.

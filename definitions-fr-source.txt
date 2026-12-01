@@ -374,3 +374,78 @@ her|Indique une appartenance à une personne féminine ou la désigne comme comp
 weekends|Jours situés à la fin de la semaine.
 saturday|Jour situé entre le vendredi et le dimanche.
 routine|Ensemble d'actions que l'on répète régulièrement.
+people|Plusieurs êtres humains.
+hospital|Établissement où l'on soigne les malades et les blessés.
+oldest|Qui a l'âge le plus élevé dans un groupe.
+child|Jeune personne ; fils ou fille d'un parent.
+youngest|Qui a l'âge le moins élevé dans un groupe.
+grandmother|Mère de l'un de tes parents.
+lives|Forme de live au présent à la troisième personne ; aussi pluriel de life.
+nearby|À une courte distance d'un endroit.
+grandfather|Père de l'un de tes parents.
+tells|Forme de tell au présent à la troisième personne.
+stories|Récits d'événements réels ou imaginaires.
+grandparents|Parents de tes parents.
+sundays|Plusieurs dimanches ou chaque dimanche.
+aunt|Sœur d'un parent ou conjointe d'un oncle ou d'une tante.
+uncle|Frère d'un parent ou conjoint d'une tante ou d'un oncle.
+children|Pluriel du mot child.
+cousin|Enfant d'un oncle ou d'une tante.
+age|Durée écoulée depuis la naissance ou la création.
+cousins|Plusieurs enfants d'oncles ou de tantes.
+niece|Fille d'un frère, d'une sœur ou de la fratrie du conjoint.
+baby|Enfant très jeune.
+nephew|Fils d'un frère, d'une sœur ou de la fratrie du conjoint.
+reunion|Rencontre de personnes après une période de séparation.
+summer|Saison généralement la plus chaude de l'année.
+helps|Forme de help au présent à la troisième personne.
+teach|Transmettre des connaissances ou des compétences.
+cook|Préparer des aliments, souvent à l'aide de chaleur ; désigne aussi une personne qui cuisine.
+relatives|Personnes liées par des liens familiaux.
+during|À un moment compris dans une période ou un événement.
+holidays|Jours fériés ou périodes de congé.
+housework|Travaux qui servent à entretenir et ranger la maison.
+patient|Qui sait attendre calmement ; désigne aussi une personne qui reçoit des soins.
+humor|Capacité à percevoir ou créer ce qui fait rire.
+curly|Qui forme des boucles.
+caring|Qui manifeste de l'attention et de la bienveillance.
+loves|Forme de love au présent à la troisième personne.
+gardening|Activité consistant à cultiver et entretenir des plantes dans un jardin.
+common|Partagé par plusieurs personnes ou fréquemment rencontré.
+special|Qui présente une particularité importante.
+tradition|Coutume répétée ou transmise au sein d'un groupe.
+celebrate|Marquer un événement par une fête ou une activité joyeuse.
+birthdays|Dates anniversaires de la naissance de personnes.
+miss|Ressentir l'absence d'une personne ou ne pas réussir à atteindre quelque chose.
+travel|Se déplacer d'un lieu à un autre, souvent éloigné.
+beside|À proximité immédiate de quelqu'un ou de quelque chose.
+met|Forme passée du verbe meet.
+year|Période de douze mois.
+classmates|Élèves qui fréquentent la même classe.
+interests|Activités ou sujets auxquels une personne s'intéresse.
+spend|Employer du temps ou de l'argent.
+became|Forme passée du verbe become.
+camp|Lieu de séjour temporaire où des activités sont organisées.
+invite|Demander à quelqu'un de venir à un endroit ou à un événement.
+snacks|Petites quantités de nourriture consommées entre les repas.
+inviting|Action de demander à quelqu'un de venir ou participer.
+listens|Forme de listen au présent à la troisième personne.
+honest|Qui dit la vérité et agit avec droiture.
+count|Déterminer une quantité ; se fier à quelqu'un dans count on.
+secret|Information connue seulement de quelques personnes.
+other's|Forme possessive de other, indiquant ce qui appartient à l'autre.
+opinions|Points de vue personnels sur un sujet.
+glad|Qui éprouve de la satisfaction ou de la joie.
+encourage|Apporter du soutien ou de la confiance à quelqu'un.
+upset|Qui ressent du chagrin, de l'inquiétude ou de la contrariété.
+feelings|Émotions ou sensations éprouvées par une personne.
+solution|Moyen de résoudre un problème.
+forgive|Cesser de reprocher une faute ou un tort à quelqu'un.
+laughed|Forme passée du verbe laugh.
+wonderful|Qui procure une grande satisfaction ou admiration.
+enjoyed|Forme passée du verbe enjoy.
+spending|Action d'employer du temps ou de l'argent.
+card|Petit support de papier épais utilisé pour des messages ou des jeux.
+wish|Exprimer un espoir ou un désir.
+luck|Hasard qui peut produire un résultat favorable ou défavorable.
+touch|Entrer en contact physique ; dans in touch, rester en contact.

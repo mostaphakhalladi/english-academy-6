@@ -1,15 +1,15 @@
-# English Academy 6 — version 0.8
+# English Academy 6 — version 0.9
 
-Application statique d’apprentissage de l’anglais pour la 6e année primaire. 1 353 entrées dans six packs, 1 293 phrases uniques et 977 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 223 formes (187 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 376 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
+Application statique d’apprentissage de l’anglais pour la 6e année primaire. 1 453 entrées dans huit packs, 1 393 phrases uniques et 1 052 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 263 formes (215 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 451 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
 
 ## Apprentissage
 
 - Lecture par lots de 10, 15 ou 25 phrases ou mots, sans interrogation immédiate. Reprise du lot à la position sauvegardée. Audio automatique et bouton Réécouter ; la synthèse dépend des voix et autorisations du navigateur. Les tests et jeux sont ciblés sur le lot terminé. La lecture ne crée aucune note FSRS.
-- Import en lecture seule du corpus original LexiArcade : 628 correspondances exactes et exemples bilingues. Source épinglée : 6d9a61f0f40f1f91313fbb834cfc0d304274490d. Aucun profil ou historique importé. Les traductions existantes restent prioritaires.
+- Import en lecture seule du corpus original LexiArcade : 670 correspondances exactes et exemples bilingues. Source épinglée : 6d9a61f0f40f1f91313fbb834cfc0d304274490d. Aucun profil ou historique importé. Les traductions existantes restent prioritaires.
 
 - Phrases, QCM bilingues, jeux de mots, historique des erreurs, révisions FSRS 6.
 - Survol/focus d’un mot : traduction française, illustration si disponible, niveau et aide dans la langue choisie. Clic/tap : fiche superposée fermable, définition, exemple et QCM hors lecture.
-- Atlas visuel filtré par thème et sous-thème, cinq scènes interactives (classe, mathématiques, sciences, chambre, déjeuner), jeu d’identification d’objet et jeu image → mot avec distracteurs du même niveau.
+- Atlas visuel filtré par thème et sous-thème, sept scènes interactives (classe, mathématiques, sciences, chambre, déjeuner, famille, amis), jeu d’identification d’objet et jeu image → mot avec distracteurs du même niveau.
 - Les scènes représentent une sélection de mots concrets ; l’atlas présente tous les mots du filtre, y compris ceux sans illustration.
 - Espace client local, profils étudiants indépendants, préférence de langue maternelle, difficulté, objectif et parcours sauvegardés. Migration additive de l’ancien format : même clé de stockage et mêmes identifiants de progression. Pas de compte en ligne, ni de synchronisation entre appareils.
 
@@ -37,3 +37,5 @@ Version 0.6 : compréhension orale des phrases et mots déjà étudiés, accessi
 Version 0.7 : dictées audio de phrases et de mots, associations bilingues par petits groupes (niveau lexical homogène). La première tentative par paire compte pour FSRS ; les erreurs restent à réviser même après avoir trouvé la paire. Ponctuation finale et casse ignorées en dictée de phrases, orthographe et apostrophes conservées. Les groupes impossibles à associer sans ambiguïté retombent sur un QCM. LexiArcade inchangé au commit 6d9a61f : 19 pictogrammes ont été remplacés par ses illustrations pédagogiques originales. Couverture inchangée, 191 formes.
 
 Version 0.8 : Daily Routine, 72 entrées dont 71 phrases uniques supplémentaires. 53 nouvelles formes lexicales avec traduction et définitions trilingues ; 32 nouvelles formes illustrées (8 depuis LexiArcade, 24 via pictogrammes et SVG pédagogiques). Deux scènes de 12 objets chacune. Les scènes restent schématiques et ne représentent pas encore tous les mots abstraits du thème.
+
+Version 0.9 : Family et Friends, 50 phrases chacun. 75 nouvelles formes avec définitions trilingues ; 40 formes illustrées supplémentaires. Arbre familial schématique et scène de loisirs entre amis. Import LexiArcade : 42 correspondances supplémentaires. Les arbres sont des exemples de liens de parenté, non des modèles imposés de famille.

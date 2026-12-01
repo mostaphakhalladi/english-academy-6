@@ -1113,5 +1113,205 @@
     "src": "visual/custom/pet.svg",
     "source": "English Academy 6",
     "kind": "illustration"
+  },
+  "hospital": {
+    "src": "visual/icons/1F3E5.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "baby": {
+    "src": "visual/icons/1F476.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "child": {
+    "src": "visual/icons/1F9D2.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "children": {
+    "src": "visual/icons/1F9D2.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "camp": {
+    "src": "visual/icons/26FA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "card": {
+    "src": "visual/icons/1F48C.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "gardening": {
+    "src": "visual/icons/1FAB4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "summer": {
+    "src": "visual/icons/1F3D6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "travel": {
+    "src": "visual/icons/1F9F3.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "holidays": {
+    "src": "visual/icons/1F3D6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "birthdays": {
+    "src": "visual/icons/1F382.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "celebrate": {
+    "src": "visual/icons/1F389.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "snacks": {
+    "src": "visual/icons/1F96A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "cook": {
+    "src": "visual/icons/1F373.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "housework": {
+    "src": "visual/icons/1F9F9.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "secret": {
+    "src": "visual/icons/1F92B.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "glad": {
+    "src": "visual/icons/1F603.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "upset": {
+    "src": "visual/icons/1F61E.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "laughed": {
+    "src": "visual/icons/1F602.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "people": {
+    "src": "visual/icons/1F465.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "classmates": {
+    "src": "visual/icons/1F9D1-200D-1F393.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "feelings": {
+    "src": "visual/icons/1F60A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "wish": {
+    "src": "visual/icons/1F31F.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "luck": {
+    "src": "visual/icons/1F340.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "honest": {
+    "src": "visual/icons/1F91D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "invite": {
+    "src": "visual/icons/1F4E9.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "inviting": {
+    "src": "visual/icons/1F4E9.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "count": {
+    "src": "visual/icons/1F522.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "hair": {
+    "src": "visual/icons/1F9B1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "curly": {
+    "src": "visual/icons/1F9B1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "grandmother": {
+    "src": "visual/custom/grandmother.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "grandfather": {
+    "src": "visual/custom/grandfather.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "grandparents": {
+    "src": "visual/custom/grandparents.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "aunt": {
+    "src": "visual/custom/aunt.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "uncle": {
+    "src": "visual/custom/uncle.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "cousin": {
+    "src": "visual/custom/cousin.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "cousins": {
+    "src": "visual/custom/cousin.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "nephew": {
+    "src": "visual/custom/nephew.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "niece": {
+    "src": "visual/custom/niece.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "relatives": {
+    "src": "visual/custom/relatives.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   }
 }

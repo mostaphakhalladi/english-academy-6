@@ -975,3 +975,78 @@ her|son, sa, ses ; elle
 weekends|fins de semaine
 saturday|samedi
 routine|routine, habitude
+people|personnes, gens
+hospital|hôpital
+oldest|le plus âgé ; le plus ancien
+child|enfant
+youngest|le plus jeune
+grandmother|grand-mère
+lives|habite, vit
+nearby|tout près, à proximité
+grandfather|grand-père
+tells|raconte, dit
+stories|histoires, récits
+grandparents|grands-parents
+sundays|les dimanches
+aunt|tante
+uncle|oncle
+children|enfants
+cousin|cousin, cousine
+age|âge
+cousins|cousins, cousines
+niece|nièce
+baby|bébé
+nephew|neveu
+reunion|réunion, retrouvailles
+summer|été
+helps|aide
+teach|enseigner, apprendre à quelqu'un
+cook|cuisiner ; cuisinier
+relatives|membres de la famille, proches
+during|pendant, durant
+holidays|vacances ; jours fériés
+housework|tâches ménagères
+patient|patient, patiente ; malade
+humor|humour
+curly|bouclé, frisé
+caring|attentionné, bienveillant
+loves|aime, adore
+gardening|jardinage
+common|commun ; courant
+special|spécial, particulier
+tradition|tradition
+celebrate|célébrer, fêter
+birthdays|anniversaires de naissance
+miss|manquer ; rater
+travel|voyager ; voyage
+beside|à côté de
+met|a rencontré (passé de meet)
+year|année, an
+classmates|camarades de classe
+interests|centres d'intérêt
+spend|passer (du temps) ; dépenser
+became|est devenu (passé de become)
+camp|camp, camp de vacances
+invite|inviter
+snacks|collations
+inviting|en train d'inviter ; invitation (action)
+listens|écoute
+honest|honnête, sincère
+count|compter ; compter sur
+secret|secret
+other's|de l'autre
+opinions|opinions, avis
+glad|content, heureux
+encourage|encourager
+upset|contrarié, bouleversé
+feelings|sentiments, émotions
+solution|solution
+forgive|pardonner
+laughed|a ri (passé de laugh)
+wonderful|merveilleux, formidable
+enjoyed|a apprécié
+spending|en train de passer ou dépenser
+card|carte
+wish|souhaiter ; souhait
+luck|chance
+touch|toucher ; contact
