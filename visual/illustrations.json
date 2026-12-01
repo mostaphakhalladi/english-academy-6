@@ -1,8 +1,8 @@
 {
   "pencil": {
-    "src": "visual/icons/270F.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/pencil.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "pencils": {
     "src": "visual/icons/270F.svg",
@@ -10,14 +10,14 @@
     "kind": "pictogram"
   },
   "pen": {
-    "src": "visual/icons/1F58A.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/pen.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "book": {
-    "src": "visual/icons/1F4D6.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/book.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "books": {
     "src": "visual/icons/1F4DA.svg",
@@ -25,9 +25,9 @@
     "kind": "pictogram"
   },
   "notebook": {
-    "src": "visual/icons/1F4D3.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/notebook.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "textbook": {
     "src": "visual/icons/1F4D8.svg",
@@ -40,9 +40,9 @@
     "kind": "pictogram"
   },
   "paper": {
-    "src": "visual/icons/1F4C4.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/paper.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "sheet": {
     "src": "visual/icons/1F4C4.svg",
@@ -60,14 +60,14 @@
     "kind": "pictogram"
   },
   "backpack": {
-    "src": "visual/icons/1F392.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/backpack.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "bag": {
-    "src": "visual/icons/1F392.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/bag.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "ruler": {
     "src": "visual/custom/ruler.svg",
@@ -130,9 +130,9 @@
     "kind": "pictogram"
   },
   "computer": {
-    "src": "visual/icons/1F4BB.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/computer.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "screen": {
     "src": "visual/icons/1F5A5.svg",
@@ -140,9 +140,9 @@
     "kind": "pictogram"
   },
   "phone": {
-    "src": "visual/icons/1F4F1.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/phone.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "battery": {
     "src": "visual/icons/1F50B.svg",
@@ -195,9 +195,9 @@
     "kind": "pictogram"
   },
   "bus": {
-    "src": "visual/icons/1F68C.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/bus.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "bike": {
     "src": "visual/icons/1F6B2.svg",
@@ -205,9 +205,9 @@
     "kind": "pictogram"
   },
   "house": {
-    "src": "visual/icons/1F3E0.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/house.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "home": {
     "src": "visual/icons/1F3E0.svg",
@@ -215,29 +215,29 @@
     "kind": "pictogram"
   },
   "bed": {
-    "src": "visual/icons/1F6CF.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/bed.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "coat": {
-    "src": "visual/icons/1F9E5.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/coat.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "shoes": {
-    "src": "visual/icons/1F45F.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/shoes.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "apple": {
-    "src": "visual/icons/1F34E.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/apple.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "bread": {
-    "src": "visual/icons/1F35E.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/bread.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "pizza": {
     "src": "visual/icons/1F355.svg",
@@ -330,9 +330,9 @@
     "kind": "pictogram"
   },
   "hand": {
-    "src": "visual/icons/270B.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/hand.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "hands": {
     "src": "visual/icons/1F450.svg",
@@ -425,9 +425,9 @@
     "kind": "pictogram"
   },
   "sun": {
-    "src": "visual/icons/2600.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/sun.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "sunny": {
     "src": "visual/icons/2600.svg",
@@ -495,9 +495,9 @@
     "kind": "pictogram"
   },
   "map": {
-    "src": "visual/icons/1F5FA.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/lexiarcade/map.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   },
   "canada": {
     "src": "visual/icons/1F1E8-1F1E6.svg",

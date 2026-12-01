@@ -5,3 +5,5 @@
 - `illustrations.json` identifies the individual image source for each vocabulary form. Repeated forms may share the same asset.
 
 - LexiArcade : illustration originale de table et exemples pédagogiques originaux, export limité au catalogue English Academy 6, révision 6d9a61f0f40f1f91313fbb834cfc0d304274490d.
+
+Version 0.7 : 19 illustrations originales supplémentaires importées depuis la même révision de LexiArcade, pour remplacer des pictogrammes déjà associés aux mots. La couverture ne change pas.

@@ -1,6 +1,6 @@
-# English Academy 6 — version 0.6
+# English Academy 6 — version 0.7
 
-Application statique d’apprentissage de l’anglais pour la 6e année primaire. 1 281 entrées dans cinq packs, 1 222 phrases uniques et 924 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 191 formes (149 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 323 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
+Application statique d’apprentissage de l’anglais pour la 6e année primaire. 1 281 entrées dans cinq packs, 1 222 phrases uniques et 924 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 191 formes (155 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 323 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
 
 ## Apprentissage
 
@@ -33,3 +33,5 @@ FSRS : ts-fsrs 6.0.1, MIT (voir vendor). Illustrations OpenMoji 17.0.0 : CC BY-S
 GitHub Pages depuis main, racine. Ne jamais publier de sauvegarde personnelle d'élève. L'application met en cache les ressources visuelles pour le mode hors ligne. Les profils restent enregistrés dans le navigateur.
 
 Version 0.6 : compréhension orale des phrases et mots déjà étudiés, accessible directement depuis la fin du lot. Le texte anglais est masqué jusqu’à la réponse, audio rejouable, erreurs et notes FSRS conservées. Test : node listening-browser-test.cjs.
+
+Version 0.7 : dictées audio de phrases et de mots, associations bilingues par petits groupes (niveau lexical homogène). La première tentative par paire compte pour FSRS ; les erreurs restent à réviser même après avoir trouvé la paire. Ponctuation finale et casse ignorées en dictée de phrases, orthographe et apostrophes conservées. Les groupes impossibles à associer sans ambiguïté retombent sur un QCM. LexiArcade inchangé au commit 6d9a61f : 19 pictogrammes ont été remplacés par ses illustrations pédagogiques originales. Couverture inchangée, 191 formes.
