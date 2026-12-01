@@ -948,5 +948,10 @@
     "src": "visual/custom/fraction.svg",
     "source": "English Academy 6",
     "kind": "illustration"
+  },
+  "table": {
+    "src": "visual/lexiarcade/table.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
   }
 }

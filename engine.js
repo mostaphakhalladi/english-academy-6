@@ -9,7 +9,7 @@ for(const x of shuffle(pool).sort((a,b)=>Math.abs(length(a[field])-length(correc
 return {prompt,correct,choices:shuffle([correct,...choices]),dir};}
 function entry(){return {studied:false,correct:0,wrong:0,streak:0,error:false,card:null};}
 function review(old,correct,now=new Date()){const x={...entry(),...old,studied:true};const card=x.card?{...x.card,due:new Date(x.card.due),last_review:x.card.last_review?new Date(x.card.last_review):undefined}:g.FSRS.createEmptyCard(now);const r=g.FSRS.fsrs().repeat(card,now)[correct?g.FSRS.Rating.Good:g.FSRS.Rating.Again];x.card=r.card;x.correct+=correct?1:0;x.wrong+=correct?0:1;x.streak=correct?x.streak+1:0;x.error=!correct;return x;}
-const due=(x,now=Date.now())=>!!x?.studied&&(!x.card||new Date(x.card.due).getTime()<=now);
+const due=(x,now=Date.now())=>!!x?.studied&&!!x.card&&new Date(x.card.due).getTime()<=now;
 const mastered=x=>!!x&&x.streak>=3&&x.card?.state===g.FSRS.State.Review;
 function parsePack(name,raw){const items=[];let section='Général';for(const line of raw.split(/\r?\n/)){const head=line.match(/^#+\s+(.*)$/);if(head){section=head[1].replace(/^\d+\.\s*/,'').trim();continue;}const clean=line.replace(/^\s*\d+\.\s*/,'').replace(/\*\*/g,'').trim();const m=clean.match(/^(.+?)\s+(?:—|–|\|)\s+(.+)$/);if(m&&m[1].length<300&&m[2].length<500)items.push({en:m[1].trim(),fr:m[2].trim(),section});}return {name,items};}
 g.Academy={normalize,idFor,catalog,shuffle,quiz,entry,review,due,mastered,parsePack};})(globalThis);
