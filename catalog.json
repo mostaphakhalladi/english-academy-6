@@ -13193,5 +13193,525 @@
         "section": "Apprendre de ses erreurs"
       }
     ]
+  },
+  {
+    "name": "Morning & Evening Routine — Routines du matin et du soir",
+    "items": [
+      {
+        "en": "My alarm goes off at seven.",
+        "fr": "Mon réveil sonne à sept heures.",
+        "section": "Le matin"
+      },
+      {
+        "en": "I get out of bed and stretch.",
+        "fr": "Je sors du lit et je m’étire.",
+        "section": "Le matin"
+      },
+      {
+        "en": "I wash my face with cold water.",
+        "fr": "Je me lave le visage à l’eau froide.",
+        "section": "Le matin"
+      },
+      {
+        "en": "I brush my teeth before breakfast.",
+        "fr": "Je me brosse les dents avant le déjeuner.",
+        "section": "Le matin"
+      },
+      {
+        "en": "I get dressed for school.",
+        "fr": "Je m’habille pour aller à l’école.",
+        "section": "Le matin"
+      },
+      {
+        "en": "I check the weather before leaving.",
+        "fr": "Je vérifie la météo avant de partir.",
+        "section": "Préparer la journée"
+      },
+      {
+        "en": "I put my lunch in my backpack.",
+        "fr": "Je mets mon dîner dans mon sac à dos.",
+        "section": "Préparer la journée"
+      },
+      {
+        "en": "I make sure I have my homework.",
+        "fr": "Je m’assure d’avoir mes devoirs.",
+        "section": "Préparer la journée"
+      },
+      {
+        "en": "I put on my shoes and coat.",
+        "fr": "Je mets mes chaussures et mon manteau.",
+        "section": "Préparer la journée"
+      },
+      {
+        "en": "I leave home at half past seven.",
+        "fr": "Je quitte la maison à sept heures et demie.",
+        "section": "Préparer la journée"
+      },
+      {
+        "en": "I hang my coat near the door.",
+        "fr": "J’accroche mon manteau près de la porte.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I have a snack after school.",
+        "fr": "Je prends une collation après l’école.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I tell my family about my day.",
+        "fr": "Je raconte ma journée à ma famille.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I finish my homework before dinner.",
+        "fr": "Je termine mes devoirs avant le souper.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I help my parents prepare the meal.",
+        "fr": "J’aide mes parents à préparer le repas.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I take a shower in the evening.",
+        "fr": "Je prends une douche le soir.",
+        "section": "Le soir"
+      },
+      {
+        "en": "I choose my clothes for tomorrow.",
+        "fr": "Je choisis mes vêtements pour demain.",
+        "section": "Le soir"
+      },
+      {
+        "en": "I put my books back in my bag.",
+        "fr": "Je remets mes livres dans mon sac.",
+        "section": "Le soir"
+      },
+      {
+        "en": "I read a few pages before bed.",
+        "fr": "Je lis quelques pages avant de me coucher.",
+        "section": "Le soir"
+      },
+      {
+        "en": "I turn off my bedroom light.",
+        "fr": "J’éteins la lumière de ma chambre.",
+        "section": "Le soir"
+      },
+      {
+        "en": "I try to go to bed at the same time.",
+        "fr": "J’essaie de me coucher à la même heure.",
+        "section": "Les bonnes habitudes"
+      },
+      {
+        "en": "I need enough sleep to feel ready.",
+        "fr": "J’ai besoin de dormir suffisamment pour me sentir prêt.",
+        "section": "Les bonnes habitudes"
+      },
+      {
+        "en": "I set my alarm for tomorrow morning.",
+        "fr": "Je règle mon réveil pour demain matin.",
+        "section": "Les bonnes habitudes"
+      },
+      {
+        "en": "I keep my room clean and tidy.",
+        "fr": "Je garde ma chambre propre et rangée.",
+        "section": "Les bonnes habitudes"
+      },
+      {
+        "en": "My morning is easier when I prepare the night before.",
+        "fr": "Mon matin est plus facile quand je me prépare la veille.",
+        "section": "Les bonnes habitudes"
+      }
+    ]
+  },
+  {
+    "name": "Phone & Messages — Téléphone et messages",
+    "items": [
+      {
+        "en": "Hello, may I speak to Maya, please?",
+        "fr": "Bonjour, puis-je parler à Maya, s’il vous plaît ?",
+        "section": "Appeler"
+      },
+      {
+        "en": "This is Noah speaking.",
+        "fr": "C’est Noah à l’appareil.",
+        "section": "Appeler"
+      },
+      {
+        "en": "Can I call you back later?",
+        "fr": "Puis-je te rappeler plus tard ?",
+        "section": "Appeler"
+      },
+      {
+        "en": "I cannot hear you very well.",
+        "fr": "Je ne t’entends pas très bien.",
+        "section": "Appeler"
+      },
+      {
+        "en": "Please speak a little louder.",
+        "fr": "Parle un peu plus fort, s’il te plaît.",
+        "section": "Appeler"
+      },
+      {
+        "en": "Would you like to leave a message?",
+        "fr": "Voudriez-vous laisser un message ?",
+        "section": "Laisser un message"
+      },
+      {
+        "en": "Please tell her that I called.",
+        "fr": "Dis-lui que j’ai appelé, s’il te plaît.",
+        "section": "Laisser un message"
+      },
+      {
+        "en": "Can you ask him to call me back?",
+        "fr": "Peux-tu lui demander de me rappeler ?",
+        "section": "Laisser un message"
+      },
+      {
+        "en": "I will send you a message.",
+        "fr": "Je vais t’envoyer un message.",
+        "section": "Laisser un message"
+      },
+      {
+        "en": "Thank you for calling.",
+        "fr": "Merci d’avoir appelé.",
+        "section": "Laisser un message"
+      },
+      {
+        "en": "I sent you the picture yesterday.",
+        "fr": "Je t’ai envoyé la photo hier.",
+        "section": "Échanger des informations"
+      },
+      {
+        "en": "Did you get my message?",
+        "fr": "As-tu reçu mon message ?",
+        "section": "Échanger des informations"
+      },
+      {
+        "en": "I will reply after school.",
+        "fr": "Je répondrai après l’école.",
+        "section": "Échanger des informations"
+      },
+      {
+        "en": "Please check the time of our meeting.",
+        "fr": "Vérifie l’heure de notre rendez-vous, s’il te plaît.",
+        "section": "Échanger des informations"
+      },
+      {
+        "en": "Let me know when you arrive.",
+        "fr": "Préviens-moi quand tu arrives.",
+        "section": "Échanger des informations"
+      },
+      {
+        "en": "My phone is not charged.",
+        "fr": "Mon téléphone n’est pas chargé.",
+        "section": "Les petits problèmes"
+      },
+      {
+        "en": "I cannot find my charger.",
+        "fr": "Je ne trouve pas mon chargeur.",
+        "section": "Les petits problèmes"
+      },
+      {
+        "en": "The sound is too quiet.",
+        "fr": "Le son est trop faible.",
+        "section": "Les petits problèmes"
+      },
+      {
+        "en": "I have the wrong number.",
+        "fr": "Je me suis trompé de numéro.",
+        "section": "Les petits problèmes"
+      },
+      {
+        "en": "The call ended suddenly.",
+        "fr": "L’appel s’est terminé soudainement.",
+        "section": "Les petits problèmes"
+      },
+      {
+        "en": "I will ask before I share a picture of you.",
+        "fr": "Je demanderai la permission avant de partager une photo de toi.",
+        "section": "Bien communiquer"
+      },
+      {
+        "en": "Please do not send me messages during class.",
+        "fr": "Ne m’envoie pas de messages pendant le cours, s’il te plaît.",
+        "section": "Bien communiquer"
+      },
+      {
+        "en": "I can answer your question in a message.",
+        "fr": "Je peux répondre à ta question dans un message.",
+        "section": "Bien communiquer"
+      },
+      {
+        "en": "Could you write that down for me?",
+        "fr": "Pourrais-tu noter cela pour moi ?",
+        "section": "Bien communiquer"
+      },
+      {
+        "en": "Talk to you later!",
+        "fr": "À plus tard !",
+        "section": "Bien communiquer"
+      }
+    ]
+  },
+  {
+    "name": "Storytelling — Raconter une histoire",
+    "items": [
+      {
+        "en": "Once upon a time, there was a small village.",
+        "fr": "Il était une fois un petit village.",
+        "section": "Commencer"
+      },
+      {
+        "en": "One morning, a boy found a letter.",
+        "fr": "Un matin, un garçon a trouvé une lettre.",
+        "section": "Commencer"
+      },
+      {
+        "en": "The story takes place near a lake.",
+        "fr": "L’histoire se déroule près d’un lac.",
+        "section": "Commencer"
+      },
+      {
+        "en": "The main character is a curious girl.",
+        "fr": "Le personnage principal est une fille curieuse.",
+        "section": "Commencer"
+      },
+      {
+        "en": "She wanted to discover a new place.",
+        "fr": "Elle voulait découvrir un nouvel endroit.",
+        "section": "Commencer"
+      },
+      {
+        "en": "At first, everything was quiet.",
+        "fr": "Au début, tout était calme.",
+        "section": "Les événements"
+      },
+      {
+        "en": "Suddenly, the door opened.",
+        "fr": "Soudain, la porte s’est ouverte.",
+        "section": "Les événements"
+      },
+      {
+        "en": "Then she heard a strange sound.",
+        "fr": "Puis elle a entendu un bruit étrange.",
+        "section": "Les événements"
+      },
+      {
+        "en": "Her friend came to help her.",
+        "fr": "Son ami est venu l’aider.",
+        "section": "Les événements"
+      },
+      {
+        "en": "They followed a path through the forest.",
+        "fr": "Ils ont suivi un sentier à travers la forêt.",
+        "section": "Les événements"
+      },
+      {
+        "en": "Before they left, they packed some food.",
+        "fr": "Avant de partir, ils ont préparé de la nourriture.",
+        "section": "Situer les actions"
+      },
+      {
+        "en": "While they were walking, it started to rain.",
+        "fr": "Pendant qu’ils marchaient, il a commencé à pleuvoir.",
+        "section": "Situer les actions"
+      },
+      {
+        "en": "After the rain stopped, they saw a rainbow.",
+        "fr": "Après la pluie, ils ont vu un arc-en-ciel.",
+        "section": "Situer les actions"
+      },
+      {
+        "en": "A few minutes later, they reached the lake.",
+        "fr": "Quelques minutes plus tard, ils sont arrivés au lac.",
+        "section": "Situer les actions"
+      },
+      {
+        "en": "The sun was setting when they arrived.",
+        "fr": "Le soleil se couchait quand ils sont arrivés.",
+        "section": "Situer les actions"
+      },
+      {
+        "en": "The girl felt worried about her friend.",
+        "fr": "La fille était inquiète pour son ami.",
+        "section": "Les émotions et les solutions"
+      },
+      {
+        "en": "She decided to ask for help.",
+        "fr": "Elle a décidé de demander de l’aide.",
+        "section": "Les émotions et les solutions"
+      },
+      {
+        "en": "They worked together to solve the problem.",
+        "fr": "Ils ont travaillé ensemble pour résoudre le problème.",
+        "section": "Les émotions et les solutions"
+      },
+      {
+        "en": "They found a safe way home.",
+        "fr": "Ils ont trouvé un chemin sûr pour rentrer.",
+        "section": "Les émotions et les solutions"
+      },
+      {
+        "en": "Everyone was glad to see them.",
+        "fr": "Tout le monde était content de les voir.",
+        "section": "Les émotions et les solutions"
+      },
+      {
+        "en": "In the end, they found the missing dog.",
+        "fr": "Finalement, ils ont retrouvé le chien disparu.",
+        "section": "Terminer"
+      },
+      {
+        "en": "The friends learned an important lesson.",
+        "fr": "Les amis ont appris une leçon importante.",
+        "section": "Terminer"
+      },
+      {
+        "en": "They never forgot their adventure.",
+        "fr": "Ils n’ont jamais oublié leur aventure.",
+        "section": "Terminer"
+      },
+      {
+        "en": "What happened next in the story?",
+        "fr": "Que s’est-il passé ensuite dans l’histoire ?",
+        "section": "Terminer"
+      },
+      {
+        "en": "Can you imagine a different ending?",
+        "fr": "Peux-tu imaginer une fin différente ?",
+        "section": "Terminer"
+      }
+    ]
+  },
+  {
+    "name": "Giving Instructions — Donner des consignes",
+    "items": [
+      {
+        "en": "Read all the instructions before you start.",
+        "fr": "Lis toutes les consignes avant de commencer.",
+        "section": "Comprendre les étapes"
+      },
+      {
+        "en": "First, gather the things you need.",
+        "fr": "D’abord, rassemble ce dont tu as besoin.",
+        "section": "Comprendre les étapes"
+      },
+      {
+        "en": "Next, follow the steps in order.",
+        "fr": "Ensuite, suis les étapes dans l’ordre.",
+        "section": "Comprendre les étapes"
+      },
+      {
+        "en": "Check that you have everything.",
+        "fr": "Vérifie que tu as tout.",
+        "section": "Comprendre les étapes"
+      },
+      {
+        "en": "Ask a question if something is not clear.",
+        "fr": "Pose une question si quelque chose n’est pas clair.",
+        "section": "Comprendre les étapes"
+      },
+      {
+        "en": "Write your name at the top of the page.",
+        "fr": "Écris ton nom en haut de la page.",
+        "section": "En classe"
+      },
+      {
+        "en": "Underline the correct answer.",
+        "fr": "Souligne la bonne réponse.",
+        "section": "En classe"
+      },
+      {
+        "en": "Circle the word that does not belong.",
+        "fr": "Encercle le mot qui ne convient pas.",
+        "section": "En classe"
+      },
+      {
+        "en": "Match each picture with the right word.",
+        "fr": "Associe chaque image au bon mot.",
+        "section": "En classe"
+      },
+      {
+        "en": "Read your answer to your partner.",
+        "fr": "Lis ta réponse à ton partenaire.",
+        "section": "En classe"
+      },
+      {
+        "en": "Fold the paper in half.",
+        "fr": "Plie la feuille en deux.",
+        "section": "Fabriquer quelque chose"
+      },
+      {
+        "en": "Cut along the dotted line.",
+        "fr": "Découpe le long de la ligne pointillée.",
+        "section": "Fabriquer quelque chose"
+      },
+      {
+        "en": "Put a little glue on the back.",
+        "fr": "Mets un peu de colle au verso.",
+        "section": "Fabriquer quelque chose"
+      },
+      {
+        "en": "Place the pieces next to each other.",
+        "fr": "Place les morceaux les uns à côté des autres.",
+        "section": "Fabriquer quelque chose"
+      },
+      {
+        "en": "Let the glue dry before moving the paper.",
+        "fr": "Laisse sécher la colle avant de déplacer le papier.",
+        "section": "Fabriquer quelque chose"
+      },
+      {
+        "en": "Wash the fruit before eating it.",
+        "fr": "Lave les fruits avant de les manger.",
+        "section": "Préparer une collation"
+      },
+      {
+        "en": "Put the pieces of fruit in a bowl.",
+        "fr": "Mets les morceaux de fruits dans un bol.",
+        "section": "Préparer une collation"
+      },
+      {
+        "en": "Add a spoonful of yogurt.",
+        "fr": "Ajoute une cuillerée de yogourt.",
+        "section": "Préparer une collation"
+      },
+      {
+        "en": "Mix everything gently with a spoon.",
+        "fr": "Mélange doucement le tout avec une cuillère.",
+        "section": "Préparer une collation"
+      },
+      {
+        "en": "Share the snack with your friends.",
+        "fr": "Partage la collation avec tes amis.",
+        "section": "Préparer une collation"
+      },
+      {
+        "en": "Show me what to do next.",
+        "fr": "Montre-moi quoi faire ensuite.",
+        "section": "Expliquer et vérifier"
+      },
+      {
+        "en": "Could you repeat the last step?",
+        "fr": "Pourrais-tu répéter la dernière étape ?",
+        "section": "Expliquer et vérifier"
+      },
+      {
+        "en": "Do not skip any steps.",
+        "fr": "Ne saute aucune étape.",
+        "section": "Expliquer et vérifier"
+      },
+      {
+        "en": "Check your work before you finish.",
+        "fr": "Vérifie ton travail avant de terminer.",
+        "section": "Expliquer et vérifier"
+      },
+      {
+        "en": "Now explain the steps in your own words.",
+        "fr": "Explique maintenant les étapes dans tes propres mots.",
+        "section": "Expliquer et vérifier"
+      }
+    ]
   }
 ]

@@ -1414,3 +1414,29 @@ advice|Suggestion sur ce que quelqu’un pourrait faire.
 then|Indique notamment une étape suivante ou un moment passé.
 differently|D’une manière différente.
 even|Marque notamment l’insistance ; comme adjectif, peut signifier pair ou régulier.
+pages|Feuilles d’un livre ou surfaces d’un document.
+called|A téléphoné à quelqu’un ou a donné un nom.
+calling|Action de téléphoner ou d’appeler quelqu’un.
+charged|Dont la batterie contient de l’énergie.
+ended|A pris fin.
+suddenly|De manière inattendue et rapide.
+messages|Informations envoyées à une autre personne.
+upon|Préposition employée notamment dans once upon a time.
+wanted|A désiré quelque chose ou souhaité agir.
+discover|Trouver ou apprendre quelque chose de nouveau.
+opened|A rendu accessible ce qui était fermé.
+strange|Inhabituel ou surprenant.
+came|S’est déplacé vers un endroit ou une personne.
+followed|A avancé derrière quelqu’un ou le long d’un chemin.
+stopped|A cessé de bouger ou de se produire.
+saw|Passé de see ; désigne aussi un outil de coupe.
+reached|Est arrivé à un lieu ou à un objectif.
+decided|A fait un choix après réflexion.
+worked|A accompli une tâche ou a fonctionné correctement.
+imagine|Se représenter mentalement quelque chose.
+gather|Réunir plusieurs éléments au même endroit.
+steps|Actions successives ou mouvements des pieds.
+belong|Faire partie d’un groupe ou être à sa place.
+dotted|Composé de petits points successifs.
+spoonful|Quantité contenue dans une cuillère.
+gently|Avec douceur ou sans exercer beaucoup de force.

@@ -1,11 +1,11 @@
-# English Academy 6 — version 2.8
+# English Academy 6 — version 2.9
 
-Application statique d’apprentissage de l’anglais pour la 6e année primaire. 2 591 entrées dans quarante-huit packs, 2 511 phrases uniques et 2 001 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 643 formes (563 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 1 412 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
+Application statique d’apprentissage de l’anglais pour la 6e année primaire. 2 691 entrées dans cinquante-deux packs, 2 606 phrases uniques et 2 027 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 643 formes (563 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 1 438 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
 
 ## Apprentissage
 
 - Lecture par lots de 10, 15 ou 25 phrases ou mots, sans interrogation immédiate. Reprise du lot à la position sauvegardée. Audio automatique et bouton Réécouter ; la synthèse dépend des voix et autorisations du navigateur. Les tests et jeux sont ciblés sur le lot terminé. La lecture ne crée aucune note FSRS.
-- Import en lecture seule du corpus original LexiArcade : 1175 correspondances exactes et exemples bilingues. Source épinglée : 6d9a61f0f40f1f91313fbb834cfc0d304274490d. Aucun profil ou historique importé. Les traductions existantes restent prioritaires.
+- Import en lecture seule du corpus original LexiArcade : 1183 correspondances exactes et exemples bilingues. Source épinglée : 6d9a61f0f40f1f91313fbb834cfc0d304274490d. Aucun profil ou historique importé. Les traductions existantes restent prioritaires.
 
 - Phrases, QCM bilingues, jeux de mots, historique des erreurs, révisions FSRS 6.
 - Survol/focus d’un mot : traduction française, illustration si disponible, niveau et aide dans la langue choisie. Clic/tap : fiche superposée fermable, définition, exemple et QCM hors lecture.
@@ -79,3 +79,5 @@ Protection du démarrage : les commandes restent désactivées pendant le charge
 
 Version 2.8 : quatre packs (demandes et permission, opinions et préférences, règles et responsabilités, problèmes et solutions), 100 entrées et 98 phrases uniques. Nouveau jeu Mémo des paires : cartes cachées anglais–français, lots de 10/15/25 mots étudiés, plateaux de cinq paires au maximum, sélection des sens distincts, compteur de paires et tentatives, QCM du même lot avec FSRS et reprise des erreurs. Les erreurs de position dans le mémo ne sont pas assimilées à des erreurs de connaissance.
 Jeu Lettres mélangées : reconstitution du mot anglais à partir du sens français et des lettres disponibles, annulation et remise à zéro, correction avec répétition FSRS. Les mots comportant des signes ou de moins de trois lettres sont exclus de ce jeu.
+
+Version 2.9 : quatre packs (routines du matin et du soir, téléphone et messages, raconter une histoire, donner des consignes), 100 entrées et 95 phrases uniques. Nouveau Rappel actif : réponse mentale ou saisie facultative, révélation du modèle, auto-évaluation, FSRS et reprise automatique. La réponse saisie est uniquement une aide personnelle non sauvegardée ; aucune correction automatique du français ni note objective n’est revendiquée.

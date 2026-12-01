@@ -2003,3 +2003,29 @@ advice|conseil ; conseils
 then|puis ; alors
 differently|autrement
 even|même ; pair
+pages|pages
+called|a appelé ; appelé
+calling|appeler ; appel
+charged|chargé
+ended|s’est terminé
+suddenly|soudainement
+messages|messages
+upon|sur ; lors de
+wanted|voulait ; a voulu
+discover|découvrir
+opened|a ouvert ; ouvert
+strange|étrange
+came|est venu
+followed|a suivi
+stopped|s’est arrêté
+saw|a vu ; scie
+reached|a atteint
+decided|a décidé
+worked|a travaillé ; a fonctionné
+imagine|imaginer
+gather|rassembler
+steps|étapes ; pas
+belong|appartenir ; convenir
+dotted|pointillé
+spoonful|cuillerée
+gently|doucement

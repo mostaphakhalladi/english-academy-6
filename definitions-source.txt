@@ -1415,3 +1415,29 @@ advice|A suggestion about what someone could do.|اقتراح بشأن ما يم
 then|Indicates a next step or a past time.|يدل على خطوة تالية أو وقت سابق.
 differently|In a different way.|بطريقة مختلفة.
 even|Adds emphasis; as an adjective it can mean divisible by two or regular.|يفيد التأكيد، وقد يعني كصفة عددًا زوجيًا أو شيئًا منتظمًا.
+pages|Sheets in a book or parts of a document.|صفحات كتاب أو أجزاء من مستند.
+called|Phoned someone or gave a name.|اتصل بشخص أو أطلق اسمًا.
+calling|Phoning or calling out to someone.|الاتصال بشخص أو مناداته.
+charged|Having energy stored in a battery.|يحتوي على طاقة مخزنة في البطارية.
+ended|Came to an end.|انتهى.
+suddenly|Quickly and unexpectedly.|فجأة وبشكل غير متوقع.
+messages|Pieces of information sent to someone else.|معلومات ترسل إلى شخص آخر.
+upon|A preposition used in expressions such as once upon a time.|حرف جر يستخدم في تعبيرات مثل كان يا ما كان.
+wanted|Desired something or wished to do something.|أراد شيئًا أو رغب في فعله.
+discover|To find or learn something new.|اكتشاف شيء جديد أو تعلمه.
+opened|Made something closed accessible.|فتح شيئًا كان مغلقًا.
+strange|Unusual or surprising.|غير مألوف أو مثير للدهشة.
+came|Moved toward a place or person.|جاء نحو مكان أو شخص.
+followed|Went behind someone or along a path.|سار خلف شخص أو على طول طريق.
+stopped|Ceased moving or happening.|توقف عن الحركة أو الحدوث.
+saw|Past tense of see; also a cutting tool.|الماضي من الفعل يرى، ويعني أيضًا منشارًا.
+reached|Arrived at a place or achieved a goal.|وصل إلى مكان أو حقق هدفًا.
+decided|Made a choice after thinking.|اتخذ قرارًا بعد التفكير.
+worked|Did a task or operated successfully.|عمل أو اشتغل بصورة صحيحة.
+imagine|To form a picture or idea in the mind.|تصور شيء في الذهن.
+gather|To bring things together.|جمع الأشياء معًا.
+steps|Stages in a process or movements of the feet.|مراحل متتابعة أو خطوات القدمين.
+belong|To be part of a group or fit in a place.|الانتماء إلى مجموعة أو الوجود في المكان المناسب.
+dotted|Made of a series of small dots.|مكون من نقاط صغيرة متتابعة.
+spoonful|An amount that fits in a spoon.|كمية تملأ ملعقة.
+gently|Softly or without using much force.|بلطف أو دون استعمال قوة كبيرة.
