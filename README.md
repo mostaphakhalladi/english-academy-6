@@ -1,4 +1,4 @@
-# English Academy 6 — version 0.5
+# English Academy 6 — version 0.6
 
 Application statique d’apprentissage de l’anglais pour la 6e année primaire. 1 281 entrées dans cinq packs, 1 222 phrases uniques et 924 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 191 formes (149 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 323 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
 
@@ -31,3 +31,5 @@ FSRS : ts-fsrs 6.0.1, MIT (voir vendor). Illustrations OpenMoji 17.0.0 : CC BY-S
 ## Publication
 
 GitHub Pages depuis main, racine. Ne jamais publier de sauvegarde personnelle d'élève. L'application met en cache les ressources visuelles pour le mode hors ligne. Les profils restent enregistrés dans le navigateur.
+
+Version 0.6 : compréhension orale des phrases et mots déjà étudiés, accessible directement depuis la fin du lot. Le texte anglais est masqué jusqu’à la réponse, audio rejouable, erreurs et notes FSRS conservées. Test : node listening-browser-test.cjs.
