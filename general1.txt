@@ -1,0 +1,216 @@
+# Saluer et être poli
+Hello! — Bonjour !
+Hi! — Salut !
+Good morning. — Bonjour.
+Good afternoon. — Bon après-midi.
+Good evening. — Bonsoir.
+Goodbye! — Au revoir !
+See you later. — À plus tard.
+See you tomorrow. — À demain.
+Have a nice day! — Bonne journée !
+Please. — S’il te/vous plaît.
+Thank you. — Merci.
+You’re welcome. — De rien.
+Excuse me. — Excuse-moi / Excusez-moi.
+I’m sorry. — Je suis désolé(e).
+No problem. — Pas de problème.
+# Se présenter
+What’s your name? — Comment t’appelles-tu ?
+My name is Adam. — Je m’appelle Adam.
+How old are you? — Quel âge as-tu ?
+I’m eleven years old. — J’ai onze ans.
+Where are you from? — D’où viens-tu ?
+I’m from Canada. — Je viens du Canada.
+Where do you live? — Où habites-tu ?
+I live in Montreal. — J’habite à Montréal.
+Nice to meet you. — Ravi(e) de te rencontrer.
+Nice to meet you too. — Moi aussi.
+# Questions très courantes
+How are you? — Comment vas-tu ?
+I’m fine, thank you. — Je vais bien, merci.
+What are you doing? — Qu’est-ce que tu fais ?
+What is this? — Qu’est-ce que c’est ?
+Who is that? — Qui est-ce ?
+Where is it? — Où est-ce ?
+When is it? — Quand est-ce ?
+Why? — Pourquoi ?
+How? — Comment ?
+Which one? — Lequel ?
+What happened? — Qu’est-ce qui s’est passé ?
+Are you sure? — Tu es sûr(e) ?
+Really? — Vraiment ?
+What do you mean? — Qu’est-ce que tu veux dire ?
+Can you repeat, please? — Peux-tu répéter, s’il te plaît ?
+# En classe
+I don’t understand. — Je ne comprends pas.
+I understand. — Je comprends.
+I know. — Je sais.
+I don’t know. — Je ne sais pas.
+Can you help me? — Peux-tu m’aider ?
+Can you explain it again? — Peux-tu l’expliquer encore une fois ?
+How do you say this in English? — Comment dit-on cela en anglais ?
+What does this word mean? — Que signifie ce mot ?
+How do you spell it? — Comment ça s’écrit ?
+Can I go to the bathroom? — Puis-je aller aux toilettes ?
+Can I borrow a pencil? — Puis-je emprunter un crayon ?
+I forgot my homework. — J’ai oublié mes devoirs.
+I finished my work. — J’ai terminé mon travail.
+I’m not finished yet. — Je n’ai pas encore terminé.
+What page are we on? — À quelle page sommes-nous ?
+# Famille
+I have two brothers. — J’ai deux frères.
+I have one sister. — J’ai une sœur.
+This is my mother. — Voici ma mère.
+This is my father. — Voici mon père.
+I have a big family. — J’ai une grande famille.
+My brother is younger than me. — Mon frère est plus jeune que moi.
+My sister is older than me. — Ma sœur est plus âgée que moi.
+We live together. — Nous habitons ensemble.
+# Goûts
+I like football. — J’aime le football.
+I love this game. — J’adore ce jeu.
+I don’t like it. — Je n’aime pas ça.
+I hate doing homework. — Je déteste faire les devoirs.
+My favorite sport is soccer. — Mon sport préféré est le soccer.
+My favorite subject is English. — Ma matière préférée est l’anglais.
+What do you like? — Qu’est-ce que tu aimes ?
+Do you like video games? — Aimes-tu les jeux vidéo ?
+Yes, I do. — Oui.
+No, I don’t. — Non.
+I prefer this one. — Je préfère celui-ci.
+# Routine quotidienne
+I wake up at seven o’clock. — Je me réveille à sept heures.
+I get dressed. — Je m’habille.
+I brush my teeth. — Je me brosse les dents.
+I eat breakfast. — Je prends mon déjeuner.
+I go to school. — Je vais à l’école.
+I come home after school. — Je rentre à la maison après l’école.
+I do my homework. — Je fais mes devoirs.
+I play with my friends. — Je joue avec mes amis.
+I watch TV. — Je regarde la télévision.
+I play video games. — Je joue aux jeux vidéo.
+I go to bed at nine. — Je vais me coucher à neuf heures.
+# Capacités
+I can swim. — Je sais nager.
+I can ride a bike. — Je sais faire du vélo.
+I can speak English. — Je sais parler anglais.
+I can’t do it. — Je n’arrive pas à le faire.
+Can you swim? — Sais-tu nager ?
+Can you do this? — Peux-tu faire ça ?
+Let me try. — Laisse-moi essayer.
+I did it! — J’ai réussi !
+It’s easy. — C’est facile.
+It’s difficult. — C’est difficile.
+# Sentiments et émotions
+I’m happy. — Je suis heureux/heureuse.
+I’m sad. — Je suis triste.
+I’m tired. — Je suis fatigué(e).
+I’m hungry. — J’ai faim.
+I’m thirsty. — J’ai soif.
+I’m bored. — Je m’ennuie.
+I’m scared. — J’ai peur.
+I’m excited. — Je suis enthousiaste.
+I’m angry. — Je suis en colère.
+I’m worried. — Je suis inquiet/inquiète.
+Are you okay? — Ça va ?
+Don’t worry. — Ne t’inquiète pas.
+# Avec les amis
+Do you want to play? — Veux-tu jouer ?
+Let’s play together. — Jouons ensemble.
+Come with me. — Viens avec moi.
+Wait for me! — Attends-moi !
+It’s your turn. — C’est ton tour.
+It’s my turn. — C’est mon tour.
+That’s not fair! — Ce n’est pas juste !
+Good job! — Beau travail !
+Well done! — Bravo !
+That was fun! — C’était amusant !
+Let’s do it again. — Refaisons-le.
+I agree. — Je suis d’accord.
+I don’t agree. — Je ne suis pas d’accord.
+# Nourriture
+I’m hungry. — J’ai faim.
+What do you want to eat? — Qu’est-ce que tu veux manger ?
+I want a sandwich. — Je veux un sandwich.
+Would you like some? — Tu en veux ?
+Yes, please. — Oui, s’il te plaît.
+No, thank you. — Non, merci.
+This is delicious. — C’est délicieux.
+I don’t like this. — Je n’aime pas ça.
+Can I have some water? — Puis-je avoir de l’eau ?
+I’m full. — Je n’ai plus faim.
+# Heure et date
+What time is it? — Quelle heure est-il ?
+It’s eight o’clock. — Il est huit heures.
+What day is it today? — Quel jour sommes-nous ?
+Today is Monday. — Aujourd’hui, c’est lundi.
+What’s the date today? — Quelle est la date aujourd’hui ?
+Today is my birthday. — Aujourd’hui, c’est mon anniversaire.
+See you next week. — À la semaine prochaine.
+Yesterday was Sunday. — Hier, c’était dimanche.
+Tomorrow is Tuesday. — Demain, c’est mardi.
+# Météo
+What’s the weather like? — Quel temps fait-il ?
+It’s sunny. — Il fait soleil.
+It’s raining. — Il pleut.
+It’s snowing. — Il neige.
+It’s cold. — Il fait froid.
+It’s hot. — Il fait chaud.
+It’s windy. — Il y a du vent.
+It’s cloudy. — Le ciel est nuageux.
+It’s a beautiful day. — Il fait beau aujourd’hui.
+# Demander quelque chose
+Can I have this? — Puis-je avoir ceci ?
+Can you give me that? — Peux-tu me donner cela ?
+Can you open it? — Peux-tu l’ouvrir ?
+Can you wait a minute? — Peux-tu attendre une minute ?
+Can you come here? — Peux-tu venir ici ?
+Can you show me? — Peux-tu me montrer ?
+Can I try? — Puis-je essayer ?
+Can I use your phone? — Puis-je utiliser ton téléphone ?
+May I come in? — Puis-je entrer ?
+Of course. — Bien sûr.
+# Expressions courantes
+Okay. — D’accord.
+All right. — D’accord / Très bien.
+Maybe. — Peut-être.
+Of course! — Bien sûr !
+Sure! — Bien sûr !
+I think so. — Je pense que oui.
+I don’t think so. — Je ne pense pas.
+Me too. — Moi aussi.
+Me neither. — Moi non plus.
+I don’t care. — Ça m’est égal.
+It doesn’t matter. — Ce n’est pas grave.
+That’s okay. — Ce n’est pas grave.
+That’s great! — C’est super !
+That’s interesting. — C’est intéressant.
+That’s funny! — C’est drôle !
+That’s weird. — C’est bizarre.
+I have an idea. — J’ai une idée.
+I have a question. — J’ai une question.
+I’m ready. — Je suis prêt(e).
+Are you ready? — Es-tu prêt(e) ?
+Let’s go! — Allons-y !
+Come on! — Allez !
+Hurry up! — Dépêche-toi !
+Be careful! — Fais attention !
+Look! — Regarde !
+Listen! — Écoute !
+Wait! — Attends !
+Stop! — Arrête !
+I remember. — Je me souviens.
+I forgot. — J’ai oublié.
+I’m not sure. — Je ne suis pas sûr(e).
+It depends. — Ça dépend.
+# Passé et futur
+What did you do yesterday? — Qu’as-tu fait hier ?
+I went to the park. — Je suis allé(e) au parc.
+I played with my friends. — J’ai joué avec mes amis.
+I watched a movie. — J’ai regardé un film.
+It was fun. — C’était amusant.
+What are you doing tomorrow? — Que fais-tu demain ?
+I’m going to visit my friend. — Je vais rendre visite à mon ami(e).
+I’m going to stay home. — Je vais rester à la maison.
+See you tomorrow. — À demain.
+I can’t wait! — J’ai hâte !

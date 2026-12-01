@@ -1,0 +1,421 @@
+# Commencer le cours
+Good morning, class. — Bonjour, les élèves.
+Hello, everyone. — Bonjour tout le monde.
+How is everyone today? — Comment allez-vous aujourd’hui ?
+Is everyone here? — Est-ce que tout le monde est présent ?
+Who is absent today? — Qui est absent aujourd’hui ?
+Is anyone missing? — Est-ce qu’il manque quelqu’un ?
+Let’s get started. — Commençons.
+Let’s begin today’s lesson. — Commençons la leçon d’aujourd’hui.
+Everyone, take your seats. — Tout le monde à sa place.
+Please settle down. — Calmez-vous, s’il vous plaît.
+Are you ready to begin? — Êtes-vous prêts à commencer ?
+Get everything ready. — Préparez tout votre matériel.
+Take out your school supplies. — Sortez votre matériel scolaire.
+Put everything else away. — Rangez tout le reste.
+Today we’re going to learn something new. — Aujourd’hui, nous allons apprendre quelque chose de nouveau.
+Let’s review what we learned yesterday. — Révisons ce que nous avons appris hier.
+Do you remember our last lesson? — Vous souvenez-vous de notre dernière leçon ?
+Who remembers the answer? — Qui se souvient de la réponse ?
+Let’s start with a simple question. — Commençons par une question simple.
+We have a lot to do today. — Nous avons beaucoup de choses à faire aujourd’hui.
+# Écouter et rester attentif
+Listen to me, please. — Écoutez-moi, s’il vous plaît.
+Listen closely. — Écoutez attentivement.
+Listen to the whole question. — Écoutez toute la question.
+Listen before you answer. — Écoutez avant de répondre.
+Look this way. — Regardez par ici.
+Eyes on me, please. — Regardez-moi, s’il vous plaît.
+Look at the screen. — Regardez l’écran.
+Watch what I’m doing. — Regardez ce que je fais.
+Focus on the lesson. — Concentrez-vous sur la leçon.
+Try to concentrate. — Essayez de vous concentrer.
+Don’t get distracted. — Ne vous laissez pas distraire.
+Stop what you’re doing. — Arrêtez ce que vous faites.
+Put your pencils down. — Posez vos crayons.
+Everyone, please be quiet. — Tout le monde en silence, s’il vous plaît.
+One person at a time. — Une personne à la fois.
+Let your classmate finish. — Laissez votre camarade terminer.
+Don’t talk while I’m speaking. — Ne parlez pas pendant que je parle.
+This part is important. — Cette partie est importante.
+Make sure you understand. — Assurez-vous de bien comprendre.
+Remember what I just said. — Souvenez-vous de ce que je viens de dire.
+# Comprendre les consignes
+Read all the instructions first. — Lisez d’abord toutes les consignes.
+Do exactly what the instructions say. — Faites exactement ce que les consignes demandent.
+Start at the top of the page. — Commencez en haut de la page.
+Begin with question number one. — Commencez par la question numéro un.
+Do the first three exercises. — Faites les trois premiers exercices.
+Skip question number four. — Sautez la question numéro quatre.
+Move on to the next exercise. — Passez à l’exercice suivant.
+Go back to the previous page. — Revenez à la page précédente.
+Turn the page. — Tournez la page.
+Read the example first. — Lisez d’abord l’exemple.
+Follow the example. — Suivez l’exemple.
+Do the same thing here. — Faites la même chose ici.
+Use the words in the box. — Utilisez les mots dans l’encadré.
+Use each word only once. — Utilisez chaque mot une seule fois.
+Put the words in the correct order. — Placez les mots dans le bon ordre.
+Number the pictures from one to five. — Numérotez les images de un à cinq.
+Draw a line between the matching words. — Tracez une ligne entre les mots correspondants.
+Cross out the wrong answer. — Barrez la mauvaise réponse.
+Tick the correct box. — Cochez la bonne case.
+Write your answer in the space provided. — Écrivez votre réponse dans l’espace prévu.
+# Poser des questions
+I have a question about the lesson. — J’ai une question sur la leçon.
+May I ask a question? — Puis-je poser une question ?
+Can I ask you something? — Puis-je vous demander quelque chose ?
+What are we learning today? — Qu’apprenons-nous aujourd’hui ?
+What does this sentence mean? — Que signifie cette phrase ?
+What does this instruction mean? — Que signifie cette consigne ?
+What are we supposed to do? — Qu’est-ce que nous sommes censés faire ?
+Do we have to write everything? — Devons-nous tout écrire ?
+Do we have to answer in English? — Devons-nous répondre en anglais ?
+Should I write a complete sentence? — Dois-je écrire une phrase complète ?
+Should I use a pencil or a pen? — Dois-je utiliser un crayon ou un stylo ?
+How many sentences do we need? — De combien de phrases avons-nous besoin ?
+How many questions are there? — Combien y a-t-il de questions ?
+How much time do we have? — Combien de temps avons-nous ?
+Do we have to finish today? — Devons-nous terminer aujourd’hui ?
+Can we use our notes? — Pouvons-nous utiliser nos notes ?
+Can we use a dictionary? — Pouvons-nous utiliser un dictionnaire ?
+Is there another way to do this? — Existe-t-il une autre façon de faire cela ?
+Why is this answer wrong? — Pourquoi cette réponse est-elle incorrecte ?
+What should I do next? — Que dois-je faire ensuite ?
+# Dire qu’on ne comprend pas
+I don’t understand this part. — Je ne comprends pas cette partie.
+I didn’t understand the instructions. — Je n’ai pas compris les consignes.
+I’m a little confused. — Je suis un peu perdu(e).
+I’m having trouble with this exercise. — J’ai de la difficulté avec cet exercice.
+I don’t know where to start. — Je ne sais pas par où commencer.
+I don’t know what to write. — Je ne sais pas quoi écrire.
+I don’t know how to answer. — Je ne sais pas comment répondre.
+I can’t figure it out. — Je n’arrive pas à trouver la solution.
+This question is confusing. — Cette question porte à confusion.
+This word is new to me. — Ce mot est nouveau pour moi.
+I’ve never heard this word before. — Je n’ai jamais entendu ce mot auparavant.
+I didn’t catch the last word. — Je n’ai pas compris le dernier mot.
+I missed the beginning. — J’ai manqué le début.
+You’re speaking too fast for me. — Vous parlez trop vite pour moi.
+I can’t hear you very well. — Je ne vous entends pas très bien.
+I can’t see the board from here. — Je ne vois pas le tableau d’ici.
+I understand the question, but not the answer. — Je comprends la question, mais pas la réponse.
+I understand some of it. — J’en comprends une partie.
+I’m still not sure what you mean. — Je ne suis toujours pas sûr(e) de ce que vous voulez dire.
+I need a little more explanation. — J’ai besoin d’un peu plus d’explications.
+# Demander de l’aide
+Could you help me with this exercise? — Pourriez-vous m’aider avec cet exercice ?
+Could you explain this word? — Pourriez-vous expliquer ce mot ?
+Could you repeat the question? — Pourriez-vous répéter la question ?
+Could you speak a little louder? — Pourriez-vous parler un peu plus fort ?
+Could you say it in a different way? — Pourriez-vous le dire autrement ?
+Could you show me an example? — Pourriez-vous me montrer un exemple ?
+Can you help me get started? — Pouvez-vous m’aider à commencer ?
+Can you explain the first step? — Pouvez-vous expliquer la première étape ?
+Can you check my sentence? — Pouvez-vous vérifier ma phrase ?
+Can you check my spelling? — Pouvez-vous vérifier mon orthographe ?
+Can you tell me what I did wrong? — Pouvez-vous me dire ce que j’ai mal fait ?
+Can you help me correct this mistake? — Pouvez-vous m’aider à corriger cette erreur ?
+Can you explain the difference? — Pouvez-vous expliquer la différence ?
+Can you write the answer on the board? — Pouvez-vous écrire la réponse au tableau ?
+Can you pronounce this word for me? — Pouvez-vous prononcer ce mot pour moi ?
+Can you give me a hint? — Pouvez-vous me donner un indice ?
+Can you show me where it is? — Pouvez-vous me montrer où cela se trouve ?
+Can you come to my desk, please? — Pouvez-vous venir à mon bureau, s’il vous plaît ?
+Could you help me after class? — Pourriez-vous m’aider après le cours ?
+Thank you for explaining it. — Merci de me l’avoir expliqué.
+# Lire en anglais
+Read the title. — Lis le titre.
+Look at the pictures before reading. — Regarde les images avant de lire.
+Read the first paragraph. — Lis le premier paragraphe.
+Read the passage silently. — Lis le passage en silence.
+Read the story aloud. — Lis l’histoire à voix haute.
+Read one sentence at a time. — Lis une phrase à la fois.
+Read it one more time. — Lis-le encore une fois.
+Read until the end of the paragraph. — Lis jusqu’à la fin du paragraphe.
+Who wants to read next? — Qui veut lire ensuite ?
+Can I read the next paragraph? — Puis-je lire le prochain paragraphe ?
+Where did we stop reading? — Où nous sommes-nous arrêtés dans la lecture ?
+Follow along in your book. — Suis la lecture dans ton livre.
+Find the answer in the text. — Trouve la réponse dans le texte.
+Highlight the important information. — Surligne les informations importantes.
+Underline the unfamiliar words. — Souligne les mots inconnus.
+Look for clues in the text. — Cherche des indices dans le texte.
+What is the story about? — De quoi parle l’histoire ?
+Who is the main character? — Qui est le personnage principal ?
+Where does the story take place? — Où se déroule l’histoire ?
+What happens at the end? — Que se passe-t-il à la fin ?
+# Écrire en anglais
+Write a short paragraph. — Écris un court paragraphe.
+Write three complete sentences. — Écris trois phrases complètes.
+Write about your favorite animal. — Écris au sujet de ton animal préféré.
+Use your own words. — Utilise tes propres mots.
+Don’t copy the whole text. — Ne copie pas tout le texte.
+Start with a capital letter. — Commence par une lettre majuscule.
+End your sentence with a period. — Termine ta phrase par un point.
+Use a question mark. — Utilise un point d’interrogation.
+Leave a space between the words. — Laisse un espace entre les mots.
+Write on the next line. — Écris sur la ligne suivante.
+Write neatly. — Écris proprement.
+Make your handwriting clearer. — Rends ton écriture plus lisible.
+Add more details. — Ajoute plus de détails.
+Give a specific example. — Donne un exemple précis.
+Explain your answer in writing. — Explique ta réponse par écrit.
+Check your punctuation. — Vérifie ta ponctuation.
+Check your grammar. — Vérifie ta grammaire.
+Read what you have written. — Relis ce que tu as écrit.
+Rewrite the incorrect sentence. — Réécris la phrase incorrecte.
+Make sure your sentences make sense. — Assure-toi que tes phrases ont du sens.
+# Vocabulaire et prononciation
+Repeat after me. — Répétez après moi.
+Say the word out loud. — Prononcez le mot à voix haute.
+Listen to the pronunciation. — Écoutez la prononciation.
+Try to pronounce it correctly. — Essayez de le prononcer correctement.
+Repeat the word three times. — Répétez le mot trois fois.
+Say it more slowly. — Dites-le plus lentement.
+Say it a little louder. — Dites-le un peu plus fort.
+Which letter is silent? — Quelle lettre est muette ?
+How many syllables are there? — Combien y a-t-il de syllabes ?
+These two words sound alike. — Ces deux mots se prononcent de façon semblable.
+These words have different meanings. — Ces mots ont des significations différentes.
+What is the opposite of this word? — Quel est le contraire de ce mot ?
+Can you think of a similar word? — Peux-tu trouver un mot semblable ?
+Use this word in a sentence. — Utilise ce mot dans une phrase.
+Look up the word in the dictionary. — Cherche le mot dans le dictionnaire.
+Write down the new vocabulary. — Note le nouveau vocabulaire.
+Learn these words by heart. — Apprends ces mots par cœur.
+I can’t remember this word. — Je ne me souviens pas de ce mot.
+I know the meaning, but I can’t pronounce it. — Je connais le sens, mais je n’arrive pas à le prononcer.
+How do you pronounce this word? — Comment prononce-t-on ce mot ?
+# Grammaire anglaise
+Find the verb in the sentence. — Trouve le verbe dans la phrase.
+Circle the subject. — Entoure le sujet.
+Underline the adjective. — Souligne l’adjectif.
+Find all the nouns. — Trouve tous les noms.
+Choose the correct pronoun. — Choisis le bon pronom.
+Use the correct verb tense. — Utilise le bon temps verbal.
+Put the verb in the past tense. — Mets le verbe au passé.
+Change the sentence to the future tense. — Mets la phrase au futur.
+Write the plural form. — Écris la forme plurielle.
+Change the sentence to the negative form. — Mets la phrase à la forme négative.
+Turn this sentence into a question. — Transforme cette phrase en question.
+Complete the sentence with the correct verb. — Complète la phrase avec le bon verbe.
+Is this verb regular or irregular? — Ce verbe est-il régulier ou irrégulier ?
+What is the past tense of this verb? — Quel est le passé de ce verbe ?
+Should I use “is” or “are”? — Dois-je utiliser « is » ou « are » ?
+When do we use the present tense? — Quand utilise-t-on le présent ?
+This sentence needs a verb. — Cette phrase a besoin d’un verbe.
+The words are in the wrong order. — Les mots ne sont pas dans le bon ordre.
+There is a grammar mistake here. — Il y a une erreur de grammaire ici.
+Now the sentence is correct. — Maintenant, la phrase est correcte.
+
+# Compréhension orale
+We’re going to listen to a recording. — Nous allons écouter un enregistrement.
+Listen without writing anything. — Écoutez sans rien écrire.
+Listen for the main idea. — Écoutez pour repérer l’idée principale.
+Listen for specific information. — Écoutez pour repérer des informations précises.
+Listen and complete the table. — Écoutez et complétez le tableau.
+Listen and choose the correct picture. — Écoutez et choisissez la bonne image.
+Listen and answer the questions. — Écoutez et répondez aux questions.
+Write down what you hear. — Écrivez ce que vous entendez.
+Don’t worry about every single word. — Ne vous inquiétez pas de chaque mot.
+Try to understand the general meaning. — Essayez de comprendre le sens général.
+We’ll listen to it twice. — Nous allons l’écouter deux fois.
+Can we listen to it again? — Pouvons-nous l’écouter encore une fois ?
+Can you pause the recording? — Pouvez-vous mettre l’enregistrement en pause ?
+Can you turn up the volume? — Pouvez-vous augmenter le volume ?
+Can you play the last part again? — Pouvez-vous repasser la dernière partie ?
+The speaker is talking very quickly. — La personne parle très rapidement.
+I understood most of the conversation. — J’ai compris la majeure partie de la conversation.
+I heard the first answer. — J’ai entendu la première réponse.
+I’m not sure what the speaker said. — Je ne suis pas sûr(e) de ce que la personne a dit.
+Let’s compare our answers. — Comparons nos réponses.
+# Expression orale
+Try to speak in English. — Essaie de parler en anglais.
+Answer in a complete sentence. — Réponds par une phrase complète.
+Speak clearly. — Parle clairement.
+Don’t speak too quickly. — Ne parle pas trop vite.
+Speak loud enough for everyone to hear. — Parle assez fort pour que tout le monde puisse entendre.
+Tell us about yourself. — Parle-nous de toi.
+Describe what you can see. — Décris ce que tu peux voir.
+Explain what happened. — Explique ce qui s’est passé.
+Tell the story in your own words. — Raconte l’histoire avec tes propres mots.
+Ask your partner a question. — Pose une question à ton partenaire.
+Give your partner time to answer. — Donne à ton partenaire le temps de répondre.
+Try to keep the conversation going. — Essaie de poursuivre la conversation.
+Don’t be afraid to make mistakes. — N’aie pas peur de faire des erreurs.
+Take your time when you speak. — Prends ton temps lorsque tu parles.
+I’m trying to find the right word. — J’essaie de trouver le bon mot.
+I don’t know how to say it in English. — Je ne sais pas comment le dire en anglais.
+Let me say that again. — Laisse-moi le redire.
+That’s not what I meant. — Ce n’est pas ce que je voulais dire.
+What I mean is… — Ce que je veux dire, c’est…
+I’m getting more comfortable speaking English. — Je suis de plus en plus à l’aise pour parler anglais.
+# Participer aux discussions
+I’d like to say something. — J’aimerais dire quelque chose.
+Can I add something? — Puis-je ajouter quelque chose ?
+I have something to share. — J’ai quelque chose à partager.
+I have a different answer. — J’ai une réponse différente.
+I see what you mean. — Je comprends ce que tu veux dire.
+I understand your point. — Je comprends ton point de vue.
+I agree with your answer. — Je suis d’accord avec ta réponse.
+I agree with you because… — Je suis d’accord avec toi parce que…
+I don’t completely agree. — Je ne suis pas entièrement d’accord.
+I have a different opinion. — J’ai une opinion différente.
+I think there is another answer. — Je pense qu’il existe une autre réponse.
+In my opinion, this is better. — À mon avis, c’est mieux.
+Let me explain why. — Laisse-moi expliquer pourquoi.
+For example, we could… — Par exemple, nous pourrions…
+That reminds me of something. — Cela me rappelle quelque chose.
+I’ve heard about that before. — J’en ai déjà entendu parler.
+I didn’t know that. — Je ne savais pas cela.
+That’s an interesting point. — C’est un point intéressant.
+Does anyone have another idea? — Quelqu’un a-t-il une autre idée ?
+What does everyone else think? — Qu’en pensent les autres ?
+# Travailler avec un partenaire
+Find a partner. — Trouve un partenaire.
+Who is your partner? — Qui est ton partenaire ?
+Do you already have a partner? — As-tu déjà un partenaire ?
+Would you like to be my partner? — Aimerais-tu être mon partenaire ?
+Let’s share the materials. — Partageons le matériel.
+Let’s read the instructions together. — Lisons les consignes ensemble.
+We can take turns reading. — Nous pouvons lire à tour de rôle.
+You read first, and I’ll read next. — Tu lis en premier, puis je lirai.
+Let’s practice the dialogue. — Pratiquons le dialogue.
+I’ll ask the questions. — Je poserai les questions.
+You can answer them. — Tu peux y répondre.
+Let’s switch roles. — Échangeons les rôles.
+Can you explain your answer to me? — Peux-tu m’expliquer ta réponse ?
+I think we should change this sentence. — Je pense que nous devrions modifier cette phrase.
+Let’s choose the best answer. — Choisissons la meilleure réponse.
+We need to finish this part first. — Nous devons d’abord terminer cette partie.
+Are we both ready? — Sommes-nous tous les deux prêts ?
+Let’s practice one last time. — Pratiquons une dernière fois.
+We’re ready to show our work. — Nous sommes prêts à présenter notre travail.
+It was nice working with you. — C’était agréable de travailler avec toi.
+# Activités et projets de groupe
+Get into groups of four. — Formez des groupes de quatre.
+Move your desks together. — Rapprochez vos bureaux.
+Choose a group leader. — Choisissez un responsable de groupe.
+Everyone must participate. — Tout le monde doit participer.
+Make sure everyone has a task. — Assurez-vous que chacun a une tâche.
+Let’s divide the work. — Répartissons le travail.
+Who wants to write? — Qui veut écrire ?
+Who wants to draw? — Qui veut dessiner ?
+Who wants to present our project? — Qui veut présenter notre projet ?
+I can look for information. — Je peux chercher des informations.
+I’ll write down our ideas. — Je vais noter nos idées.
+Let’s make a list. — Faisons une liste.
+Let’s organize our ideas. — Organisons nos idées.
+We need more information. — Nous avons besoin de plus d’informations.
+We should include a picture. — Nous devrions ajouter une image.
+Let’s put everything together. — Rassemblons tout.
+We need to make a final decision. — Nous devons prendre une décision finale.
+Does everyone agree? — Est-ce que tout le monde est d’accord ?
+We finished our group project. — Nous avons terminé notre projet de groupe.
+Everyone did their part. — Tout le monde a fait sa part.
+# Répondre aux exercices et questions
+I think I have the right answer. — Je pense avoir la bonne réponse.
+I found the answer in the text. — J’ai trouvé la réponse dans le texte.
+The answer is in the second paragraph. — La réponse se trouve dans le deuxième paragraphe.
+There are two possible answers. — Il y a deux réponses possibles.
+I chose the first answer. — J’ai choisi la première réponse.
+I chose this answer because… — J’ai choisi cette réponse parce que…
+I’m sure this is correct. — Je suis sûr(e) que c’est correct.
+I’m not completely sure. — Je ne suis pas complètement sûr(e).
+Let me check the question again. — Laisse-moi vérifier la question encore une fois.
+I think I missed something. — Je pense avoir manqué quelque chose.
+I forgot to answer this question. — J’ai oublié de répondre à cette question.
+I answered all the questions. — J’ai répondu à toutes les questions.
+I only have one question left. — Il ne me reste qu’une question.
+I’m working on the last exercise. — Je travaille sur le dernier exercice.
+I need to finish my sentence. — Je dois terminer ma phrase.
+Can I leave this question blank? — Puis-je laisser cette question sans réponse ?
+Can I come back to this question later? — Puis-je revenir à cette question plus tard ?
+I want to try a different answer. — Je veux essayer une autre réponse.
+I changed my mind. — J’ai changé d’avis.
+I finally found the answer. — J’ai enfin trouvé la réponse.
+# Corriger les erreurs
+Let’s correct the exercises together. — Corrigeons les exercices ensemble.
+Check the first answer. — Vérifiez la première réponse.
+Compare your answer with mine. — Compare ta réponse avec la mienne.
+Find the mistake in this sentence. — Trouve l’erreur dans cette phrase.
+There is a word missing. — Il manque un mot.
+You forgot a letter. — Tu as oublié une lettre.
+You used the wrong verb. — Tu as utilisé le mauvais verbe.
+Your answer is incomplete. — Ta réponse est incomplète.
+You need to explain a little more. — Tu dois expliquer un peu plus.
+You’re on the right track. — Tu es sur la bonne voie.
+Try changing this word. — Essaie de modifier ce mot.
+Read your sentence once more. — Relis ta phrase encore une fois.
+Can you spot your mistake? — Peux-tu repérer ton erreur ?
+Oh, I see my mistake now. — Ah, je vois mon erreur maintenant.
+I forgot to use the past tense. — J’ai oublié d’utiliser le passé.
+I spelled the word incorrectly. — J’ai mal orthographié le mot.
+I wrote the wrong answer by mistake. — J’ai écrit la mauvaise réponse par erreur.
+I’ll correct it right away. — Je vais le corriger tout de suite.
+Is it better now? — Est-ce mieux maintenant ?
+I won’t make the same mistake again. — Je ne ferai plus la même erreur.
+# Gérer le temps et le travail
+You have fifteen minutes to finish. — Vous avez quinze minutes pour terminer.
+Your time starts now. — Votre temps commence maintenant.
+Work at your own pace. — Travaillez à votre propre rythme.
+Don’t rush your work. — Ne faites pas votre travail trop rapidement.
+Take a few minutes to think. — Prenez quelques minutes pour réfléchir.
+Make good use of your time. — Utilisez bien votre temps.
+You still have plenty of time. — Il vous reste encore beaucoup de temps.
+You have five minutes left. — Il vous reste cinq minutes.
+Time is almost up. — Le temps est presque écoulé.
+Finish the sentence you’re writing. — Terminez la phrase que vous écrivez.
+Time is up. — Le temps est écoulé.
+Stop writing, please. — Arrêtez d’écrire, s’il vous plaît.
+Hand in your work. — Remettez votre travail.
+Put your worksheet on my desk. — Déposez votre feuille d’exercices sur mon bureau.
+I’m running out of time. — Je commence à manquer de temps.
+I haven’t completed everything. — Je n’ai pas tout terminé.
+Can I have five more minutes? — Puis-je avoir cinq minutes supplémentaires ?
+Can I finish it at home? — Puis-je le terminer à la maison ?
+I finished earlier than expected. — J’ai terminé plus tôt que prévu.
+What can I do while I’m waiting? — Que puis-je faire en attendant ?
+# Encouragements et progrès
+Keep up the good work. — Continue ton bon travail.
+You’re doing really well. — Tu te débrouilles vraiment bien.
+That’s an excellent answer. — C’est une excellente réponse.
+You explained that very well. — Tu as très bien expliqué cela.
+Your pronunciation is improving. — Ta prononciation s’améliore.
+Your English is getting better. — Ton anglais s’améliore.
+You’ve made a lot of progress. — Tu as fait beaucoup de progrès.
+That’s much better than before. — C’est beaucoup mieux qu’avant.
+You should be proud of yourself. — Tu devrais être fier/fière de toi.
+Believe in yourself. — Crois en toi.
+Keep practicing every day. — Continue de t’entraîner chaque jour.
+Mistakes are part of learning. — Les erreurs font partie de l’apprentissage.
+You can learn from your mistakes. — Tu peux apprendre de tes erreurs.
+Don’t worry if it takes time. — Ne t’inquiète pas si cela prend du temps.
+You’re getting closer to the answer. — Tu te rapproches de la réponse.
+I’m proud of my work. — Je suis fier/fière de mon travail.
+I’m better at this than before. — Je suis meilleur(e) à cela qu’avant.
+I feel more confident now. — Je me sens plus en confiance maintenant.
+I want to improve my English. — Je veux améliorer mon anglais.
+I’ll keep practicing until I understand. — Je continuerai à m’entraîner jusqu’à ce que je comprenne.
+# Terminer le cours
+Let’s stop here for today. — Arrêtons-nous ici pour aujourd’hui.
+Let’s review the main points. — Révisons les points principaux.
+What have we learned today? — Qu’avons-nous appris aujourd’hui ?
+Can you summarize the lesson? — Peux-tu résumer la leçon ?
+What was the most important thing? — Quelle était la chose la plus importante ?
+What did you find difficult? — Qu’as-tu trouvé difficile ?
+What did you enjoy the most? — Qu’as-tu le plus apprécié ?
+Does anyone have any final questions? — Quelqu’un a-t-il une dernière question ?
+Make sure you have written everything down. — Assurez-vous d’avoir tout noté.
+Write the homework in your agenda. — Notez les devoirs dans votre agenda.
+Review these words at home. — Révisez ces mots à la maison.
+Practice reading this text aloud. — Entraînez-vous à lire ce texte à voix haute.
+Bring your worksheets tomorrow. — Apportez vos feuilles d’exercices demain.
+We’ll continue this lesson tomorrow. — Nous poursuivrons cette leçon demain.
+We’ll correct the exercises next time. — Nous corrigerons les exercices la prochaine fois.
+Put your chairs back in place. — Remettez vos chaises en place.
+Make sure your desk is clean. — Assurez-vous que votre bureau est propre.
+Wait until I dismiss you. — Attendez que je vous autorise à partir.
+Thank you for your participation. — Merci pour votre participation.
+See you in the next English class! — À notre prochain cours d’anglais !

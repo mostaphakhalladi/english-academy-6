@@ -1,0 +1,214 @@
+# Conversation quotidienne
+How’s it going? — Comment ça va ?
+I’m doing great. — Je vais très bien.
+What’s up? — Quoi de neuf ?
+Not much. — Pas grand-chose.
+What are you talking about? — De quoi parlez-vous ?
+Tell me more. — Dis-m’en plus.
+I have something to tell you. — J’ai quelque chose à te dire.
+What do you think? — Qu’est-ce que tu en penses ?
+That sounds good. — Ça a l’air bien.
+That sounds fun. — Ça a l’air amusant.
+I hope so. — Je l’espère.
+I guess so. — Je suppose que oui.
+Probably. — Probablement.
+Maybe later. — Peut-être plus tard.
+Why not? — Pourquoi pas ?
+# Faire connaissance
+What grade are you in? — En quelle année es-tu ?
+I’m in sixth grade. — Je suis en sixième année.
+When is your birthday? — Quand est ton anniversaire ?
+My birthday is in May. — Mon anniversaire est en mai.
+Do you have any brothers or sisters? — As-tu des frères ou des sœurs ?
+What languages do you speak? — Quelles langues parles-tu ?
+I speak French and English. — Je parle français et anglais.
+What do you like to do? — Qu’aimes-tu faire ?
+What’s your favorite color? — Quelle est ta couleur préférée ?
+What’s your favorite food? — Quel est ton plat préféré ?
+What school do you go to? — Dans quelle école vas-tu ?
+We are in the same class. — Nous sommes dans la même classe.
+I’m new here. — Je suis nouveau/nouvelle ici.
+Welcome to our school. — Bienvenue dans notre école.
+Let me introduce you to my friend. — Laisse-moi te présenter mon ami(e).
+# À l’école
+The class starts at eight thirty. — Le cours commence à huit heures trente.
+The class is over. — Le cours est terminé.
+We have a test today. — Nous avons un examen aujourd’hui.
+I studied for the test. — J’ai étudié pour l’examen.
+I need more time. — J’ai besoin de plus de temps.
+I made a mistake. — J’ai fait une erreur.
+Can I correct my answer? — Puis-je corriger ma réponse ?
+Which exercise do we have to do? — Quel exercice devons-nous faire ?
+Do we have homework today? — Avons-nous des devoirs aujourd’hui ?
+When is the homework due? — Pour quand sont les devoirs ?
+I left my book at home. — J’ai laissé mon livre à la maison.
+Can I work with you? — Puis-je travailler avec toi ?
+Let’s work as a team. — Travaillons en équipe.
+Whose pencil is this? — À qui appartient ce crayon ?
+This notebook is mine. — Ce cahier est à moi.
+That backpack is yours. — Ce sac à dos est à toi.
+Please write your name here. — Écris ton nom ici, s’il te plaît.
+Read the question carefully. — Lis attentivement la question.
+Choose the correct answer. — Choisis la bonne réponse.
+Check your answers. — Vérifie tes réponses.
+# Comprendre et apprendre
+Could you speak more slowly? — Pourrais-tu parler plus lentement ?
+Can you say that again? — Peux-tu redire cela ?
+I didn’t hear you. — Je ne t’ai pas entendu.
+I’m trying to understand. — J’essaie de comprendre.
+I think I understand now. — Je pense que je comprends maintenant.
+Can you give me an example? — Peux-tu me donner un exemple ?
+What is the answer? — Quelle est la réponse ?
+Is this correct? — Est-ce correct ?
+I think the answer is five. — Je pense que la réponse est cinq.
+Let me think. — Laisse-moi réfléchir.
+Give me a second. — Donne-moi une seconde.
+I need to practice. — J’ai besoin de m’entraîner.
+I’m getting better. — Je m’améliore.
+This makes sense. — Ça a du sens.
+Now I get it. — Maintenant, j’ai compris.
+# Les amis
+Do you want to come over? — Veux-tu venir chez moi ?
+Can I join you? — Puis-je me joindre à vous ?
+Let’s meet after school. — Retrouvons-nous après l’école.
+Where should we meet? — Où devons-nous nous retrouver ?
+I’ll be there. — Je serai là.
+Don’t be late. — Ne sois pas en retard.
+I’ll call you later. — Je t’appellerai plus tard.
+Send me a message. — Envoie-moi un message.
+Do you want to hang out? — Veux-tu passer du temps ensemble ?
+What should we do? — Qu’est-ce qu’on devrait faire ?
+You can choose. — Tu peux choisir.
+That’s a good idea. — C’est une bonne idée.
+I had a great time. — J’ai passé un très bon moment.
+Thanks for coming. — Merci d’être venu(e).
+See you soon. — À bientôt.
+# Jeux et activités
+What game should we play? — À quel jeu devrions-nous jouer ?
+Do you know how to play? — Sais-tu comment jouer ?
+I’ll show you. — Je vais te montrer.
+You go first. — Commence.
+Who’s next? — Qui est le prochain ?
+I won! — J’ai gagné !
+You won! — Tu as gagné !
+I lost. — J’ai perdu.
+It was very close. — C’était très serré.
+Try one more time. — Essaie encore une fois.
+You almost did it. — Tu as presque réussi.
+Don’t give up. — N’abandonne pas.
+That was awesome! — C’était génial !
+You’re really good at this. — Tu es vraiment bon(ne) à ça.
+How did you do that? — Comment as-tu fait ça ?
+# À la maison
+I’m home! — Je suis rentré(e) !
+Where is everyone? — Où est tout le monde ?
+My room is upstairs. — Ma chambre est à l’étage.
+The kitchen is downstairs. — La cuisine est en bas.
+Please close the door. — Ferme la porte, s’il te plaît.
+Turn on the light. — Allume la lumière.
+Turn off the light. — Éteins la lumière.
+Open the window. — Ouvre la fenêtre.
+My room is messy. — Ma chambre est en désordre.
+I need to clean my room. — Je dois nettoyer ma chambre.
+Put your shoes away. — Range tes chaussures.
+Where are my keys? — Où sont mes clés ?
+They’re on the table. — Elles sont sur la table.
+Dinner is ready. — Le souper est prêt.
+I’ll be there in a minute. — J’arrive dans une minute.
+# Responsabilités et tâches
+I have to clean my room. — Je dois nettoyer ma chambre.
+I have to study. — Je dois étudier.
+I need to finish this first. — Je dois d’abord terminer ça.
+Can you clean the table? — Peux-tu nettoyer la table ?
+I’ll do it later. — Je le ferai plus tard.
+I already did it. — Je l’ai déjà fait.
+It’s almost done. — C’est presque terminé.
+I need your help. — J’ai besoin de ton aide.
+We can do it together. — Nous pouvons le faire ensemble.
+Everything is ready. — Tout est prêt.
+# Nourriture et repas
+What are we having for dinner? — Qu’est-ce qu’on mange ce soir ?
+What would you like to eat? — Qu’aimerais-tu manger ?
+I’d like some pizza. — J’aimerais de la pizza.
+Can you pass the salt? — Peux-tu me passer le sel ?
+Can you pass me the bread? — Peux-tu me passer le pain ?
+Would you like another piece? — Veux-tu un autre morceau ?
+Just a little, please. — Juste un peu, s’il te plaît.
+That’s enough, thank you. — C’est assez, merci.
+It tastes good. — C’est bon.
+It’s too hot. — C’est trop chaud.
+It’s too spicy. — C’est trop épicé.
+Can I have another one? — Puis-je en avoir un autre ?
+What’s in this? — Qu’est-ce qu’il y a dedans ?
+I’ve never tried this before. — Je n’ai jamais essayé ça auparavant.
+Do you want a snack? — Veux-tu une collation ?
+# Acheter quelque chose
+How much is this? — Combien ça coûte ?
+How much are these? — Combien coûtent ceux-ci ?
+That’s too expensive. — C’est trop cher.
+Do you have a smaller one? — En avez-vous un plus petit ?
+Do you have a bigger one? — En avez-vous un plus grand ?
+I’m just looking. — Je regarde seulement.
+I like this one. — J’aime celui-ci.
+Can I try it on? — Puis-je l’essayer ?
+It’s too big for me. — C’est trop grand pour moi.
+It’s too small for me. — C’est trop petit pour moi.
+It fits perfectly. — Ça me va parfaitement.
+I’ll take it. — Je vais le prendre.
+Do you have another color? — Avez-vous une autre couleur ?
+Where can I pay? — Où puis-je payer ?
+Here you go. — Voilà.
+# Se déplacer
+Where are we going? — Où allons-nous ?
+How do we get there? — Comment y allons-nous ?
+Is it far from here? — Est-ce loin d’ici ?
+It’s not very far. — Ce n’est pas très loin.
+It’s near my house. — C’est près de chez moi.
+Go straight ahead. — Va tout droit.
+Turn left. — Tourne à gauche.
+Turn right. — Tourne à droite.
+It’s across the street. — C’est de l’autre côté de la rue.
+It’s next to the store. — C’est à côté du magasin.
+We’re almost there. — Nous sommes presque arrivés.
+I think we’re lost. — Je pense que nous sommes perdus.
+Let’s check the map. — Regardons la carte.
+The bus is coming. — Le bus arrive.
+We missed the bus. — Nous avons raté le bus.
+# Décrire quelque chose
+It’s very big. — C’est très grand.
+It’s quite small. — C’est assez petit.
+It’s really beautiful. — C’est vraiment beau.
+It looks old. — Ça a l’air vieux.
+It looks new. — Ça a l’air neuf.
+It’s made of wood. — C’est fait de bois.
+It’s round. — C’est rond.
+It’s very heavy. — C’est très lourd.
+It’s light. — C’est léger.
+It’s broken. — C’est cassé.
+It doesn’t work. — Ça ne fonctionne pas.
+It looks different. — Ça a l’air différent.
+They look the same. — Ils se ressemblent.
+This one is better. — Celui-ci est meilleur.
+This one is bigger than that one. — Celui-ci est plus grand que celui-là.
+# Donner son opinion
+In my opinion, it’s good. — À mon avis, c’est bien.
+I think it’s interesting. — Je pense que c’est intéressant.
+I think you’re right. — Je pense que tu as raison.
+I think you’re wrong. — Je pense que tu as tort.
+You might be right. — Tu as peut-être raison.
+I have a different idea. — J’ai une autre idée.
+I prefer the first one. — Je préfère le premier.
+Both are good. — Les deux sont bons.
+I don’t really like it. — Je ne l’aime pas vraiment.
+It’s my favorite. — C’est mon préféré.
+# Petits problèmes
+I can’t find my phone. — Je ne trouve pas mon téléphone.
+I lost my pencil. — J’ai perdu mon crayon.
+My computer isn’t working. — Mon ordinateur ne fonctionne pas.
+The battery is dead. — La batterie est déchargée.
+I need a charger. — J’ai besoin d’un chargeur.
+I dropped it. — Je l’ai fait tomber.
+I can’t open it. — Je n’arrive pas à l’ouvrir.
+Something is wrong. — Il y a un problème.
+What should I do? — Qu’est-ce que je devrais faire ?
+It works now! — Ça fonctionne maintenant !
