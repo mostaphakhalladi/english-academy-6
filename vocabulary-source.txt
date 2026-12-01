@@ -1904,3 +1904,46 @@ sandwiches|sandwichs
 saves|enregistre ; sauve
 travellers|voyageurs
 uses|utilise
+language|langue
+asking|demander ; en demandant
+purple|violet
+pink|rose
+equal|égal
+sides|côtés
+triangle|triangle
+corners|coins ; sommets
+egg|œuf
+shaped|en forme de
+oval|ovale
+narrow|étroit
+thin|mince ; fin
+wide|large
+larger|plus grand
+boxes|boîtes
+tallest|le plus grand ; le plus haut
+star|étoile
+hundred|cent
+plus|plus
+equals|égale ; est égal à
+minus|moins
+divided|divisé
+litre|litre
+metres|mètres
+weighs|pèse
+kilograms|kilogrammes
+centimetres|centimètres
+equally|également ; à parts égales
+fewer|moins de
+contains|contient
+return|retourner ; rendre
+author|auteur ; autrice
+chapter|chapitre
+rainy|pluvieux
+boy|garçon
+litres|litres
+student|élève ; étudiant
+meets|rencontre
+draws|dessine
+circles|cercles
+also|aussi ; également
+him|lui ; le

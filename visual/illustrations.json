@@ -570,9 +570,9 @@
     "kind": "pictogram"
   },
   "square": {
-    "src": "visual/icons/2B1C.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/shapes-square.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "rectangle": {
     "src": "visual/custom/rectangle.svg",
@@ -3146,6 +3146,41 @@
   },
   "exit": {
     "src": "visual/custom/airport-exit.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "egg": {
+    "src": "visual/lexiarcade/egg.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "circle": {
+    "src": "visual/custom/shapes-circle.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "triangle": {
+    "src": "visual/custom/shapes-triangle.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "oval": {
+    "src": "visual/custom/shapes-oval.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "star": {
+    "src": "visual/custom/shapes-star.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "purple": {
+    "src": "visual/custom/shapes-purple.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "pink": {
+    "src": "visual/custom/shapes-pink.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   }

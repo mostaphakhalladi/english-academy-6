@@ -1,6 +1,6 @@
-# English Academy 6 — version 2.5
+# English Academy 6 — version 2.6
 
-Application statique d’apprentissage de l’anglais pour la 6e année primaire. 2 291 entrées dans trente-six packs, 2 222 phrases uniques et 1 903 formes lexicales (dont 15 issues des conversations et textes). Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 630 formes (549 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 1 313 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
+Application statique d’apprentissage de l’anglais pour la 6e année primaire. 2 391 entrées dans quarante packs, 2 316 phrases uniques et 1 946 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 637 formes (557 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 1 357 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
 
 ## Apprentissage
 
@@ -9,7 +9,7 @@ Application statique d’apprentissage de l’anglais pour la 6e année primaire
 
 - Phrases, QCM bilingues, jeux de mots, historique des erreurs, révisions FSRS 6.
 - Survol/focus d’un mot : traduction française, illustration si disponible, niveau et aide dans la langue choisie. Clic/tap : fiche superposée fermable, définition, exemple et QCM hors lecture.
-- Atlas visuel filtré par thème et sous-thème, trente-neuf scènes interactives (dont ferme, animaux sauvages, paysages, météo, saisons, sport, loisirs, jeux, musique/cinéma, ville, transports, achats, vacances, corps humain, émotions, communication, technologie, métiers, calendrier, orientation, services communautaires, restaurant, consultation médicale, hôtel et aéroport), jeu d’identification d’objet et jeu image → mot avec distracteurs du même niveau.
+- Atlas visuel filtré par thème et sous-thème, quarante scènes interactives (dont ferme, animaux sauvages, paysages, météo, saisons, sport, loisirs, jeux, musique/cinéma, ville, transports, achats, vacances, corps humain, émotions, communication, technologie, métiers, calendrier, orientation, services communautaires, restaurant, consultation médicale, hôtel et aéroport), jeu d’identification d’objet et jeu image → mot avec distracteurs du même niveau.
 - Les scènes représentent une sélection de mots concrets ; l’atlas présente tous les mots du filtre, y compris ceux sans illustration.
 - Espace client local, profils étudiants indépendants, préférence de langue maternelle, difficulté, objectif et parcours sauvegardés. Migration additive de l’ancien format : même clé de stockage et mêmes identifiants de progression. Pas de compte en ligne, ni de synchronisation entre appareils.
 
@@ -71,3 +71,5 @@ Version 2.3 : huit nouvelles leçons (adjectifs, comparatifs, superlatifs, prép
 Version 2.4 : atelier oral avec 4 dialogues originaux (24 répliques, 12 questions), 3 lots de dictées progressives (30 phrases) et 10 modèles de prononciation. Audio normal/lent, transcription ou sens français facultatif comptabilisé, reprises et score par profil. Synthèse vocale selon navigateur ; microphone facultatif avec enregistrement temporaire local et comparaison manuelle, sans score phonétique ni transmission par l’application. Cache hors ligne des contenus ; disponibilité des voix et du microphone dépend de l’appareil.
 
 Version 2.5 : Mon parcours, trois niveaux proposés, 23 jalons d’activités et trois objectifs cumulatifs de phrases (50/150/300). Trois évaluations de 10 questions avec résultat initial, meilleur résultat et reprise séparée. Objectif quotidien de 5/10/15/25/50 éléments distincts, suivi sur sept jours par profil local. Pas de reconstruction fictive de l’historique ; les acquis antérieurs restent visibles. Niveaux internes non officiels.
+
+Version 2.6 : quatre nouveaux packs (salutations et présentations, couleurs/formes/tailles, nombres et quantités, livres et lecture), 100 entrées, 94 phrases uniques supplémentaires. 16 conversations (128 répliques, 64 questions), huit textes de compréhension (56 phrases, 40 questions), 60 questions réparties en deux séries indépendantes par niveau. La validation de niveau reste fondée sur la série A ; la série B conserve sa propre note et sa reprise des erreurs. Une nouvelle scène de formes et couleurs, sept dessins originaux et un asset LexiArcade importé. Les identifiants historiques et les anciennes notes sont conservés.

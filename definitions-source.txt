@@ -1315,3 +1315,47 @@ sandwiches|Food made with bread and a filling between the slices.|طعام يت�
 saves|Keeps a file for later use, or protects someone from harm.|يحفظ ملفًا لاستخدامه لاحقًا أو يحمي شخصًا من الأذى.
 travellers|People going from one place to another.|أشخاص ينتقلون من مكان إلى آخر.
 uses|Employs something for a particular purpose.|يستخدم شيئًا لغرض معين.
+language|A system of communication using words and rules.|نظام للتواصل باستخدام الكلمات والقواعد.
+asking|Requesting something or posing a question.|طرح سؤال أو طلب شيء.
+purple|A color between red and blue.|لون بين الأحمر والأزرق.
+pink|A pale red color.|لون أحمر فاتح.
+equal|Having the same value, size or amount.|له القيمة أو الحجم أو الكمية نفسها.
+sides|Edges of a shape or object.|حواف شكل أو جسم.
+triangle|A flat shape with three sides.|شكل مستوٍ له ثلاثة أضلاع.
+corners|Points where two sides meet.|نقاط يلتقي عندها ضلعان.
+egg|An object with a shell laid by certain animals.|جسم ذو قشرة تضعه بعض الحيوانات.
+shaped|Having a particular shape.|له شكل معين.
+oval|A rounded shape resembling an egg.|شكل مستدير يشبه البيضة.
+narrow|Having a small width.|ذو عرض قليل.
+thin|Having little thickness.|قليل السماكة.
+wide|Having a large width.|ذو عرض كبير.
+larger|Greater in size than another thing.|أكبر حجمًا من شيء آخر.
+boxes|Containers used to hold or carry things.|حاويات لحفظ الأشياء أو نقلها.
+tallest|Having the greatest height in a group.|الأعلى ضمن مجموعة.
+star|A luminous object in the sky or a shape representing one.|جرم مضيء في السماء أو شكل يمثله.
+hundred|The number ten times ten.|العدد الذي يساوي عشرة في عشرة.
+plus|A word or sign indicating addition.|كلمة أو رمز يدل على الجمع.
+equals|Indicates that two values are the same.|يدل على تساوي قيمتين.
+minus|A word or sign indicating subtraction.|كلمة أو رمز يدل على الطرح.
+divided|Split into parts, especially by a mathematical operation.|مقسوم إلى أجزاء، خاصة بعملية حسابية.
+litre|A unit of volume equal to one thousand millilitres.|وحدة حجم تساوي ألف مليلتر.
+metres|Units of length, each equal to one hundred centimetres.|وحدات طول، كل منها يساوي مئة سنتيمتر.
+weighs|Has a stated mass or weight.|له كتلة أو وزن محدد.
+kilograms|Units of mass, each equal to one thousand grams.|وحدات كتلة، كل منها يساوي ألف غرام.
+centimetres|Units of length equal to one hundredth of a metre.|وحدات طول تساوي جزءًا من مئة من المتر.
+equally|In equal amounts or proportions.|بكميات أو نسب متساوية.
+fewer|Indicates a smaller number of countable things.|يدل على عدد أقل من الأشياء القابلة للعد.
+contains|Holds something inside.|يحتوي على شيء بداخله.
+return|To go back or give something back.|العودة أو إعادة شيء.
+author|A person who writes a book or text.|شخص يكتب كتابًا أو نصًا.
+chapter|A distinct section of a book.|قسم مستقل من كتاب.
+rainy|With rain falling or likely to fall.|يتسم بهطول المطر.
+boy|A male child.|طفل ذكر.
+litres|Units of volume, each equal to one thousand millilitres.|وحدات حجم، كل منها يساوي ألف مليلتر.
+student|A person who studies at a school or other educational institution.|شخص يدرس في مدرسة أو مؤسسة تعليمية.
+meets|Comes together with or is introduced to someone.|يلتقي بشخص أو يتعرف عليه.
+draws|Makes shapes or pictures using a drawing tool.|يرسم أشكالًا أو صورًا باستخدام أداة للرسم.
+circles|Flat shapes whose boundary points are all the same distance from the center.|أشكال مستوية تبعد جميع نقاط محيطها المسافة نفسها عن المركز.
+also|Indicates that something is added to what has already been said.|يدل على إضافة شيء إلى ما قيل سابقًا.
+him|An object pronoun used for a male person.|ضمير مفعول به يُستخدم للإشارة إلى شخص مذكر.
+circle|A round flat shape whose boundary points are all equally far from its center.|شكل مستوٍ مستدير تبعد نقاط محيطه المسافة نفسها عن مركزه.

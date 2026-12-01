@@ -326,5 +326,333 @@
         "evidence": 6
       }
     ]
+  },
+  {
+    "id": "new-student",
+    "theme": "Greetings & Introductions",
+    "title": "A new student",
+    "sentences": [
+      {
+        "en": "Emma is a new student in grade six.",
+        "fr": "Emma est une nouvelle élève de sixième année."
+      },
+      {
+        "en": "She is eleven years old and lives in Canada.",
+        "fr": "Elle a onze ans et habite au Canada."
+      },
+      {
+        "en": "On Monday, she meets Adam at school.",
+        "fr": "Lundi, elle rencontre Adam à l’école."
+      },
+      {
+        "en": "Emma speaks French and English.",
+        "fr": "Emma parle français et anglais."
+      },
+      {
+        "en": "Her favourite subject is science.",
+        "fr": "Sa matière préférée est les sciences."
+      },
+      {
+        "en": "Adam likes science too.",
+        "fr": "Adam aime aussi les sciences."
+      },
+      {
+        "en": "After school, they play soccer in the park.",
+        "fr": "Après l’école, ils jouent au soccer au parc."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How old is Emma?",
+        "correct": "Eleven.",
+        "wrong": [
+          "Ten.",
+          "Twelve."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "When does she meet Adam?",
+        "correct": "On Monday.",
+        "wrong": [
+          "On Friday.",
+          "On Sunday."
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": "Which languages does Emma speak?",
+        "correct": "French and English.",
+        "wrong": [
+          "English only.",
+          "French only."
+        ],
+        "evidence": 3
+      },
+      {
+        "prompt": "What is her favourite subject?",
+        "correct": "Science.",
+        "wrong": [
+          "Music.",
+          "Math."
+        ],
+        "evidence": 4
+      },
+      {
+        "prompt": "What do they do after school?",
+        "correct": "They play soccer.",
+        "wrong": [
+          "They read a book.",
+          "They go shopping."
+        ],
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "art-picture",
+    "theme": "Colors, Shapes & Sizes",
+    "title": "A picture of a house",
+    "sentences": [
+      {
+        "en": "Noah draws a picture of a house.",
+        "fr": "Noah dessine une maison."
+      },
+      {
+        "en": "He draws a large square for the house.",
+        "fr": "Il dessine un grand carré pour la maison."
+      },
+      {
+        "en": "He draws a triangle above the square.",
+        "fr": "Il dessine un triangle au-dessus du carré."
+      },
+      {
+        "en": "The door is a brown rectangle.",
+        "fr": "La porte est un rectangle brun."
+      },
+      {
+        "en": "He draws two small blue circles for the windows.",
+        "fr": "Il dessine deux petits cercles bleus pour les fenêtres."
+      },
+      {
+        "en": "A yellow star is in the sky.",
+        "fr": "Une étoile jaune est dans le ciel."
+      },
+      {
+        "en": "He shows the picture to his teacher.",
+        "fr": "Il montre son dessin à son enseignant."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does Noah draw?",
+        "correct": "A house.",
+        "wrong": [
+          "A school.",
+          "A bus."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "Which shape is above the square?",
+        "correct": "A triangle.",
+        "wrong": [
+          "A circle.",
+          "An oval."
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": "What color is the door?",
+        "correct": "Brown.",
+        "wrong": [
+          "Green.",
+          "Red."
+        ],
+        "evidence": 3
+      },
+      {
+        "prompt": "How many blue circles does he draw?",
+        "correct": "Two.",
+        "wrong": [
+          "Three.",
+          "Four."
+        ],
+        "evidence": 4
+      },
+      {
+        "prompt": "Who does Noah show the picture to?",
+        "correct": "His teacher.",
+        "wrong": [
+          "His father.",
+          "His brother."
+        ],
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "sharing-apples",
+    "theme": "Numbers & Quantities",
+    "title": "Sharing apples",
+    "sentences": [
+      {
+        "en": "Maya has twelve apples in a bag.",
+        "fr": "Maya a douze pommes dans un sac."
+      },
+      {
+        "en": "She wants to share the apples with three friends.",
+        "fr": "Elle veut partager les pommes avec trois amis."
+      },
+      {
+        "en": "Maya and her friends are four children in all.",
+        "fr": "Maya et ses amis sont quatre enfants en tout."
+      },
+      {
+        "en": "Twelve divided by four equals three.",
+        "fr": "Douze divisé par quatre égale trois."
+      },
+      {
+        "en": "Each child gets three apples.",
+        "fr": "Chaque enfant reçoit trois pommes."
+      },
+      {
+        "en": "Maya also has one litre of water.",
+        "fr": "Maya a aussi un litre d’eau."
+      },
+      {
+        "en": "They share the water and eat together.",
+        "fr": "Ils partagent l’eau et mangent ensemble."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How many apples does Maya have?",
+        "correct": "Twelve.",
+        "wrong": [
+          "Ten.",
+          "Six."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "How many friends are with Maya?",
+        "correct": "Three.",
+        "wrong": [
+          "Two.",
+          "Four."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "How many children are there in all?",
+        "correct": "Four.",
+        "wrong": [
+          "Three.",
+          "Six."
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": "How many apples does each child get?",
+        "correct": "Three.",
+        "wrong": [
+          "Two.",
+          "Four."
+        ],
+        "evidence": 4
+      },
+      {
+        "prompt": "How much water does Maya have?",
+        "correct": "One litre.",
+        "wrong": [
+          "Two litres.",
+          "Three litres."
+        ],
+        "evidence": 5
+      }
+    ]
+  },
+  {
+    "id": "library-story",
+    "theme": "Books & Reading",
+    "title": "A book for the weekend",
+    "sentences": [
+      {
+        "en": "On Friday, Adam goes to the library after school.",
+        "fr": "Vendredi, Adam va à la bibliothèque après l’école."
+      },
+      {
+        "en": "He wants to borrow a book about a boy and his dog.",
+        "fr": "Il veut emprunter un livre sur un garçon et son chien."
+      },
+      {
+        "en": "The librarian helps him find the book.",
+        "fr": "Le bibliothécaire l’aide à trouver le livre."
+      },
+      {
+        "en": "At home, Adam reads the first chapter before dinner.",
+        "fr": "À la maison, Adam lit le premier chapitre avant le souper."
+      },
+      {
+        "en": "He likes the pictures on every page.",
+        "fr": "Il aime les images de chaque page."
+      },
+      {
+        "en": "He writes new words in his notebook.",
+        "fr": "Il écrit les nouveaux mots dans son cahier."
+      },
+      {
+        "en": "He will return the book next Monday.",
+        "fr": "Il rendra le livre lundi prochain."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "When does Adam go to the library?",
+        "correct": "On Friday.",
+        "wrong": [
+          "On Tuesday.",
+          "On Sunday."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "What is the book about?",
+        "correct": "A boy and his dog.",
+        "wrong": [
+          "A cat and a dog.",
+          "A teacher and a student."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "Who helps Adam find the book?",
+        "correct": "The librarian.",
+        "wrong": [
+          "His mother.",
+          "His friend."
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": "What does Adam write in his notebook?",
+        "correct": "New words.",
+        "wrong": [
+          "His name.",
+          "Numbers."
+        ],
+        "evidence": 5
+      },
+      {
+        "prompt": "When will Adam return the book?",
+        "correct": "Next Monday.",
+        "wrong": [
+          "Next Friday.",
+          "Next Sunday."
+        ],
+        "evidence": 6
+      }
+    ]
   }
 ]

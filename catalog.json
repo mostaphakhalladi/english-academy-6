@@ -11633,5 +11633,525 @@
         "section": "À l’arrivée"
       }
     ]
+  },
+  {
+    "name": "Greetings & Introductions — Salutations et présentations",
+    "items": [
+      {
+        "en": "Good morning, everyone.",
+        "fr": "Bonjour à tous.",
+        "section": "Saluer"
+      },
+      {
+        "en": "Good afternoon, how are you?",
+        "fr": "Bonjour, comment vas-tu ?",
+        "section": "Saluer"
+      },
+      {
+        "en": "Good evening, nice to see you.",
+        "fr": "Bonsoir, ça fait plaisir de te voir.",
+        "section": "Saluer"
+      },
+      {
+        "en": "Hello, my name is Emma.",
+        "fr": "Bonjour, je m’appelle Emma.",
+        "section": "Saluer"
+      },
+      {
+        "en": "Hi, what is your name?",
+        "fr": "Salut, comment t’appelles-tu ?",
+        "section": "Saluer"
+      },
+      {
+        "en": "I am eleven years old.",
+        "fr": "J’ai onze ans.",
+        "section": "Se présenter"
+      },
+      {
+        "en": "I live in Canada.",
+        "fr": "J’habite au Canada.",
+        "section": "Se présenter"
+      },
+      {
+        "en": "I am in grade six.",
+        "fr": "Je suis en sixième année.",
+        "section": "Se présenter"
+      },
+      {
+        "en": "I speak French and English.",
+        "fr": "Je parle français et anglais.",
+        "section": "Se présenter"
+      },
+      {
+        "en": "I am learning a new language.",
+        "fr": "J’apprends une nouvelle langue.",
+        "section": "Se présenter"
+      },
+      {
+        "en": "Where are you from?",
+        "fr": "D’où viens-tu ?",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "What school do you go to?",
+        "fr": "Dans quelle école vas-tu ?",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "Do you have any brothers or sisters?",
+        "fr": "As-tu des frères ou des sœurs ?",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "What is your favourite subject?",
+        "fr": "Quelle est ta matière préférée ?",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "What do you like to do after school?",
+        "fr": "Qu’aimes-tu faire après l’école ?",
+        "section": "Faire connaissance"
+      },
+      {
+        "en": "Nice to meet you too.",
+        "fr": "Moi aussi, je suis heureux de te rencontrer.",
+        "section": "Réagir poliment"
+      },
+      {
+        "en": "I am glad to be here.",
+        "fr": "Je suis content d’être ici.",
+        "section": "Réagir poliment"
+      },
+      {
+        "en": "Thank you for asking.",
+        "fr": "Merci de demander.",
+        "section": "Réagir poliment"
+      },
+      {
+        "en": "I am fine, but a little tired.",
+        "fr": "Je vais bien, mais je suis un peu fatigué.",
+        "section": "Réagir poliment"
+      },
+      {
+        "en": "How about you?",
+        "fr": "Et toi ?",
+        "section": "Réagir poliment"
+      },
+      {
+        "en": "See you at school tomorrow.",
+        "fr": "À demain à l’école.",
+        "section": "Prendre congé"
+      },
+      {
+        "en": "It was nice talking to you.",
+        "fr": "C’était agréable de te parler.",
+        "section": "Prendre congé"
+      },
+      {
+        "en": "Have a great weekend!",
+        "fr": "Bonne fin de semaine !",
+        "section": "Prendre congé"
+      },
+      {
+        "en": "Take care of yourself.",
+        "fr": "Prends soin de toi.",
+        "section": "Prendre congé"
+      },
+      {
+        "en": "Good night and sleep well.",
+        "fr": "Bonne nuit et dors bien.",
+        "section": "Prendre congé"
+      }
+    ]
+  },
+  {
+    "name": "Colors, Shapes & Sizes — Couleurs, formes et tailles",
+    "items": [
+      {
+        "en": "The sky is light blue today.",
+        "fr": "Le ciel est bleu clair aujourd’hui.",
+        "section": "Les couleurs"
+      },
+      {
+        "en": "I have a dark green pencil.",
+        "fr": "J’ai un crayon vert foncé.",
+        "section": "Les couleurs"
+      },
+      {
+        "en": "Mix red and yellow to make orange.",
+        "fr": "Mélange le rouge et le jaune pour obtenir de l’orange.",
+        "section": "Les couleurs"
+      },
+      {
+        "en": "The purple flower is next to the pink flower.",
+        "fr": "La fleur violette est à côté de la fleur rose.",
+        "section": "Les couleurs"
+      },
+      {
+        "en": "My socks are black and white.",
+        "fr": "Mes chaussettes sont noires et blanches.",
+        "section": "Les couleurs"
+      },
+      {
+        "en": "Draw a circle on the paper.",
+        "fr": "Dessine un cercle sur le papier.",
+        "section": "Les formes"
+      },
+      {
+        "en": "A square has four equal sides.",
+        "fr": "Un carré a quatre côtés égaux.",
+        "section": "Les formes"
+      },
+      {
+        "en": "A triangle has three sides.",
+        "fr": "Un triangle a trois côtés.",
+        "section": "Les formes"
+      },
+      {
+        "en": "This rectangle has four corners.",
+        "fr": "Ce rectangle a quatre coins.",
+        "section": "Les formes"
+      },
+      {
+        "en": "The egg is shaped like an oval.",
+        "fr": "L’œuf a la forme d’un ovale.",
+        "section": "Les formes"
+      },
+      {
+        "en": "The ball is round and red.",
+        "fr": "Le ballon est rond et rouge.",
+        "section": "Décrire des objets"
+      },
+      {
+        "en": "The box is long and narrow.",
+        "fr": "La boîte est longue et étroite.",
+        "section": "Décrire des objets"
+      },
+      {
+        "en": "The book is thick and heavy.",
+        "fr": "Le livre est épais et lourd.",
+        "section": "Décrire des objets"
+      },
+      {
+        "en": "This sheet of paper is thin.",
+        "fr": "Cette feuille de papier est mince.",
+        "section": "Décrire des objets"
+      },
+      {
+        "en": "The table is wide enough for six people.",
+        "fr": "La table est assez large pour six personnes.",
+        "section": "Décrire des objets"
+      },
+      {
+        "en": "This shirt is too small for me.",
+        "fr": "Cette chemise est trop petite pour moi.",
+        "section": "Les tailles"
+      },
+      {
+        "en": "I need a larger pair of shoes.",
+        "fr": "J’ai besoin d’une paire de chaussures plus grande.",
+        "section": "Les tailles"
+      },
+      {
+        "en": "The blue bag is smaller than the green one.",
+        "fr": "Le sac bleu est plus petit que le sac vert.",
+        "section": "Les tailles"
+      },
+      {
+        "en": "The two boxes are the same size.",
+        "fr": "Les deux boîtes sont de la même taille.",
+        "section": "Les tailles"
+      },
+      {
+        "en": "The tallest tree is near the house.",
+        "fr": "L’arbre le plus grand est près de la maison.",
+        "section": "Les tailles"
+      },
+      {
+        "en": "Use a ruler to draw a straight line.",
+        "fr": "Utilise une règle pour tracer une ligne droite.",
+        "section": "Créer et comparer"
+      },
+      {
+        "en": "Color the star yellow.",
+        "fr": "Colorie l’étoile en jaune.",
+        "section": "Créer et comparer"
+      },
+      {
+        "en": "Draw a heart inside the square.",
+        "fr": "Dessine un cœur à l’intérieur du carré.",
+        "section": "Créer et comparer"
+      },
+      {
+        "en": "Put the small circle next to the big circle.",
+        "fr": "Place le petit cercle à côté du grand cercle.",
+        "section": "Créer et comparer"
+      },
+      {
+        "en": "Which shape has no corners?",
+        "fr": "Quelle forme n’a aucun coin ?",
+        "section": "Créer et comparer"
+      }
+    ]
+  },
+  {
+    "name": "Numbers & Quantities — Nombres et quantités",
+    "items": [
+      {
+        "en": "There are twelve pencils in the box.",
+        "fr": "Il y a douze crayons dans la boîte.",
+        "section": "Compter"
+      },
+      {
+        "en": "Count from one to twenty.",
+        "fr": "Compte de un à vingt.",
+        "section": "Compter"
+      },
+      {
+        "en": "I have fifteen books on my shelf.",
+        "fr": "J’ai quinze livres sur mon étagère.",
+        "section": "Compter"
+      },
+      {
+        "en": "There are thirty students in the class.",
+        "fr": "Il y a trente élèves dans la classe.",
+        "section": "Compter"
+      },
+      {
+        "en": "One hundred is bigger than fifty.",
+        "fr": "Cent est plus grand que cinquante.",
+        "section": "Compter"
+      },
+      {
+        "en": "Five plus seven equals twelve.",
+        "fr": "Cinq plus sept égale douze.",
+        "section": "Calculer"
+      },
+      {
+        "en": "Ten minus three equals seven.",
+        "fr": "Dix moins trois égale sept.",
+        "section": "Calculer"
+      },
+      {
+        "en": "Four times six equals twenty-four.",
+        "fr": "Quatre fois six égale vingt-quatre.",
+        "section": "Calculer"
+      },
+      {
+        "en": "Twenty divided by five equals four.",
+        "fr": "Vingt divisé par cinq égale quatre.",
+        "section": "Calculer"
+      },
+      {
+        "en": "Half of ten is five.",
+        "fr": "La moitié de dix est cinq.",
+        "section": "Calculer"
+      },
+      {
+        "en": "The bottle holds one litre of water.",
+        "fr": "La bouteille contient un litre d’eau.",
+        "section": "Mesurer"
+      },
+      {
+        "en": "The table is two metres long.",
+        "fr": "La table mesure deux mètres de long.",
+        "section": "Mesurer"
+      },
+      {
+        "en": "The bag weighs three kilograms.",
+        "fr": "Le sac pèse trois kilogrammes.",
+        "section": "Mesurer"
+      },
+      {
+        "en": "The ruler is thirty centimetres long.",
+        "fr": "La règle mesure trente centimètres.",
+        "section": "Mesurer"
+      },
+      {
+        "en": "We need a quarter of a cup of milk.",
+        "fr": "Nous avons besoin d’un quart de tasse de lait.",
+        "section": "Mesurer"
+      },
+      {
+        "en": "There are too many books in my bag.",
+        "fr": "Il y a trop de livres dans mon sac.",
+        "section": "Exprimer les quantités"
+      },
+      {
+        "en": "We do not have enough chairs.",
+        "fr": "Nous n’avons pas assez de chaises.",
+        "section": "Exprimer les quantités"
+      },
+      {
+        "en": "I need a little more water.",
+        "fr": "J’ai besoin d’un peu plus d’eau.",
+        "section": "Exprimer les quantités"
+      },
+      {
+        "en": "Only a few students are here.",
+        "fr": "Seuls quelques élèves sont ici.",
+        "section": "Exprimer les quantités"
+      },
+      {
+        "en": "There is no milk left.",
+        "fr": "Il ne reste plus de lait.",
+        "section": "Exprimer les quantités"
+      },
+      {
+        "en": "Share the apples equally between the children.",
+        "fr": "Partage les pommes également entre les enfants.",
+        "section": "Comparer et partager"
+      },
+      {
+        "en": "Each child gets two apples.",
+        "fr": "Chaque enfant reçoit deux pommes.",
+        "section": "Comparer et partager"
+      },
+      {
+        "en": "We have fewer pencils than before.",
+        "fr": "Nous avons moins de crayons qu’avant.",
+        "section": "Comparer et partager"
+      },
+      {
+        "en": "This glass contains less water than that one.",
+        "fr": "Ce verre contient moins d’eau que celui-là.",
+        "section": "Comparer et partager"
+      },
+      {
+        "en": "How many pieces do we need?",
+        "fr": "De combien de morceaux avons-nous besoin ?",
+        "section": "Comparer et partager"
+      }
+    ]
+  },
+  {
+    "name": "Books & Reading — Livres et lecture",
+    "items": [
+      {
+        "en": "I would like to borrow this book.",
+        "fr": "J’aimerais emprunter ce livre.",
+        "section": "À la bibliothèque"
+      },
+      {
+        "en": "Where can I find books about animals?",
+        "fr": "Où puis-je trouver des livres sur les animaux ?",
+        "section": "À la bibliothèque"
+      },
+      {
+        "en": "Please return the book next Monday.",
+        "fr": "Rapporte le livre lundi prochain, s’il te plaît.",
+        "section": "À la bibliothèque"
+      },
+      {
+        "en": "The librarian helps me choose a story.",
+        "fr": "Le bibliothécaire m’aide à choisir une histoire.",
+        "section": "À la bibliothèque"
+      },
+      {
+        "en": "I put the book back on the shelf.",
+        "fr": "Je remets le livre sur l’étagère.",
+        "section": "À la bibliothèque"
+      },
+      {
+        "en": "Look at the picture on the cover.",
+        "fr": "Regarde l’image sur la couverture.",
+        "section": "Les parties du livre"
+      },
+      {
+        "en": "What is the title of this book?",
+        "fr": "Quel est le titre de ce livre ?",
+        "section": "Les parties du livre"
+      },
+      {
+        "en": "Who is the author of the story?",
+        "fr": "Qui est l’auteur de l’histoire ?",
+        "section": "Les parties du livre"
+      },
+      {
+        "en": "Turn to page fifteen.",
+        "fr": "Va à la page quinze.",
+        "section": "Les parties du livre"
+      },
+      {
+        "en": "Read the first chapter before dinner.",
+        "fr": "Lis le premier chapitre avant le souper.",
+        "section": "Les parties du livre"
+      },
+      {
+        "en": "The main character lives in a small village.",
+        "fr": "Le personnage principal vit dans un petit village.",
+        "section": "Comprendre une histoire"
+      },
+      {
+        "en": "The story begins on a rainy day.",
+        "fr": "L’histoire commence un jour de pluie.",
+        "section": "Comprendre une histoire"
+      },
+      {
+        "en": "What happens at the end of the story?",
+        "fr": "Que se passe-t-il à la fin de l’histoire ?",
+        "section": "Comprendre une histoire"
+      },
+      {
+        "en": "I think the boy will find his dog.",
+        "fr": "Je pense que le garçon retrouvera son chien.",
+        "section": "Comprendre une histoire"
+      },
+      {
+        "en": "The ending makes me happy.",
+        "fr": "La fin me rend heureux.",
+        "section": "Comprendre une histoire"
+      },
+      {
+        "en": "This book is easy to read.",
+        "fr": "Ce livre est facile à lire.",
+        "section": "Donner son avis"
+      },
+      {
+        "en": "I enjoy stories about adventure.",
+        "fr": "J’aime les histoires d’aventure.",
+        "section": "Donner son avis"
+      },
+      {
+        "en": "The pictures help me understand the story.",
+        "fr": "Les images m’aident à comprendre l’histoire.",
+        "section": "Donner son avis"
+      },
+      {
+        "en": "This chapter is more interesting than the last one.",
+        "fr": "Ce chapitre est plus intéressant que le précédent.",
+        "section": "Donner son avis"
+      },
+      {
+        "en": "I would recommend this book to my friends.",
+        "fr": "Je recommanderais ce livre à mes amis.",
+        "section": "Donner son avis"
+      },
+      {
+        "en": "Look up the new word in a dictionary.",
+        "fr": "Cherche le nouveau mot dans un dictionnaire.",
+        "section": "Apprendre en lisant"
+      },
+      {
+        "en": "Read the sentence again slowly.",
+        "fr": "Relis la phrase lentement.",
+        "section": "Apprendre en lisant"
+      },
+      {
+        "en": "Write the important ideas in your notebook.",
+        "fr": "Écris les idées importantes dans ton cahier.",
+        "section": "Apprendre en lisant"
+      },
+      {
+        "en": "Can you explain the story in your own words?",
+        "fr": "Peux-tu expliquer l’histoire dans tes propres mots ?",
+        "section": "Apprendre en lisant"
+      },
+      {
+        "en": "I try to read a little every day.",
+        "fr": "J’essaie de lire un peu chaque jour.",
+        "section": "Apprendre en lisant"
+      }
+    ]
   }
 ]

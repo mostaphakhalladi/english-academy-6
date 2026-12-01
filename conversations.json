@@ -970,5 +970,329 @@
         ]
       }
     ]
+  },
+  {
+    "id": "greetings-new-student",
+    "theme": "Greetings & Introductions",
+    "title": "Faire connaissance à l’école",
+    "speakers": [
+      "Emma",
+      "Adam"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hello! My name is Emma. What is your name?",
+        "fr": "Bonjour ! Je m’appelle Emma. Comment t’appelles-tu ?"
+      },
+      {
+        "speaker": 1,
+        "en": "My name is Adam. Nice to meet you.",
+        "fr": "Je m’appelle Adam. Heureux de te rencontrer."
+      },
+      {
+        "speaker": 0,
+        "en": "Are you in grade six?",
+        "fr": "Es-tu en sixième année ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, I am in grade six.",
+        "fr": "Oui, je suis en sixième année."
+      },
+      {
+        "speaker": 0,
+        "en": "What is your favourite subject?",
+        "fr": "Quelle est ta matière préférée ?"
+      },
+      {
+        "speaker": 1,
+        "en": "I like science and English.",
+        "fr": "J’aime les sciences et l’anglais."
+      },
+      {
+        "speaker": 0,
+        "en": "Do you want to play soccer after school?",
+        "fr": "Veux-tu jouer au soccer après l’école ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, that is a good idea!",
+        "fr": "Oui, c’est une bonne idée !"
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "My pencil is blue.",
+          "The school is near the park."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "The library closes at five.",
+          "I have two books in my bag."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "I go to school by bus.",
+          "I live near the park."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "My brother is eleven years old.",
+          "The book is on my desk."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "colors-art",
+    "theme": "Colors, Shapes & Sizes",
+    "title": "Dessiner des formes en classe",
+    "speakers": [
+      "Enseignant",
+      "Élève"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Please draw a circle on the paper.",
+        "fr": "Dessine un cercle sur le papier, s’il te plaît."
+      },
+      {
+        "speaker": 1,
+        "en": "Can I use a blue pencil?",
+        "fr": "Puis-je utiliser un crayon bleu ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes. Now draw a square next to the circle.",
+        "fr": "Oui. Dessine maintenant un carré à côté du cercle."
+      },
+      {
+        "speaker": 1,
+        "en": "How many sides does a square have?",
+        "fr": "Combien de côtés a un carré ?"
+      },
+      {
+        "speaker": 0,
+        "en": "A square has four equal sides.",
+        "fr": "Un carré a quatre côtés égaux."
+      },
+      {
+        "speaker": 1,
+        "en": "Can I color the square yellow?",
+        "fr": "Puis-je colorier le carré en jaune ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Of course. Draw a star inside the square too.",
+        "fr": "Bien sûr. Dessine aussi une étoile dans le carré."
+      },
+      {
+        "speaker": 1,
+        "en": "Here is my picture!",
+        "fr": "Voici mon dessin !"
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "I read a book every day.",
+          "The bus is at the school."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "The pencil is on the table.",
+          "I have a red bag."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "My brother likes soccer.",
+          "The library is closed."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "I am going to the park.",
+          "My lunch is in my bag."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quantity-picnic",
+    "theme": "Numbers & Quantities",
+    "title": "Partager le goûter",
+    "speakers": [
+      "Emma",
+      "Noah"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "We have twelve apples and six children.",
+        "fr": "Nous avons douze pommes et six enfants."
+      },
+      {
+        "speaker": 1,
+        "en": "How many apples can each child have?",
+        "fr": "Combien de pommes chaque enfant peut-il avoir ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Twelve divided by six equals two.",
+        "fr": "Douze divisé par six égale deux."
+      },
+      {
+        "speaker": 1,
+        "en": "Great! Each child gets two apples.",
+        "fr": "Super ! Chaque enfant reçoit deux pommes."
+      },
+      {
+        "speaker": 0,
+        "en": "Do we have enough water?",
+        "fr": "Avons-nous assez d’eau ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, we have two litres of water.",
+        "fr": "Oui, nous avons deux litres d’eau."
+      },
+      {
+        "speaker": 0,
+        "en": "Please share the water equally.",
+        "fr": "Partage l’eau à parts égales, s’il te plaît."
+      },
+      {
+        "speaker": 1,
+        "en": "Of course. Let us eat together.",
+        "fr": "Bien sûr. Mangeons ensemble."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "The park is near the library.",
+          "My shoes are black."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "I have a new computer.",
+          "The class begins at eight."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "My favourite sport is soccer.",
+          "I have two pencils."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "The library closes at five.",
+          "My room is very small."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "books-library",
+    "theme": "Books & Reading",
+    "title": "Emprunter un livre",
+    "speakers": [
+      "Bibliothécaire",
+      "Élève"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hello! Can I help you?",
+        "fr": "Bonjour ! Puis-je t’aider ?"
+      },
+      {
+        "speaker": 1,
+        "en": "I would like to borrow a book about animals.",
+        "fr": "J’aimerais emprunter un livre sur les animaux."
+      },
+      {
+        "speaker": 0,
+        "en": "Look at this book. It has many pictures.",
+        "fr": "Regarde ce livre. Il contient beaucoup d’images."
+      },
+      {
+        "speaker": 1,
+        "en": "Who is the author of this book?",
+        "fr": "Qui est l’auteur de ce livre ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Look at the name on the cover.",
+        "fr": "Regarde le nom sur la couverture."
+      },
+      {
+        "speaker": 1,
+        "en": "Thank you. When should I return the book?",
+        "fr": "Merci. Quand dois-je rendre le livre ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Please return it next Monday.",
+        "fr": "Rends-le lundi prochain, s’il te plaît."
+      },
+      {
+        "speaker": 1,
+        "en": "Thank you for your help.",
+        "fr": "Merci pour votre aide."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "I have a headache.",
+          "The plane is at the airport."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "I am hungry.",
+          "My bag is blue."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "The park is very big.",
+          "I like playing soccer."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "I need to take the bus.",
+          "My room has two beds."
+        ]
+      }
+    ]
   }
 ]

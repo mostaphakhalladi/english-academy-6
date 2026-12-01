@@ -1314,3 +1314,47 @@ sandwiches|Aliments faits de pain et d’une garniture entre les tranches.
 saves|Conserve un fichier pour plus tard ou protège quelqu’un d’un danger.
 travellers|Personnes qui se déplacent d’un endroit à un autre.
 uses|Se sert de quelque chose dans un but précis.
+language|Système de communication par mots et règles.
+asking|Action de poser une question ou de faire une demande.
+purple|Couleur obtenue en mélangeant du rouge et du bleu.
+pink|Couleur rouge pâle.
+equal|De même valeur, taille ou quantité.
+sides|Bords d’une figure ou d’un objet.
+triangle|Figure plane à trois côtés.
+corners|Points où se rencontrent deux côtés.
+egg|Produit à coquille pondu par certains animaux.
+shaped|Ayant une forme particulière.
+oval|Forme arrondie ressemblant à un œuf.
+narrow|De petite largeur.
+thin|De faible épaisseur.
+wide|Qui a une grande largeur.
+larger|De taille supérieure à un autre élément.
+boxes|Contenants destinés à ranger ou transporter des objets.
+tallest|Qui a la plus grande hauteur du groupe.
+star|Astre lumineux ou figure représentant une étoile.
+hundred|Nombre égal à dix fois dix.
+plus|Signe ou mot indiquant une addition.
+equals|Indique que deux valeurs sont les mêmes.
+minus|Mot ou signe indiquant une soustraction.
+divided|Partagé en plusieurs parties, notamment par une opération mathématique.
+litre|Unité de volume égale à mille millilitres.
+metres|Unités de longueur, chacune égale à cent centimètres.
+weighs|A une masse ou un poids indiqué.
+kilograms|Unités de masse égales à mille grammes chacune.
+centimetres|Unités de longueur égales au centième d’un mètre.
+equally|En quantités ou proportions identiques.
+fewer|Indique une plus petite quantité d’éléments dénombrables.
+contains|Renferme quelque chose à l’intérieur.
+return|Revenir ou rendre un objet emprunté.
+author|Personne qui écrit un livre ou un texte.
+chapter|Partie distincte d’un livre.
+rainy|Caractérisé par de la pluie.
+boy|Enfant de sexe masculin.
+litres|Unités de volume égales à mille millilitres chacune.
+student|Personne qui étudie dans un établissement d’enseignement.
+meets|Fait la connaissance de quelqu’un ou se retrouve avec lui.
+draws|Trace des formes ou des images avec un instrument.
+circles|Figures planes dont tous les points du bord sont à égale distance du centre.
+also|Indique que l’on ajoute un élément à ce qui a déjà été dit.
+him|Pronom complément utilisé pour une personne de genre masculin.
+circle|Figure plane dont tous les points du bord sont à la même distance du centre.

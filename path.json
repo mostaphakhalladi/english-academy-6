@@ -133,7 +133,103 @@
         ],
         "why": "Réponse courte à can : Yes, I can."
       }
-    ]
+    ],
+    "alternate": {
+      "id": "essential-b",
+      "title": "Niveau 1 — Les bases — Série B",
+      "questions": [
+        {
+          "prompt": "Hello, my name ___ Emma.",
+          "correct": "is",
+          "wrong": [
+            "am",
+            "are"
+          ],
+          "why": "My name est singulier : is."
+        },
+        {
+          "prompt": "Nice to ___ you.",
+          "correct": "meet",
+          "wrong": [
+            "meets",
+            "meeting"
+          ],
+          "why": "Après to, utilise la base verbale meet."
+        },
+        {
+          "prompt": "What is your favourite subject?",
+          "correct": "Science.",
+          "wrong": [
+            "Eleven years old.",
+            "At seven."
+          ],
+          "why": "La question porte sur la matière préférée."
+        },
+        {
+          "prompt": "The sky is blue. What color is the sky?",
+          "correct": "Blue.",
+          "wrong": [
+            "Yellow.",
+            "Green."
+          ],
+          "why": "Blue signifie bleu."
+        },
+        {
+          "prompt": "How many sides does a triangle have?",
+          "correct": "Three.",
+          "wrong": [
+            "Four.",
+            "Five."
+          ],
+          "why": "Un triangle a trois côtés."
+        },
+        {
+          "prompt": "Five plus five equals ___.",
+          "correct": "ten",
+          "wrong": [
+            "six",
+            "fifteen"
+          ],
+          "why": "Five plus five : cinq plus cinq."
+        },
+        {
+          "prompt": "I have a book. ___ book is red.",
+          "correct": "My",
+          "wrong": [
+            "Me",
+            "Mine"
+          ],
+          "why": "My précède le nom book."
+        },
+        {
+          "prompt": "We ___ in grade six.",
+          "correct": "are",
+          "wrong": [
+            "am",
+            "is"
+          ],
+          "why": "We s’accorde avec are."
+        },
+        {
+          "prompt": "Choose the correct phrase.",
+          "correct": "A yellow star.",
+          "wrong": [
+            "An yellow star.",
+            "A yellows star."
+          ],
+          "why": "A devant le son consonne initial de yellow ; adjectif invariable."
+        },
+        {
+          "prompt": "Good night and sleep well. —",
+          "correct": "Bonne nuit et dors bien.",
+          "wrong": [
+            "Bonjour et bienvenue.",
+            "Bon après-midi."
+          ],
+          "why": "Good night signifie bonne nuit."
+        }
+      ]
+    }
   },
   {
     "id": "intermediate",
@@ -281,7 +377,103 @@
         ],
         "why": "Will + base verbale."
       }
-    ]
+    ],
+    "alternate": {
+      "id": "intermediate-b",
+      "title": "Niveau 2 — Communiquer — Série B",
+      "questions": [
+        {
+          "prompt": "A square has four equal ___.",
+          "correct": "sides",
+          "wrong": [
+            "side",
+            "sided"
+          ],
+          "why": "Four impose ici le pluriel sides."
+        },
+        {
+          "prompt": "The red bag is ___ than the blue one (plus petit).",
+          "correct": "smaller",
+          "wrong": [
+            "smallest",
+            "small"
+          ],
+          "why": "Small devient smaller au comparatif."
+        },
+        {
+          "prompt": "We do not have ___ chairs (assez de).",
+          "correct": "enough",
+          "wrong": [
+            "many of",
+            "too"
+          ],
+          "why": "Enough signifie assez."
+        },
+        {
+          "prompt": "Twelve divided by three equals ___.",
+          "correct": "four",
+          "wrong": [
+            "three",
+            "six"
+          ],
+          "why": "Twelve divided by three : douze divisé par trois."
+        },
+        {
+          "prompt": "Could I ___ this book, please?",
+          "correct": "borrow",
+          "wrong": [
+            "borrows",
+            "borrowed"
+          ],
+          "why": "Après could, conserve la base verbale."
+        },
+        {
+          "prompt": "The librarian helped me yesterday. When?",
+          "correct": "Yesterday.",
+          "wrong": [
+            "Tomorrow.",
+            "Next Monday."
+          ],
+          "why": "Yesterday situe l’action dans le passé."
+        },
+        {
+          "prompt": "Please return the book ___ Monday.",
+          "correct": "on",
+          "wrong": [
+            "at",
+            "in"
+          ],
+          "why": "On précède un jour de la semaine."
+        },
+        {
+          "prompt": "My sister ___ a picture every evening.",
+          "correct": "draws",
+          "wrong": [
+            "draw",
+            "drawing"
+          ],
+          "why": "My sister correspond à she : draws."
+        },
+        {
+          "prompt": "Choose the correct question.",
+          "correct": "Who is the author?",
+          "wrong": [
+            "Who the author is?",
+            "Who are the author?"
+          ],
+          "why": "Who + is + sujet dans cette question."
+        },
+        {
+          "prompt": "Adam has ten apples and gives four away. How many are left?",
+          "correct": "Six.",
+          "wrong": [
+            "Four.",
+            "Ten."
+          ],
+          "why": "Dix moins quatre égale six."
+        }
+      ]
+    }
   },
   {
     "id": "challenge",
@@ -435,6 +627,102 @@
         ],
         "why": "Have finished signale ici un résultat déjà obtenu."
       }
-    ]
+    ],
+    "alternate": {
+      "id": "challenge-b",
+      "title": "Niveau 3 — Gagner en autonomie — Série B",
+      "questions": [
+        {
+          "prompt": "This glass contains ___ water than that one (moins).",
+          "correct": "less",
+          "wrong": [
+            "fewer",
+            "least"
+          ],
+          "why": "Water est indénombrable : less."
+        },
+        {
+          "prompt": "There are ___ books here than yesterday (moins de).",
+          "correct": "fewer",
+          "wrong": [
+            "less",
+            "fewest"
+          ],
+          "why": "Books est dénombrable : fewer."
+        },
+        {
+          "prompt": "I have ___ the first chapter.",
+          "correct": "read",
+          "wrong": [
+            "reads",
+            "reading"
+          ],
+          "why": "Have + participe passé read."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "correct": "She is going to borrow a book.",
+          "wrong": [
+            "She going to borrow a book.",
+            "She is going to borrows a book."
+          ],
+          "why": "Is going to + base verbale."
+        },
+        {
+          "prompt": "This is the ___ interesting chapter (le plus intéressant).",
+          "correct": "most",
+          "wrong": [
+            "more",
+            "much"
+          ],
+          "why": "The most + adjectif long."
+        },
+        {
+          "prompt": "Although the book is long, Maya enjoys reading it. Does she like it?",
+          "correct": "Yes, she does.",
+          "wrong": [
+            "No, she doesn't.",
+            "She has not read it."
+          ],
+          "why": "Although marque une opposition ; enjoys indique qu’elle aime lire."
+        },
+        {
+          "prompt": "The book belongs to Noah. It is ___.",
+          "correct": "his",
+          "wrong": [
+            "him",
+            "he"
+          ],
+          "why": "His est ici un pronom possessif."
+        },
+        {
+          "prompt": "If you do not know a word, ___ it up in a dictionary.",
+          "correct": "look",
+          "wrong": [
+            "looks",
+            "looking"
+          ],
+          "why": "Look est l’impératif."
+        },
+        {
+          "prompt": "Which action comes first? Read the chapter before writing your ideas.",
+          "correct": "Read the chapter.",
+          "wrong": [
+            "Write the ideas.",
+            "Return the book."
+          ],
+          "why": "Before indique l’ordre des actions."
+        },
+        {
+          "prompt": "I have already ___ my book to the library.",
+          "correct": "returned",
+          "wrong": [
+            "return",
+            "returns"
+          ],
+          "why": "Have + participe passé returned."
+        }
+      ]
+    }
   }
 ]
