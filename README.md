@@ -1,4 +1,4 @@
-# English Academy 6 — version 1.1
+# English Academy 6 — version 1.2
 
 Application statique d’apprentissage de l’anglais pour la 6e année primaire. 1 673 entrées dans treize packs, 1 612 phrases uniques et 1 279 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 409 formes (336 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 678 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
 
@@ -43,3 +43,5 @@ Version 0.9 : Family et Friends, 50 phrases chacun. 75 nouvelles formes avec dé
 Version 1.0 : Food & Drinks et Home & Rooms, 100 phrases inédites, 109 nouvelles formes lexicales définies en français, arabe et anglais, 66 formes illustrées supplémentaires dont 17 issues de LexiArcade. Trois scènes schématiques supplémentaires de 12 objets chacune.
 
 Version 1.1 : Clothes, Body Parts, Health & Feeling Sick, 120 phrases sources dont 119 nouvelles uniques ; 118 nouvelles formes avec définitions trilingues ; 80 formes illustrées supplémentaires. Quatre planches visuelles schématiques. Les phrases de santé servent à apprendre l’anglais et ne constituent pas des conseils médicaux.
+
+Version 1.2 : passage automatique après chaque réponse (650 ms si correcte, 1 500 ms si incorrecte). Les erreurs rejoignent un tour de reprise dans le même lot, jusqu’à réussite. Le score du premier essai est conservé distinctement. QCM, écoute, dictée, reconstruction, associations et jeu image → mot. Le jeu de recherche d’objet dans les scènes utilise aussi des lots avec reprise automatique.
