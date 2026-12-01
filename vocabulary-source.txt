@@ -2029,3 +2029,45 @@ belong|appartenir ; convenir
 dotted|pointillé
 spoonful|cuillerée
 gently|doucement
+fountain|fontaine
+bench|banc
+swing|balançoire ; se balancer
+hide|cacher ; se cacher
+seek|chercher
+ducks|canards
+climbing|grimper ; escalader
+singing|chanter ; chant
+stops|s’arrête ; arrêts
+garbage|déchets ; ordures
+jam|confiture ; embouteillage
+serve|servir
+planets|planètes
+leftover|restant ; reste
+control|contrôle ; commande
+chair|chaise
+hanger|cintre
+kettle|bouilloire
+cutting|couper ; découpe
+hook|crochet
+toothpaste|dentifrice
+scissors|ciseaux
+hanging|accroché ; suspendu
+sitting|assis ; s’asseoir
+foreground|premier plan
+bottom|bas ; fond
+middle|milieu
+holding|tenir ; tenant
+woman|femme
+newspaper|journal
+sandcastle|château de sable
+man|homme
+carrying|porter ; transportant
+enjoying|apprécier ; profiter de
+seems|semble
+asleep|endormi
+shall|auxiliaire de proposition ; devoir
+seen|vu
+washes|lave
+puts|met ; place
+hangs|accroche ; pend
+knows|sait ; connaît

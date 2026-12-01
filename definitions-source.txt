@@ -1441,3 +1441,45 @@ belong|To be part of a group or fit in a place.|الانتماء إلى مجمو
 dotted|Made of a series of small dots.|مكون من نقاط صغيرة متتابعة.
 spoonful|An amount that fits in a spoon.|كمية تملأ ملعقة.
 gently|Softly or without using much force.|بلطف أو دون استعمال قوة كبيرة.
+fountain|A structure from which water flows or sprays.|منشأة يتدفق منها الماء أو يتناثر.
+bench|A long seat for one or more people.|مقعد طويل يتسع لشخص أو أكثر.
+swing|A hanging seat that moves back and forth; to move back and forth.|مقعد معلق يتحرك ذهابًا وإيابًا؛ التأرجح.
+hide|To put something out of sight or keep oneself unseen.|إخفاء شيء أو الابتعاد عن الأنظار.
+seek|To try to find something or someone.|محاولة العثور على شيء أو شخص.
+ducks|Water birds typically having broad, flat bills.|طيور مائية ذات مناقير عريضة ومسطحة عادة.
+climbing|Moving upward using the feet and sometimes the hands.|الصعود باستخدام القدمين وأحيانًا اليدين.
+singing|Making music with one's voice.|إنتاج لحن باستخدام الصوت.
+stops|Ceases moving or acting; also places where something stops.|يتوقف عن الحركة أو الفعل؛ وقد يشير إلى أماكن التوقف.
+garbage|Things thrown away because they are no longer used.|أشياء يتم التخلص منها لأنها لم تعد مستخدمة.
+jam|A sweet fruit spread; also a traffic blockage.|مربى فواكه حلو؛ وقد يعني أيضًا ازدحام المرور.
+serve|To give food or provide a service.|تقديم الطعام أو توفير خدمة.
+planets|Celestial bodies that orbit a star.|أجرام سماوية تدور حول نجم.
+leftover|What remains after use or consumption.|ما يتبقى بعد الاستخدام أو الاستهلاك.
+control|The act or device used to direct something.|عملية أو جهاز للتحكم في شيء.
+chair|A seat for one person, usually with a back.|مقعد لشخص واحد له مسند ظهر عادة.
+hanger|An object used to hang clothing.|أداة لتعليق الملابس.
+kettle|A container used to heat or boil water.|وعاء لتسخين الماء أو غليه.
+cutting|Separating material with a sharp tool.|فصل مادة باستخدام أداة حادة.
+hook|A curved piece used for hanging something.|قطعة منحنية تستخدم لتعليق شيء.
+toothpaste|A paste used with a brush to clean teeth.|معجون يستخدم مع فرشاة لتنظيف الأسنان.
+scissors|A tool with two hinged blades for cutting.|أداة ذات شفرتين متصلتين تستخدم للقص.
+hanging|Attached to a support so that it hangs.|معلق بدعامة بحيث يتدلى.
+sitting|Being in a seated position.|الوجود في وضعية الجلوس.
+foreground|The part of an image that appears closest to the viewer.|الجزء من الصورة الذي يبدو الأقرب إلى المشاهد.
+bottom|The lowest part of an object or space.|الجزء السفلي من شيء أو مكان.
+middle|The part between the ends.|الجزء الواقع بين الطرفين.
+holding|Keeping something in one's hand or arms.|إمساك شيء باليد أو بين الذراعين.
+woman|An adult female person.|امرأة بالغة.
+newspaper|A publication containing news and articles.|منشور يحتوي على أخبار ومقالات.
+sandcastle|A castle-shaped structure made of sand.|بناء على شكل قلعة مصنوع من الرمل.
+man|An adult male person.|رجل بالغ.
+carrying|Moving something while holding or supporting it.|نقل شيء مع حمله أو إسناده.
+enjoying|Taking pleasure in something.|الاستمتاع بشيء.
+seems|Appears to be or do something.|يبدو أنه شيء ما أو يفعل شيئًا.
+asleep|Being in a state of sleep.|في حالة نوم.
+shall|A modal verb used especially to make suggestions with I or we.|فعل مساعد يستخدم خاصة لاقتراح عمل مع أنا أو نحن.
+seen|Past participle of the verb see.|اسم المفعول من الفعل يرى.
+washes|Cleans using water and sometimes soap.|ينظف باستخدام الماء وأحيانًا الصابون.
+puts|Moves an object into a particular position.|يضع شيئًا في موضع معين.
+hangs|Attaches something to a support or remains suspended.|يعلق شيئًا بدعامة أو يبقى معلقًا.
+knows|Has information or is familiar with someone or something.|يعرف معلومة أو يكون على معرفة بشخص أو شيء.

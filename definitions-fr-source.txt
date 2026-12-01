@@ -1440,3 +1440,45 @@ belong|Faire partie d’un groupe ou être à sa place.
 dotted|Composé de petits points successifs.
 spoonful|Quantité contenue dans une cuillère.
 gently|Avec douceur ou sans exercer beaucoup de force.
+fountain|Installation d’où jaillit ou coule de l’eau.
+bench|Siège long pouvant accueillir plusieurs personnes.
+swing|Siège suspendu qui se déplace d’avant en arrière ; mouvement de va-et-vient.
+hide|Mettre quelque chose hors de vue ou se soustraire aux regards.
+seek|Essayer de trouver quelque chose ou quelqu’un.
+ducks|Oiseaux aquatiques au bec généralement large et plat.
+climbing|Action de monter en utilisant les pieds et parfois les mains.
+singing|Action de produire une mélodie avec sa voix.
+stops|Cesse de se déplacer ou d’agir ; peut aussi désigner des lieux d’arrêt.
+garbage|Matières ou objets jetés parce qu’on ne les utilise plus.
+jam|Préparation sucrée à base de fruits ; peut aussi désigner un blocage de circulation.
+serve|Donner de la nourriture ou fournir un service.
+planets|Corps célestes qui tournent autour d’une étoile.
+leftover|Ce qui demeure après utilisation ou consommation.
+control|Action ou dispositif permettant de diriger quelque chose.
+chair|Siège individuel, généralement muni d’un dossier.
+hanger|Objet permettant de suspendre un vêtement.
+kettle|Récipient utilisé pour faire chauffer ou bouillir de l’eau.
+cutting|Action de séparer une matière à l’aide d’un outil tranchant.
+hook|Pièce courbée servant à accrocher quelque chose.
+toothpaste|Pâte utilisée avec une brosse pour nettoyer les dents.
+scissors|Outil à deux lames articulées qui sert à couper.
+hanging|Attaché à un support de manière à pendre.
+sitting|Être en position assise.
+foreground|Partie d’une image qui semble la plus proche de l’observateur.
+bottom|Partie inférieure d’un objet ou d’un espace.
+middle|Partie située entre les extrémités.
+holding|Action de garder quelque chose dans sa main ou entre ses bras.
+woman|Personne adulte de sexe féminin.
+newspaper|Publication contenant des nouvelles et des articles.
+sandcastle|Construction en forme de château faite avec du sable.
+man|Personne adulte de sexe masculin.
+carrying|Action de déplacer quelque chose en le tenant ou en le portant.
+enjoying|Éprouver du plaisir en faisant quelque chose.
+seems|Donne l’impression d’être ou de faire quelque chose.
+asleep|Qui est en train de dormir.
+shall|Auxiliaire employé notamment pour proposer une action avec I ou we.
+seen|Participe passé du verbe see.
+washes|Nettoie avec de l’eau, éventuellement du savon.
+puts|Déplace un objet vers une position donnée.
+hangs|Fixe quelque chose à un support ou reste suspendu.
+knows|Possède une information ou connaît une personne ou une chose.

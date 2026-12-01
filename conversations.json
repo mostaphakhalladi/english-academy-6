@@ -1618,5 +1618,329 @@
         ]
       }
     ]
+  },
+  {
+    "id": "park-meeting",
+    "theme": "At the Park & Playground",
+    "title": "Jouer au parc",
+    "speakers": [
+      "Noah",
+      "Maya"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Where should we meet at the park?",
+        "fr": "Où devrions-nous nous retrouver au parc ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Let us meet near the fountain.",
+        "fr": "Retrouvons-nous près de la fontaine."
+      },
+      {
+        "speaker": 0,
+        "en": "Would you like to play with the ball?",
+        "fr": "Voudrais-tu jouer avec le ballon ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, I would love to.",
+        "fr": "Oui, j’aimerais beaucoup."
+      },
+      {
+        "speaker": 0,
+        "en": "Are you thirsty now?",
+        "fr": "As-tu soif maintenant ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, I need some water.",
+        "fr": "Oui, j’ai besoin d’eau."
+      },
+      {
+        "speaker": 0,
+        "en": "Shall we rest in the shade?",
+        "fr": "On se repose à l’ombre ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Good idea. We can sit on that bench.",
+        "fr": "Bonne idée. Nous pouvons nous asseoir sur ce banc."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "I have two brothers.",
+          "My favourite subject is science."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "I am eleven years old.",
+          "The library closes at five."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "I have a blue pencil.",
+          "The school is near the library."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "The bus leaves at seven.",
+          "My shirt is red."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meal-together",
+    "theme": "Meals & Table Talk",
+    "title": "Une conversation au souper",
+    "speakers": [
+      "Parent",
+      "Enfant"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Would you like some soup?",
+        "fr": "Voudrais-tu de la soupe ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, please. It smells good.",
+        "fr": "Oui, s’il te plaît. Ça sent bon."
+      },
+      {
+        "speaker": 0,
+        "en": "What did you do at school today?",
+        "fr": "Qu’as-tu fait à l’école aujourd’hui ?"
+      },
+      {
+        "speaker": 1,
+        "en": "We worked on a science project.",
+        "fr": "Nous avons travaillé sur un projet de sciences."
+      },
+      {
+        "speaker": 0,
+        "en": "Did you enjoy working with your team?",
+        "fr": "As-tu aimé travailler avec ton équipe ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, we helped each other.",
+        "fr": "Oui, nous nous sommes entraidés."
+      },
+      {
+        "speaker": 0,
+        "en": "Can you help clear the table?",
+        "fr": "Peux-tu aider à débarrasser la table ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Of course. I will wash the dishes too.",
+        "fr": "Bien sûr. Je laverai aussi la vaisselle."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "I go to school by bus.",
+          "My bag is on the chair."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "The soup is very hot.",
+          "My shoes are black."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "I have a new bicycle.",
+          "The park is near our house."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "I would like to borrow a book.",
+          "It is raining outside."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "find-objects",
+    "theme": "Objects at Home",
+    "title": "Retrouver ses affaires",
+    "speakers": [
+      "Emma",
+      "Parent"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Where are my socks?",
+        "fr": "Où sont mes chaussettes ?"
+      },
+      {
+        "speaker": 1,
+        "en": "They are in the drawer.",
+        "fr": "Elles sont dans le tiroir."
+      },
+      {
+        "speaker": 0,
+        "en": "Where is my toothbrush?",
+        "fr": "Où est ma brosse à dents ?"
+      },
+      {
+        "speaker": 1,
+        "en": "It is next to the toothpaste.",
+        "fr": "Elle est à côté du dentifrice."
+      },
+      {
+        "speaker": 0,
+        "en": "Have you seen my keys?",
+        "fr": "As-tu vu mes clés ?"
+      },
+      {
+        "speaker": 1,
+        "en": "They are on the kitchen counter.",
+        "fr": "Elles sont sur le comptoir de la cuisine."
+      },
+      {
+        "speaker": 0,
+        "en": "Thank you for your help.",
+        "fr": "Merci pour ton aide."
+      },
+      {
+        "speaker": 1,
+        "en": "You are welcome. Have a good day!",
+        "fr": "De rien. Bonne journée !"
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "I like cold water.",
+          "The weather is nice."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "My sister likes music.",
+          "It is eight o'clock."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "I can play soccer.",
+          "The book is interesting."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "The museum opens at ten.",
+          "My room is very small."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "describe-image",
+    "theme": "Describing Pictures",
+    "title": "Décrire une image ensemble",
+    "speakers": [
+      "Enseignant",
+      "Élève"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "What can you see in this picture?",
+        "fr": "Que vois-tu sur cette image ?"
+      },
+      {
+        "speaker": 1,
+        "en": "I can see a family in a park.",
+        "fr": "Je vois une famille dans un parc."
+      },
+      {
+        "speaker": 0,
+        "en": "Where is the dog?",
+        "fr": "Où est le chien ?"
+      },
+      {
+        "speaker": 1,
+        "en": "It is sitting under a tree.",
+        "fr": "Il est assis sous un arbre."
+      },
+      {
+        "speaker": 0,
+        "en": "What are the children doing?",
+        "fr": "Que font les enfants ?"
+      },
+      {
+        "speaker": 1,
+        "en": "They are playing with a ball.",
+        "fr": "Ils jouent avec un ballon."
+      },
+      {
+        "speaker": 0,
+        "en": "What color is the sky?",
+        "fr": "De quelle couleur est le ciel ?"
+      },
+      {
+        "speaker": 1,
+        "en": "The sky is blue.",
+        "fr": "Le ciel est bleu."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "My birthday is in June.",
+          "I have a headache."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "I go to school at eight.",
+          "It costs five dollars."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "My brother is eleven years old.",
+          "The tree is very tall."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "It is Monday today.",
+          "The children have two pencils."
+        ]
+      }
+    ]
   }
 ]

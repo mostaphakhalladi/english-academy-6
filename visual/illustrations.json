@@ -3213,5 +3213,60 @@
     "src": "visual/custom/v27-address.svg",
     "source": "English Academy 6",
     "kind": "illustration"
+  },
+  "chair": {
+    "src": "visual/lexiarcade/chair.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "kettle": {
+    "src": "visual/lexiarcade/kettle.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "scissors": {
+    "src": "visual/lexiarcade/scissors.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "toothpaste": {
+    "src": "visual/lexiarcade/toothpaste.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "fountain": {
+    "src": "visual/custom/v30-fountain.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "bench": {
+    "src": "visual/custom/v30-bench.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "swing": {
+    "src": "visual/custom/v30-swing.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "slide": {
+    "src": "visual/custom/v30-slide.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "ducks": {
+    "src": "visual/custom/v30-ducks.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "hanger": {
+    "src": "visual/custom/v30-hanger.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "jam": {
+    "src": "visual/custom/v30-jam.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   }
 }

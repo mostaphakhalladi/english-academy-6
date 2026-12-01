@@ -982,5 +982,333 @@
         "evidence": 6
       }
     ]
+  },
+  {
+    "id": "park-afternoon",
+    "theme": "At the Park & Playground",
+    "title": "An afternoon at the park",
+    "sentences": [
+      {
+        "en": "Maya and Noah go to the park on Saturday.",
+        "fr": "Maya et Noah vont au parc samedi."
+      },
+      {
+        "en": "They bring a ball and a bottle of water.",
+        "fr": "Ils apportent un ballon et une bouteille d’eau."
+      },
+      {
+        "en": "First, they play near the fountain.",
+        "fr": "D’abord, ils jouent près de la fontaine."
+      },
+      {
+        "en": "Then they watch the ducks in the pond.",
+        "fr": "Puis ils observent les canards dans l’étang."
+      },
+      {
+        "en": "Noah sits on a bench in the shade.",
+        "fr": "Noah s’assoit sur un banc à l’ombre."
+      },
+      {
+        "en": "Maya likes going down the slide.",
+        "fr": "Maya aime descendre la glissade."
+      },
+      {
+        "en": "Before leaving, they put their garbage in the bin.",
+        "fr": "Avant de partir, ils mettent leurs déchets dans la poubelle."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "When do they go to the park?",
+        "correct": "On Saturday.",
+        "wrong": [
+          "On Monday.",
+          "On Friday."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "What do they bring?",
+        "correct": "A ball and water.",
+        "wrong": [
+          "A book and milk.",
+          "A pencil and paper."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "Where are the ducks?",
+        "correct": "In the pond.",
+        "wrong": [
+          "Under the table.",
+          "In the house."
+        ],
+        "evidence": 3
+      },
+      {
+        "prompt": "Who sits on the bench?",
+        "correct": "Noah.",
+        "wrong": [
+          "Maya.",
+          "Adam."
+        ],
+        "evidence": 4
+      },
+      {
+        "prompt": "What does Maya like to do?",
+        "correct": "Go down the slide.",
+        "wrong": [
+          "Read a book.",
+          "Play the piano."
+        ],
+        "evidence": 5
+      }
+    ]
+  },
+  {
+    "id": "family-meal",
+    "theme": "Meals & Table Talk",
+    "title": "Dinner together",
+    "sentences": [
+      {
+        "en": "Emma helps her father make dinner.",
+        "fr": "Emma aide son père à préparer le souper."
+      },
+      {
+        "en": "She washes the vegetables for the salad.",
+        "fr": "Elle lave les légumes pour la salade."
+      },
+      {
+        "en": "Her father makes soup and rice.",
+        "fr": "Son père prépare de la soupe et du riz."
+      },
+      {
+        "en": "Emma puts four plates on the table.",
+        "fr": "Emma met quatre assiettes sur la table."
+      },
+      {
+        "en": "At dinner, they talk about their day.",
+        "fr": "Au souper, ils parlent de leur journée."
+      },
+      {
+        "en": "Emma tells her family about her science project.",
+        "fr": "Emma parle de son projet de sciences à sa famille."
+      },
+      {
+        "en": "After dinner, she helps wash the dishes.",
+        "fr": "Après le souper, elle aide à laver la vaisselle."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Who helps make dinner?",
+        "correct": "Emma.",
+        "wrong": [
+          "Noah.",
+          "Maya."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "What does Emma wash?",
+        "correct": "Vegetables.",
+        "wrong": [
+          "Books.",
+          "Shoes."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "How many plates does she put on the table?",
+        "correct": "Four.",
+        "wrong": [
+          "Two.",
+          "Three."
+        ],
+        "evidence": 3
+      },
+      {
+        "prompt": "What does Emma tell her family about?",
+        "correct": "Her science project.",
+        "wrong": [
+          "Her new bike.",
+          "Her favourite movie."
+        ],
+        "evidence": 5
+      },
+      {
+        "prompt": "What does she help wash after dinner?",
+        "correct": "The dishes.",
+        "wrong": [
+          "The table.",
+          "The floor."
+        ],
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "tidy-room",
+    "theme": "Objects at Home",
+    "title": "Finding a place for everything",
+    "sentences": [
+      {
+        "en": "Adam wants to tidy his room before dinner.",
+        "fr": "Adam veut ranger sa chambre avant le souper."
+      },
+      {
+        "en": "He puts his socks in a drawer.",
+        "fr": "Il met ses chaussettes dans un tiroir."
+      },
+      {
+        "en": "He hangs his shirt on a hanger.",
+        "fr": "Il accroche sa chemise sur un cintre."
+      },
+      {
+        "en": "His books go back on the shelf.",
+        "fr": "Il remet ses livres sur l’étagère."
+      },
+      {
+        "en": "He puts his pillow on the bed.",
+        "fr": "Il met son oreiller sur le lit."
+      },
+      {
+        "en": "He finds his keys under the chair.",
+        "fr": "Il trouve ses clés sous la chaise."
+      },
+      {
+        "en": "Now he knows where everything is.",
+        "fr": "Il sait maintenant où se trouve chaque chose."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "When does Adam want to tidy his room?",
+        "correct": "Before dinner.",
+        "wrong": [
+          "After dinner.",
+          "After school tomorrow."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "Where does he put his socks?",
+        "correct": "In a drawer.",
+        "wrong": [
+          "On the bed.",
+          "Under the chair."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "What does he put on a hanger?",
+        "correct": "His shirt.",
+        "wrong": [
+          "His shoes.",
+          "His bag."
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": "Where does his pillow go?",
+        "correct": "On the bed.",
+        "wrong": [
+          "In the kitchen.",
+          "On the table."
+        ],
+        "evidence": 4
+      },
+      {
+        "prompt": "Where does he find his keys?",
+        "correct": "Under the chair.",
+        "wrong": [
+          "In the drawer.",
+          "Near the window."
+        ],
+        "evidence": 5
+      }
+    ]
+  },
+  {
+    "id": "picture-park",
+    "theme": "Describing Pictures",
+    "title": "A picture in class",
+    "sentences": [
+      {
+        "en": "The teacher shows the class a picture of a park.",
+        "fr": "L’enseignant montre à la classe une image d’un parc."
+      },
+      {
+        "en": "There is a large tree on the left.",
+        "fr": "Il y a un grand arbre à gauche."
+      },
+      {
+        "en": "A woman is reading a book under the tree.",
+        "fr": "Une femme lit un livre sous l’arbre."
+      },
+      {
+        "en": "Two children are playing with a ball on the right.",
+        "fr": "Deux enfants jouent avec un ballon à droite."
+      },
+      {
+        "en": "A dog is sitting in the foreground.",
+        "fr": "Un chien est assis au premier plan."
+      },
+      {
+        "en": "The sky is blue and the sun is bright.",
+        "fr": "Le ciel est bleu et le soleil est lumineux."
+      },
+      {
+        "en": "The children in the class describe the picture in English.",
+        "fr": "Les élèves de la classe décrivent l’image en anglais."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the picture about?",
+        "correct": "A park.",
+        "wrong": [
+          "A school.",
+          "An airport."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "Where is the large tree?",
+        "correct": "On the left.",
+        "wrong": [
+          "On the right.",
+          "In the middle."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "What is the woman doing?",
+        "correct": "Reading a book.",
+        "wrong": [
+          "Playing soccer.",
+          "Eating lunch."
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": "What is in the foreground?",
+        "correct": "A dog.",
+        "wrong": [
+          "A cat.",
+          "A bicycle."
+        ],
+        "evidence": 4
+      },
+      {
+        "prompt": "Which language do the students use?",
+        "correct": "English.",
+        "wrong": [
+          "French.",
+          "No language."
+        ],
+        "evidence": 6
+      }
+    ]
   }
 ]

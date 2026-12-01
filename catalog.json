@@ -13713,5 +13713,525 @@
         "section": "Expliquer et vérifier"
       }
     ]
+  },
+  {
+    "name": "At the Park & Playground — Au parc et au terrain de jeux",
+    "items": [
+      {
+        "en": "The park is a good place to play.",
+        "fr": "Le parc est un bon endroit pour jouer.",
+        "section": "Arriver au parc"
+      },
+      {
+        "en": "Let us meet near the fountain.",
+        "fr": "Retrouvons-nous près de la fontaine.",
+        "section": "Arriver au parc"
+      },
+      {
+        "en": "There are many trees along the path.",
+        "fr": "Il y a beaucoup d’arbres le long du sentier.",
+        "section": "Arriver au parc"
+      },
+      {
+        "en": "I brought a ball and a water bottle.",
+        "fr": "J’ai apporté un ballon et une bouteille d’eau.",
+        "section": "Arriver au parc"
+      },
+      {
+        "en": "We can sit on this bench.",
+        "fr": "Nous pouvons nous asseoir sur ce banc.",
+        "section": "Arriver au parc"
+      },
+      {
+        "en": "I like going down the slide.",
+        "fr": "J’aime descendre la glissade.",
+        "section": "Jouer ensemble"
+      },
+      {
+        "en": "Can you push me on the swing?",
+        "fr": "Peux-tu me pousser sur la balançoire ?",
+        "section": "Jouer ensemble"
+      },
+      {
+        "en": "Let us take turns on the slide.",
+        "fr": "Prenons chacun notre tour sur la glissade.",
+        "section": "Jouer ensemble"
+      },
+      {
+        "en": "Do you want to play hide-and-seek?",
+        "fr": "Veux-tu jouer à cache-cache ?",
+        "section": "Jouer ensemble"
+      },
+      {
+        "en": "We can throw the ball to each other.",
+        "fr": "Nous pouvons nous lancer le ballon.",
+        "section": "Jouer ensemble"
+      },
+      {
+        "en": "Look at the ducks in the pond.",
+        "fr": "Regarde les canards dans l’étang.",
+        "section": "Observer la nature"
+      },
+      {
+        "en": "A squirrel is climbing a tree.",
+        "fr": "Un écureuil grimpe dans un arbre.",
+        "section": "Observer la nature"
+      },
+      {
+        "en": "The grass is wet this morning.",
+        "fr": "L’herbe est mouillée ce matin.",
+        "section": "Observer la nature"
+      },
+      {
+        "en": "We can hear birds singing.",
+        "fr": "Nous entendons des oiseaux chanter.",
+        "section": "Observer la nature"
+      },
+      {
+        "en": "Please leave the flowers where they are.",
+        "fr": "Laisse les fleurs là où elles sont, s’il te plaît.",
+        "section": "Observer la nature"
+      },
+      {
+        "en": "Wait until the swing stops.",
+        "fr": "Attends que la balançoire s’arrête.",
+        "section": "Partager l’espace"
+      },
+      {
+        "en": "Be careful near the little children.",
+        "fr": "Fais attention près des petits enfants.",
+        "section": "Partager l’espace"
+      },
+      {
+        "en": "Let us make room for the others.",
+        "fr": "Faisons de la place aux autres.",
+        "section": "Partager l’espace"
+      },
+      {
+        "en": "Put your garbage in the bin.",
+        "fr": "Mets tes déchets dans la poubelle.",
+        "section": "Partager l’espace"
+      },
+      {
+        "en": "Stay on the path with me.",
+        "fr": "Reste sur le sentier avec moi.",
+        "section": "Partager l’espace"
+      },
+      {
+        "en": "I am thirsty after running.",
+        "fr": "J’ai soif après avoir couru.",
+        "section": "Terminer la sortie"
+      },
+      {
+        "en": "Let us rest in the shade.",
+        "fr": "Reposons-nous à l’ombre.",
+        "section": "Terminer la sortie"
+      },
+      {
+        "en": "We had fun at the playground.",
+        "fr": "Nous nous sommes amusés au terrain de jeux.",
+        "section": "Terminer la sortie"
+      },
+      {
+        "en": "Do we have everything in our bags?",
+        "fr": "Avons-nous tout dans nos sacs ?",
+        "section": "Terminer la sortie"
+      },
+      {
+        "en": "We will come back another day.",
+        "fr": "Nous reviendrons un autre jour.",
+        "section": "Terminer la sortie"
+      }
+    ]
+  },
+  {
+    "name": "Meals & Table Talk — Repas et conversations à table",
+    "items": [
+      {
+        "en": "Would you like some cereal?",
+        "fr": "Voudrais-tu des céréales ?",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "I prefer toast with jam.",
+        "fr": "Je préfère les rôties avec de la confiture.",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "Please pour a little milk into my glass.",
+        "fr": "Verse un peu de lait dans mon verre, s’il te plaît.",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "I usually eat fruit in the morning.",
+        "fr": "Je mange habituellement des fruits le matin.",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "We have enough time for breakfast.",
+        "fr": "Nous avons assez de temps pour déjeuner.",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "Can you help me wash the vegetables?",
+        "fr": "Peux-tu m’aider à laver les légumes ?",
+        "section": "Préparer le repas"
+      },
+      {
+        "en": "Put the salad in a large bowl.",
+        "fr": "Mets la salade dans un grand bol.",
+        "section": "Préparer le repas"
+      },
+      {
+        "en": "We need three plates and three forks.",
+        "fr": "Nous avons besoin de trois assiettes et de trois fourchettes.",
+        "section": "Préparer le repas"
+      },
+      {
+        "en": "The soup is ready to serve.",
+        "fr": "La soupe est prête à servir.",
+        "section": "Préparer le repas"
+      },
+      {
+        "en": "Let us call everyone to the table.",
+        "fr": "Appelons tout le monde à table.",
+        "section": "Préparer le repas"
+      },
+      {
+        "en": "Could you pass me the bread, please?",
+        "fr": "Pourrais-tu me passer le pain, s’il te plaît ?",
+        "section": "À table"
+      },
+      {
+        "en": "May I have some more rice?",
+        "fr": "Puis-je avoir un peu plus de riz ?",
+        "section": "À table"
+      },
+      {
+        "en": "This soup tastes very good.",
+        "fr": "Cette soupe a très bon goût.",
+        "section": "À table"
+      },
+      {
+        "en": "I would like a smaller portion.",
+        "fr": "J’aimerais une plus petite portion.",
+        "section": "À table"
+      },
+      {
+        "en": "No more for me, thank you.",
+        "fr": "Je n’en veux plus, merci.",
+        "section": "À table"
+      },
+      {
+        "en": "What did you do at school today?",
+        "fr": "Qu’as-tu fait à l’école aujourd’hui ?",
+        "section": "Parler de sa journée"
+      },
+      {
+        "en": "We learned about the planets.",
+        "fr": "Nous avons étudié les planètes.",
+        "section": "Parler de sa journée"
+      },
+      {
+        "en": "I played with my friends at lunch.",
+        "fr": "J’ai joué avec mes amis à l’heure du dîner.",
+        "section": "Parler de sa journée"
+      },
+      {
+        "en": "What was the best part of your day?",
+        "fr": "Quel a été le meilleur moment de ta journée ?",
+        "section": "Parler de sa journée"
+      },
+      {
+        "en": "I enjoyed working with my team.",
+        "fr": "J’ai aimé travailler avec mon équipe.",
+        "section": "Parler de sa journée"
+      },
+      {
+        "en": "Thank you for making dinner.",
+        "fr": "Merci d’avoir préparé le souper.",
+        "section": "Après le repas"
+      },
+      {
+        "en": "I can help clear the table.",
+        "fr": "Je peux aider à débarrasser la table.",
+        "section": "Après le repas"
+      },
+      {
+        "en": "Put the leftover food in the fridge.",
+        "fr": "Mets les restes de nourriture au réfrigérateur.",
+        "section": "Après le repas"
+      },
+      {
+        "en": "I will wash the dishes tonight.",
+        "fr": "Je laverai la vaisselle ce soir.",
+        "section": "Après le repas"
+      },
+      {
+        "en": "Let us save some cake for tomorrow.",
+        "fr": "Gardons un peu de gâteau pour demain.",
+        "section": "Après le repas"
+      }
+    ]
+  },
+  {
+    "name": "Objects at Home — Objets de la maison",
+    "items": [
+      {
+        "en": "The remote control is beside the television.",
+        "fr": "La télécommande est à côté de la télévision.",
+        "section": "Le salon"
+      },
+      {
+        "en": "Put the cushions on the sofa.",
+        "fr": "Mets les coussins sur le canapé.",
+        "section": "Le salon"
+      },
+      {
+        "en": "There is a lamp next to the chair.",
+        "fr": "Il y a une lampe à côté de la chaise.",
+        "section": "Le salon"
+      },
+      {
+        "en": "My book is under the coffee table.",
+        "fr": "Mon livre est sous la table basse.",
+        "section": "Le salon"
+      },
+      {
+        "en": "The curtains are open.",
+        "fr": "Les rideaux sont ouverts.",
+        "section": "Le salon"
+      },
+      {
+        "en": "My pillow is on the bed.",
+        "fr": "Mon oreiller est sur le lit.",
+        "section": "La chambre"
+      },
+      {
+        "en": "I keep my socks in a drawer.",
+        "fr": "Je garde mes chaussettes dans un tiroir.",
+        "section": "La chambre"
+      },
+      {
+        "en": "Hang your shirt on a hanger.",
+        "fr": "Accroche ta chemise sur un cintre.",
+        "section": "La chambre"
+      },
+      {
+        "en": "I put my shoes under the bed.",
+        "fr": "Je mets mes chaussures sous le lit.",
+        "section": "La chambre"
+      },
+      {
+        "en": "The blanket keeps me warm.",
+        "fr": "La couverture me tient chaud.",
+        "section": "La chambre"
+      },
+      {
+        "en": "The kettle is on the kitchen counter.",
+        "fr": "La bouilloire est sur le comptoir de la cuisine.",
+        "section": "La cuisine"
+      },
+      {
+        "en": "The cups are in the cupboard.",
+        "fr": "Les tasses sont dans l’armoire.",
+        "section": "La cuisine"
+      },
+      {
+        "en": "We use a pan to cook eggs.",
+        "fr": "Nous utilisons une poêle pour cuire les œufs.",
+        "section": "La cuisine"
+      },
+      {
+        "en": "The cutting board is near the sink.",
+        "fr": "La planche à découper est près de l’évier.",
+        "section": "La cuisine"
+      },
+      {
+        "en": "Please put the spoon in the drawer.",
+        "fr": "Mets la cuillère dans le tiroir, s’il te plaît.",
+        "section": "La cuisine"
+      },
+      {
+        "en": "Hang your towel on the hook.",
+        "fr": "Accroche ta serviette au crochet.",
+        "section": "La salle de bain"
+      },
+      {
+        "en": "The toothbrush is next to the toothpaste.",
+        "fr": "La brosse à dents est à côté du dentifrice.",
+        "section": "La salle de bain"
+      },
+      {
+        "en": "I can see myself in the mirror.",
+        "fr": "Je peux me voir dans le miroir.",
+        "section": "La salle de bain"
+      },
+      {
+        "en": "There is soap beside the sink.",
+        "fr": "Il y a du savon à côté du lavabo.",
+        "section": "La salle de bain"
+      },
+      {
+        "en": "The laundry basket is full.",
+        "fr": "Le panier à linge est plein.",
+        "section": "La salle de bain"
+      },
+      {
+        "en": "Where did you put the scissors?",
+        "fr": "Où as-tu mis les ciseaux ?",
+        "section": "Ranger"
+      },
+      {
+        "en": "I need a box for my toys.",
+        "fr": "J’ai besoin d’une boîte pour mes jouets.",
+        "section": "Ranger"
+      },
+      {
+        "en": "Keep the keys in the same place.",
+        "fr": "Garde les clés au même endroit.",
+        "section": "Ranger"
+      },
+      {
+        "en": "The clock is hanging on the wall.",
+        "fr": "L’horloge est accrochée au mur.",
+        "section": "Ranger"
+      },
+      {
+        "en": "Everything has a place in our home.",
+        "fr": "Chaque chose a sa place chez nous.",
+        "section": "Ranger"
+      }
+    ]
+  },
+  {
+    "name": "Describing Pictures — Décrire une image",
+    "items": [
+      {
+        "en": "In this picture, I can see a family.",
+        "fr": "Sur cette image, je vois une famille.",
+        "section": "Décrire ce que l’on voit"
+      },
+      {
+        "en": "There is a house in the background.",
+        "fr": "Il y a une maison à l’arrière-plan.",
+        "section": "Décrire ce que l’on voit"
+      },
+      {
+        "en": "A dog is sitting in the foreground.",
+        "fr": "Un chien est assis au premier plan.",
+        "section": "Décrire ce que l’on voit"
+      },
+      {
+        "en": "The girl is standing beside a tree.",
+        "fr": "La fille se tient debout à côté d’un arbre.",
+        "section": "Décrire ce que l’on voit"
+      },
+      {
+        "en": "Two people are walking along a path.",
+        "fr": "Deux personnes marchent le long d’un sentier.",
+        "section": "Décrire ce que l’on voit"
+      },
+      {
+        "en": "The ball is on the left side of the picture.",
+        "fr": "Le ballon est à gauche de l’image.",
+        "section": "Situer"
+      },
+      {
+        "en": "The bicycle is on the right.",
+        "fr": "Le vélo est à droite.",
+        "section": "Situer"
+      },
+      {
+        "en": "The sun is at the top of the picture.",
+        "fr": "Le soleil est en haut de l’image.",
+        "section": "Situer"
+      },
+      {
+        "en": "There are flowers at the bottom.",
+        "fr": "Il y a des fleurs en bas.",
+        "section": "Situer"
+      },
+      {
+        "en": "The cat is in the middle of the room.",
+        "fr": "Le chat est au milieu de la pièce.",
+        "section": "Situer"
+      },
+      {
+        "en": "The boy is holding a red umbrella.",
+        "fr": "Le garçon tient un parapluie rouge.",
+        "section": "Actions et détails"
+      },
+      {
+        "en": "A woman is reading a newspaper.",
+        "fr": "Une femme lit un journal.",
+        "section": "Actions et détails"
+      },
+      {
+        "en": "The children are building a sandcastle.",
+        "fr": "Les enfants construisent un château de sable.",
+        "section": "Actions et détails"
+      },
+      {
+        "en": "The sky is cloudy but bright.",
+        "fr": "Le ciel est nuageux mais lumineux.",
+        "section": "Actions et détails"
+      },
+      {
+        "en": "The man is carrying a heavy bag.",
+        "fr": "L’homme porte un sac lourd.",
+        "section": "Actions et détails"
+      },
+      {
+        "en": "Maybe the people are waiting for a bus.",
+        "fr": "Peut-être que les gens attendent un autobus.",
+        "section": "Faire des hypothèses"
+      },
+      {
+        "en": "It looks like a sunny afternoon.",
+        "fr": "On dirait un après-midi ensoleillé.",
+        "section": "Faire des hypothèses"
+      },
+      {
+        "en": "I think the children are enjoying their game.",
+        "fr": "Je pense que les enfants apprécient leur jeu.",
+        "section": "Faire des hypothèses"
+      },
+      {
+        "en": "The woman seems happy.",
+        "fr": "La femme semble heureuse.",
+        "section": "Faire des hypothèses"
+      },
+      {
+        "en": "I cannot tell what is inside the box.",
+        "fr": "Je ne peux pas dire ce qu’il y a dans la boîte.",
+        "section": "Faire des hypothèses"
+      },
+      {
+        "en": "Both pictures show a park.",
+        "fr": "Les deux images montrent un parc.",
+        "section": "Comparer deux images"
+      },
+      {
+        "en": "The first picture has more people.",
+        "fr": "La première image contient plus de personnes.",
+        "section": "Comparer deux images"
+      },
+      {
+        "en": "In the second picture, the dog is asleep.",
+        "fr": "Sur la deuxième image, le chien dort.",
+        "section": "Comparer deux images"
+      },
+      {
+        "en": "The trees are taller in the first picture.",
+        "fr": "Les arbres sont plus grands sur la première image.",
+        "section": "Comparer deux images"
+      },
+      {
+        "en": "Can you find another difference?",
+        "fr": "Peux-tu trouver une autre différence ?",
+        "section": "Comparer deux images"
+      }
+    ]
   }
 ]
