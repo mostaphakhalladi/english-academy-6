@@ -1,0 +1,324 @@
+a|Used before one thing that is not specific.|أداة نكرة تُستخدم قبل اسم مفرد غير محدد.
+an|Like a, before a vowel sound.|أداة نكرة قبل صوت متحرك.
+the|Used before a specific person or thing.|أداة التعريف، مثل «الـ».
+i|The person who is speaking.|أنا؛ الشخص الذي يتكلم.
+you|The person or people being spoken to.|أنتَ أو أنتِ أو أنتم.
+he|A male person being talked about.|ضمير يدل على شخص مذكر يُتحدث عنه؛ هو.
+she|A female person being talked about.|ضمير يدل على شخص مؤنث يُتحدث عنه؛ هي.
+it|A thing, animal, idea, or situation.|هو أو هي لغير العاقل؛ شيء أو حالة.
+we|The speaker and at least one other person.|ضمير يدل على المتكلم ومعه شخص أو أكثر؛ نحن.
+they|People or things being talked about.|هم أو هنّ أو أشياء.
+me|The speaker, when receiving an action.|إيّاي؛ ضمير المفعول للمتكلم.
+us|The speaker and others, receiving an action.|إيّانا؛ نحن في موقع المفعول.
+my|Belonging to me.|لي؛ خاصتي.
+your|Belonging to you.|لك؛ خاصتك.
+our|Belonging to us.|لنا؛ خاصتنا.
+their|Belonging to them.|لهم؛ خاصتهم.
+this|A thing or person near us.|هذا أو هذه.
+that|A thing or person farther away; also connects ideas.|ذلك أو تلك؛ وقد تربط الجمل.
+these|More than one thing near us.|هؤلاء أو هذه الأشياء.
+who|Asks about a person.|أداة استفهام تُستخدم للسؤال عن شخص.
+what|Asks about a thing or an action.|ماذا؟ أو ما؟
+where|Asks about a place.|أداة استفهام تُستخدم للسؤال عن المكان.
+when|Asks about a time.|أداة استفهام تُستخدم للسؤال عن الوقت.
+why|Asks for a reason.|لماذا؟
+how|Asks about the way something happens.|أداة استفهام تُستخدم للسؤال عن الطريقة أو الحال.
+which|Asks someone to choose.|أداة استفهام تُستخدم للاختيار بين عدة أشياء.
+can|To be able to do something; also asks permission.|يستطيع؛ ويُستعمل أيضًا لطلب الإذن.
+could|Past ability, possibility, or a polite request.|استطاع؛ أو يمكن؛ أو طلب مهذب.
+should|Used to give advice or say what is right.|ينبغي؛ يُستعمل للنصيحة.
+must|Something is necessary or required.|يجب؛ لا بدّ من.
+will|Used to talk about the future.|سوف؛ للمستقبل.
+would|Used for polite requests or imagined situations.|يُستعمل للطلب المهذب أو الاحتمال.
+is|A form of be used with one person or thing.|صيغة من فعل الكينونة مع المفرد.
+are|A form of be used with you, we, and they.|صيغة من فعل الكينونة مع أنت ونحن وهم.
+am|A form of be used with I.|صيغة من فعل الكينونة مع أنا.
+be|To exist or have a state or quality.|يكون؛ يدل على وجود أو حالة.
+was|Past form of be with I, he, she, or it.|كان؛ صيغة الماضي مع المفرد.
+have|To own or possess something; also a helping verb.|يملك أو لديه؛ ويأتي فعلًا مساعدًا.
+has|Have with he, she, or it.|لديه أو لديها؛ صيغة المفرد.
+had|Past form of have.|كان لديه؛ ماضي have.
+do|To perform an action; also helps make questions.|يفعل؛ ويُستعمل لصياغة الأسئلة.
+does|Do with he, she, or it.|يفعل؛ صيغة المفرد.
+did|Past form of do.|فعل؛ صيغة الماضي.
+go|To move from one place to another.|ينتقل من مكان إلى مكان آخر؛ يذهب.
+come|To move toward a person or place.|يتحرك في اتجاه شخص أو مكان؛ يأتي.
+get|To receive, obtain, or become something.|يحصل على؛ يصبح.
+give|To let someone have something.|يجعل شخصًا آخر يحصل على شيء؛ يعطي.
+take|To pick up, carry, or accept something.|يمسك شيئًا أو يحمله أو يقبله؛ يأخذ.
+make|To create something or cause it to happen.|يصنع؛ يجعل.
+put|To place something somewhere.|يجعل شيئًا في مكان معين؛ يضع.
+want|To wish to have or do something.|يرغب في الحصول على شيء أو القيام بعمل.
+need|To require something.|يحتاج.
+know|To have information or understanding.|يعرف؛ يعلم.
+think|To use your mind to form an idea.|يفكر؛ يعتقد.
+like|To enjoy something; also means similar to.|يحب؛ وقد تعني مثل.
+love|To care deeply about someone or enjoy something very much.|يحب كثيرًا.
+and|Joins two words or ideas.|و؛ حرف عطف.
+or|Shows a choice between things.|حرف عطف يدل على الاختيار بين احتمالين أو أكثر.
+but|Introduces a different or opposite idea.|حرف عطف يدل على الاستدراك أو التعارض؛ لكن.
+because|Gives the reason for something.|أداة تُستخدم لتوضيح سبب حدث أو فعل.
+if|Introduces a condition.|إذا؛ لو.
+so|Shows a result; can also mean very.|لذلك؛ وقد تعني جدًا.
+not|Makes a word or sentence negative.|لا؛ ليس.
+yes|An answer showing agreement.|جواب يدل على الموافقة أو التأكيد؛ نعم.
+no|An answer showing refusal or disagreement.|جواب يدل على الرفض أو النفي؛ لا.
+please|Makes a request polite.|من فضلك.
+thank|To show someone you are grateful.|يعبّر لشخص عن الامتنان؛ يشكر.
+thanks|A short way to express gratitude.|شكرًا.
+hello|A greeting when meeting someone.|مرحبًا.
+hi|An informal greeting.|أهلًا.
+goodbye|A greeting when leaving someone.|وداعًا؛ إلى اللقاء.
+good|Nice, useful, or of high quality.|جيد؛ حسن.
+bad|Not good or of poor quality.|سيئ.
+right|Correct; also the direction opposite left.|صحيح؛ أو يمين.
+wrong|Not correct.|خطأ؛ غير صحيح.
+left|The direction opposite right.|الجهة المقابلة لليمين؛ وقد تكون صيغة ماضية لفعل المغادرة.
+up|Toward a higher place.|إلى الأعلى.
+down|Toward a lower place.|إلى الأسفل.
+in|Inside a place or thing.|في؛ داخل.
+on|On the surface of something.|حرف يدل غالبًا على وجود شيء فوق سطح شيء آخر.
+at|Shows a place or time.|عند؛ في وقت أو مكان.
+to|Shows direction or introduces a verb.|إلى؛ وتأتي قبل الفعل.
+from|Shows where something begins or comes.|حرف يدل على الأصل أو نقطة الانطلاق؛ من.
+with|Together with someone or something.|حرف يدل على المصاحبة أو استخدام وسيلة؛ مع.
+without|Not having or using something.|يدل على غياب شيء أو عدم استعماله؛ بدون.
+for|Shows purpose, recipient, or length of time.|لـ؛ من أجل؛ لمدة.
+of|Connects a thing to what it belongs to.|من؛ أو للإضافة والملكية.
+about|On the subject of something; approximately.|عن؛ حوالي.
+before|Earlier than something else.|يدل على أن حدثًا يقع في وقت أسبق من حدث آخر.
+after|Later than something else.|يدل على أن حدثًا يقع في وقت لاحق لحدث آخر.
+school|A place where students learn.|مدرسة؛ مكان يتعلم فيه الطلاب.
+class|A group of students or a lesson.|صف؛ أو حصة دراسية.
+classroom|A room where students have lessons.|غرفة الصف؛ قاعة الدرس.
+teacher|A person who helps students learn.|معلّم أو معلّمة.
+students|People who are learning at school.|طلاب؛ تلاميذ.
+classmate|A student in the same class.|زميل في الصف.
+desk|A table used for studying or working.|طاولة الدراسة؛ مكتب.
+desks|More than one desk.|مكاتب؛ طاولات الدراسة.
+chairs|Seats for one person.|كراسٍ.
+board|A large surface used to write in class.|سبورة؛ سطح للكتابة في الصف.
+pencil|A tool with graphite used to write or draw.|قلم رصاص للكتابة أو الرسم.
+pencils|More than one pencil.|أقلام رصاص.
+pen|A tool used to write with ink.|قلم حبر.
+eraser|An object used to remove pencil marks.|ممحاة تمحو آثار قلم الرصاص.
+sharpener|A tool that makes a pencil point sharp.|مبراة الأقلام.
+ruler|A straight tool used to measure or draw lines.|مسطرة للقياس ورسم الخطوط.
+book|Pages bound together for reading.|مجموعة صفحات مجمّعة يمكن قراءتها؛ كتاب.
+books|More than one book.|عدة كتب تتكون من صفحات مجمّعة للقراءة.
+notebook|A book of blank or lined pages for writing.|دفتر للكتابة.
+textbook|A book used to learn a school subject.|كتاب مدرسي.
+dictionary|A book or tool that explains words.|قاموس؛ يشرح معاني الكلمات.
+paper|Thin material for writing or drawing.|مادة رقيقة تُستخدم للكتابة والرسم والطباعة؛ ورق.
+sheet|One flat piece of paper.|ورقة واحدة.
+worksheet|A page with exercises to complete.|ورقة تمارين.
+worksheets|Pages with exercises to complete.|أوراق تمارين.
+backpack|A bag carried on your back.|حقيبة ظهر.
+bag|A container for carrying things.|حقيبة.
+door|A movable barrier used to enter or leave a room.|لوح متحرك يفتح أو يغلق مدخلًا؛ باب.
+window|An opening with glass that lets in light.|نافذة.
+bell|An object that rings to signal something.|أداة تصدر صوت رنين للإشارة إلى حدث؛ جرس.
+computer|An electronic device that processes information.|حاسوب.
+screen|A surface that displays information or images.|سطح يعرض الصور أو المعلومات؛ شاشة.
+phone|A device for calling or sending messages.|جهاز يُستخدم للاتصال بالآخرين وإرسال الرسائل.
+battery|A device that provides electrical energy.|بطارية.
+charger|A device used to recharge a battery.|جهاز يعيد شحن البطارية بالطاقة الكهربائية؛ شاحن.
+keys|Objects used to open locks; also keyboard buttons.|مفاتيح؛ وقد تعني أزرار لوحة المفاتيح.
+password|A secret word or code used to enter an account.|كلمة مرور.
+light|Something that makes it possible to see; also not heavy.|ضوء؛ وقد تعني خفيف.
+lights|Sources of light.|أضواء؛ مصابيح.
+hour|A period of sixty minutes.|ساعة؛ ستون دقيقة.
+time|When something happens or how long it lasts.|وقت؛ زمن؛ مرة.
+minute|A period of sixty seconds.|دقيقة؛ ستون ثانية.
+minutes|More than one minute.|دقائق.
+bus|A large vehicle that carries passengers.|حافلة.
+bike|A vehicle with two wheels moved by pedals.|دراجة هوائية.
+house|A building where people live.|بناء مخصص لسكن الأشخاص؛ منزل.
+home|The place where you live or feel you belong.|بيت؛ موطن.
+bed|Furniture used for sleeping.|قطعة أثاث مخصصة للنوم أو الاستلقاء؛ سرير.
+coat|An outer piece of clothing that keeps you warm.|لباس يُرتدى فوق الملابس للحماية من البرد؛ معطف.
+shoes|Things worn on your feet.|أحذية.
+apple|A round fruit with firm flesh.|تفاحة.
+bread|Food made from flour and baked.|غذاء مصنوع أساسًا من الدقيق ويُخبز؛ خبز.
+pizza|A flat baked food with toppings.|بيتزا.
+sandwich|Food placed between pieces of bread.|شطيرة.
+water|A clear liquid needed by living things.|ماء؛ سائل ضروري للحياة.
+drink|To take liquid into your mouth; also a beverage.|يشرب؛ مشروب.
+food|Things that people or animals eat.|مواد يأكلها الإنسان أو الحيوان للحصول على الغذاء.
+breakfast|The first meal of the day.|وجبة الإفطار.
+lunch|The meal in the middle of the day.|وجبة الغداء.
+dinner|Usually the main evening meal.|وجبة العشاء.
+snack|A small amount of food between meals.|وجبة خفيفة.
+salt|A white mineral used to add flavour to food.|مادة معدنية تُستخدم لإضافة نكهة إلى الطعام؛ ملح.
+family|People related to each other.|عائلة؛ أسرة.
+mother|A female parent.|إحدى الوالدين؛ الأم.
+father|A male parent.|أحد الوالدين؛ الأب.
+brother|A male sibling.|صبي أو رجل يشترك مع شخص آخر في أحد الوالدين؛ أخ.
+sister|A female sibling.|فتاة أو امرأة تشترك مع شخص آخر في أحد الوالدين؛ أخت.
+parents|A child's mother, father, or other parents.|الوالدان أو أولياء الأمر.
+friend|Someone you like and trust.|صديق؛ صديقة.
+friends|People you like and trust.|أصدقاء.
+hand|The body part at the end of the arm.|جزء الجسم الموجود في نهاية الذراع ويُستخدم للإمساك بالأشياء.
+hands|The body parts at the ends of the arms.|يدان؛ أيدٍ.
+arm|The body part from the shoulder to the hand.|عضو يصل الكتف باليد؛ ذراع.
+eyes|Body parts that allow us to see.|أعضاء في الجسم تُستخدم للرؤية؛ عيون.
+teeth|Hard structures in the mouth used to bite and chew.|أسنان.
+heart|The organ that pumps blood; also a symbol of love.|قلب؛ عضو يضخ الدم ورمز للحب.
+nurse|A health professional who provides care.|ممرض أو ممرضة.
+happy|Feeling pleased or joyful.|سعيد؛ فرحان.
+sad|Feeling unhappy.|يشعر بالحزن وعدم السعادة؛ حزين.
+angry|Feeling strong displeasure.|يشعر بالغضب بسبب أمر مزعج؛ غاضب.
+scared|Feeling afraid.|يشعر بالخوف من شيء ما؛ خائف.
+tired|Needing rest.|يشعر بالحاجة إلى الراحة؛ متعب.
+bored|Feeling uninterested in an activity.|يشعر بالملل.
+worried|Feeling concerned about something.|يشعر بالقلق بشأن أمر ما؛ قلق.
+excited|Feeling very happy and eager.|متحمس.
+confused|Not sure what something means or what to do.|مرتبك؛ غير متأكد.
+sick|Not feeling well; ill.|يعاني من مرض أو لا يشعر بأنه بخير؛ مريض.
+hot|Having a high temperature; sometimes spicy.|حار؛ ساخن.
+cold|Having a low temperature.|درجة حرارته منخفضة؛ بارد.
+sun|The star that gives Earth light and warmth.|الشمس.
+sunny|With lots of sunshine.|حالة جوية تسطع فيها الشمس؛ مشمس.
+cloudy|With many clouds in the sky.|حالة جوية تكثر فيها الغيوم في السماء؛ غائم.
+raining|Water is falling from clouds.|تمطر؛ نزول المطر.
+snowing|Snow is falling from the sky.|تتساقط الثلوج.
+windy|With a lot of moving air.|عاصف؛ كثير الرياح.
+ice|Water that has frozen and become solid.|الماء في حالته الصلبة نتيجة التجمد؛ جليد.
+earth|Our planet; also soil or ground.|الأرض؛ وقد تعني التربة.
+plants|Living things that usually grow using light.|نباتات.
+animal|A living creature that is not a plant.|حيوان.
+animals|Living creatures that are not plants.|حيوانات.
+river|A natural flow of water across land.|مجرى طبيعي للماء يجري على اليابسة؛ نهر.
+landscape|The visible natural features of an area.|منظر طبيعي؛ تضاريس.
+city|A large town where many people live.|مدينة.
+map|A drawing showing where places are.|خريطة.
+canada|A country in North America.|كندا؛ دولة في أمريكا الشمالية.
+ball|A round object used in games or sports.|جسم مستدير يُستخدم في الألعاب والرياضة؛ كرة.
+soccer|A team sport where players kick a ball into a goal.|كرة القدم.
+football|A ball sport; in North America, usually American or Canadian football.|كرة القدم الأمريكية أو الكندية؛ وقد تعني كرة القدم حسب البلد.
+game|An activity with rules played for fun.|نشاط يُمارَس للمتعة وغالبًا له قواعد؛ لعبة.
+games|Activities with rules played for fun.|ألعاب.
+music|Sounds arranged in an enjoyable or expressive way.|موسيقى.
+song|A piece of music with words to sing.|أغنية.
+instrument|An object used to make music or measure something.|آلة موسيقية؛ أو أداة قياس.
+art|Creative work such as drawing or painting.|نشاط إبداعي للتعبير عن الأفكار والمشاعر؛ فن.
+color|The appearance of something such as red or blue.|صفة بصرية للشيء، مثل الأحمر أو الأزرق؛ لون.
+blue|The colour of a clear daytime sky.|لون يشبه لون السماء الصافية؛ أزرق.
+yellow|The colour often associated with the Sun.|لون يرتبط غالبًا بالشمس في الرسومات؛ أصفر.
+green|The colour of many leaves and plants.|لون كثير من أوراق النباتات؛ أخضر.
+square|A flat shape with four equal sides and four right angles.|مربع؛ له أربعة أضلاع متساوية وزوايا قائمة.
+rectangle|A flat shape with four right angles.|مستطيل؛ له أربع زوايا قائمة.
+graph|A picture that shows information or data.|رسم بياني.
+numbers|Symbols or words used to count or measure.|أعداد.
+calculate|To find a number using mathematics.|يُجري عمليات حسابية للوصول إلى نتيجة؛ يحسب.
+math|The study of numbers, shapes, patterns, and quantities.|رياضيات.
+fraction|A number showing part of a whole or group.|كسر؛ جزء من كل.
+fractions|Numbers representing parts of wholes.|أعداد تمثل أجزاء من كل أو مجموعة؛ كسور.
+experiment|A test used to discover or check an idea.|تجربة علمية.
+science|The study of the natural world through observation and experiments.|علوم؛ دراسة العالم الطبيعي.
+solar|Related to the Sun.|شمسي؛ متعلق بالشمس.
+sunlight|Light coming from the Sun.|ضوء الشمس.
+system|A group of connected parts that work together.|نظام؛ مجموعة أجزاء مترابطة.
+movie|A story shown using moving images.|قصة أو عمل فني يُعرض بواسطة صور متحركة؛ فيلم.
+video|Moving images, often with sound.|فيديو؛ تسجيل مرئي.
+tv|Short for television.|تلفاز.
+recording|Sound or video that has been saved.|تسجيل صوتي أو مرئي.
+speaker|A person speaking, or a device that plays sound.|متحدث؛ أو مكبر صوت.
+volume|How loud a sound is; also the space something occupies.|مستوى الصوت؛ أو حجم.
+headache|Pain in your head.|صداع؛ ألم في الرأس.
+office|A room where people work or handle administration.|مكتب؛ إدارة.
+store|A place where things are sold; also to keep things.|متجر؛ ويعني أيضًا يخزن.
+park|An outdoor area for relaxation or play.|حديقة عامة.
+street|A road in a town or city.|طريق داخل مدينة أو قرية؛ شارع.
+birthday|The anniversary of the day you were born.|عيد ميلاد.
+letter|A written message or a symbol of the alphabet.|حرف؛ أو رسالة.
+message|Information sent from one person to another.|رسالة.
+internet|A worldwide network connecting computers.|الإنترنت.
+file|A stored document or collection of information.|مجموعة بيانات محفوظة على الحاسوب؛ ملف.
+document|Written or digital information saved as a record.|وثيقة؛ مستند.
+search|To look for something.|يحاول العثور على شيء أو معلومة؛ يبحث.
+image|A visual representation of something.|تمثيل بصري لشيء أو شخص أو فكرة؛ صورة.
+picture|A drawing or photograph.|صورة أو رسم.
+pictures|Drawings or photographs.|رسوم أو صور فوتوغرافية تمثل أشخاصًا أو أشياء.
+drawing|A picture made using lines or marks.|صورة تُنشأ برسم خطوط وأشكال؛ رسم.
+glue|A substance used to stick things together.|غراء؛ يلصق.
+cut|To separate something using a sharp tool.|يقطع؛ يقص.
+muscles|Body tissues that help us move.|عضلات.
+balance|The ability to stay steady without falling.|توازن.
+team|A group working or playing together.|مجموعة أشخاص يعملون أو يلعبون معًا؛ فريق.
+question|Something you ask to get information.|طلب يُوجَّه إلى شخص للحصول على معلومة؛ سؤال.
+answer|A reply to a question; also to reply.|إجابة؛ يجيب.
+correct|Right or without mistakes; also to fix a mistake.|صحيح؛ أو يصحح.
+idea|A thought, suggestion, or plan.|فكرة أو اقتراح يخطر في الذهن.
+listen|To pay attention to a sound.|يستمع.
+hear|To notice sound with your ears.|يدرك الأصوات بواسطة الأذن؛ يسمع.
+speak|To use your voice to say words.|يتكلم.
+write|To make words using a pen, pencil, or keyboard.|يكتب؛ يرسم الحروف والكلمات بالقلم أو لوحة المفاتيح.
+read|To look at written words and understand them.|يتعرف على الكلمات المكتوبة ويفهم معناها؛ يقرأ.
+run|To move quickly on your feet; also to operate.|يركض؛ أو يشغّل.
+running|Moving quickly on your feet.|الركض؛ يجري.
+swim|To move through water using your body.|يتحرك في الماء باستعمال حركات الجسم؛ يسبح.
+jump|To push yourself into the air.|يدفع نفسه إلى أعلى بعيدًا عن الأرض؛ يقفز.
+eat|To put food in your mouth and swallow it.|يتناول الطعام ويمضغه ويبلعه؛ يأكل.
+wait|To stay until something happens.|ينتظر.
+stop|To end an action or movement.|يتوقف؛ يوقف.
+open|To make a space accessible; not closed.|يفتح؛ مفتوح.
+close|To shut something; also near.|يغلق؛ وقد تعني قريب.
+help|To make something easier for someone.|يساعد؛ مساعدة.
+check|To look at something to make sure it is right.|يتحقق؛ يراجع.
+repeat|To say or do something again.|يقول أو يفعل شيئًا مرة أخرى؛ يكرر.
+remember|To bring information back to your mind.|يتذكر.
+study|To spend time learning about something.|يدرس؛ دراسة.
+learn|To gain knowledge or a skill.|يتعلم.
+work|To do a task; also a job or activity.|يعمل؛ عمل.
+test|An activity that checks knowledge or ability.|اختبار؛ امتحان.
+homework|Schoolwork done outside class.|واجب منزلي.
+progress|Improvement or movement toward a goal.|تقدم؛ تحسن.
+weather|The conditions outdoors, such as rain or sunshine.|حالة الجو في مكان وزمان معينين؛ طقس.
+chronological|Arranged in the order events happened.|زمني؛ مرتب حسب تسلسل الأحداث.
+pronunciation|The way a word or sound is spoken.|نطق؛ طريقة لفظ الكلمة.
+vocabulary|The words a person knows or uses.|مفردات؛ حصيلة الكلمات.
+hint|A small clue that helps you find an answer.|تلميح؛ دليل صغير يساعد على الإجابة.
+carefully|With attention to avoid mistakes.|بعناية؛ بانتباه.
+mistake|Something done incorrectly.|عمل أو إجابة غير صحيحة؛ خطأ.
+improve|To become better or make something better.|يحسن؛ يتحسن.
+adjective|A word that describes a noun.|صفة؛ كلمة تصف الاسم.
+pronoun|A word used instead of a noun.|ضمير؛ كلمة تحل محل الاسم.
+verb|A word showing an action or a state.|فعل؛ كلمة تدل على عمل أو حالة.
+sentence|A group of words expressing a complete idea.|مجموعة كلمات تعبّر عن فكرة تامة؛ جملة.
+paragraph|A group of sentences about one main idea.|جزء من نص يتألف من جمل ترتبط بفكرة رئيسية؛ فقرة.
+grammar|The rules for putting words together correctly.|قواعد اللغة.
+synonym|A word with a similar meaning to another word.|مرادف؛ كلمة ذات معنى قريب.
+antonym|A word with the opposite meaning to another word.|ضدّ؛ كلمة ذات معنى معاكس.
+multiply|To find the total of equal groups.|يضرب؛ يحسب مجموع مجموعات متساوية.
+subtract|To take one number away from another.|ينقص عددًا من عدد آخر باستعمال عملية الطرح.
+divide|To split into equal parts or groups.|يُجزّئ كمية إلى أجزاء أو مجموعات؛ يقسم.
+area|The amount of space inside a flat shape.|مساحة؛ مقدار السطح داخل شكل.
+measure|To find the size, length, or amount of something.|يحدد مقدار شيء أو طوله باستعمال وحدة قياس؛ يقيس.
+length|How long something is from end to end.|المسافة بين طرفي شيء؛ طول.
+observe|To look closely and notice details.|يلاحظ؛ يراقب.
+predict|To say what you think will happen.|يتوقع.
+survive|To continue to live.|ينجو؛ يبقى على قيد الحياة.
+reliable|Something or someone you can trust.|موثوق؛ يمكن الاعتماد عليه.
+i'm|Short for I am.|اختصار I am؛ أنا.
+i'll|Short for I will.|اختصار I will؛ سأفعل.
+i've|Short for I have.|اختصار I have؛ لديّ أو قد فعلت.
+i'd|Short for I would or I had, depending on context.|اختصار I would أو I had حسب السياق.
+you're|Short for you are.|اختصار you are؛ أنت.
+you've|Short for you have.|اختصار you have؛ لديك أو قد فعلت.
+can't|Short for cannot: not able to.|لا يستطيع؛ اختصار cannot.
+don't|Short for do not.|اختصار do not؛ لا تفعل.
+doesn't|Short for does not.|اختصار does not؛ لا يفعل.
+didn't|Short for did not.|اختصار did not؛ لم يفعل.
+isn't|Short for is not.|اختصار is not؛ ليس.
+it's|Short for it is or it has.|اختصار it is أو it has.
+we're|Short for we are.|اختصار we are؛ نحن.
+we'll|Short for we will.|اختصار we will؛ سوف نفعل.
+they're|Short for they are.|اختصار they are؛ هم.
+let's|Short for let us, used to suggest doing something together.|هيا بنا؛ اقتراح القيام بشيء معًا.
+won't|Short for will not.|اختصار will not؛ لن يفعل.
+haven't|Short for have not.|اختصار have not؛ لم يفعل أو ليس لديه.
+that's|Short for that is or that has.|اختصار that is أو that has.
+what's|Short for what is or what has.|اختصار what is أو what has؛ ما؟
+who's|Short for who is or who has.|اختصار who is أو who has؛ من؟
+how's|Short for how is or how has.|اختصار how is أو how has؛ كيف؟

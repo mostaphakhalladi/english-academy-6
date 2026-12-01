@@ -1,0 +1,323 @@
+a|Article indéfini utilisé devant un nom singulier non précisé.
+an|Article indéfini utilisé devant un son de voyelle.
+the|Article défini désignant une personne ou une chose précise.
+i|Pronom qui désigne la personne qui parle.
+you|Pronom qui désigne la personne ou les personnes à qui l’on parle.
+he|Pronom qui désigne une personne masculine.
+she|Pronom qui désigne une personne féminine.
+it|Pronom désignant une chose, un animal ou une situation.
+we|Pronom désignant la personne qui parle et une ou plusieurs autres personnes.
+they|Pronom désignant plusieurs personnes ou choses ; peut aussi désigner une personne au singulier.
+me|Pronom désignant la personne qui parle lorsqu’elle reçoit une action.
+us|Pronom complément désignant la personne qui parle et d’autres personnes.
+my|Déterminant qui indique que quelque chose appartient à la personne qui parle.
+your|Déterminant qui indique que quelque chose appartient à la personne à qui l’on parle.
+our|Déterminant qui indique une appartenance à nous.
+their|Déterminant qui indique une appartenance à d’autres personnes ou choses.
+this|Désigne une personne ou une chose proche.
+that|Désigne une personne ou une chose plus éloignée ; peut aussi relier des propositions.
+these|Désigne plusieurs personnes ou choses proches.
+who|Mot interrogatif employé pour demander l’identité d’une personne.
+what|Mot interrogatif employé pour demander une information sur une chose ou une action.
+where|Mot interrogatif employé pour demander un lieu.
+when|Mot interrogatif employé pour demander un moment.
+why|Mot interrogatif employé pour demander une raison.
+how|Mot interrogatif employé pour demander une manière ou une façon.
+which|Mot interrogatif qui sert à demander un choix.
+can|Indique la capacité ou la possibilité de faire quelque chose ; sert aussi à demander une permission.
+could|Indique une possibilité, une capacité passée ou une demande polie.
+should|Indique un conseil ou ce qu’il serait préférable de faire.
+must|Indique une nécessité ou une obligation.
+will|Auxiliaire souvent utilisé pour parler d’une action future.
+would|Auxiliaire employé pour le conditionnel ou une demande polie.
+is|Forme du verbe être utilisée au présent avec une personne ou une chose singulière.
+are|Forme du verbe être utilisée au présent avec you, we et they.
+am|Forme du verbe être employée avec I.
+be|Verbe qui exprime l’existence, l’identité ou un état.
+was|Forme passée de be avec I, he, she ou it.
+have|Exprime la possession ; sert aussi d’auxiliaire.
+has|Forme de have au présent avec he, she ou it.
+had|Forme passée de have.
+do|Exprime l’action de faire ; sert aussi à construire des questions et des négations.
+does|Forme de do au présent avec he, she ou it.
+did|Forme passée de do ; auxiliaire des questions et négations au passé.
+go|Se déplacer vers un autre endroit.
+come|Se déplacer vers un endroit ou une personne.
+get|Obtenir quelque chose, recevoir ou devenir.
+give|Faire en sorte qu’une autre personne reçoive quelque chose.
+take|Saisir, emporter ou accepter quelque chose.
+make|Fabriquer, créer ou provoquer quelque chose.
+put|Placer quelque chose à un endroit.
+want|Avoir envie de quelque chose ou souhaiter faire une action.
+need|Avoir besoin de quelque chose de nécessaire.
+know|Posséder une information ou comprendre quelque chose.
+think|Utiliser son esprit pour réfléchir ou former une opinion.
+like|Apprécier quelque chose ; peut aussi exprimer une ressemblance.
+love|Éprouver une forte affection ou beaucoup apprécier quelque chose.
+and|Mot qui relie deux idées ou éléments.
+or|Mot qui présente un choix entre plusieurs possibilités.
+but|Mot qui introduit une opposition ou une différence.
+because|Mot qui introduit la raison d’une action ou d’un événement.
+if|Mot qui introduit une condition.
+so|Mot qui introduit une conséquence ; peut aussi renforcer un adjectif.
+not|Mot servant à rendre une phrase ou une expression négative.
+yes|Réponse qui exprime un accord ou une affirmation.
+no|Réponse qui exprime un refus ou une négation.
+please|Expression qui rend une demande plus polie.
+thank|Exprimer sa reconnaissance à quelqu’un.
+thanks|Expression courte utilisée pour remercier.
+hello|Expression de salutation lorsqu’on rencontre quelqu’un.
+hi|Salutation familière, utilisée notamment entre amis.
+goodbye|Expression utilisée au moment de quitter quelqu’un.
+good|Qui est agréable, utile ou de qualité satisfaisante.
+right|Qui est correct ; désigne aussi la direction opposée à la gauche.
+wrong|Qui contient une erreur ou n’est pas correct.
+left|Direction opposée à la droite ; peut aussi être une forme de leave.
+up|Indique un mouvement ou une direction vers le haut.
+down|Indique un mouvement ou une direction vers le bas.
+in|Indique qu’une chose se trouve à l’intérieur d’un lieu ou d’un objet.
+on|Indique notamment qu’une chose se trouve sur une surface.
+at|Sert à préciser un endroit ou un moment.
+to|Indique une direction ou introduit un verbe à l’infinitif.
+from|Indique une origine, un point de départ.
+with|Indique un accompagnement ou un moyen.
+without|Indique l’absence de quelque chose.
+for|Indique notamment un but, un bénéficiaire ou une durée.
+of|Relie un élément à ce dont il fait partie ou à ce auquel il appartient.
+about|Indique le sujet d’une discussion ou une quantité approximative.
+before|Indique qu’un événement arrive plus tôt qu’un autre.
+after|Indique qu’un événement arrive plus tard qu’un autre.
+school|Établissement où les élèves apprennent et suivent des cours.
+class|Groupe d’élèves ou période d’enseignement.
+classroom|Salle où l’enseignant donne ses cours aux élèves.
+teacher|Personne dont le métier est d’aider les élèves à apprendre.
+students|Personnes qui étudient ou suivent des cours.
+classmate|Élève qui fréquente la même classe.
+desk|Table utilisée pour travailler, écrire ou étudier.
+desks|Plusieurs tables utilisées pour travailler ou étudier.
+chairs|Meubles servant à s’asseoir, généralement munis d’un dossier.
+board|Surface sur laquelle on écrit pour expliquer une leçon.
+pencil|Instrument muni d’une mine de graphite pour écrire ou dessiner.
+pencils|Plusieurs instruments utilisés pour écrire ou dessiner avec une mine.
+pen|Instrument qui permet d’écrire avec de l’encre.
+eraser|Objet qui efface les traces de crayon.
+sharpener|Petit outil qui sert à tailler la pointe d’un crayon.
+ruler|Instrument droit gradué utilisé pour mesurer ou tracer des lignes.
+book|Ensemble de pages assemblées que l’on peut lire.
+books|Plusieurs ouvrages composés de pages assemblées.
+notebook|Cahier de pages souvent lignées où l’on écrit.
+textbook|Livre utilisé pour apprendre une matière à l’école.
+dictionary|Ouvrage ou outil qui explique le sens et parfois la prononciation des mots.
+paper|Matière mince utilisée pour écrire, dessiner ou imprimer.
+sheet|Morceau plat et mince de papier ou d’une autre matière.
+worksheet|Feuille contenant des exercices à compléter.
+worksheets|Feuilles qui contiennent des exercices à compléter.
+backpack|Sac muni de bretelles que l’on porte sur le dos.
+bag|Contenant souple utilisé pour transporter des objets.
+door|Panneau mobile qui ferme une ouverture et permet d’entrer ou sortir.
+window|Ouverture vitrée qui permet de voir dehors et de laisser entrer la lumière.
+bell|Objet qui produit une sonnerie pour annoncer un événement.
+computer|Appareil électronique permettant de traiter des informations et d’utiliser des programmes.
+screen|Surface qui affiche des images ou des informations.
+phone|Appareil permettant de téléphoner et souvent d’envoyer des messages.
+battery|Dispositif qui fournit de l’énergie électrique.
+charger|Appareil permettant de recharger une batterie.
+keys|Petits objets qui ouvrent des serrures ; peut aussi désigner les touches d’un clavier.
+password|Suite secrète de caractères qui sert à protéger l’accès à un compte.
+light|Ce qui permet de voir ; le mot peut également qualifier un objet peu lourd.
+lights|Sources lumineuses permettant d’éclairer un endroit.
+hour|Unité de durée égale à soixante minutes.
+time|Moment, durée ou nombre de répétitions d’un événement.
+minute|Unité de durée égale à soixante secondes.
+minutes|Plusieurs unités de soixante secondes.
+bus|Grand véhicule qui transporte plusieurs passagers.
+bike|Véhicule à deux roues que l’on fait avancer en pédalant.
+house|Bâtiment destiné à être habité.
+home|Lieu où l’on vit ou que l’on considère comme son chez-soi.
+bed|Meuble sur lequel on s’allonge pour dormir.
+coat|Vêtement que l’on porte par-dessus d’autres vêtements pour se protéger.
+shoes|Objets que l’on porte aux pieds pour les protéger.
+apple|Fruit rond produit par un pommier.
+bread|Aliment cuit fabriqué principalement à partir de farine.
+pizza|Plat composé d’une pâte garnie et cuite au four.
+sandwich|Aliment constitué d’une garniture entre des morceaux de pain.
+water|Liquide transparent essentiel à la vie.
+drink|Action d’avaler un liquide ; désigne aussi une boisson.
+food|Ce que les êtres vivants mangent pour se nourrir.
+breakfast|Premier repas de la journée, appelé déjeuner au Québec.
+lunch|Repas pris vers le milieu de la journée, appelé dîner au Québec.
+dinner|Repas généralement pris le soir, appelé souper au Québec.
+snack|Petite quantité de nourriture consommée entre les repas.
+salt|Substance minérale utilisée notamment pour assaisonner les aliments.
+family|Ensemble de personnes liées par la parenté ou des liens familiaux.
+mother|Parent de genre féminin.
+father|Parent de genre masculin.
+brother|Garçon ou homme ayant un parent en commun avec une autre personne.
+sister|Fille ou femme ayant un parent en commun avec une autre personne.
+parents|Personnes qui élèvent un enfant et en ont la responsabilité parentale.
+friend|Personne avec qui l’on entretient des liens d’affection et de confiance.
+friends|Personnes avec qui l’on entretient des liens d’amitié.
+hand|Partie du corps située à l’extrémité du bras, utilisée pour saisir des objets.
+hands|Parties du corps situées aux extrémités des bras.
+arm|Membre supérieur du corps reliant l’épaule à la main.
+eyes|Organes de la vue.
+teeth|Structures dures de la bouche utilisées pour couper et mâcher les aliments.
+heart|Organe musculaire qui fait circuler le sang ; symbole de l’affection.
+nurse|Professionnel de la santé qui prodigue des soins aux patients.
+happy|Qui ressent de la joie ou de la satisfaction.
+sad|Qui éprouve de la tristesse.
+angry|Qui ressent une forte colère.
+scared|Qui éprouve de la peur.
+tired|Qui a besoin de repos.
+bored|Qui ressent de l’ennui parce qu’une activité manque d’intérêt.
+worried|Qui éprouve de l’inquiétude.
+excited|Qui ressent beaucoup d’enthousiasme ou d’impatience.
+confused|Qui ne comprend pas clairement une situation ou une consigne.
+sick|Qui souffre d’une maladie ou se sent mal.
+hot|Qui a une température élevée ; peut également qualifier un aliment piquant.
+cold|Qui a une température basse.
+sun|Étoile qui fournit à la Terre sa lumière et une grande partie de sa chaleur.
+sunny|Se dit d’un temps où le soleil brille.
+cloudy|Se dit d’un ciel couvert de nuages.
+raining|De l’eau tombe des nuages sous forme de pluie.
+snowing|Des flocons de neige tombent du ciel.
+windy|Se dit d’un temps où le vent souffle.
+ice|Eau à l’état solide.
+earth|Planète sur laquelle nous vivons ; peut aussi désigner le sol.
+plants|Êtres vivants qui utilisent généralement la lumière pour grandir.
+animal|Être vivant appartenant au règne animal.
+animals|Plusieurs êtres vivants appartenant au règne animal.
+river|Cours d’eau naturel qui s’écoule sur le sol.
+landscape|Ensemble des éléments naturels ou construits que l’on voit dans un lieu.
+city|Lieu urbanisé où habitent de nombreuses personnes.
+map|Représentation simplifiée d’un territoire, d’un lieu ou d’un itinéraire.
+canada|Pays situé en Amérique du Nord.
+ball|Objet généralement rond utilisé dans différents jeux et sports.
+soccer|Sport collectif dans lequel on cherche à envoyer un ballon dans un but principalement avec les pieds.
+football|En Amérique du Nord, désigne généralement le football américain ou canadien ; ailleurs, peut désigner le soccer.
+game|Activité pratiquée pour le plaisir, souvent avec des règles.
+games|Activités ludiques qui peuvent avoir des règles.
+music|Art qui organise des sons pour produire un effet expressif ou agréable.
+song|Composition musicale que l’on peut chanter.
+instrument|Objet utilisé pour produire de la musique ou accomplir une mesure.
+art|Activité créative qui permet d’exprimer des idées ou des émotions.
+color|Aspect visuel d’un objet, tel que le rouge, le bleu ou le vert.
+blue|Couleur souvent associée au ciel dégagé.
+yellow|Couleur souvent associée au soleil dans les dessins.
+green|Couleur de nombreuses feuilles et plantes.
+square|Quadrilatère qui possède quatre côtés égaux et quatre angles droits.
+rectangle|Quadrilatère qui possède quatre angles droits.
+graph|Représentation visuelle de données ou de relations entre des quantités.
+numbers|Symboles ou mots qui permettent de compter, mesurer ou comparer.
+calculate|Effectuer des opérations mathématiques pour trouver un résultat.
+math|Matière qui étudie notamment les nombres, les formes et les quantités.
+fraction|Nombre qui représente notamment une partie d’un tout ou d’un groupe.
+fractions|Nombres représentant des parties d’un tout ou d’un groupe.
+experiment|Test réalisé pour observer un phénomène ou vérifier une hypothèse.
+science|Étude du monde naturel par l’observation, le raisonnement et les expériences.
+solar|Qui concerne le Soleil.
+sunlight|Lumière provenant du Soleil.
+system|Ensemble d’éléments reliés qui fonctionnent ensemble.
+movie|Histoire ou œuvre présentée à l’aide d’images en mouvement.
+video|Enregistrement ou présentation d’images en mouvement.
+tv|Abréviation de television, appareil ou service qui diffuse des programmes audiovisuels.
+recording|Son ou image sauvegardés sur un support.
+speaker|Personne qui parle ; peut aussi désigner un appareil qui diffuse le son.
+volume|Intensité sonore ou espace occupé par un objet.
+headache|Douleur ressentie dans la tête.
+office|Pièce ou lieu où des personnes travaillent ou gèrent des tâches administratives.
+store|Lieu où l’on vend des produits ; verbe signifiant aussi ranger ou conserver.
+park|Espace souvent public et aménagé pour les loisirs.
+street|Voie de circulation située dans une ville ou un village.
+birthday|Jour anniversaire de la naissance d’une personne.
+letter|Symbole de l’alphabet ; peut également désigner un message écrit envoyé à quelqu’un.
+message|Information communiquée à une autre personne.
+internet|Réseau mondial qui relie des ordinateurs et permet d’échanger des informations.
+file|Ensemble de données enregistré dans un ordinateur.
+document|Support écrit ou numérique contenant de l’information.
+search|Chercher une chose ou une information.
+image|Représentation visuelle d’un objet, d’une personne ou d’une idée.
+picture|Photographie, dessin ou illustration.
+pictures|Plusieurs photographies, dessins ou illustrations.
+drawing|Image créée en traçant des lignes ou des formes.
+glue|Substance qui sert à coller deux objets ; signifie aussi coller.
+cut|Séparer ou découper à l’aide d’un outil tranchant.
+muscles|Tissus du corps qui se contractent pour produire des mouvements.
+balance|Capacité de rester stable sans tomber.
+team|Groupe de personnes qui travaillent ou jouent ensemble.
+question|Demande formulée pour obtenir une information.
+answer|Réponse donnée à une question ; signifie également répondre.
+correct|Qui ne contient pas d’erreur ; signifie aussi corriger une erreur.
+idea|Pensée, proposition ou solution que l’on imagine.
+listen|Prêter attention à un son ou à une personne qui parle.
+hear|Percevoir un son à l’aide des oreilles.
+speak|Utiliser sa voix pour prononcer des mots.
+write|Produire des mots ou des signes à la main ou au clavier.
+read|Reconnaître des mots écrits et en comprendre le sens.
+run|Se déplacer rapidement à pied ; peut aussi signifier faire fonctionner.
+running|Action de se déplacer rapidement à pied.
+swim|Se déplacer dans l’eau grâce aux mouvements du corps.
+jump|Quitter brièvement le sol en poussant avec les jambes.
+eat|Consommer des aliments en les portant à la bouche.
+wait|Rester dans un lieu ou une situation jusqu’à ce qu’un événement se produise.
+stop|Mettre fin à une action ou à un mouvement.
+open|Rendre accessible ce qui était fermé ; signifie aussi ouvert.
+close|Fermer une ouverture ; adjectif signifiant aussi proche.
+help|Faciliter une tâche à quelqu’un ; apporter du soutien.
+check|Examiner quelque chose pour vérifier qu’il est correct.
+repeat|Dire ou faire de nouveau quelque chose.
+remember|Retrouver une information dans sa mémoire.
+study|Consacrer du temps à apprendre une matière ou une notion.
+learn|Acquérir une connaissance ou une compétence.
+work|Effectuer une tâche ; désigne aussi un emploi ou le résultat d’un effort.
+test|Activité qui permet de vérifier des connaissances ou des capacités.
+homework|Travail scolaire à effectuer en dehors du cours.
+progress|Amélioration ou avancée vers un objectif.
+weather|État de l’atmosphère à un moment et un lieu donnés.
+chronological|Qui suit l’ordre dans lequel les événements se sont produits.
+pronunciation|Manière de prononcer un son, un mot ou une phrase.
+vocabulary|Ensemble de mots qu’une personne connaît ou utilise.
+hint|Petit indice qui aide à trouver une réponse sans la donner directement.
+carefully|De façon attentive, en évitant les erreurs.
+mistake|Action ou réponse incorrecte.
+improve|Rendre quelque chose meilleur ou progresser.
+adjective|Mot qui précise une caractéristique d’un nom.
+pronoun|Mot qui peut remplacer un nom ou un groupe nominal.
+verb|Mot qui exprime une action ou un état.
+sentence|Ensemble de mots exprimant une idée complète.
+paragraph|Partie d’un texte composée de phrases portant sur une même idée.
+grammar|Ensemble des règles qui organisent les mots dans les phrases.
+synonym|Mot dont le sens est proche de celui d’un autre mot.
+antonym|Mot dont le sens est opposé à celui d’un autre mot.
+multiply|Effectuer une multiplication, par exemple additionner plusieurs groupes égaux.
+subtract|Enlever une quantité à une autre en effectuant une soustraction.
+divide|Partager une quantité en parties ou groupes.
+area|Mesure de l’espace occupé par une surface plane.
+measure|Déterminer une grandeur à l’aide d’un instrument ou d’une unité.
+length|Distance entre deux extrémités.
+observe|Examiner attentivement un phénomène ou un objet.
+predict|Dire à l’avance ce que l’on pense qu’il va se produire.
+survive|Rester en vie malgré une difficulté ou un danger.
+reliable|À qui ou à quoi on peut faire confiance.
+i'm|Contraction de I am, employée pour parler de soi au présent.
+i'll|Contraction de I will, employée notamment pour parler du futur.
+i've|Contraction de I have.
+i'd|Contraction de I would ou I had selon le contexte.
+you're|Contraction de you are.
+you've|Contraction de you have.
+can't|Contraction de cannot, qui exprime une impossibilité.
+don't|Contraction de do not, utilisée pour une négation.
+doesn't|Contraction de does not, utilisée au présent avec he, she ou it.
+didn't|Contraction de did not, utilisée pour une négation au passé.
+isn't|Contraction de is not.
+it's|Contraction de it is ou it has selon le contexte.
+we're|Contraction de we are.
+we'll|Contraction de we will.
+they're|Contraction de they are.
+let's|Contraction de let us, utilisée pour proposer une action à faire ensemble.
+won't|Contraction de will not, souvent utilisée pour une négation au futur.
+haven't|Contraction de have not.
+that's|Contraction de that is ou that has.
+what's|Contraction de what is ou what has.
+who's|Contraction de who is ou who has.
+how's|Contraction de how is ou how has.

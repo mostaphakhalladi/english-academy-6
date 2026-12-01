@@ -1,16 +1,30 @@
-# English Academy 6
+# English Academy 6 — version 0.3
 
-Application statique d’apprentissage de l’anglais (6e primaire). 1 281 entrées réparties entre cinq packs, 1 222 phrases anglaises uniques après regroupement. Profils et progrès stockés localement dans le navigateur; export/import JSON. FSRS via ts-fsrs 6.0.1 (licence MIT dans vendor). Aucun compte ni collecte de données. Vocabulaire : 924 formes anglaises, glosses françaises rédigées pour ce corpus, trois niveaux pédagogiques internes (non certifiés CECRL), exemples liés aux phrases, QCM, mot manquant, orthographe et FSRS séparé des phrases.
+Application statique d’apprentissage de l’anglais pour la 6e année primaire. 1 281 entrées dans cinq packs, 1 222 phrases uniques et 924 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 190 formes (148 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 323 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
+
+## Apprentissage
+
+- Phrases, QCM bilingues, jeux de mots, historique des erreurs, révisions FSRS 6.
+- Survol/focus d’un mot : traduction française, illustration si disponible, niveau et aide dans la langue choisie. Clic/tap : fiche superposée fermable, définition, exemple et QCM.
+- Atlas visuel filtré par thème et sous-thème, trois scènes interactives (classe, mathématiques, sciences), jeu d’identification d’objet et jeu image → mot avec distracteurs du même niveau.
+- Les scènes représentent une sélection de mots concrets ; l’atlas présente tous les mots du filtre, y compris ceux sans illustration.
+- Espace client local, profils étudiants indépendants, préférence de langue maternelle, difficulté, objectif et parcours sauvegardés. Migration additive de l’ancien format : même clé de stockage et mêmes identifiants de progression. Pas de compte en ligne, ni de synchronisation entre appareils.
 
 ## Développement
 
-- `node build-catalog.cjs` reconstruit catalog.json à partir des cinq packs sources.
-- `node build-vocabulary.cjs` vérifie la couverture lexicale et reconstruit vocabulary.json.
-- Les packs locaux importés peuvent contenir des mots dont le glossaire n'a pas encore été validé.
-- `node test.cjs` teste le catalogue, les QCM et FSRS.
-- `node preview.cjs` démarre une prévisualisation sur http://127.0.0.1:18764/.
-- `node browser-test.cjs` teste le parcours dans Edge avec playwright-core (à installer localement avec npm).
+- `node build-catalog.cjs` reconstruit le catalogue de phrases.
+- `node build-vocabulary.cjs` reconstruit le dictionnaire et vérifie sa couverture.
+- `node build-definitions.cjs` reconstruit les définitions à partir des deux sources textuelles.
+- `npm pack openmoji@17.0.0`, puis `node build-illustrations.cjs` reconstruit les illustrations ; les SVG nécessaires sont déjà inclus dans le dépôt.
+- `node test.cjs`, `node vocab-test.cjs`, `node visual-test.cjs` : contrôles des données et des moteurs.
+- `node preview.cjs` : serveur de prévisualisation local, port 18764 par défaut (variable PORT).
+- Tests navigateur : `browser-test.cjs`, `vocab-browser-test.cjs`, `visual-browser-test.cjs` avec Playwright Core et Edge (URL configurable via TEST_URL pour le test phrases et visuel).
+- Les packs importés localement peuvent contenir des mots encore non définis.
+
+## Licence des ressources
+
+FSRS : ts-fsrs 6.0.1, MIT (voir vendor). Illustrations OpenMoji 17.0.0 : CC BY-SA 4.0 (voir visual/ATTRIBUTION.md et visual/LICENSE-OPENMOJI.txt). Dessins pédagogiques personnalisés et scènes : English Academy 6.
 
 ## Publication
 
-GitHub Pages : branche main, dossier / (root). Le dépôt ne doit contenir aucune sauvegarde personnelle d’élève. Les données de progression ne sont pas synchronisées entre appareils. La PWA dispose d’un service worker; la nouvelle version doit être qualifiée sur HTTPS après déploiement.
+GitHub Pages depuis main, racine. Ne jamais publier de sauvegarde personnelle d'élève. L'application met en cache les ressources visuelles pour le mode hors ligne. Les profils restent enregistrés dans le navigateur.

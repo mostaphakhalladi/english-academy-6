@@ -1,0 +1,952 @@
+{
+  "pencil": {
+    "src": "visual/icons/270F.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "pencils": {
+    "src": "visual/icons/270F.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "pen": {
+    "src": "visual/icons/1F58A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "book": {
+    "src": "visual/icons/1F4D6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "books": {
+    "src": "visual/icons/1F4DA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "notebook": {
+    "src": "visual/icons/1F4D3.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "textbook": {
+    "src": "visual/icons/1F4D8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "dictionary": {
+    "src": "visual/icons/1F4D6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "paper": {
+    "src": "visual/icons/1F4C4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sheet": {
+    "src": "visual/icons/1F4C4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "worksheet": {
+    "src": "visual/icons/1F4CB.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "worksheets": {
+    "src": "visual/icons/1F4CB.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "backpack": {
+    "src": "visual/icons/1F392.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bag": {
+    "src": "visual/icons/1F392.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "ruler": {
+    "src": "visual/custom/ruler.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "board": {
+    "src": "visual/custom/board.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "desk": {
+    "src": "visual/custom/desk.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "desks": {
+    "src": "visual/custom/desk.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "chairs": {
+    "src": "visual/icons/1FA91.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "door": {
+    "src": "visual/custom/door.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "window": {
+    "src": "visual/custom/window.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "teacher": {
+    "src": "visual/icons/1F9D1-200D-1F3EB.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "students": {
+    "src": "visual/icons/1F9D1-200D-1F393.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "school": {
+    "src": "visual/icons/1F3EB.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "classroom": {
+    "src": "visual/icons/1F3EB.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bell": {
+    "src": "visual/icons/1F514.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "computer": {
+    "src": "visual/icons/1F4BB.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "screen": {
+    "src": "visual/icons/1F5A5.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "phone": {
+    "src": "visual/icons/1F4F1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "battery": {
+    "src": "visual/icons/1F50B.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "charger": {
+    "src": "visual/icons/1F50C.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "keys": {
+    "src": "visual/icons/1F511.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "password": {
+    "src": "visual/icons/1F510.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "light": {
+    "src": "visual/icons/1F4A1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "lights": {
+    "src": "visual/icons/1F4A1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "hour": {
+    "src": "visual/icons/1F550.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "time": {
+    "src": "visual/icons/1F552.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "minute": {
+    "src": "visual/icons/23F1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "minutes": {
+    "src": "visual/icons/23F1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bus": {
+    "src": "visual/icons/1F68C.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bike": {
+    "src": "visual/icons/1F6B2.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "house": {
+    "src": "visual/icons/1F3E0.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "home": {
+    "src": "visual/icons/1F3E0.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bed": {
+    "src": "visual/icons/1F6CF.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "coat": {
+    "src": "visual/icons/1F9E5.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "shoes": {
+    "src": "visual/icons/1F45F.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "apple": {
+    "src": "visual/icons/1F34E.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bread": {
+    "src": "visual/icons/1F35E.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "pizza": {
+    "src": "visual/icons/1F355.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sandwich": {
+    "src": "visual/icons/1F96A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "water": {
+    "src": "visual/icons/1F4A7.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "drink": {
+    "src": "visual/icons/1F964.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "food": {
+    "src": "visual/icons/1F37D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "breakfast": {
+    "src": "visual/icons/1F373.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "lunch": {
+    "src": "visual/icons/1F371.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "dinner": {
+    "src": "visual/icons/1F37D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "snack": {
+    "src": "visual/icons/1F96A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "salt": {
+    "src": "visual/icons/1F9C2.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "family": {
+    "src": "visual/icons/1F46A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "mother": {
+    "src": "visual/icons/1F469.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "father": {
+    "src": "visual/icons/1F468.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "brother": {
+    "src": "visual/icons/1F466.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sister": {
+    "src": "visual/icons/1F467.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "parents": {
+    "src": "visual/icons/1F46A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "friend": {
+    "src": "visual/icons/1F91D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "friends": {
+    "src": "visual/icons/1F91D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "hand": {
+    "src": "visual/icons/270B.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "hands": {
+    "src": "visual/icons/1F450.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "arm": {
+    "src": "visual/icons/1F4AA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "eyes": {
+    "src": "visual/icons/1F440.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "teeth": {
+    "src": "visual/icons/1F9B7.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "heart": {
+    "src": "visual/icons/2764.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "nurse": {
+    "src": "visual/icons/1F9D1-200D-2695-FE0F.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "happy": {
+    "src": "visual/icons/1F600.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sad": {
+    "src": "visual/icons/1F622.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "angry": {
+    "src": "visual/icons/1F620.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "scared": {
+    "src": "visual/icons/1F628.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "tired": {
+    "src": "visual/icons/1F62A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bored": {
+    "src": "visual/icons/1F611.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "worried": {
+    "src": "visual/icons/1F61F.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "excited": {
+    "src": "visual/icons/1F929.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "confused": {
+    "src": "visual/icons/1F615.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sick": {
+    "src": "visual/icons/1F912.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "hot": {
+    "src": "visual/icons/1F975.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "cold": {
+    "src": "visual/icons/1F976.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sun": {
+    "src": "visual/icons/2600.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sunny": {
+    "src": "visual/icons/2600.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "cloudy": {
+    "src": "visual/icons/2601.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "raining": {
+    "src": "visual/icons/1F327.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "snowing": {
+    "src": "visual/icons/1F328.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "windy": {
+    "src": "visual/icons/1F32C.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "ice": {
+    "src": "visual/icons/1F9CA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "earth": {
+    "src": "visual/icons/1F30D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "plants": {
+    "src": "visual/icons/1FAB4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "animal": {
+    "src": "visual/icons/1F43E.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "animals": {
+    "src": "visual/icons/1F43E.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "river": {
+    "src": "visual/custom/river.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "landscape": {
+    "src": "visual/icons/1F3DE.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "city": {
+    "src": "visual/icons/1F3D9.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "map": {
+    "src": "visual/icons/1F5FA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "canada": {
+    "src": "visual/icons/1F1E8-1F1E6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "ball": {
+    "src": "visual/icons/26BD.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "soccer": {
+    "src": "visual/icons/26BD.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "football": {
+    "src": "visual/icons/1F3C8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "game": {
+    "src": "visual/icons/1F3AE.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "games": {
+    "src": "visual/icons/1F3AE.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "music": {
+    "src": "visual/icons/1F3B5.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "song": {
+    "src": "visual/icons/1F3B6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "instrument": {
+    "src": "visual/icons/1F3B8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "art": {
+    "src": "visual/icons/1F3A8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "color": {
+    "src": "visual/icons/1F3A8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "blue": {
+    "src": "visual/icons/1F7E6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "yellow": {
+    "src": "visual/icons/1F7E8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "green": {
+    "src": "visual/icons/1F7E9.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "square": {
+    "src": "visual/icons/2B1C.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "rectangle": {
+    "src": "visual/custom/rectangle.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "graph": {
+    "src": "visual/icons/1F4C8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "numbers": {
+    "src": "visual/icons/1F522.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "calculate": {
+    "src": "visual/icons/1F9EE.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "math": {
+    "src": "visual/icons/1F9EE.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "experiment": {
+    "src": "visual/icons/1F9EA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "science": {
+    "src": "visual/icons/1F52C.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "solar": {
+    "src": "visual/icons/1F31E.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sunlight": {
+    "src": "visual/icons/2600.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "system": {
+    "src": "visual/icons/1FA90.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "movie": {
+    "src": "visual/icons/1F3AC.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "video": {
+    "src": "visual/icons/1F4F9.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "tv": {
+    "src": "visual/icons/1F4FA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "recording": {
+    "src": "visual/icons/1F3A4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "speaker": {
+    "src": "visual/icons/1F50A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "volume": {
+    "src": "visual/icons/1F50A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "headache": {
+    "src": "visual/icons/1F915.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "office": {
+    "src": "visual/icons/1F3E2.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "store": {
+    "src": "visual/icons/1F3EA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "park": {
+    "src": "visual/icons/1F3DE.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "street": {
+    "src": "visual/icons/1F6E3.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "birthday": {
+    "src": "visual/icons/1F382.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "letter": {
+    "src": "visual/icons/2709.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "message": {
+    "src": "visual/icons/1F4AC.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "internet": {
+    "src": "visual/icons/1F310.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "file": {
+    "src": "visual/icons/1F4C1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "document": {
+    "src": "visual/icons/1F4C4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "search": {
+    "src": "visual/icons/1F50D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "image": {
+    "src": "visual/icons/1F5BC.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "picture": {
+    "src": "visual/icons/1F5BC.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "pictures": {
+    "src": "visual/icons/1F5BC.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "drawing": {
+    "src": "visual/icons/1F3A8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "glue": {
+    "src": "visual/custom/glue.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "cut": {
+    "src": "visual/icons/2702.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "muscles": {
+    "src": "visual/icons/1F4AA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "balance": {
+    "src": "visual/icons/2696.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "team": {
+    "src": "visual/icons/1F91D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "question": {
+    "src": "visual/icons/2753.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "answer": {
+    "src": "visual/icons/1F4AC.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "correct": {
+    "src": "visual/icons/2705.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "wrong": {
+    "src": "visual/icons/274C.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "idea": {
+    "src": "visual/icons/1F4A1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "listen": {
+    "src": "visual/icons/1F442.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "hear": {
+    "src": "visual/icons/1F442.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "speak": {
+    "src": "visual/icons/1F5E3.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "write": {
+    "src": "visual/icons/270D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "read": {
+    "src": "visual/icons/1F4D6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "run": {
+    "src": "visual/icons/1F3C3.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "running": {
+    "src": "visual/icons/1F3C3.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "swim": {
+    "src": "visual/icons/1F3CA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "jump": {
+    "src": "visual/icons/1F938.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "eat": {
+    "src": "visual/icons/1F37D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "wait": {
+    "src": "visual/icons/23F3.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "stop": {
+    "src": "visual/icons/1F6D1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "left": {
+    "src": "visual/icons/2B05.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "right": {
+    "src": "visual/icons/27A1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "up": {
+    "src": "visual/icons/2B06.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "down": {
+    "src": "visual/icons/2B07.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "open": {
+    "src": "visual/icons/1F513.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "close": {
+    "src": "visual/icons/1F512.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "help": {
+    "src": "visual/icons/1F91D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "check": {
+    "src": "visual/icons/2705.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "repeat": {
+    "src": "visual/icons/1F501.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "remember": {
+    "src": "visual/icons/1F9E0.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "study": {
+    "src": "visual/icons/1F4DA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "learn": {
+    "src": "visual/icons/1F4DA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "work": {
+    "src": "visual/icons/1F4BC.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "test": {
+    "src": "visual/icons/1F4DD.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "homework": {
+    "src": "visual/icons/1F4DD.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "progress": {
+    "src": "visual/icons/1F4C8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "weather": {
+    "src": "visual/icons/26C5.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "eraser": {
+    "src": "visual/custom/eraser.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "sharpener": {
+    "src": "visual/custom/sharpener.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "fraction": {
+    "src": "visual/custom/fraction.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "fractions": {
+    "src": "visual/custom/fraction.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  }
+}

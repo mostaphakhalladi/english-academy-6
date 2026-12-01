@@ -1,0 +1,5 @@
+# Illustrations
+
+- OpenMoji 17.0.0 — the open-source emoji and icon project by HfG Schwäbisch Gmünd, https://openmoji.org/ and https://github.com/hfg-gmuend/openmoji. Original colour SVGs in `icons/`, distributed under Creative Commons Attribution-ShareAlike 4.0 International. See `LICENSE-OPENMOJI.txt` and https://creativecommons.org/licenses/by-sa/4.0/. No edits to these SVGs.
+- Original educational vector illustrations in `custom/` and interactive scene backgrounds: English Academy 6.
+- `illustrations.json` identifies the individual image source for each vocabulary form. Repeated forms may share the same asset.
