@@ -449,3 +449,112 @@ card|Petit support de papier épais utilisé pour des messages ou des jeux.
 wish|Exprimer un espoir ou un désir.
 luck|Hasard qui peut produire un résultat favorable ou défavorable.
 touch|Entrer en contact physique ; dans in touch, rester en contact.
+pear|Fruit généralement sucré, plus étroit près de la tige.
+grapes|Petits fruits qui poussent en grappes.
+sweet|Qui a un goût de sucre.
+strawberries|Fruits rouges portant de petites graines à leur surface.
+yogurt|Aliment obtenu par fermentation du lait.
+peel|Enlever la peau extérieure d'un fruit ou légume.
+carrots|Légumes-racines souvent orange.
+soup|Aliment liquide préparé avec de l'eau ou du bouillon.
+cucumber|Légume allongé vert à chair riche en eau.
+slices|Morceaux minces et plats découpés.
+tomatoes|Fruits juteux souvent utilisés comme légumes.
+salad|Plat souvent composé de légumes mélangés.
+fresh|Récemment préparé ou récolté.
+vegetables|Parties comestibles de plantes utilisées comme aliments.
+fruit|Produit végétal comestible contenant généralement des graines.
+rice|Petits grains que l'on cuit pour les manger.
+chicken|Oiseau domestique ou sa viande.
+cheese|Aliment fabriqué à partir de lait caillé.
+meal|Aliments consommés à un même moment.
+pasta|Aliment préparé à partir de pâte généralement bouillie.
+fish|Animal aquatique ou sa chair consommée.
+potatoes|Tubercules souterrains comestibles.
+beans|Graines ou gousses de certaines plantes consommées.
+meat|Chair animale consommée comme aliment.
+fridge|Appareil qui conserve les aliments au froid.
+lettuce|Légume à feuilles souvent utilisé en salade.
+flour|Poudre obtenue en broyant des grains.
+sugar|Substance sucrée utilisée dans les aliments et boissons.
+tea|Boisson préparée en faisant infuser des feuilles de thé.
+meals|Moments où l'on prend de la nourriture.
+lemonade|Boisson à base de jus de citron, d'eau et de sucre.
+soda|Boisson non alcoolisée contenant du gaz.
+pour|Faire couler un liquide d'un récipient à un autre.
+empty|Qui ne contient rien.
+smoothie|Boisson épaisse faite d'ingrédients mixés.
+cooking|Activité qui consiste à préparer les aliments.
+ingredients|Éléments utilisés pour préparer un plat.
+spoon|Ustensile muni d'une partie creuse.
+pepper|Épice ou légume selon le contexte.
+heat|Augmenter la température ; énergie thermique.
+pot|Récipient profond pour cuire ou contenir.
+bake|Cuire un aliment à la chaleur sèche d'un four.
+cake|Pâtisserie généralement à base de farine et de sucre.
+oven|Appareil fermé qui permet de cuire par la chaleur.
+cookies|Petites pâtisseries sucrées cuites au four.
+smell|Percevoir ou dégager une odeur.
+pan|Récipient peu profond muni d'un manche.
+cool|Diminuer de température ; légèrement froid.
+sauce|Préparation liquide ou épaisse ajoutée à un plat.
+lemon|Agrume jaune au goût acide.
+sour|Qui a un goût acidulé ou aigre.
+crackers|Biscuits secs, minces et croquants.
+salty|Qui a un goût de sel.
+taste|Percevoir la saveur ; désigne aussi une saveur.
+portion|Quantité de nourriture servie à une personne.
+allergic|Qui présente une allergie à une substance.
+peanuts|Graines d'une légumineuse souvent consommées grillées.
+contain|Avoir quelque chose à l'intérieur.
+apartment|Logement composé de pièces dans un bâtiment.
+bedrooms|Pièces destinées au sommeil.
+living|Fait de vivre ; dans living room, désigne le salon.
+basement|Étage situé en partie ou entièrement sous terre.
+bikes|Véhicules à deux roues munis de pédales.
+garage|Lieu où l'on range des véhicules.
+dining|Action de prendre un repas ; dans dining room, salle à manger.
+garden|Lieu où l'on cultive des plantes.
+behind|À l'arrière de quelque chose.
+balcony|Plateforme extérieure rattachée à un étage.
+sofa|Siège confortable pour plusieurs personnes.
+armchair|Siège muni d'accoudoirs.
+carpet|Revêtement textile couvrant le sol.
+under|En dessous d'un autre élément.
+lamp|Appareil qui produit de la lumière.
+television|Appareil permettant de regarder des programmes audiovisuels.
+against|Au contact d'un élément ou en opposition à celui-ci.
+wall|Structure verticale qui délimite un espace.
+shelf|Surface horizontale servant à déposer des objets.
+remote|Appareil permettant de commander à distance ; aussi éloigné.
+cushions|Objets rembourrés utilisés pour le confort.
+pillow|Support souple pour la tête pendant le sommeil.
+soft|Agréable au toucher ou facile à comprimer.
+blanket|Pièce de tissu épaisse utilisée pour se tenir au chaud.
+closet|Espace de rangement pour les vêtements ou objets.
+socks|Vêtements portés aux pieds sous les chaussures.
+drawer|Compartiment coulissant servant au rangement.
+mirror|Surface qui renvoie une image.
+bookshelf|Meuble destiné au rangement des livres.
+sink|Bassin muni d'une évacuation pour laver.
+stove|Appareil servant à cuire ou réchauffer.
+microwave|Appareil qui chauffe les aliments par micro-ondes.
+cups|Petits récipients servant à boire.
+cupboard|Meuble muni de portes servant au rangement.
+plate|Récipient plat pour servir des aliments.
+dishwasher|Appareil qui lave la vaisselle.
+soap|Substance utilisée avec de l'eau pour laver.
+toothbrush|Petite brosse qui sert à nettoyer les dents.
+cup|Petit récipient utilisé pour boire.
+tap|Dispositif réglant l'écoulement de l'eau ; aussi toucher légèrement.
+clock|Appareil qui indique l'heure.
+above|À une position plus élevée qu'un élément.
+windows|Ouvertures souvent vitrées permettant l'entrée de lumière.
+cat|Petit animal domestique de la famille des félins.
+hiding|Action de se soustraire à la vue ou de dissimuler.
+sweep|Nettoyer le sol avec un balai.
+rubbish|Objets ou matières que l'on jette.
+bin|Récipient servant aux déchets ou au rangement.
+fold|Rabattre une partie sur une autre.
+its|Déterminant possessif renvoyant à une chose ou un animal.
+cozy|Confortable et agréablement chaleureux.

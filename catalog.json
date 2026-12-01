@@ -7303,5 +7303,515 @@
         "section": "Partager des moments"
       }
     ]
+  },
+  {
+    "name": "Food & Drinks — Nourriture et boissons",
+    "items": [
+      {
+        "en": "I eat an apple every day.",
+        "fr": "Je mange une pomme chaque jour.",
+        "section": "Fruits et légumes"
+      },
+      {
+        "en": "Would you like a pear?",
+        "fr": "Veux-tu une poire ?",
+        "section": "Fruits et légumes"
+      },
+      {
+        "en": "These grapes are sweet.",
+        "fr": "Ces raisins sont sucrés.",
+        "section": "Fruits et légumes"
+      },
+      {
+        "en": "I like strawberries with yogurt.",
+        "fr": "J'aime les fraises avec du yogourt.",
+        "section": "Fruits et légumes"
+      },
+      {
+        "en": "Peel the banana before eating it.",
+        "fr": "Pèle la banane avant de la manger.",
+        "section": "Fruits et légumes"
+      },
+      {
+        "en": "We need carrots for the soup.",
+        "fr": "Nous avons besoin de carottes pour la soupe.",
+        "section": "Fruits et légumes"
+      },
+      {
+        "en": "Cut the cucumber into slices.",
+        "fr": "Coupe le concombre en tranches.",
+        "section": "Fruits et légumes"
+      },
+      {
+        "en": "Put the tomatoes in the salad.",
+        "fr": "Mets les tomates dans la salade.",
+        "section": "Fruits et légumes"
+      },
+      {
+        "en": "I prefer fresh vegetables.",
+        "fr": "Je préfère les légumes frais.",
+        "section": "Fruits et légumes"
+      },
+      {
+        "en": "Which fruit do you prefer?",
+        "fr": "Quel fruit préfères-tu ?",
+        "section": "Fruits et légumes"
+      },
+      {
+        "en": "We have rice and chicken for dinner.",
+        "fr": "Nous mangeons du riz et du poulet au souper.",
+        "section": "Les aliments"
+      },
+      {
+        "en": "I would like a piece of cheese.",
+        "fr": "J'aimerais un morceau de fromage.",
+        "section": "Les aliments"
+      },
+      {
+        "en": "My favorite meal is pasta.",
+        "fr": "Mon repas préféré est un plat de pâtes.",
+        "section": "Les aliments"
+      },
+      {
+        "en": "I eat fish with potatoes.",
+        "fr": "Je mange du poisson avec des pommes de terre.",
+        "section": "Les aliments"
+      },
+      {
+        "en": "Can I have some beans?",
+        "fr": "Puis-je avoir des haricots ?",
+        "section": "Les aliments"
+      },
+      {
+        "en": "This soup is still warm.",
+        "fr": "Cette soupe est encore chaude.",
+        "section": "Les aliments"
+      },
+      {
+        "en": "There is some meat in the fridge.",
+        "fr": "Il y a de la viande dans le réfrigérateur.",
+        "section": "Les aliments"
+      },
+      {
+        "en": "I make a sandwich with lettuce.",
+        "fr": "Je prépare un sandwich avec de la laitue.",
+        "section": "Les aliments"
+      },
+      {
+        "en": "We need flour to make bread.",
+        "fr": "Nous avons besoin de farine pour faire du pain.",
+        "section": "Les aliments"
+      },
+      {
+        "en": "I put a little sugar in my tea.",
+        "fr": "Je mets un peu de sucre dans mon thé.",
+        "section": "Les aliments"
+      },
+      {
+        "en": "Would you like a glass of milk?",
+        "fr": "Veux-tu un verre de lait ?",
+        "section": "Les boissons"
+      },
+      {
+        "en": "I usually drink water with my meals.",
+        "fr": "Je bois habituellement de l'eau avec mes repas.",
+        "section": "Les boissons"
+      },
+      {
+        "en": "This lemonade is very cold.",
+        "fr": "Cette limonade est très froide.",
+        "section": "Les boissons"
+      },
+      {
+        "en": "I prefer orange juice to soda.",
+        "fr": "Je préfère le jus d'orange aux boissons gazeuses.",
+        "section": "Les boissons"
+      },
+      {
+        "en": "Can you pour some water into my glass?",
+        "fr": "Peux-tu verser de l'eau dans mon verre ?",
+        "section": "Les boissons"
+      },
+      {
+        "en": "My water bottle is empty.",
+        "fr": "Ma bouteille d'eau est vide.",
+        "section": "Les boissons"
+      },
+      {
+        "en": "The tea is too hot to drink.",
+        "fr": "Le thé est trop chaud pour être bu.",
+        "section": "Les boissons"
+      },
+      {
+        "en": "We made a fruit smoothie.",
+        "fr": "Nous avons préparé un smoothie aux fruits.",
+        "section": "Les boissons"
+      },
+      {
+        "en": "Do you want ice in your drink?",
+        "fr": "Veux-tu des glaçons dans ta boisson ?",
+        "section": "Les boissons"
+      },
+      {
+        "en": "I drink milk with my cereal.",
+        "fr": "Je bois du lait avec mes céréales.",
+        "section": "Les boissons"
+      },
+      {
+        "en": "Wash your hands before cooking.",
+        "fr": "Lave-toi les mains avant de cuisiner.",
+        "section": "Préparer un repas"
+      },
+      {
+        "en": "First, wash the vegetables.",
+        "fr": "D'abord, lave les légumes.",
+        "section": "Préparer un repas"
+      },
+      {
+        "en": "Put the ingredients in a bowl.",
+        "fr": "Mets les ingrédients dans un bol.",
+        "section": "Préparer un repas"
+      },
+      {
+        "en": "Mix everything with a spoon.",
+        "fr": "Mélange tout avec une cuillère.",
+        "section": "Préparer un repas"
+      },
+      {
+        "en": "Add a little salt and pepper.",
+        "fr": "Ajoute un peu de sel et de poivre.",
+        "section": "Préparer un repas"
+      },
+      {
+        "en": "Heat the soup in a pot.",
+        "fr": "Réchauffe la soupe dans une casserole.",
+        "section": "Préparer un repas"
+      },
+      {
+        "en": "Bake the cake in the oven.",
+        "fr": "Fais cuire le gâteau au four.",
+        "section": "Préparer un repas"
+      },
+      {
+        "en": "The cookies smell good.",
+        "fr": "Les biscuits sentent bon.",
+        "section": "Préparer un repas"
+      },
+      {
+        "en": "Be careful with the hot pan.",
+        "fr": "Fais attention à la poêle chaude.",
+        "section": "Préparer un repas"
+      },
+      {
+        "en": "Let the food cool down.",
+        "fr": "Laisse les aliments refroidir.",
+        "section": "Préparer un repas"
+      },
+      {
+        "en": "This sauce is a little spicy.",
+        "fr": "Cette sauce est un peu épicée.",
+        "section": "Goûts et choix"
+      },
+      {
+        "en": "The lemon tastes sour.",
+        "fr": "Le citron a un goût acide.",
+        "section": "Goûts et choix"
+      },
+      {
+        "en": "These crackers are salty.",
+        "fr": "Ces craquelins sont salés.",
+        "section": "Goûts et choix"
+      },
+      {
+        "en": "The strawberries taste sweet.",
+        "fr": "Les fraises ont un goût sucré.",
+        "section": "Goûts et choix"
+      },
+      {
+        "en": "I am not hungry right now.",
+        "fr": "Je n'ai pas faim en ce moment.",
+        "section": "Goûts et choix"
+      },
+      {
+        "en": "I am thirsty after playing outside.",
+        "fr": "J'ai soif après avoir joué dehors.",
+        "section": "Goûts et choix"
+      },
+      {
+        "en": "I would like a smaller portion.",
+        "fr": "J'aimerais une plus petite portion.",
+        "section": "Goûts et choix"
+      },
+      {
+        "en": "I am allergic to peanuts.",
+        "fr": "Je suis allergique aux arachides.",
+        "section": "Goûts et choix"
+      },
+      {
+        "en": "Does this contain eggs?",
+        "fr": "Est-ce que cela contient des œufs ?",
+        "section": "Goûts et choix"
+      },
+      {
+        "en": "Thank you for the delicious meal.",
+        "fr": "Merci pour ce délicieux repas.",
+        "section": "Goûts et choix"
+      }
+    ]
+  },
+  {
+    "name": "Home & Rooms — La maison et les pièces",
+    "items": [
+      {
+        "en": "We live in a small apartment.",
+        "fr": "Nous habitons dans un petit appartement.",
+        "section": "Les pièces"
+      },
+      {
+        "en": "Our house has three bedrooms.",
+        "fr": "Notre maison a trois chambres.",
+        "section": "Les pièces"
+      },
+      {
+        "en": "The living room is next to the kitchen.",
+        "fr": "Le salon est à côté de la cuisine.",
+        "section": "Les pièces"
+      },
+      {
+        "en": "There is a bathroom upstairs.",
+        "fr": "Il y a une salle de bain à l'étage.",
+        "section": "Les pièces"
+      },
+      {
+        "en": "The basement is downstairs.",
+        "fr": "Le sous-sol est en bas.",
+        "section": "Les pièces"
+      },
+      {
+        "en": "We keep our bikes in the garage.",
+        "fr": "Nous rangeons nos vélos dans le garage.",
+        "section": "Les pièces"
+      },
+      {
+        "en": "The dining room is near the kitchen.",
+        "fr": "La salle à manger est près de la cuisine.",
+        "section": "Les pièces"
+      },
+      {
+        "en": "There is a garden behind the house.",
+        "fr": "Il y a un jardin derrière la maison.",
+        "section": "Les pièces"
+      },
+      {
+        "en": "We can sit on the balcony.",
+        "fr": "Nous pouvons nous asseoir sur le balcon.",
+        "section": "Les pièces"
+      },
+      {
+        "en": "Welcome to my home!",
+        "fr": "Bienvenue chez moi !",
+        "section": "Les pièces"
+      },
+      {
+        "en": "The sofa is very comfortable.",
+        "fr": "Le canapé est très confortable.",
+        "section": "Le salon"
+      },
+      {
+        "en": "Sit in the armchair.",
+        "fr": "Assieds-toi dans le fauteuil.",
+        "section": "Le salon"
+      },
+      {
+        "en": "The carpet is under the table.",
+        "fr": "Le tapis est sous la table.",
+        "section": "Le salon"
+      },
+      {
+        "en": "There is a lamp beside the sofa.",
+        "fr": "Il y a une lampe à côté du canapé.",
+        "section": "Le salon"
+      },
+      {
+        "en": "The television is against the wall.",
+        "fr": "La télévision est contre le mur.",
+        "section": "Le salon"
+      },
+      {
+        "en": "There are books on the shelf.",
+        "fr": "Il y a des livres sur l'étagère.",
+        "section": "Le salon"
+      },
+      {
+        "en": "Put the remote on the table.",
+        "fr": "Mets la télécommande sur la table.",
+        "section": "Le salon"
+      },
+      {
+        "en": "The cushions are on the sofa.",
+        "fr": "Les coussins sont sur le canapé.",
+        "section": "Le salon"
+      },
+      {
+        "en": "Close the curtains at night.",
+        "fr": "Ferme les rideaux le soir.",
+        "section": "Le salon"
+      },
+      {
+        "en": "We spend time in the living room.",
+        "fr": "Nous passons du temps dans le salon.",
+        "section": "Le salon"
+      },
+      {
+        "en": "My pillow is soft.",
+        "fr": "Mon oreiller est doux.",
+        "section": "La chambre"
+      },
+      {
+        "en": "I have a blue blanket on my bed.",
+        "fr": "J'ai une couverture bleue sur mon lit.",
+        "section": "La chambre"
+      },
+      {
+        "en": "I keep my clothes in the closet.",
+        "fr": "Je range mes vêtements dans le placard.",
+        "section": "La chambre"
+      },
+      {
+        "en": "The socks are in the drawer.",
+        "fr": "Les chaussettes sont dans le tiroir.",
+        "section": "La chambre"
+      },
+      {
+        "en": "There is a mirror on the wall.",
+        "fr": "Il y a un miroir sur le mur.",
+        "section": "La chambre"
+      },
+      {
+        "en": "My desk is beside the window.",
+        "fr": "Mon bureau est à côté de la fenêtre.",
+        "section": "La chambre"
+      },
+      {
+        "en": "The bookshelf is full of books.",
+        "fr": "La bibliothèque est pleine de livres.",
+        "section": "La chambre"
+      },
+      {
+        "en": "I put my shoes under the bed.",
+        "fr": "Je mets mes chaussures sous le lit.",
+        "section": "La chambre"
+      },
+      {
+        "en": "Please turn off the bedroom lamp.",
+        "fr": "Éteins la lampe de la chambre, s'il te plaît.",
+        "section": "La chambre"
+      },
+      {
+        "en": "I like to keep my room tidy.",
+        "fr": "J'aime garder ma chambre bien rangée.",
+        "section": "La chambre"
+      },
+      {
+        "en": "The fridge keeps food cold.",
+        "fr": "Le réfrigérateur garde les aliments au froid.",
+        "section": "Cuisine et salle de bain"
+      },
+      {
+        "en": "The sink is full of dishes.",
+        "fr": "L'évier est plein de vaisselle.",
+        "section": "Cuisine et salle de bain"
+      },
+      {
+        "en": "We cook on the stove.",
+        "fr": "Nous cuisinons sur la cuisinière.",
+        "section": "Cuisine et salle de bain"
+      },
+      {
+        "en": "The microwave is next to the oven.",
+        "fr": "Le micro-ondes est à côté du four.",
+        "section": "Cuisine et salle de bain"
+      },
+      {
+        "en": "The cups are in the cupboard.",
+        "fr": "Les tasses sont dans l'armoire.",
+        "section": "Cuisine et salle de bain"
+      },
+      {
+        "en": "Put the dirty plate in the dishwasher.",
+        "fr": "Mets l'assiette sale dans le lave-vaisselle.",
+        "section": "Cuisine et salle de bain"
+      },
+      {
+        "en": "The soap is beside the sink.",
+        "fr": "Le savon est à côté du lavabo.",
+        "section": "Cuisine et salle de bain"
+      },
+      {
+        "en": "I need a clean towel.",
+        "fr": "J'ai besoin d'une serviette propre.",
+        "section": "Cuisine et salle de bain"
+      },
+      {
+        "en": "The toothbrush is in a cup.",
+        "fr": "La brosse à dents est dans un gobelet.",
+        "section": "Cuisine et salle de bain"
+      },
+      {
+        "en": "Please turn off the tap.",
+        "fr": "Ferme le robinet, s'il te plaît.",
+        "section": "Cuisine et salle de bain"
+      },
+      {
+        "en": "There is a clock above the door.",
+        "fr": "Il y a une horloge au-dessus de la porte.",
+        "section": "Décrire et ranger"
+      },
+      {
+        "en": "The picture is between two windows.",
+        "fr": "Le tableau est entre deux fenêtres.",
+        "section": "Décrire et ranger"
+      },
+      {
+        "en": "The keys are inside the drawer.",
+        "fr": "Les clés sont dans le tiroir.",
+        "section": "Décrire et ranger"
+      },
+      {
+        "en": "The cat is hiding behind the sofa.",
+        "fr": "Le chat se cache derrière le canapé.",
+        "section": "Décrire et ranger"
+      },
+      {
+        "en": "I sweep the kitchen floor.",
+        "fr": "Je balaie le plancher de la cuisine.",
+        "section": "Décrire et ranger"
+      },
+      {
+        "en": "I put the rubbish in the bin.",
+        "fr": "Je mets les déchets dans la poubelle.",
+        "section": "Décrire et ranger"
+      },
+      {
+        "en": "We clean the windows together.",
+        "fr": "Nous nettoyons les fenêtres ensemble.",
+        "section": "Décrire et ranger"
+      },
+      {
+        "en": "Can you fold the blanket?",
+        "fr": "Peux-tu plier la couverture ?",
+        "section": "Décrire et ranger"
+      },
+      {
+        "en": "Everything has its own place.",
+        "fr": "Chaque chose a sa place.",
+        "section": "Décrire et ranger"
+      },
+      {
+        "en": "Our home is a cozy place.",
+        "fr": "Notre maison est un endroit douillet.",
+        "section": "Décrire et ranger"
+      }
+    ]
   }
 ]

@@ -450,3 +450,112 @@ card|A small piece of thick paper used for messages or games.|بطاقة صغي�
 wish|To hope for something or express a hope.|يتمنّى شيئًا؛ أمنية.
 luck|Good or bad things that happen by chance.|حظّ؛ ما يحدث بالمصادفة من خير أو سوء.
 touch|To make physical contact; in touch means staying in contact.|يلمس؛ اتصال أو تواصل مع شخص.
+pear|A sweet fruit with a narrow top.|كمثرى؛ فاكهة حلوة ضيقة من الأعلى.
+grapes|Small fruits growing in bunches.|عنب؛ ثمار صغيرة تنمو في عناقيد.
+sweet|Having a taste like sugar.|حلو المذاق مثل السكر.
+strawberries|Red fruits with tiny seeds on their surface.|فراولة؛ ثمار حمراء تحمل بذورًا صغيرة على سطحها.
+yogurt|Food made by fermenting milk.|لبن رائب أو زبادي؛ غذاء من الحليب المخمّر.
+peel|To remove the outer skin of a fruit or vegetable.|يقشّر ثمرة أو خضارًا؛ القشرة.
+carrots|Root vegetables often orange in color.|جزر؛ خضار جذرية غالبًا برتقالية اللون.
+soup|Liquid food made by cooking ingredients in water or broth.|حساء؛ طعام سائل يُطهى بالماء أو المرق.
+cucumber|A long green vegetable with a watery inside.|خيار؛ خضار أخضر طويل غني بالماء.
+slices|Thin flat pieces cut from something.|شرائح؛ قطع رقيقة ومسطّحة.
+tomatoes|Juicy fruits often used as vegetables in cooking.|طماطم؛ ثمار كثيرة العصارة تُستعمل في الطبخ.
+salad|A dish often made of mixed vegetables.|سلطة؛ طبق يتكوّن غالبًا من خضار متنوعة.
+fresh|Recently made or picked; not stale.|طازج؛ حديث التحضير أو القطف.
+vegetables|Edible parts of plants used as food.|خضروات؛ أجزاء نباتية صالحة للأكل.
+fruit|An edible plant product usually containing seeds.|فاكهة أو ثمرة نباتية غالبًا تحتوي على بذور.
+rice|Small grains cooked and eaten as food.|أرز؛ حبوب صغيرة تُطهى للأكل.
+chicken|A domestic bird or its meat.|دجاج؛ طائر داجن أو لحمه.
+cheese|Food made from milk curds.|جبن؛ غذاء مصنوع من الحليب المتخثّر.
+meal|Food eaten on one occasion.|وجبة؛ طعام يُتناول في وقت محدّد.
+pasta|Food made from dough and usually boiled.|معكرونة؛ عجين يُشكّل ويُسلق عادةً.
+fish|An animal living in water, or its flesh as food.|سمك؛ حيوان مائي أو لحمه للأكل.
+potatoes|Edible underground tubers.|بطاطا؛ درنات تنمو تحت الأرض وتؤكل.
+beans|Seeds or pods of certain plants eaten as food.|فاصولياء؛ بذور أو قرون نباتية صالحة للأكل.
+meat|Animal flesh eaten as food.|لحم؛ أنسجة حيوانية تُؤكل.
+fridge|An appliance that keeps food cold.|ثلاجة؛ جهاز يحفظ الطعام باردًا.
+lettuce|A leafy vegetable commonly used in salads.|خسّ؛ خضار ورقي يُستعمل في السلطة.
+flour|Powder made by grinding grain.|دقيق؛ مسحوق ينتج عن طحن الحبوب.
+sugar|A sweet substance used in food and drinks.|سكر؛ مادة حلوة تُستعمل في الطعام والشراب.
+tea|A drink made by soaking tea leaves in hot water.|شاي؛ شراب يُحضّر بنقع أوراق الشاي في الماء الساخن.
+meals|Occasions when people eat food.|وجبات؛ أوقات تناول الطعام.
+lemonade|A drink made with lemon juice, water and sugar.|ليمونادة؛ شراب من عصير الليمون والماء والسكر.
+soda|A fizzy non-alcoholic drink.|مشروب غازي غير كحولي.
+pour|To make liquid flow from one container to another.|يسكب سائلًا من وعاء إلى آخر.
+empty|Containing nothing.|فارغ؛ لا يحتوي على شيء.
+smoothie|A thick drink made by blending fruit or other ingredients.|عصير كثيف يُحضّر بخلط الفواكه أو مكونات أخرى.
+cooking|The activity of preparing food.|الطبخ؛ نشاط إعداد الطعام.
+ingredients|The substances used to make a dish.|مكونات؛ مواد تُستعمل لتحضير طبق.
+spoon|A utensil with a small rounded bowl.|ملعقة؛ أداة ذات طرف مقعّر.
+pepper|A spicy seasoning or a type of vegetable.|فلفل؛ بهار أو نوع من الخضار.
+heat|To make something warmer; thermal energy.|يسخّن شيئًا؛ حرارة.
+pot|A deep container used for cooking or holding things.|قدر للطبخ أو وعاء لحفظ الأشياء.
+bake|To cook food using dry heat in an oven.|يخبز أو يطهو الطعام في الفرن.
+cake|A baked sweet food often made with flour and sugar.|كعكة؛ حلوى مخبوزة غالبًا من الدقيق والسكر.
+oven|An enclosed appliance used to cook food with heat.|فرن؛ جهاز مغلق لطهي الطعام بالحرارة.
+cookies|Small baked sweet treats.|بسكويت؛ قطع حلوة صغيرة مخبوزة.
+smell|To notice or give off an odor.|يشمّ أو تنبعث منه رائحة؛ رائحة.
+pan|A shallow cooking container with a handle.|مقلاة؛ وعاء طبخ ضحل ذو مقبض.
+cool|To become less hot; slightly cold.|يبرد؛ أو بارد قليلًا.
+sauce|A liquid or thick mixture added to food for flavor.|صلصة؛ خليط يضاف إلى الطعام للنكهة.
+lemon|A yellow citrus fruit with a sour taste.|ليمون؛ ثمرة حمضية صفراء حامضة المذاق.
+sour|Having a taste like lemon juice.|حامض المذاق مثل عصير الليمون.
+crackers|Thin crisp baked biscuits, usually savory.|بسكويت رقيق ومقرمش غالبًا مالح.
+salty|Having a taste of salt.|مالح؛ له مذاق الملح.
+taste|To notice flavor with the tongue; a flavor.|يتذوق الطعام؛ مذاق.
+portion|An amount of food served to one person.|حصّة؛ كمية طعام تُقدّم لشخص.
+allergic|Having an allergy to a substance.|مصاب بحساسية تجاه مادة معينة.
+peanuts|Seeds of a legume often eaten roasted.|فول سوداني؛ بذور نبات بقولي تؤكل غالبًا محمّصة.
+contain|To have something inside.|يحتوي على شيء بداخله.
+apartment|A home consisting of rooms in a building.|شقة؛ مسكن يتكوّن من غرف داخل مبنى.
+bedrooms|Rooms used for sleeping.|غرف نوم مخصصة للنوم.
+living|Being alive; in living room, a room for relaxing.|العيش أو الحياة؛ وغرفة المعيشة في عبارة living room.
+basement|A level of a building partly or fully below ground.|قبو أو طابق يقع تحت مستوى الأرض.
+bikes|Bicycles; vehicles with two wheels and pedals.|دراجات هوائية ذات عجلتين ودواسات.
+garage|A place to keep vehicles.|مرآب؛ مكان لحفظ المركبات.
+dining|Eating a meal; in dining room, a room for meals.|تناول الطعام؛ وغرفة الطعام في عبارة dining room.
+garden|A place where plants are grown.|حديقة؛ مكان تُزرع فيه النباتات.
+behind|At the back of something.|خلف شيء أو وراءه.
+balcony|A platform attached to an upper floor outside a building.|شرفة؛ منصة خارجية متصلة بطابق علوي.
+sofa|A comfortable seat for several people.|أريكة؛ مقعد مريح لعدة أشخاص.
+armchair|A chair with supports for the arms.|كرسي بذراعين.
+carpet|A thick fabric covering part or all of a floor.|سجادة أو غطاء نسيجي للأرض.
+under|Below something else.|تحت شيء آخر.
+lamp|A device that produces light.|مصباح؛ جهاز يصدر الضوء.
+television|A device used to watch audiovisual programs.|تلفاز؛ جهاز لمشاهدة البرامج المصورة.
+against|Touching or supported by something; also in opposition to.|ملاصق لشيء أو مستند إليه؛ أو ضدّه.
+wall|A vertical structure enclosing or dividing a space.|جدار؛ حاجز عمودي يفصل مكانًا أو يحيط به.
+shelf|A flat surface used to hold objects.|رفّ؛ سطح لحمل الأشياء.
+remote|A device that controls equipment from a distance; also far away.|جهاز تحكم عن بعد؛ أو بعيد.
+cushions|Soft padded objects used for comfort.|وسائد محشوّة تُستعمل للراحة.
+pillow|A soft support for the head when sleeping.|وسادة توضع تحت الرأس أثناء النوم.
+soft|Pleasant to touch or easily pressed.|ناعم الملمس أو لين.
+blanket|A thick cover used to keep warm.|بطانية؛ غطاء سميك للتدفئة.
+closet|A storage space for clothes or other items.|خزانة لحفظ الملابس أو الأشياء.
+socks|Clothing worn on the feet inside shoes.|جوارب تُلبس على القدمين داخل الحذاء.
+drawer|A sliding storage compartment in furniture.|درج؛ جزء من الأثاث يُسحب للتخزين.
+mirror|A surface that reflects an image.|مرآة؛ سطح يعكس الصورة.
+bookshelf|A piece of furniture used to store books.|رفّ أو خزانة لحفظ الكتب.
+sink|A basin used for washing, with a drain.|حوض غسيل مزوّد بمصرف للماء.
+stove|An appliance used to cook or heat food.|موقد؛ جهاز لطهي الطعام أو تسخينه.
+microwave|An appliance that heats food using microwaves.|فرن ميكروويف؛ جهاز يسخّن الطعام بالموجات الدقيقة.
+cups|Small containers used for drinking.|أكواب؛ أوعية صغيرة للشرب.
+cupboard|Furniture with doors for storing things.|خزانة ذات أبواب لحفظ الأشياء.
+plate|A flat dish used for serving food.|طبق مسطّح لتقديم الطعام.
+dishwasher|A machine that washes dishes.|غسالة صحون؛ آلة لتنظيف الأواني.
+soap|A substance used with water for washing.|صابون؛ مادة تُستعمل مع الماء للتنظيف.
+toothbrush|A small brush used to clean teeth.|فرشاة أسنان؛ أداة صغيرة لتنظيف الأسنان.
+cup|A small container for drinking.|كوب؛ وعاء صغير للشرب.
+tap|A device controlling water flow; also a light touch.|صنبور يتحكم في تدفق الماء؛ أو نقرة خفيفة.
+clock|A device that shows the time.|ساعة؛ جهاز يبيّن الوقت.
+above|Higher than something.|فوق شيء أو أعلى منه.
+windows|Openings in walls, usually with glass, for light and views.|نوافذ؛ فتحات غالبًا زجاجية تسمح بدخول الضوء.
+cat|A small domesticated feline animal.|قطّ؛ حيوان أليف من السنوريات.
+hiding|Keeping oneself or something out of sight.|الاختباء أو إخفاء شيء عن الأنظار.
+sweep|To clean a floor using a broom.|يكنس الأرض باستعمال مكنسة.
+rubbish|Things that are thrown away.|قمامة؛ أشياء يتم التخلص منها.
+bin|A container for waste or storage.|سلّة مهملات أو حاوية للتخزين.
+fold|To bend something so one part lies over another.|يطوي شيئًا بحيث ينطبق جزء على آخر.
+its|Belonging to a thing or animal previously mentioned.|خاصّ به أو بها؛ يدل على الملكية لشيء أو حيوان.
+cozy|Comfortable and pleasantly warm.|مريح ودافئ بطريقة لطيفة.

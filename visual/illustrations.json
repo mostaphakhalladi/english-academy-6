@@ -1313,5 +1313,335 @@
     "src": "visual/custom/relatives.svg",
     "source": "English Academy 6",
     "kind": "illustration"
+  },
+  "soup": {
+    "src": "visual/lexiarcade/soup.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "lamp": {
+    "src": "visual/lexiarcade/lamp.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "cat": {
+    "src": "visual/lexiarcade/cat.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "cheese": {
+    "src": "visual/lexiarcade/cheese.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "clock": {
+    "src": "visual/lexiarcade/clock.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "cucumber": {
+    "src": "visual/lexiarcade/cucumber.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "cup": {
+    "src": "visual/lexiarcade/cup.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "fish": {
+    "src": "visual/lexiarcade/fish.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "lemon": {
+    "src": "visual/lexiarcade/lemon.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "mirror": {
+    "src": "visual/lexiarcade/mirror.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "pear": {
+    "src": "visual/lexiarcade/pear.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "pillow": {
+    "src": "visual/lexiarcade/pillow.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "plate": {
+    "src": "visual/lexiarcade/plate.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "rice": {
+    "src": "visual/lexiarcade/rice.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "soap": {
+    "src": "visual/lexiarcade/soap.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "spoon": {
+    "src": "visual/lexiarcade/spoon.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "toothbrush": {
+    "src": "visual/lexiarcade/toothbrush.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "grapes": {
+    "src": "visual/icons/1F347.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "strawberries": {
+    "src": "visual/icons/1F353.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "carrots": {
+    "src": "visual/icons/1F955.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "tomatoes": {
+    "src": "visual/icons/1F345.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "salad": {
+    "src": "visual/icons/1F957.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "vegetables": {
+    "src": "visual/icons/1F96C.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "fruit": {
+    "src": "visual/icons/1F34E.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "chicken": {
+    "src": "visual/icons/1F357.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "pasta": {
+    "src": "visual/icons/1F35D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "potatoes": {
+    "src": "visual/icons/1F954.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "beans": {
+    "src": "visual/icons/1FAD8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "meat": {
+    "src": "visual/icons/1F969.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "lettuce": {
+    "src": "visual/icons/1F96C.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "tea": {
+    "src": "visual/icons/1F375.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "lemonade": {
+    "src": "visual/icons/1F964.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "soda": {
+    "src": "visual/icons/1F964.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "smoothie": {
+    "src": "visual/icons/1F964.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "cooking": {
+    "src": "visual/icons/1F373.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "pepper": {
+    "src": "visual/icons/1F9C2.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "pot": {
+    "src": "visual/icons/1F372.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "cake": {
+    "src": "visual/icons/1F370.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "cookies": {
+    "src": "visual/icons/1F36A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "pan": {
+    "src": "visual/icons/1F373.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "peanuts": {
+    "src": "visual/icons/1F95C.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "apartment": {
+    "src": "visual/icons/1F3E2.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bikes": {
+    "src": "visual/icons/1F6B2.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "garden": {
+    "src": "visual/icons/1FAB4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sofa": {
+    "src": "visual/icons/1F6CB.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "armchair": {
+    "src": "visual/icons/1FA91.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "television": {
+    "src": "visual/icons/1F4FA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "socks": {
+    "src": "visual/icons/1F9E6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "cups": {
+    "src": "visual/icons/1F375.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sweep": {
+    "src": "visual/icons/1F9F9.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bin": {
+    "src": "visual/icons/1F5D1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "fridge": {
+    "src": "visual/custom/fridge.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "oven": {
+    "src": "visual/custom/oven.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "sink": {
+    "src": "visual/custom/sink.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "stove": {
+    "src": "visual/custom/stove.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "microwave": {
+    "src": "visual/custom/microwave.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "cupboard": {
+    "src": "visual/custom/cupboard.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "drawer": {
+    "src": "visual/custom/drawer.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "blanket": {
+    "src": "visual/custom/blanket.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "carpet": {
+    "src": "visual/custom/carpet.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "bookshelf": {
+    "src": "visual/custom/bookshelf.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "remote": {
+    "src": "visual/custom/remote.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "dishwasher": {
+    "src": "visual/custom/dishwasher.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "flour": {
+    "src": "visual/custom/flour.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "sugar": {
+    "src": "visual/custom/sugar.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "yogurt": {
+    "src": "visual/custom/yogurt.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   }
 }

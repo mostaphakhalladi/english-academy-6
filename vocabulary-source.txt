@@ -1050,3 +1050,112 @@ card|carte
 wish|souhaiter ; souhait
 luck|chance
 touch|toucher ; contact
+pear|poire
+grapes|raisins
+sweet|sucré, doux
+strawberries|fraises
+yogurt|yogourt
+peel|peler ; peau
+carrots|carottes
+soup|soupe
+cucumber|concombre
+slices|tranches
+tomatoes|tomates
+salad|salade
+fresh|frais, fraîche
+vegetables|légumes
+fruit|fruit
+rice|riz
+chicken|poulet
+cheese|fromage
+meal|repas
+pasta|pâtes alimentaires
+fish|poisson
+potatoes|pommes de terre
+beans|haricots
+meat|viande
+fridge|réfrigérateur
+lettuce|laitue
+flour|farine
+sugar|sucre
+tea|thé
+meals|repas
+lemonade|limonade
+soda|boisson gazeuse
+pour|verser
+empty|vide
+smoothie|smoothie, boisson de fruits mixés
+cooking|cuisine ; préparation des aliments
+ingredients|ingrédients
+spoon|cuillère
+pepper|poivre ; poivron
+heat|chauffer ; chaleur
+pot|casserole, marmite ; pot
+bake|cuire au four
+cake|gâteau
+oven|four
+cookies|biscuits
+smell|sentir ; odeur
+pan|poêle
+cool|refroidir ; frais
+sauce|sauce
+lemon|citron
+sour|acide, aigre
+crackers|craquelins
+salty|salé
+taste|goûter ; goût
+portion|portion
+allergic|allergique
+peanuts|arachides
+contain|contenir
+apartment|appartement
+bedrooms|chambres à coucher
+living|vie ; vivant ; dans living room : salon
+basement|sous-sol
+bikes|vélos
+garage|garage
+dining|repas ; dans dining room : salle à manger
+garden|jardin
+behind|derrière
+balcony|balcon
+sofa|canapé
+armchair|fauteuil
+carpet|tapis, moquette
+under|sous
+lamp|lampe
+television|télévision
+against|contre
+wall|mur
+shelf|étagère, tablette
+remote|télécommande ; éloigné
+cushions|coussins
+pillow|oreiller
+soft|doux, mou
+blanket|couverture
+closet|placard, penderie
+socks|chaussettes
+drawer|tiroir
+mirror|miroir
+bookshelf|bibliothèque, étagère à livres
+sink|évier, lavabo
+stove|cuisinière, poêle
+microwave|four à micro-ondes
+cups|tasses, gobelets
+cupboard|armoire, placard
+plate|assiette
+dishwasher|lave-vaisselle
+soap|savon
+toothbrush|brosse à dents
+cup|tasse, gobelet
+tap|robinet ; tapoter
+clock|horloge
+above|au-dessus de
+windows|fenêtres
+cat|chat
+hiding|se cacher ; en train de cacher
+sweep|balayer
+rubbish|déchets, ordures
+bin|poubelle, bac
+fold|plier
+its|son, sa, ses (pour une chose ou un animal)
+cozy|douillet, chaleureux

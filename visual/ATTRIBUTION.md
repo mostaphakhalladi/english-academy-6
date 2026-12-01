@@ -11,3 +11,5 @@ Version 0.7 : 19 illustrations originales supplémentaires importées depuis la 
 Version 0.8 : 8 formes illustrées supplémentaires importées de LexiArcade ; illustrations de la routine via OpenMoji 17.0.0 et dessins vectoriels originaux English Academy 6.
 
 Version 0.9 : pictogrammes OpenMoji 17.0.0 et diagrammes de parenté originaux English Academy 6.
+
+Version 1.0 : 17 nouvelles formes illustrées depuis LexiArcade ; 49 autres via OpenMoji et dessins vectoriels originaux English Academy 6.
