@@ -1014,7 +1014,7 @@ delayed|Happening later than planned or expected.|يحدث متأخرًا عن �
 packed|Put clothes or objects into a bag or suitcase.|وضع الملابس أو الأغراض في حقيبة.
 suitcase|A rectangular bag used to carry clothes when travelling.|حقيبة مستطيلة لحمل الملابس أثناء السفر.
 ways|Methods of doing something or paths to a place.|طرق للقيام بشيء أو اتجاهات للوصول إلى مكان.
-crossing|A place or action where people cross a road or other area.|مكان أو פעולה يعبر فيه الناس الطريق أو منطقة أخرى.
+crossing|A place or action where people cross a road or other area.|مكان أو عملية يعبر فيها الناس طريقًا أو منطقة أخرى.
 pedestrian|A person who travels on foot.|شخص يتنقل سيرًا على الأقدام.
 cyclists|People who ride bicycles.|أشخاص يركبون الدراجات.
 platform|The raised area beside a train where passengers wait.|المكان المرتفع بجانب القطار حيث ينتظر الركاب.
@@ -1239,7 +1239,7 @@ register|To put a name on an official list or record information.|إضافة ا�
 emergency|A serious situation that needs immediate action.|حالة خطيرة تتطلب تدخلاً فورياً.
 activity|Something that people do, often for learning, work or fun.|شيء يفعله الناس غالبًا للتعلم أو العمل أو الترفيه.
 lists|Names or items written one after another; also means to display items.|أسماء أو عناصر مكتوبة واحدًا تلو الآخر؛ وتعني أيضًا يعرض العناصر.
-watch|A small device worn on the wrist that shows the time.|جهاز صغير يُلبس على المعصم لعرض الوقت.
+watch|To look at something attentively over time; also a small timekeeping device worn on the wrist.|مشاهدة شيء بانتباه لمدة من الزمن؛ وتعني أيضًا ساعة يد لمعرفة الوقت.
 week|A period of seven days.|مدة تتكون من سبعة أيام.
 day|A period of twenty-four hours, or the time when it is light outside.|مدة أربع وعشرين ساعة، أو الوقت الذي يكون فيه الجو مضيئًا.
 weekend|Saturday and Sunday, or the days when many people do not work or go to school.|السبت والأحد، أو الأيام التي لا يعمل أو يدرس فيها كثير من الناس.
@@ -1290,7 +1290,7 @@ gate|The place at an airport where passengers enter an aircraft.|المكان ف
 baggage|The suitcases and bags that travellers take on a journey.|الحقائب والأمتعة التي يأخذها المسافرون في الرحلة.
 claim|To ask for something that belongs to you; baggage claim is where bags are collected.|المطالبة بشيء يخصك؛ ومنطقة استلام الأمتعة مكان أخذ الحقائب.
 exit|A door or passage used to leave a place.|باب أو ممر يُستخدم لمغادرة مكان.
-seat|A place where a person can sit, especially on a vehicle.|مكان يجلس عليه شخص، خاصة في un véhicule.
+seat|A place where a person can sit, especially on a vehicle.|مكان يمكن لشخص الجلوس فيه، خاصة في وسيلة نقل.
 fasten|To close or secure something firmly, such as a seat belt.|إغلاق شيء أو تثبيته بإحكام مثل حزام الأمان.
 belt|A strip worn around the body or used to hold something in place.|شريط يُلبس حول الجسم أو يُستخدم لتثبيت شيء.
 delay|A situation in which something happens later than planned.|حالة يحدث فيها شيء متأخرًا عن الموعد المحدد.
@@ -1678,3 +1678,412 @@ kitchen|A room where meals are prepared.|غرفة تعد فيها الوجبات
 late|After the expected or usual time.|بعد الوقت المتوقع أو المعتاد.
 lot|A large amount in a lot; also a group of items.|كمية كبيرة في عبارة a lot؛ ويعني أيضًا مجموعة عناصر.
 monday|The day of the week between Sunday and Tuesday.|يوم الأسبوع الواقع بين الأحد والثلاثاء.
+only|With nothing or nobody else.|دون شيء أو شخص آخر.
+talking|Communicating by speaking.|التواصل بالكلام.
+twelve|The number ten plus two.|العدد الذي يساوي عشرة زائد اثنين.
+getting|Obtaining something or becoming different.|الحصول على شيء أو التحول إلى حالة أخرى.
+pass|To go past, hand something over or succeed in a test.|المرور أو تسليم شيء أو النجاح في اختبار.
+piece|A separate part of a whole.|جزء منفصل من كل.
+quiet|With little noise or activity.|قليل الضجيج أو الحركة.
+space|Room available for something.|مساحة متاحة لوضع شيء.
+sports|Physical activities played according to rules.|أنشطة بدنية تمارس وفق قواعد.
+visit|To go to see a person or place.|الذهاب لرؤية شخص أو مكان.
+worry|To feel anxious about something.|الشعور بالقلق بشأن شيء.
+yourself|A reflexive pronoun referring to the person addressed.|ضمير انعكاسي يشير إلى الشخص المخاطب.
+anyone|Any person, without specification.|أي شخص دون تحديد.
+around|Surrounding a place or approximately.|حول مكان أو بشكل تقريبي.
+beautiful|Very pleasing to see or appreciate.|جميل وممتع للنظر أو التقدير.
+fair|Just and treating people equally.|عادل ويعامل الناس بإنصاف.
+fifteen|The number ten plus five.|العدد الذي يساوي عشرة زائد خمسة.
+floor|The surface one walks on; also a building level.|السطح الذي نمشي عليه؛ أو طابق في مبنى.
+forget|To fail to remember something.|عدم تذكر شيء.
+free|Available, unrestricted or without cost.|متاح أو غير مقيد أو بلا تكلفة.
+french|The French language; also relating to France.|اللغة الفرنسية؛ أو ما يتعلق بفرنسا.
+got|Past tense of get: received, obtained or became.|الماضي من get، بمعنى حصل على أو أصبح.
+heavy|Having considerable weight.|ذو وزن كبير.
+hope|To wish for something to happen; also hope itself.|تمني حدوث شيء؛ أو الأمل.
+hungry|Feeling the need to eat.|يشعر بالحاجة إلى الطعام.
+just|Indicates only, recentness or fairness, among other uses.|يدل على الحصر أو الحداثة أو العدل من بين معان أخرى.
+looking|Looking at or searching for something.|النظر إلى شيء أو البحث عنه.
+notes|Short written records; also musical tones.|ملاحظات مكتوبة قصيرة؛ وقد تعني نغمات موسيقية.
+pay|To give money in exchange for something; pay attention means to concentrate.|دفع المال مقابل شيء؛ وفي pay attention يعني الانتباه.
+send|To cause something to reach someone.|إرسال شيء إلى شخص.
+sentences|Groups of words expressing complete thoughts.|مجموعات كلمات تعبر عن أفكار كاملة.
+sounds|Noises that can be heard; also seems from what is heard.|أصوات يمكن سماعها؛ وقد تعني يبدو من خلال ما يسمع.
+spell|To say or write the letters of a word in order.|نطق حروف كلمة أو كتابتها بالترتيب.
+started|Began an action or began operating.|بدأ عملًا أو بدأ التشغيل.
+taking|Picking up, carrying or choosing something.|أخذ شيء أو حمله أو اختياره.
+thirsty|Feeling the need to drink.|يشعر بالحاجة إلى الشرب.
+times|Repeated occasions; also indicates multiplication.|مرات متكررة؛ ويدل أيضًا على الضرب.
+took|Past tense of take: picked up or carried away.|الماضي من take، بمعنى أخذ أو حمل.
+trying|Making an effort or attempting something.|بذل جهد أو محاولة فعل شيء.
+twice|On two occasions or two times the amount.|مرتين أو ضعف الكمية.
+wake|To stop sleeping or cause someone to stop sleeping.|الاستيقاظ من النوم أو إيقاظ شخص.
+welcome|To greet someone gladly; an expression of greeting.|استقبال شخص بسرور؛ أو عبارة ترحيب.
+won|Past tense of win: achieved a victory.|الماضي من win، بمعنى فاز.
+writing|Producing written words or composing a text.|كتابة الكلمات أو تأليف نص.
+yet|Up to the time considered, especially in questions or negatives.|حتى الوقت المعني، خاصة في السؤال أو النفي.
+already|Indicates that something happened before the expected or stated time.|يدل على حدوث شيء قبل الوقت المتوقع أو المعني.
+bigger|Larger in size than another thing.|أكبر حجمًا من شيء آخر.
+brothers|Boys or men who share a parent.|أولاد أو رجال يشتركون في أحد الوالدين.
+catch|To capture something moving or thrown.|الإمساك بشيء متحرك أو مقذوف.
+done|Finished; the past participle of do.|منتهٍ؛ وصيغة التصريف الثالث من do.
+else|Indicates another person, thing or possibility.|يدل على شخص أو شيء أو احتمال آخر.
+far|At a great distance.|على مسافة بعيدة.
+funny|Causing laughter or seeming unusual.|يثير الضحك أو يبدو غريبًا.
+list|An organized series of items; to enumerate them.|مجموعة مرتبة من العناصر؛ أو تعدادها.
+loud|Producing a strong sound.|يصدر صوتًا مرتفعًا.
+mine|A possessive pronoun for something belonging to me.|ضمير ملكية يشير إلى ما يخصني.
+moves|Changes position or causes something to change place.|يغير موضعه أو ينقل شيئًا.
+nine|The number eight plus one.|العدد الذي يساوي ثمانية زائد واحد.
+older|Having more years of age than another.|أكبر سنًا من غيره.
+once|On one occasion; also at some time in the past.|مرة واحدة؛ أو في وقت مضى.
+person|An individual human being.|إنسان ينظر إليه بصفته فردًا.
+played|Took part in a game or performed music.|شارك في لعبة أو عزف الموسيقى.
+rules|Guidelines stating what is allowed or expected.|قواعد تحدد ما هو مسموح أو متوقع.
+said|Past tense of say: expressed something in words.|الماضي من say، بمعنى قال شيئًا بالكلمات.
+save|To preserve, set aside or store data.|الحفاظ على شيء أو ادخاره أو حفظ البيانات.
+sound|A vibration that can be heard; to seem a certain way.|اهتزاز يمكن سماعه؛ أو إعطاء انطباع معين.
+stand|To remain upright on one's feet.|الوقوف على القدمين.
+step|A movement of a foot or a stage in an activity.|خطوة بالقدم أو مرحلة من نشاط.
+sunday|The day of the week between Saturday and Monday.|يوم الأسبوع بين السبت والاثنين.
+thing|An object, idea or unspecified item.|جسم أو فكرة أو عنصر غير محدد.
+throw|To send something through the air by a movement of the arm.|رمي شيء في الهواء بحركة الذراع.
+title|The name given to a book, text or work.|الاسم المعطى لكتاب أو نص أو عمل.
+tried|Attempted to do something.|حاول فعل شيء.
+years|Periods of twelve months.|فترات تتكون كل منها من اثني عشر شهرًا.
+younger|Having fewer years of age than another.|أصغر سنًا من غيره.
+anything|Any thing, without specification.|أي شيء دون تحديد.
+dressed|Wearing clothes; put on clothes.|مرتدٍ ملابس؛ أو ارتدى ملابسه.
+eleven|The number ten plus one.|العدد الذي يساوي عشرة زائد واحد.
+fast|Moving or acting at high speed.|يتحرك أو يعمل بسرعة عالية.
+friday|The day of the week between Thursday and Saturday.|يوم الأسبوع بين الخميس والسبت.
+front|The forward part of an object or place.|الجزء الأمامي من جسم أو مكان.
+groups|Sets of people or things brought together.|مجموعات من الأشخاص أو الأشياء المجتمعة.
+gym|A place equipped for exercise; also physical education class.|مكان مجهز للتمارين؛ أو حصة التربية البدنية.
+having|Possessing, receiving or taking something.|امتلاك شيء أو تلقيه أو تناوله.
+healthy|In good health or beneficial to health.|بصحة جيدة أو مفيد للصحة.
+montreal|A city in Quebec, Canada, on an island in the St. Lawrence River.|مدينة في كيبيك بكندا تقع على جزيرة في نهر سانت لورانس.
+oh|An interjection expressing a reaction or surprise.|كلمة تعجب تعبر عن رد فعل أو دهشة.
+round|Circular or rounded in shape.|دائري أو مستدير الشكل.
+seats|Places where people can sit.|أماكن يمكن للناس الجلوس فيها.
+sing|To produce a melody with one's voice.|إنتاج لحن باستخدام الصوت.
+sisters|Girls or women who share a parent.|بنات أو نساء يشتركن في أحد الوالدين.
+soon|Within a short time from the time considered.|خلال وقت قصير من الوقت المعني.
+sport|A physical activity pursued for enjoyment or competition.|نشاط بدني يمارس للمتعة أو المنافسة.
+teacher's|A possessive form showing a relationship to a teacher.|صيغة ملكية تدل على علاقة بالمعلم.
+them|An object pronoun referring to people or things already mentioned.|ضمير مفعول به يشير إلى أشخاص أو أشياء سبق ذكرها.
+tuesday|The day of the week between Monday and Wednesday.|يوم الأسبوع بين الاثنين والأربعاء.
+useful|Helpful in accomplishing something.|مفيد في إنجاز شيء.
+waiting|Remaining until someone or something arrives or happens.|البقاء حتى يصل شخص أو يحدث شيء.
+watched|Looked at something attentively for a period of time.|شاهد شيئًا بانتباه لمدة من الزمن.
+went|Past tense of go: moved to a place.|الماضي من go، بمعنى ذهب إلى مكان.
+whole|Complete, with no part missing.|كامل دون جزء مفقود.
+alone|Without another person's company or help.|دون وجود شخص آخر أو مساعدته.
+busy|Occupied with tasks; very active.|مشغول بمهام أو كثير النشاط.
+classes|Lessons or groups of students.|دروس أو مجموعات من التلاميذ.
+dead|No longer alive; for a battery, out of charge.|لم يعد حيًا؛ وللبطارية يعني نفاد الشحنة.
+hate|To feel a strong dislike.|الشعور بنفور شديد.
+high|Located far above a reference point.|يقع على ارتفاع كبير فوق نقطة مرجعية.
+hurry|To act or move quickly to avoid being late.|التصرف أو التحرك بسرعة لتجنب التأخر.
+join|To become part of a group or connect things.|الانضمام إلى مجموعة أو ربط أشياء.
+life|The state of being alive or the period of one's existence.|حالة الكائن الحي أو الفترة التي يعيشها.
+rule|A guideline stating what is required or allowed.|قاعدة تحدد ما يجب فعله أو ما هو مسموح.
+sits|Is in or takes a seated position.|يجلس أو يتخذ وضعية الجلوس.
+sixth|Coming in position number six.|يحتل المرتبة السادسة.
+tag|A game in which one player tries to touch another.|لعبة يحاول فيها لاعب لمس لاعب آخر.
+today's|A possessive form meaning belonging to or concerning today.|صيغة ملكية تعني ما يتعلق باليوم الحالي.
+used|Employed something; previously put to use.|استخدم شيئًا؛ أو شيء سبق استخدامه.
+whose|A word asking or indicating who owns something.|كلمة تستخدم للسؤال عن مالك شيء أو تحديده.
+wood|The solid material that forms tree trunks, among other parts.|مادة صلبة تكون جذوع الأشجار وغيرها.
+wrote|Past tense of write: produced written words or a text.|الماضي من write، بمعنى كتب كلمات أو نصًا.
+yours|A possessive pronoun for something belonging to the person addressed.|ضمير ملكية يشير إلى ما يخص الشخص المخاطب.
+find|To discover or locate something or someone.|اكتشاف شيء أو شخص أو العثور عليه.
+different|Not the same as another thing.|غير مطابق لشيء آخر.
+explain|To make an idea or situation understandable.|جعل فكرة أو موقف مفهومًا.
+finish|To bring an activity to its end.|إتمام نشاط حتى نهايته.
+choose|To select one option from several.|اختيار احتمال من عدة احتمالات.
+prefer|To like or choose one thing more than another.|تفضيل شيء على آخر.
+information|Facts or details that help someone know or understand something.|معلومات تساعد على معرفة شيء أو فهمه.
+mean|To have a meaning or intend to express something.|أن يحمل معنى أو يقصد التعبير عن شيء.
+difficult|Requiring considerable effort to accomplish.|يتطلب جهدًا كبيرًا لإنجازه.
+follow|To go behind someone or obey an instruction.|السير خلف شخص أو اتباع تعليمات.
+learning|Gaining knowledge or skills.|اكتساب المعرفة أو المهارات.
+bring|To carry something toward the place or person concerned.|إحضار شيء إلى المكان أو الشخص المعني.
+finished|Completed or brought to an end.|مكتمل أو منتهٍ.
+agree|To share an opinion or accept a proposal.|مشاركة الرأي أو قبول اقتراح.
+exercise|An activity for practising a skill or training the body.|نشاط لممارسة مهارة أو تدريب الجسم.
+interesting|Attracting attention or curiosity.|يجذب الانتباه أو يثير الفضول.
+problem|A difficulty or question to be solved.|صعوبة أو سؤال يحتاج إلى حل.
+project|An organized piece of work with a particular goal.|عمل منظم لتحقيق هدف محدد.
+enjoy|To take pleasure in doing or experiencing something.|الاستمتاع بفعل شيء أو تجربته.
+practice|To repeat an activity to improve a skill; also the training itself.|تكرار نشاط لتحسين المهارة؛ أو التدريب نفسه.
+borrow|To receive something temporarily and return it later.|استعارة شيء مؤقتًا على أن يعاد لاحقًا.
+complete|To finish something; having all necessary parts.|إكمال شيء؛ أو ما يحتوي على جميع الأجزاء اللازمة.
+found|Past tense of find: discovered or located something.|الماضي من find، بمعنى وجد شيئًا أو اكتشفه.
+missing|Absent or unable to be located.|غائب أو لا يمكن العثور عليه.
+order|An arrangement in sequence; to request a product or meal.|ترتيب متتابع للعناصر؛ أو طلب منتج أو وجبة.
+partner|A person with whom one does an activity.|شخص يشارك المرء في نشاط.
+slowly|At a low speed or without rushing.|بسرعة منخفضة أو دون عجلة.
+character|A person in a story or the qualities of a person.|شخصية في قصة أو مجموعة صفات شخص.
+hang|To attach something so that it is suspended.|تعليق شيء بحيث يبقى متدليًا.
+happened|Occurred or took place.|حدث أو وقع.
+hurts|Causes pain or suffering.|يسبب ألمًا أو معاناة.
+mistakes|Actions or answers that are not correct.|أفعال أو إجابات غير صحيحة.
+opinion|What a person thinks about a subject.|ما يفكر فيه شخص بشأن موضوع.
+present|Being here or current; to introduce or show something.|حاضر أو حالي؛ أو تقديم شيء أو عرضه.
+add|To join an item to others or perform addition.|إضافة عنصر إلى غيره أو إجراء عملية جمع.
+answers|Responses to questions; also gives a response.|إجابات عن أسئلة؛ أو يجيب.
+compare|To examine things for similarities and differences.|فحص الأشياء لمعرفة أوجه التشابه والاختلاف.
+keeps|Retains something or continues an action.|يحتفظ بشيء أو يواصل عملًا.
+prepare|To make something ready or get ready to act.|تجهيز شيء أو الاستعداد للعمل.
+solve|To find an answer to a problem.|إيجاد حل لمشكلة.
+along|Following the length of a path or object.|على امتداد طريق أو جسم.
+broken|Damaged or separated into pieces.|تالف أو مكسور إلى أجزاء.
+care|Attention given to someone or something; to be concerned.|الاهتمام بشخص أو شيء؛ أو الاكتراث.
+chose|Past tense of choose: selected an option.|الماضي من choose، بمعنى اختار احتمالًا.
+comfortable|Providing comfort or allowing one to feel at ease.|يوفر الراحة أو يجعل الشخص يشعر بالارتياح.
+course|A series of lessons; of course expresses agreement or certainty.|مجموعة دروس؛ وفي of course يعبر عن الموافقة أو اليقين.
+delicious|Very pleasant to taste.|لذيذ جدًا.
+missed|Failed to reach, catch or attend something.|لم يتمكن من الوصول إلى شيء أو اللحاق به أو حضوره.
+respect|To show consideration for someone or follow a rule.|إظهار التقدير لشخص أو الالتزام بقاعدة.
+review|To study material again or examine it once more.|مراجعة مادة لتثبيتها أو فحصها من جديد.
+ride|To travel on a bicycle, an animal or a vehicle.|التنقل على دراجة أو حيوان أو وسيلة نقل.
+straight|Without a curve or change of direction.|دون انحناء أو تغيير في الاتجاه.
+stretch|To lengthen something or extend part of the body.|تمديد شيء أو مد جزء من الجسم.
+across|From one side of an area to the other.|من جانب مساحة إلى الجانب الآخر.
+careful|Acting with attention to avoid mistakes or danger.|يتصرف بانتباه لتجنب الأخطاء أو المخاطر.
+due|Expected to be submitted or done at a specified time.|يجب تسليمه أو إنجازه في موعد محدد.
+final|Coming at the end of a series or activity.|يأتي في نهاية سلسلة أو نشاط.
+heard|Past tense of hear: perceived a sound.|الماضي من hear، بمعنى سمع صوتًا.
+mix|To combine and blend several things.|جمع عدة أشياء وخلطها.
+needs|Requires something; also necessary things.|يحتاج إلى شيء؛ أو احتياجات ضرورية.
+pieces|Separate parts of one or more wholes.|أجزاء منفصلة من شيء واحد أو عدة أشياء.
+quickly|At high speed or in a short time.|بسرعة عالية أو في وقت قصير.
+sense|The meaning of a word or an ability to perceive and understand.|معنى كلمة أو القدرة على الإدراك والفهم.
+tastes|Has a particular flavour or perceives flavour.|له نكهة معينة أو يتذوق نكهة.
+activities|Actions or things people do.|أعمال أو أنشطة يقوم بها الناس.
+ahead|Toward the front or in a position farther forward.|نحو الأمام أو في موضع أكثر تقدمًا.
+changed|Became different or made something different.|أصبح مختلفًا أو جعل شيئًا مختلفًا.
+coming|Moving toward a place or about to happen.|القدوم نحو مكان أو قرب حدوث شيء.
+countries|Territories organized as states.|أقاليم منظمة على شكل دول.
+cross|To go from one side to another; to draw a line through something.|العبور من جانب إلى آخر؛ أو شطب شيء بخط.
+date|A day, month and year identifying a time.|يوم وشهر وسنة تحدد وقتًا.
+describe|To state the features of a person, object or situation.|وصف خصائص شخص أو جسم أو موقف.
+difference|A feature that makes things unlike each other.|خاصية تجعل الأشياء مختلفة.
+excuse|To forgive an action or explain an absence.|العفو عن تصرف أو تقديم عذر للغياب.
+exercises|Activities that develop a skill or physical fitness.|أنشطة لتنمية مهارة أو اللياقة البدنية.
+fell|Past tense of fall: dropped or came down.|الماضي من fall، بمعنى سقط أو هبط.
+finally|After a series of events or at last.|بعد سلسلة أحداث أو في النهاية.
+form|The shape or structure of something; a document to complete; to create.|شكل أو بنية شيء؛ أو استمارة؛ أو تشكيل شيء.
+include|To make something part of a group.|جعل شيء جزءًا من مجموعة.
+lasts|Continues for a particular length of time.|يستمر لمدة معينة.
+listening|Paying attention to what one hears.|الانتباه إلى ما يسمعه المرء.
+louder|Producing a stronger sound.|يصدر صوتًا أعلى.
+match|To pair things that correspond; also a sporting contest.|مطابقة أشياء متوافقة؛ أو مباراة رياضية.
+mind|The ability to think; in some expressions, an opinion or concern.|القدرة على التفكير؛ وفي بعض التعبيرات الرأي أو الاهتمام.
+raise|To lift something or increase an amount.|رفع شيء أو زيادة كمية.
+similar|Having characteristics in common.|له خصائص مشتركة.
+simple|Easy to understand or without complication.|سهل الفهم أو غير معقد.
+skills|Abilities developed to perform activities.|قدرات مكتسبة لإنجاز أنشطة.
+skip|To leave out a step or skip along.|تجاوز خطوة دون تنفيذها؛ أو القفز.
+slide|To move smoothly along a surface; a playground slide; a presentation slide.|الانزلاق على سطح؛ أو زحليقة؛ أو شريحة عرض.
+spicy|Flavoured with spices, sometimes hot in taste.|متبل بالتوابل وقد يكون حار المذاق.
+studied|Spent time learning about a subject.|قضى وقتًا في دراسة موضوع.
+task|A job or action to be done.|مهمة أو عمل يجب إنجازه.
+upstairs|On or toward a higher floor of a building.|في طابق أعلى من مبنى أو باتجاهه.
+using|Employing something for a purpose.|استخدام شيء لتحقيق غرض.
+adam|A male given name used in the course stories.|اسم علم مذكر مستخدم في قصص الدروس.
+beginning|The first part or moment of something.|الجزء الأول أو اللحظة الأولى من شيء.
+brought|Past tense of bring: carried something to a place.|الماضي من bring، بمعنى أحضر شيئًا.
+capital|An uppercase letter; a city where a government is based.|حرف كبير؛ أو مدينة مقر الحكومة.
+case|A protective container; a particular situation.|علبة واقية؛ أو حالة معينة.
+closing|Shutting something or bringing an activity to an end.|إغلاق شيء أو إنهاء نشاط.
+completely|Entirely, with nothing left out.|تمامًا دون استثناء أي جزء.
+copy|To reproduce a text or object; the resulting reproduction.|نسخ نص أو جسم؛ أو النسخة الناتجة.
+create|To make something new exist.|إنشاء شيء جديد.
+disagree|To have a different opinion from someone.|عدم الاتفاق مع رأي شخص.
+downstairs|On or toward a lower floor of a building.|في طابق أدنى من مبنى أو باتجاهه.
+events|Things that happen or organized occasions.|أحداث تقع أو مناسبات منظمة.
+exam|A test of knowledge or skills.|اختبار للمعرفة أو المهارات.
+expected|Anticipated or considered likely to happen.|متوقع أو منتظر الحدوث.
+expensive|Costing a lot of money.|مرتفع الثمن.
+fill|To put contents into a container or space.|ملء وعاء أو مساحة بالمحتويات.
+fine|In good condition, satisfactory or well.|بحالة جيدة أو مرضية أو بصحة جيدة.
+fits|Is suitable in size, shape or situation.|يلائم الحجم أو الشكل أو الموقف.
+future|The time after the present.|الزمن الذي يأتي بعد الحاضر.
+hallway|An indoor passage connecting rooms.|ممر داخلي يربط الغرف.
+happens|Occurs or takes place.|يحدث أو يقع.
+helping|Giving assistance to someone.|تقديم المساعدة لشخص.
+history|The study of past events or those events themselves.|دراسة الأحداث الماضية أو تلك الأحداث نفسها.
+interested|Feeling curiosity or attention toward something.|يشعر بالفضول أو الاهتمام بشيء.
+languages|Systems of communication using words or signs.|أنظمة تواصل تستخدم الكلمات أو الإشارات.
+matching|Corresponding to another item or pairing items.|يتوافق مع عنصر آخر أو عملية مطابقة العناصر.
+materials|Substances or supplies used for an activity.|مواد أو لوازم تستخدم في نشاط.
+neatly|In a tidy and orderly manner.|بطريقة مرتبة ومنظمة.
+pack|To arrange things for transport; also a group of items.|تجهيز الأشياء لنقلها؛ أو مجموعة عناصر.
+percent|A unit expressing a proportion out of one hundred.|وحدة تعبر عن نسبة من مئة.
+physical|Relating to the body or material world.|يتعلق بالجسم أو العالم المادي.
+points|Units of score or main ideas.|وحدات للدرجات أو أفكار رئيسية.
+practicing|Repeating an activity to develop a skill.|تكرار نشاط لتنمية مهارة.
+probably|Indicates that something is likely to happen.|يدل على أن حدوث شيء مرجح.
+push|To apply force to move something away.|ممارسة قوة لدفع شيء بعيدًا أو تحريكه.
+quebec|A province of Canada whose official language is French.|مقاطعة في كندا لغتها الرسمية الفرنسية.
+rang|Past tense of ring: produced a ringing sound.|الماضي من ring، بمعنى رن.
+reminds|Makes someone think of or remember something.|يذكر شخصًا بشيء أو يساعده على تذكره.
+rush|To hurry or act with great haste.|الإسراع أو التصرف بعجلة كبيرة.
+studying|Learning about or examining a subject carefully.|دراسة موضوع أو فحصه بعناية.
+subjects|School subjects or topics being discussed.|مواد دراسية أو موضوعات تناقش.
+sum|The result of adding numbers together.|ناتج جمع الأعداد.
+total|An amount obtained by combining all parts.|كمية ناتجة عن جمع جميع الأجزاء.
+type|A category of things; to write using a keyboard.|فئة من الأشياء؛ أو الكتابة باستخدام لوحة مفاتيح.
+absent|Not present where expected.|غير موجود في المكان المتوقع.
+afraid|Feeling fear.|يشعر بالخوف.
+agenda|A book for recording appointments and tasks.|دفتر لتسجيل المواعيد والمهام.
+answered|Gave a response to a question.|أجاب عن سؤال.
+attention|Concentration of the mind on something.|تركيز الذهن على شيء.
+awesome|Very impressive or excellent.|رائع أو ممتاز جدًا.
+b|The second letter of the English alphabet.|الحرف الثاني من الأبجدية الإنجليزية.
+believe|To accept something as true or have confidence.|اعتبار شيء صحيحًا أو الثقة به.
+blank|An empty space, especially one to fill in an exercise.|فراغ، خاصة فراغ يجب ملؤه في تمرين.
+blanks|Empty spaces intended for answers.|فراغات مخصصة لكتابة الإجابات.
+changing|Becoming different or making something different.|التحول إلى حالة مختلفة أو تعديل شيء.
+clearer|Easier to see or understand.|أسهل رؤية أو فهمًا.
+clearly|In a way that is easy to understand or perceive.|بطريقة يسهل فهمها أو إدراكها.
+closely|With close attention or at a short distance.|بانتباه أو على مسافة قصيرة.
+closer|At a shorter distance.|على مسافة أقصر.
+clues|Hints that help find an answer.|دلائل تساعد على إيجاد إجابة.
+completed|Finished something; fully carried out.|أنهى شيئًا؛ أو مكتمل التنفيذ.
+continue|To keep doing something already begun.|مواصلة عمل بدأ بالفعل.
+correctly|Without error, as expected.|دون خطأ ووفق المطلوب.
+depends|Is determined by a condition or another factor.|يتحدد بحسب شرط أو عامل آخر.
+details|Small pieces of information that clarify a whole.|معلومات جزئية توضح الموضوع.
+dropped|Let something fall or fell.|أسقط شيئًا أو سقط.
+earlier|Before another time being considered.|قبل وقت آخر معني.
+easiest|Requiring the least effort among the things compared.|يتطلب أقل جهد بين الأشياء المقارنة.
+eighty|The number equal to eight tens.|العدد الذي يساوي ثماني عشرات.
+exactly|Precisely, without difference.|بدقة ودون اختلاف.
+excellent|Of very high quality.|ذو جودة عالية جدًا.
+explained|Made something understandable.|جعل شيئًا مفهومًا.
+explaining|Making something understandable.|توضيح شيء لجعله مفهومًا.
+finishes|Brings an activity to its end.|ينهي نشاطًا.
+focus|To direct attention toward a particular thing.|توجيه الانتباه نحو شيء محدد.
+general|Concerning the whole rather than a particular detail.|يتعلق بالكل بدلًا من تفصيل معين.
+guess|To suggest an answer without being certain.|اقتراح إجابة دون التأكد منها.
+happen|To occur or take place.|أن يحدث أو يقع.
+improving|Becoming better or making something better.|التحسن أو تحسين شيء.
+leader|A person who directs or guides a group.|شخص يقود مجموعة أو يرشدها.
+locker|A small compartment for storing personal belongings.|خزانة صغيرة لحفظ الأغراض الشخصية.
+log|A record of events; log in means to sign in.|سجل للأحداث؛ وفي log in يعني تسجيل الدخول.
+lunchtime|The time of day for the midday meal.|وقت تناول وجبة الظهر.
+mark|A trace, sign or school grade; to make a mark.|أثر أو علامة أو درجة مدرسية؛ أو وضع علامة.
+matter|To be important; also a substance or subject.|أن يكون مهمًا؛ أو مادة أو موضوع.
+messy|Untidy or disorganized.|غير مرتب أو غير منظم.
+might|A modal verb expressing an uncertain possibility.|فعل مساعد يعبر عن احتمال غير مؤكد.
+negative|Expressing negation or a value below zero.|يعبر عن النفي أو قيمة أقل من الصفر.
+pause|A short break in an activity; to stop temporarily.|توقف قصير في نشاط؛ أو إيقافه مؤقتًا.
+perfectly|In an exact or flawless manner.|بطريقة دقيقة أو بلا عيب.
+period|An interval of time; a full stop in American English.|فترة زمنية؛ أو نقطة نهاية الجملة.
+picking|Choosing or picking up something.|اختيار شيء أو التقاطه.
+plenty|An amount that is more than sufficient.|كمية تزيد على القدر الكافي.
+possible|Able to be done or to happen.|يمكن إنجازه أو حدوثه.
+practical|Useful in a real situation or related to action.|مفيد في موقف واقعي أو متعلق بالتطبيق.
+program|An organized set of activities or computer instructions.|مجموعة منظمة من الأنشطة أو تعليمات الحاسوب.
+quietly|Without making much noise.|دون إحداث ضجيج كبير.
+quite|An adverb indicating a degree, sometimes completely.|ظرف يدل على درجة معينة، وأحيانًا على التمام.
+recess|A break between school activities.|استراحة بين الأنشطة المدرسية.
+regular|Following a rule or recurring at usual intervals.|يتبع قاعدة أو يتكرر على فترات معتادة.
+remembers|Retains or recalls something in memory.|يحتفظ بشيء في الذاكرة أو يتذكره.
+ringing|Producing a ringing sound.|إصدار صوت رنين.
+roles|Functions or responsibilities assigned to people.|أدوار أو مسؤوليات تسند إلى أشخاص.
+settle|To get settled, calm down or resolve a difficulty.|الاستقرار أو الهدوء أو حل مشكلة.
+shapes|Forms or outlines of different objects.|أشكال أو حدود أجسام مختلفة.
+sharpen|To make something more pointed or sharp.|جعل شيء أكثر حدة أو سنه.
+shout|To speak or call out in a very loud voice.|التحدث أو النداء بصوت مرتفع جدًا.
+silent|Making no sound.|لا يصدر أي صوت.
+silently|Without making a sound.|دون إصدار صوت.
+single|One item rather than several.|عنصر واحد وليس عدة عناصر.
+spelled|Said or wrote the letters of a word in order.|نطق أو كتب حروف كلمة بالترتيب.
+spot|A particular place; to notice something.|مكان محدد؛ أو ملاحظة شيء.
+supplies|Items and materials needed for an activity.|أدوات ومواد لازمة لنشاط.
+switch|To change, exchange or operate a switch.|التغيير أو التبديل أو تشغيل مفتاح.
+tables|Flat-topped furniture or arrangements of data.|طاولات ذات سطح مستو أو جداول لتنظيم البيانات.
+teaches|Helps someone gain knowledge or a skill.|يساعد شخصًا على اكتساب معرفة أو مهارة.
+tick|To check a box or add a check mark.|وضع علامة اختيار في مربع.
+topic|The main subject of a discussion or text.|الموضوع الرئيسي لنقاش أو نص.
+trouble|A difficulty or problematic situation.|صعوبة أو موقف يسبب مشكلة.
+understood|Past tense of understand: grasped the meaning of something.|الماضي من understand، بمعنى فهم معنى شيء.
+weird|Unusual or strange.|غير مألوف أو غريب.
+instructions|Directions explaining how to perform an activity.|تعليمات توضح كيفية تنفيذ نشاط.
+subject|A school subject; in grammar, what a sentence is about.|مادة دراسية؛ وفي النحو ما تتحدث عنه الجملة.
+tense|A verb form used to locate an action in time.|صيغة فعلية تستخدم لتحديد زمن الحدث.
+pronounce|To produce the sounds of a word when speaking.|نطق أصوات كلمة عند الكلام.
+underline|To draw a line under a word to emphasize it.|رسم خط تحت كلمة لإبرازها.
+conversation|A spoken or written exchange between people.|تبادل الكلام أو الرسائل بين أشخاص.
+exercising|Doing physical activity.|ممارسة نشاط بدني.
+meaning|The idea expressed by a word, sign or message.|الفكرة التي تعبر عنها كلمة أو إشارة أو رسالة.
+organize|To arrange things in a useful order.|ترتيب الأشياء بطريقة مفيدة.
+presentation|An explanation of a subject given to an audience.|عرض موضوع أمام جمهور.
+teammate|A person who belongs to the same team.|شخص ينتمي إلى الفريق نفسه.
+aloud|In an audible voice.|بصوت مسموع.
+background|The part of an image behind the main subject.|جزء الصورة الواقع خلف الموضوع الرئيسي.
+challenging|Requiring effort and presenting a challenge.|يتطلب جهدًا ويمثل تحديًا.
+education|The process of gaining knowledge and skills.|عملية اكتساب المعرفة والمهارات.
+instruction|A direction stating what should be done.|تعليمات تبين ما يجب فعله.
+introduce|To present a person or make a subject known.|تقديم شخص أو التعريف بموضوع.
+opposite|Contrary or located on the other side.|معاكس أو يقع في الجهة الأخرى.
+punctuation|Written marks that organize a text or sentence.|علامات مكتوبة تنظم نصًا أو جملة.
+respectful|Showing consideration for others.|يظهر التقدير للآخرين.
+rhythm|A pattern of sounds or movements in time.|نمط الأصوات أو الحركات عبر الزمن.
+setting|The place, time and circumstances of a story.|مكان القصة وزمانها وظروفها.
+specific|Referring to a particular item rather than a general group.|يشير إلى عنصر محدد بدل مجموعة عامة.
+spelling|The correct arrangement of letters in a word.|الترتيب الصحيح لحروف الكلمة.
+written|Produced as text; past participle of write.|مكتوب على شكل نص؛ والتصريف الثالث من write.
+alike|Resembling each other or sharing features.|يتشابه أو يشترك في خصائص.
+calculations|Operations with numbers to obtain a result.|عمليات على الأعداد للحصول على نتيجة.
+causes|Reasons for an event; brings an event about.|أسباب حدث؛ أو يتسبب في حدوثه.
+concentrate|To direct one's attention toward a task or idea.|تركيز الانتباه على مهمة أو فكرة.
+concept|A general idea used to understand a subject.|فكرة عامة تساعد على فهم موضوع.
+confident|Sure of one's abilities or an outcome.|واثق من قدراته أو من نتيجة.
+confusing|Making a subject difficult to understand.|يجعل موضوعًا صعب الفهم.
+data|Information collected for use or analysis.|معلومات تجمع للاستخدام أو التحليل.
+decision|A choice made after consideration.|اختيار يتم بعد التفكير.
+dialogue|An exchange of spoken words between people.|تبادل الكلام بين أشخاص.
+discovered|Found or learned something new.|وجد أو تعلم شيئًا جديدًا.
+dismiss|To allow someone to leave or reject an idea.|السماح لشخص بالمغادرة أو رفض فكرة.
+distracted|Having attention drawn away from the task.|انصرف انتباهه عن المهمة.
+explanation|Information that makes a subject understandable.|معلومات تجعل موضوعًا مفهومًا.
+figure|A shape or number; figure out means to find a solution.|شكل أو عدد؛ وفي figure out يعني إيجاد الحل.
+geography|The study of places, territories and their relationship to the environment.|دراسة الأماكن والأقاليم وعلاقتها بالبيئة.
+handwriting|Writing produced by hand.|كتابة تنجز باليد.
+highlight|To draw attention to an important item.|إبراز عنصر مهم.
+identify|To recognize or establish what something is.|التعرف على شيء أو تحديد هويته.
+incomplete|Missing one or more necessary parts.|تنقصه قطعة أو أكثر من الأجزاء اللازمة.
+incorrect|Containing an error or not matching the facts.|يحتوي على خطأ أو لا يطابق الواقع.
+incorrectly|In a way that contains an error.|بطريقة تتضمن خطأ.
+interrupt|To stop an activity temporarily or cut someone off while speaking.|إيقاف نشاط مؤقتًا أو مقاطعة شخص أثناء الكلام.
+irregular|Not following the usual rule.|لا يتبع القاعدة المعتادة.
+locate|To determine where something is.|تحديد مكان وجود شيء.
+meanings|Ideas expressed by words or signs.|أفكار تعبر عنها كلمات أو إشارات.
+meant|Past tense of mean: intended to express something.|الماضي من mean، بمعنى قصد التعبير عن شيء.
+multiplication|An operation in which numbers are multiplied.|عملية حسابية يضرب فيها عدد في عدد.
+neither|Indicates that not one of two things applies.|يدل على عدم انطباق أي من الأمرين.
+nouns|Words naming people, places, things or ideas, among other uses.|كلمات تسمى بها الأشخاص والأماكن والأشياء والأفكار.
+observations|Information gained by watching or examining something.|معلومات يتم الحصول عليها بالملاحظة أو الفحص.
+pace|The speed or rate at which an activity progresses.|سرعة أو وتيرة تقدم نشاط.
+participate|To take part in an activity with others.|المشاركة في نشاط مع الآخرين.
+participation|The act of taking part in an activity.|المشاركة في نشاط.
+passage|A section of a text or a space through which to pass.|مقطع من نص أو ممر يمكن العبور عبره.
+plural|A grammatical form indicating more than one item.|صيغة نحوية تدل على أكثر من عنصر.
+previous|Coming before the item being considered.|يأتي قبل العنصر المعني.
+provided|Supplied something; made available.|قدم شيئًا أو أتاحه.
+province|A territorial division of a country, such as in Canada.|تقسيم إقليمي لدولة كما في كندا.
+research|Systematic investigation to obtain information or knowledge.|بحث منهجي للحصول على المعلومات أو المعرفة.
+results|Outcomes produced by an activity or operation.|نتائج تنتج عن نشاط أو عملية.
+rewrite|To write a text again, often with changes.|إعادة كتابة نص غالبًا مع تعديلات.
+submitting|Handing in work or presenting a request.|تسليم عمل أو تقديم طلب.
+summarize|To state the main ideas of a text in few words.|التعبير عن الأفكار الأساسية لنص بكلمات قليلة.
+supposed|Expected or regarded as something that should happen.|متوقع أو يفترض حدوثه.
+syllables|Units of pronunciation organized around a vowel sound.|وحدات نطق في الكلمة تتمحور حول صوت صائت.
+track|A path or route; to follow the progress of something.|مسار أو طريق؛ أو متابعة تقدم شيء.
+unfamiliar|Not well known or familiar.|غير مألوف أو غير معروف جيدًا.

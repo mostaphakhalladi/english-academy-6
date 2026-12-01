@@ -1,6 +1,6 @@
-# English Academy 6 — version 3.1
+# English Academy 6 — version 3.2
 
-Application statique d’apprentissage de l’anglais pour la 6e année primaire. 2 891 entrées dans soixante packs, 2 800 phrases uniques et 2 084 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 654 formes (574 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 1 675 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
+Application statique d’apprentissage de l’anglais pour la 6e année primaire. 2 891 entrées dans soixante packs, 2 800 phrases uniques et 2 084 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 654 formes (574 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. Les 2 084 formes du dictionnaire disposent de définitions explicatives en français, arabe et anglais (100 % de couverture des entrées).
 
 ## Apprentissage
 
@@ -85,3 +85,5 @@ Version 2.9 : quatre packs (routines du matin et du soir, téléphone et message
 Version 3.0 : quatre packs supplémentaires (parc et terrain de jeux, repas, objets de la maison, description d’images), 100 entrées et 96 phrases uniques. Total : 56 packs, 24 conversations (192 répliques, 96 questions), 16 textes (112 phrases, 80 questions), 45 scènes interactives. Sept illustrations originales et quatre illustrations LexiArcade supplémentaires. Les anciennes données de progression restent compatibles.
 
 Version 3.1 : quatre nouveaux packs (renseignements personnels, capacités, réactions en conversation, explication et justification), 100 entrées et 98 phrases uniques. 195 nouvelles définitions trilingues, dont 180 pour des mots courants déjà présents et 15 pour les nouvelles formes. 1 675 formes sur 2 084 possèdent une définition explicative dans les trois langues ; 409 restent à compléter. Les entrées antérieures et leurs identifiants sont préservés.
+
+Version 3.2 : couverture trilingue complète des 2 084 formes du dictionnaire. 409 définitions originales ajoutées, avec contrôle de présence et de langue arabe. Corrections ciblées de seat, crossing et watch. Le catalogue, les traductions françaises courtes, les illustrations, les identifiants et les activités restent inchangés. La couverture décrit les entrées du dictionnaire et non l’exhaustivité de tous les sens possibles ni de tous les mots de modules indépendants. Le test des ressources exige désormais une définition dans les trois langues pour chaque entrée.

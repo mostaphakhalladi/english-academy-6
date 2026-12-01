@@ -1238,7 +1238,7 @@ register|Inscrire un nom sur une liste officielle ou consigner des renseignement
 emergency|Situation grave qui exige une intervention immédiate.
 activity|Action réalisée pour apprendre, travailler ou se divertir.
 lists|Noms ou éléments écrits les uns à la suite des autres ; peut aussi signifier énumérer.
-watch|Petit appareil porté au poignet qui indique l’heure.
+watch|Regarder attentivement quelque chose pendant un certain temps ; montre portée au poignet pour connaître l’heure.
 week|Période de sept jours.
 day|Période de vingt-quatre heures, ou moment où il fait clair dehors.
 weekend|Samedi et dimanche, ou jours pendant lesquels beaucoup de personnes ne travaillent pas et ne vont pas à l’école.
@@ -1677,3 +1677,412 @@ kitchen|Pièce où l’on prépare les repas.
 late|Après le moment prévu ou habituel.
 lot|Grande quantité dans a lot ; groupe d’éléments réunis.
 monday|Jour de la semaine situé entre dimanche et mardi.
+only|Sans rien ou personne d’autre.
+talking|Action de s’exprimer oralement.
+twelve|Nombre égal à dix plus deux.
+getting|Action d’obtenir quelque chose ou de devenir autrement.
+pass|Aller au-delà, transmettre ou réussir un examen.
+piece|Partie séparée d’un ensemble.
+quiet|Sans beaucoup de bruit ou d’agitation.
+space|Étendue disponible pour placer quelque chose.
+sports|Activités physiques pratiquées selon des règles.
+visit|Aller voir une personne ou un lieu.
+worry|Être inquiet au sujet de quelque chose.
+yourself|Pronom qui renvoie à la personne à qui l’on parle.
+anyone|Une personne quelconque, sans précision.
+around|Autour d’un lieu ou approximativement.
+beautiful|Très agréable à regarder ou à apprécier.
+fair|Juste et qui traite les personnes équitablement.
+fifteen|Nombre égal à dix plus cinq.
+floor|Surface sur laquelle on marche ; étage d’un bâtiment.
+forget|Ne pas se souvenir de quelque chose.
+free|Disponible, sans contrainte ou sans coût.
+french|Langue française ; adjectif relatif à la France.
+got|Passé de get : a reçu, obtenu ou est devenu.
+heavy|Qui a un poids important.
+hope|Souhaiter qu’une chose se réalise ; espoir.
+hungry|Qui ressent le besoin de manger.
+just|Indique notamment une limite, un événement récent ou l’équité.
+looking|Action de regarder ou de chercher.
+notes|Courts renseignements écrits ; peut aussi désigner des sons musicaux.
+pay|Donner de l’argent en échange de quelque chose ; dans pay attention, être attentif.
+send|Faire parvenir quelque chose à quelqu’un.
+sentences|Ensembles de mots qui expriment une pensée complète.
+sounds|Bruits que l’on entend ; peut signifier donne l’impression.
+spell|Dire ou écrire les lettres d’un mot dans l’ordre.
+started|A commencé une action ou s’est mis en marche.
+taking|Action de prendre, d’emporter ou de choisir quelque chose.
+thirsty|Qui ressent le besoin de boire.
+times|Occasions répétées ; indique aussi une multiplication.
+took|Passé de take : a pris ou emporté.
+trying|Action de faire un effort ou de tenter quelque chose.
+twice|À deux occasions ou deux fois la quantité.
+wake|Sortir du sommeil ou faire sortir quelqu’un du sommeil.
+welcome|Accueillir avec plaisir ; expression d’accueil.
+won|Passé de win : a remporté une victoire.
+writing|Action de former des mots écrits ou de rédiger un texte.
+yet|Jusqu’au moment considéré, notamment dans une question ou une négation.
+already|Indique qu’une action a eu lieu avant le moment attendu ou considéré.
+bigger|De taille supérieure à un autre élément.
+brothers|Garçons ou hommes ayant un parent commun.
+catch|Saisir quelque chose qui se déplace ou que l’on lance.
+done|Achevé ; participe passé de do.
+else|Indique une autre personne, chose ou possibilité.
+far|À une grande distance.
+funny|Qui fait rire ou paraît étrange.
+list|Suite organisée d’éléments ; les énumérer.
+loud|Qui produit un son puissant.
+mine|Pronom possessif qui désigne ce qui m’appartient.
+moves|Change de position ou fait changer quelque chose de place.
+nine|Nombre égal à huit plus un.
+older|Qui a davantage d’âge qu’un autre.
+once|À une seule occasion ; autrefois.
+person|Un être humain considéré individuellement.
+played|A participé à un jeu ou a joué de la musique.
+rules|Consignes qui déterminent ce qui est permis ou attendu.
+said|Passé de say : a exprimé quelque chose par des mots.
+save|Préserver, mettre de côté ou enregistrer des données.
+sound|Vibration que l’on peut entendre ; donner une impression.
+stand|Se tenir sur ses pieds.
+step|Mouvement d’un pied ou étape d’une action.
+sunday|Jour de la semaine situé entre samedi et lundi.
+thing|Objet, idée ou élément non précisé.
+throw|Lancer quelque chose dans l’air.
+title|Nom donné à un livre, un texte ou une œuvre.
+tried|A tenté de faire quelque chose.
+years|Périodes de douze mois.
+younger|Qui a moins d’années d’âge qu’un autre.
+anything|Une chose quelconque, sans précision.
+dressed|Qui porte des vêtements ; a mis ses vêtements.
+eleven|Nombre égal à dix plus un.
+fast|Qui se déplace ou agit à grande vitesse.
+friday|Jour de la semaine situé entre jeudi et samedi.
+front|Partie située à l’avant d’un objet ou d’un lieu.
+groups|Ensembles de personnes ou de choses réunies.
+gym|Lieu équipé pour l’activité physique ; cours de sport.
+having|Action de posséder, recevoir ou prendre quelque chose.
+healthy|En bonne santé ou favorable à la santé.
+montreal|Ville du Québec, au Canada, située sur une île du Saint-Laurent.
+oh|Interjection qui exprime notamment une réaction ou la surprise.
+round|De forme circulaire ou arrondie.
+seats|Places où l’on peut s’asseoir.
+sing|Produire une mélodie avec sa voix.
+sisters|Filles ou femmes ayant un parent commun.
+soon|Dans un court délai à partir du moment considéré.
+sport|Activité physique pratiquée pour le plaisir ou la compétition.
+teacher's|Forme possessive qui indique un lien avec un enseignant.
+them|Pronom complément qui désigne les personnes ou choses déjà mentionnées.
+tuesday|Jour de la semaine situé entre lundi et mercredi.
+useful|Qui peut aider à accomplir quelque chose.
+waiting|Action de rester jusqu’à l’arrivée de quelqu’un ou d’un événement.
+watched|A regardé attentivement quelque chose pendant un certain temps.
+went|Passé de go : s’est déplacé vers un lieu.
+whole|Complet, sans partie manquante.
+alone|Sans la présence ou l’aide d’une autre personne.
+busy|Occupé à faire des choses ; très actif.
+classes|Cours ou groupes d’élèves.
+dead|Qui n’est plus vivant ; pour une batterie, sans charge.
+hate|Éprouver une très forte aversion.
+high|Situé loin au-dessus d’un point de référence.
+hurry|Agir ou se déplacer rapidement pour ne pas être en retard.
+join|Se joindre à un groupe ou relier des éléments.
+life|État des êtres vivants ou période pendant laquelle on vit.
+rule|Consigne qui établit ce qui doit être fait ou permis.
+sits|Se tient ou se place en position assise.
+sixth|Qui occupe la position numéro six.
+tag|Jeu où un joueur essaie de toucher un autre joueur.
+today's|Forme possessive qui signifie relatif à aujourd’hui.
+used|A employé quelque chose ; qui a déjà servi.
+whose|Mot qui sert à demander ou indiquer à qui appartient quelque chose.
+wood|Matière solide qui constitue notamment les troncs des arbres.
+wrote|Passé de write : a écrit des mots ou un texte.
+yours|Pronom possessif qui désigne ce qui appartient à la personne à qui l’on parle.
+find|Découvrir ou retrouver quelque chose ou quelqu’un.
+different|Qui ne ressemble pas à un autre élément en tous points.
+explain|Rendre une idée ou une situation compréhensible.
+finish|Mener une action à son terme.
+choose|Sélectionner une possibilité parmi plusieurs.
+prefer|Aimer ou choisir une chose plutôt qu’une autre.
+information|Renseignements qui permettent de connaître ou comprendre quelque chose.
+mean|Avoir une signification ou vouloir exprimer quelque chose.
+difficult|Qui demande un effort important pour être réalisé.
+follow|Aller derrière quelqu’un ou respecter une consigne.
+learning|Acquisition de connaissances ou de compétences.
+bring|Transporter quelque chose vers le lieu ou la personne dont on parle.
+finished|Achevé ou mené à son terme.
+agree|Partager une opinion ou accepter une proposition.
+exercise|Activité destinée à pratiquer une compétence ou à entraîner le corps.
+interesting|Qui attire l’attention ou suscite la curiosité.
+problem|Difficulté ou question à résoudre.
+project|Travail organisé en vue d’un résultat précis.
+enjoy|Éprouver du plaisir en faisant ou en découvrant quelque chose.
+practice|Répéter une activité pour améliorer sa maîtrise ; l’entraînement lui-même.
+borrow|Recevoir temporairement quelque chose que l’on devra rendre.
+complete|Terminer quelque chose ; qui contient toutes les parties nécessaires.
+found|Passé de find : a découvert ou retrouvé quelque chose.
+missing|Absent ou impossible à retrouver.
+order|Disposition successive d’éléments ; commander un produit ou un repas.
+partner|Personne avec qui on réalise une activité.
+slowly|À faible vitesse ou sans se presser.
+character|Personnage d’un récit ou ensemble des traits d’une personne.
+hang|Fixer quelque chose de manière à le laisser suspendu.
+happened|S’est produit ou a eu lieu.
+hurts|Provoque une douleur ou fait souffrir.
+mistakes|Actions ou réponses qui ne sont pas correctes.
+opinion|Ce qu’une personne pense à propos d’un sujet.
+present|Qui est ici ou actuel ; faire connaître ou montrer quelque chose.
+add|Joindre un élément à d’autres ou effectuer une addition.
+answers|Réponses à des questions ; donne une réponse.
+compare|Examiner des éléments pour repérer leurs ressemblances et différences.
+keeps|Conserve quelque chose ou continue une action.
+prepare|Rendre quelque chose prêt ou se mettre en état d’agir.
+solve|Trouver une réponse à un problème.
+along|En suivant la longueur d’un chemin ou d’un objet.
+broken|Qui a été endommagé ou séparé en morceaux.
+care|Attention portée à quelqu’un ou quelque chose ; se soucier.
+chose|Passé de choose : a sélectionné une possibilité.
+comfortable|Qui procure du confort ou permet de se sentir à l’aise.
+course|Ensemble de leçons ; dans of course, indique une évidence ou un accord.
+delicious|Très agréable au goût.
+missed|N’a pas réussi à atteindre, prendre ou assister à quelque chose.
+respect|Accorder de la considération à quelqu’un ou suivre une règle.
+review|Reprendre un contenu pour mieux le retenir ou l’examiner de nouveau.
+ride|Se déplacer sur un vélo, un animal ou un moyen de transport.
+straight|Sans courbe ni détour.
+stretch|Allonger quelque chose ou étendre une partie du corps.
+across|D’un côté à l’autre d’un espace.
+careful|Qui agit avec attention pour éviter les erreurs ou les dangers.
+due|Qui doit être remis ou effectué à une date prévue.
+final|Qui vient à la fin d’une série ou d’une activité.
+heard|Passé de hear : a perçu un son.
+mix|Réunir et mélanger plusieurs éléments.
+needs|A besoin de quelque chose ; choses nécessaires.
+pieces|Parties séparées d’un ou de plusieurs ensembles.
+quickly|À grande vitesse ou en peu de temps.
+sense|Signification d’un mot ou capacité de percevoir et de comprendre.
+tastes|Possède une certaine saveur ou perçoit une saveur.
+activities|Actions ou occupations que l’on réalise.
+ahead|Vers l’avant ou à une position plus avancée.
+changed|Est devenu différent ou a rendu quelque chose différent.
+coming|Action de se déplacer vers un endroit ou événement à venir.
+countries|Territoires organisés en États.
+cross|Passer d’un côté à l’autre ; tracer un trait pour barrer.
+date|Jour, mois et année qui situent un événement dans le temps.
+describe|Présenter les caractéristiques d’une personne, d’un objet ou d’une situation.
+difference|Caractéristique par laquelle des éléments ne sont pas identiques.
+excuse|Pardonner un comportement ou expliquer une absence.
+exercises|Activités destinées à développer une compétence ou la condition physique.
+fell|Passé de fall : est descendu involontairement ou est tombé.
+finally|Après une série d’événements ou à la fin.
+form|Aspect ou structure d’un objet ; document à remplir ; constituer.
+include|Faire entrer un élément dans un ensemble.
+lasts|Continue pendant une certaine durée.
+listening|Action de porter attention à ce que l’on entend.
+louder|Qui produit un son plus fort.
+match|Associer des éléments qui se correspondent ; rencontre sportive.
+mind|Ensemble des capacités de pensée ; dans certaines expressions, avis ou préoccupation.
+raise|Déplacer vers le haut ou augmenter une quantité.
+similar|Qui présente des caractéristiques communes.
+simple|Facile à comprendre ou sans complication.
+skills|Capacités acquises pour réaliser des activités.
+skip|Passer une étape sans la faire ; sauter.
+slide|Glisser ; glissade de terrain de jeux ; diapositive.
+spicy|Qui contient des épices, parfois au goût piquant.
+studied|A consacré du temps à apprendre un sujet.
+task|Travail ou action à accomplir.
+upstairs|À un étage supérieur d’un bâtiment.
+using|Action d’employer quelque chose pour un besoin.
+adam|Prénom masculin utilisé dans les histoires du cours.
+beginning|Première partie ou premier moment de quelque chose.
+brought|Passé de bring : a apporté quelque chose.
+capital|Lettre majuscule ; ville principale où siège un gouvernement.
+case|Contenant protecteur ; situation particulière.
+closing|Action de fermer quelque chose ou de mettre fin à une activité.
+completely|Entièrement, sans partie restante.
+copy|Reproduire un texte ou un objet ; la reproduction obtenue.
+create|Faire exister quelque chose de nouveau.
+disagree|Ne pas partager l’opinion de quelqu’un.
+downstairs|À un étage inférieur d’un bâtiment.
+events|Choses qui se produisent ou activités organisées.
+exam|Évaluation des connaissances ou des compétences.
+expected|Que l’on prévoit ou que l’on attend.
+expensive|Qui coûte beaucoup d’argent.
+fill|Mettre suffisamment de contenu dans un contenant ou un espace.
+fine|En bon état, satisfaisant ou en bonne santé.
+fits|Convient à la taille, à la forme ou à la situation.
+future|Période qui vient après le présent.
+hallway|Passage intérieur qui relie des pièces.
+happens|Se produit ou a lieu.
+helping|Action d’apporter une aide à quelqu’un.
+history|Étude des événements passés ou ensemble de ces événements.
+interested|Qui éprouve de la curiosité ou de l’attention pour quelque chose.
+languages|Systèmes de communication qui utilisent des mots ou des signes.
+matching|Qui correspond à un autre élément ou action de les associer.
+materials|Substances ou fournitures utilisées pour une activité.
+neatly|De manière soignée et ordonnée.
+pack|Ranger des objets pour les transporter ; groupe d’objets réunis.
+percent|Unité qui exprime une proportion sur cent.
+physical|Qui concerne le corps ou le monde matériel.
+points|Unités de score ou idées principales.
+practicing|Répéter une activité pour développer une compétence.
+probably|Indique qu’une chose a de bonnes chances de se produire.
+push|Exercer une force pour éloigner ou déplacer quelque chose.
+quebec|Province du Canada dont la langue officielle est le français.
+rang|Passé de ring : a produit un son de sonnerie.
+reminds|Fait penser à quelque chose ou aide à s’en souvenir.
+rush|Se hâter ou agir avec une grande précipitation.
+studying|Action d’apprendre ou d’examiner attentivement un sujet.
+subjects|Matières enseignées ou thèmes abordés.
+sum|Résultat obtenu en additionnant des nombres.
+total|Quantité obtenue en réunissant toutes les parties.
+type|Catégorie d’éléments ; écrire au moyen d’un clavier.
+absent|Qui n’est pas présent à l’endroit attendu.
+afraid|Qui ressent de la peur.
+agenda|Carnet servant à noter les rendez-vous et les tâches.
+answered|A donné une réponse à une question.
+attention|Concentration de l’esprit sur quelque chose.
+awesome|Très impressionnant ou excellent.
+b|Deuxième lettre de l’alphabet anglais.
+believe|Tenir quelque chose pour vrai ou avoir confiance.
+blank|Espace vide, notamment à remplir dans un exercice.
+blanks|Espaces vides destinés à recevoir des réponses.
+changing|Action de devenir différent ou de modifier quelque chose.
+clearer|Plus facile à voir ou à comprendre.
+clearly|D’une manière facile à comprendre ou à percevoir.
+closely|Avec attention ou à faible distance.
+closer|À une distance plus faible.
+clues|Indices qui aident à trouver une réponse.
+completed|A terminé quelque chose ; entièrement réalisé.
+continue|Poursuivre une action déjà commencée.
+correctly|Sans erreur, conformément à ce qui est attendu.
+depends|Est déterminé par une condition ou un autre élément.
+details|Petits éléments d’information qui précisent un ensemble.
+dropped|A laissé tomber quelque chose ou est tombé.
+earlier|Avant un autre moment considéré.
+easiest|Qui demande le moins d’effort parmi les éléments comparés.
+eighty|Nombre égal à huit dizaines.
+exactly|De façon précise, sans différence.
+excellent|De très grande qualité.
+explained|A rendu quelque chose compréhensible.
+explaining|Action de rendre quelque chose compréhensible.
+finishes|Mène une activité à son terme.
+focus|Diriger son attention vers un élément précis.
+general|Qui concerne l’ensemble plutôt qu’un détail particulier.
+guess|Proposer une réponse sans en être certain.
+happen|Se produire ou avoir lieu.
+improving|Action de devenir meilleur ou d’améliorer quelque chose.
+leader|Personne qui dirige ou guide un groupe.
+locker|Petit compartiment permettant de ranger ses affaires.
+log|Registre d’événements ; dans log in, ouvrir une session.
+lunchtime|Moment de la journée consacré au repas du midi.
+mark|Trace, signe ou note scolaire ; produire une marque.
+matter|Avoir de l’importance ; substance ou sujet considéré.
+messy|Qui manque d’ordre ou de propreté.
+might|Auxiliaire qui exprime une possibilité incertaine.
+negative|Qui exprime une négation ou une valeur inférieure à zéro.
+pause|Courte interruption d’une activité ; interrompre temporairement.
+perfectly|D’une manière exacte ou sans défaut.
+period|Intervalle de temps ; point final en ponctuation américaine.
+picking|Action de choisir ou de ramasser quelque chose.
+plenty|Quantité largement suffisante.
+possible|Qui peut être réalisé ou se produire.
+practical|Utile dans une situation réelle ou lié à l’action.
+program|Ensemble organisé d’activités ou d’instructions informatiques.
+quietly|Sans faire beaucoup de bruit.
+quite|Adverbe qui indique un certain degré, parfois entièrement.
+recess|Pause entre les activités scolaires.
+regular|Qui suit une règle ou se répète à intervalles habituels.
+remembers|Garde ou retrouve quelque chose dans sa mémoire.
+ringing|Action de produire un son de sonnerie.
+roles|Fonctions ou responsabilités attribuées à des personnes.
+settle|S’installer, se calmer ou résoudre une difficulté.
+shapes|Formes ou contours de différents objets.
+sharpen|Rendre plus pointu ou plus tranchant.
+shout|Parler ou appeler d’une voix très forte.
+silent|Qui ne produit aucun son.
+silently|Sans produire de son.
+single|Un seul élément, non multiple.
+spelled|A énoncé ou écrit les lettres d’un mot dans l’ordre.
+spot|Endroit précis ; repérer quelque chose.
+supplies|Objets et matériel nécessaires à une activité.
+switch|Changer, échanger ou actionner un interrupteur.
+tables|Meubles à surface plane ou tableaux organisant des données.
+teaches|Aide quelqu’un à acquérir des connaissances ou une compétence.
+tick|Cocher une case ou placer une marque de validation.
+topic|Sujet principal d’une discussion ou d’un texte.
+trouble|Difficulté ou situation problématique.
+understood|Passé de understand : a saisi le sens de quelque chose.
+weird|Inhabituel ou étrange.
+instructions|Consignes indiquant comment accomplir une activité.
+subject|Matière scolaire ; en grammaire, élément dont on parle dans une phrase.
+tense|Forme verbale servant à situer une action dans le temps.
+pronounce|Produire les sons d’un mot en parlant.
+underline|Tracer une ligne sous un mot pour le mettre en évidence.
+conversation|Échange oral ou écrit entre plusieurs personnes.
+exercising|Action de pratiquer une activité physique.
+meaning|Idée exprimée par un mot, un signe ou un message.
+organize|Disposer des éléments selon un ordre utile.
+presentation|Exposé d’un sujet à un public.
+teammate|Personne qui appartient à la même équipe.
+aloud|De façon audible, à voix haute.
+background|Partie d’une image située derrière le sujet principal.
+challenging|Qui demande des efforts et représente un défi.
+education|Processus d’acquisition de connaissances et de compétences.
+instruction|Consigne qui indique ce qu’il faut faire.
+introduce|Présenter une personne ou faire connaître un sujet.
+opposite|Contraire ou situé de l’autre côté.
+punctuation|Signes écrits qui organisent un texte ou une phrase.
+respectful|Qui montre de la considération pour les autres.
+rhythm|Organisation régulière des sons ou mouvements dans le temps.
+setting|Lieu, époque et circonstances dans lesquels se déroule un récit.
+specific|Qui désigne un élément précis plutôt qu’un ensemble général.
+spelling|Manière d’écrire correctement les lettres d’un mot.
+written|Produit sous forme de texte ; participe passé de write.
+alike|Qui se ressemblent ou présentent des traits communs.
+calculations|Opérations réalisées avec des nombres pour obtenir un résultat.
+causes|Raisons d’un événement ; provoque un événement.
+concentrate|Diriger son attention sur une tâche ou une idée.
+concept|Idée générale permettant de comprendre un sujet.
+confident|Qui a confiance en ses capacités ou en un résultat.
+confusing|Qui rend un sujet difficile à comprendre.
+data|Informations recueillies pour être utilisées ou analysées.
+decision|Choix effectué après réflexion.
+dialogue|Échange de paroles entre plusieurs personnes.
+discovered|A trouvé ou appris quelque chose de nouveau.
+dismiss|Autoriser quelqu’un à partir ou rejeter une idée.
+distracted|Dont l’attention est détournée de la tâche.
+explanation|Information qui rend un sujet compréhensible.
+figure|Forme ou nombre ; dans figure out, trouver la solution.
+geography|Étude des lieux, des territoires et des relations avec leur environnement.
+handwriting|Écriture réalisée à la main.
+highlight|Mettre en évidence un élément important.
+identify|Reconnaître ou déterminer l’identité d’un élément.
+incomplete|Auquel il manque une ou plusieurs parties nécessaires.
+incorrect|Qui contient une erreur ou ne correspond pas à la réalité.
+incorrectly|D’une façon qui comporte une erreur.
+interrupt|Arrêter temporairement une activité ou couper la parole.
+irregular|Qui ne suit pas une règle habituelle.
+locate|Déterminer l’endroit où se trouve quelque chose.
+meanings|Idées exprimées par des mots ou des signes.
+meant|Passé de mean : a voulu exprimer quelque chose.
+multiplication|Opération qui consiste à multiplier des nombres.
+neither|Indique qu’aucun des deux éléments ne convient.
+nouns|Mots qui désignent notamment des personnes, lieux, choses ou idées.
+observations|Informations obtenues en regardant ou en examinant quelque chose.
+pace|Vitesse ou rythme auquel une activité progresse.
+participate|Prendre part à une activité avec d’autres.
+participation|Action de prendre part à une activité.
+passage|Extrait d’un texte ou espace permettant de passer.
+plural|Forme grammaticale qui indique plusieurs éléments.
+previous|Qui vient avant l’élément considéré.
+provided|A fourni quelque chose ; mis à disposition.
+province|Division territoriale d’un pays, comme au Canada.
+research|Recherche méthodique d’informations ou de connaissances.
+results|Ce que produit une activité ou une opération.
+rewrite|Écrire de nouveau un texte, souvent en le modifiant.
+submitting|Action de remettre un travail ou de présenter une demande.
+summarize|Exprimer les idées essentielles d’un texte en peu de mots.
+supposed|Attendu ou considéré comme devant se produire.
+syllables|Unités sonores d’un mot prononcées autour d’un son vocalique.
+track|Piste ou chemin ; suivre le progrès de quelque chose.
+unfamiliar|Que l’on ne connaît pas bien.
