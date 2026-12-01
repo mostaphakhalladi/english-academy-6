@@ -1,10 +1,10 @@
-# English Academy 6 — version 0.4
+# English Academy 6 — version 0.5
 
 Application statique d’apprentissage de l’anglais pour la 6e année primaire. 1 281 entrées dans cinq packs, 1 222 phrases uniques et 924 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 191 formes (149 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 323 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
 
 ## Apprentissage
 
-- Lecture intégrale du thème ou sous-thème, sans interrogation immédiate. Reprise automatique à la première phrase non parcourue. La lecture ne crée aucune note FSRS. Les tests et jeux de phrases sont proposés après le parcours ; les révisions antérieures restent accessibles.
+- Lecture par lots de 10, 15 ou 25 phrases ou mots, sans interrogation immédiate. Reprise du lot à la position sauvegardée. Audio automatique et bouton Réécouter ; la synthèse dépend des voix et autorisations du navigateur. Les tests et jeux sont ciblés sur le lot terminé. La lecture ne crée aucune note FSRS.
 - Import en lecture seule du corpus original LexiArcade : 593 correspondances exactes et exemples bilingues, une illustration supplémentaire. Source épinglée : 6d9a61f0f40f1f91313fbb834cfc0d304274490d. Aucun profil ou historique importé. Les traductions existantes restent prioritaires.
 
 - Phrases, QCM bilingues, jeux de mots, historique des erreurs, révisions FSRS 6.
@@ -21,7 +21,7 @@ Application statique d’apprentissage de l’anglais pour la 6e année primaire
 - `npm pack openmoji@17.0.0`, puis `node build-illustrations.cjs` reconstruit les illustrations ; les SVG nécessaires sont déjà inclus dans le dépôt.
 - `node test.cjs`, `node vocab-test.cjs`, `node visual-test.cjs` : contrôles des données et des moteurs.
 - `node preview.cjs` : serveur de prévisualisation local, port 18764 par défaut (variable PORT).
-- Test du parcours intégral : `node study-browser-test.cjs`. Tests navigateur : `browser-test.cjs`, `vocab-browser-test.cjs`, `visual-browser-test.cjs` avec Playwright Core et Edge (URL configurable via TEST_URL pour le test phrases et visuel).
+- Test du parcours par lots : `node batch-browser-test.cjs`. Tests navigateur : `browser-test.cjs`, `vocab-browser-test.cjs`, `visual-browser-test.cjs` avec Playwright Core et Edge (URL configurable via TEST_URL pour le test phrases et visuel).
 - Les packs importés localement peuvent contenir des mots encore non définis.
 
 ## Licence des ressources
