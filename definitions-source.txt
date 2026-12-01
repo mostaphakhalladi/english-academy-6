@@ -964,3 +964,118 @@ holds|Keeps something in the hands or in a position.|يمسك شيئًا أو ي
 beat|A regular pulse in music; also to strike repeatedly.|إيقاع منتظم في الموسيقى؛ أو يضرب بشكل متكرر.
 singer|A person who sings songs.|شخص يغني الأغاني.
 speaks|Uses spoken words to communicate.|يستخدم الكلمات المنطوقة للتواصل.
+hotel|A place where travellers pay to stay for a short time.|مكان يدفع فيه المسافرون للإقامة مدة قصيرة.
+arrived|Reached a place after travelling.|وصل إلى مكان بعد السفر.
+visiting|Going to see a person or place for a short time.|يذهب لرؤية شخص أو مكان مدة قصيرة.
+shop|A place where people buy goods or services.|مكان يشتري فيه الناس السلع أو الخدمات.
+gift|Something given to another person without asking for money.|شيء يُقدّم لشخص آخر دون طلب المال.
+buy|To get something by paying money.|أن تحصل على شيء مقابل دفع المال.
+bakery|A shop where bread and cakes are made or sold.|متجر يُصنع أو يُباع فيه الخبز والحلوى.
+pharmacy|A shop where medicines and health products are sold.|متجر تُباع فيه الأدوية ومنتجات الصحة.
+post|Letters and parcels sent through a postal service.|رسائل وطرود تُرسل عبر خدمة البريد.
+closes|Stops being open to customers or visitors.|يتوقف عن استقبال الزبائن أو الزوار.
+traffic|Vehicles and people moving along roads.|المركبات والأشخاص الذين يتحركون على الطرق.
+blocks|City sections between streets.|مناطق في المدينة تفصل بينها الشوارع.
+museum|A place where objects of history, art or science are displayed.|مكان تُعرض فيه أشياء تاريخية أو فنية أو علمية.
+town|A place where people live, smaller than a large city.|مكان يسكنه الناس، أصغر عادة من مدينة كبيرة.
+hall|A large room or a public building used for meetings.|قاعة كبيرة أو مبنى عام للاجتماعات.
+bank|A place where people keep money and manage accounts.|مكان يحفظ فيه الناس أموالهم ويديرون حساباتهم.
+coffee|A drink made from roasted coffee beans.|مشروب يُحضّر من حبوب البن المحمصة.
+train|A group of connected vehicles that travels on rails.|مجموعة عربات متصلة تسير على السكك الحديدية.
+station|A place where trains or buses stop for passengers.|مكان تتوقف فيه القطارات أو الحافلات للركاب.
+dentist|A health professional who cares for teeth.|مختص صحي يعتني بالأسنان.
+centre|A place or building used for a particular activity or service.|مكان أو مبنى مخصص لنشاط أو خدمة معينة.
+fire|The flames and heat produced when something burns.|لهب وحرارة ينتجان عند احتراق شيء.
+bridge|A structure built over water, a road or a valley.|منشأة تُبنى فوق الماء أو طريق أو وادٍ.
+market|A place where people buy and sell goods.|مكان يشتري فيه الناس السلع ويبيعونها.
+sells|Gives something to a buyer in exchange for money.|يعطي شيئًا للمشتري مقابل المال.
+theatre|A place where plays and performances are presented.|مكان تُعرض فيه المسرحيات والعروض.
+saturdays|The plural of Saturday, the day after Friday.|جمع يوم السبت، الذي يأتي بعد الجمعة.
+playground|An outdoor area where children can play.|مكان خارجي يلعب فيه الأطفال.
+restaurant|A place where meals are prepared and served.|مكان تُحضّر فيه الوجبات وتُقدّم.
+stadium|A large sports area with places for spectators.|منشأة رياضية كبيرة تضم أماكن للمشاهدين.
+fans|People who strongly support a team or enjoy something.|أشخاص يشجعون فريقًا أو يحبون شيئًا بشدة.
+public|People in general or something open to everyone.|الناس عمومًا أو شيء متاح للجميع.
+washroom|A room with a toilet and a sink for washing hands.|غرفة فيها مرحاض ومغسلة لغسل اليدين.
+closed|Not open or available for use.|غير مفتوح أو غير متاح للاستعمال.
+roadwork|Construction or repair work carried out on a road.|أعمال بناء أو إصلاح تُجرى على الطريق.
+sidewalk|A path beside a street for people walking.|ممر بجانب الشارع مخصص للمشاة.
+safer|More protected from danger than something else.|أكثر حماية من الخطر مقارنة بشيء آخر.
+walking|Moving on foot rather than using a vehicle.|الانتقال سيرًا على الأقدام بدل استخدام مركبة.
+road|A path for vehicles to travel between places.|طريق تسير عليه المركبات بين الأماكن.
+drives|Controls and moves a car or other vehicle.|يقود سيارة أو مركبة أخرى.
+plane|An aircraft with wings and engines.|طائرة لها أجنحة ومحركات.
+airport|A place where aircraft take off and land.|مكان تقلع منه الطائرات وتهبط فيه.
+scooter|A small two-wheeled vehicle, often powered by a motor or pushed by foot.|مركبة صغيرة ذات عجلتين تُدفع بالقدم أو بمحرك.
+fasten|To close or secure something with a strap or fastener.|تثبيت شيء بحزام أو مشبك.
+subway|An underground or urban railway system.|نظام قطارات تحت الأرض أو داخل المدينة.
+arrives|Reaches a place after travelling.|يصل إلى مكان بعد السفر.
+trip|A journey to a place and often back again.|رحلة إلى مكان وغالبًا العودة منه.
+journey|The act of travelling from one place to another.|الانتقال من مكان إلى آخر.
+flight|A journey made in an aircraft.|رحلة تتم بالطائرة.
+delayed|Happening later than planned or expected.|يحدث متأخرًا عن الموعد المخطط أو المتوقع.
+packed|Put clothes or objects into a bag or suitcase.|وضع الملابس أو الأغراض في حقيبة.
+suitcase|A rectangular bag used to carry clothes when travelling.|حقيبة مستطيلة لحمل الملابس أثناء السفر.
+ways|Methods of doing something or paths to a place.|طرق للقيام بشيء أو اتجاهات للوصول إلى مكان.
+crossing|A place or action where people cross a road or other area.|مكان أو פעולה يعبر فيه الناس الطريق أو منطقة أخرى.
+pedestrian|A person who travels on foot.|شخص يتنقل سيرًا على الأقدام.
+cyclists|People who ride bicycles.|أشخاص يركبون الدراجات.
+platform|The raised area beside a train where passengers wait.|المكان المرتفع بجانب القطار حيث ينتظر الركاب.
+kilometres|Units used to measure long distances; one kilometre is 1,000 metres.|وحدات لقياس المسافات؛ الكيلومتر يساوي ألف متر.
+trains|Rail vehicles or a series of connected rail cars.|قطارات أو عربات متصلة تسير على السكك.
+crowded|Full of many people, leaving little space.|ممتلئ بالناس مع مساحة قليلة.
+travelling|Going from one place to another, often over a distance.|الانتقال من مكان إلى آخر غالبًا لمسافة طويلة.
+destination|The place where someone is going.|المكان الذي يتجه إليه شخص ما.
+sunset|The time when the sun goes below the horizon.|الوقت الذي تغيب فيه الشمس تحت الأفق.
+cost|The amount of money needed to buy something.|مقدار المال اللازم لشراء شيء.
+cheaper|Costing less money than another item.|يكلف مالًا أقل من شيء آخر.
+section|A part of a store, place or larger whole.|جزء من متجر أو مكان أو شيء أكبر.
+receipt|A paper or digital record showing a purchase and its price.|وثيقة ورقية أو رقمية تثبت عملية شراء وسعرها.
+cashier|A person who receives payments in a store.|شخص يتلقى المدفوعات في المتجر.
+gives|Hands or provides something to another person.|يقدم أو يناول شيئًا لشخص آخر.
+costs|Has a particular price.|له سعر معين.
+dollars|Units of money used in Canada and some other countries.|وحدات نقدية تُستخدم في كندا وبلدان أخرى.
+saved|Kept money for later instead of spending it.|احتفظ بالمال لوقت لاحق بدل إنفاقه.
+pocket|A small sewn space in clothing used to carry things.|جيب صغير في الملابس لحمل الأشياء.
+money|What people use to pay for goods and services.|ما يستخدمه الناس للدفع مقابل السلع والخدمات.
+fifty|The number 50.|العدد خمسون.
+cents|Small units of money; one hundred cents make one dollar.|وحدات نقدية صغيرة؛ مئة سنت تساوي دولارًا واحدًا.
+discount|A lower price than the usual price.|سعر أقل من السعر المعتاد.
+quality|How good or well made something is.|مدى جودة الشيء أو إتقانه.
+price|The amount of money asked for something.|مبلغ المال المطلوب مقابل شيء.
+prices|Amounts of money asked for different items.|مبالغ مطلوبة مقابل سلع مختلفة.
+buying|Getting something by paying for it.|الحصول على شيء مقابل دفع ثمنه.
+headphones|A device worn on or in the ears to listen to sound.|جهاز يوضع على الأذنين أو داخلهما للاستماع للصوت.
+sale|A period when goods are sold at lower prices.|فترة تُباع فيها السلع بأسعار مخفضة.
+label|A small piece of information attached to a product.|قطعة صغيرة تحمل معلومات وتُلصق بالمنتج.
+replacing|Putting something new in the place of something else.|وضع شيء جديد مكان شيء آخر.
+shopping|The activity of looking for and buying things.|نشاط البحث عن الأشياء وشرائها.
+avoid|To stay away from something or prevent it.|الابتعاد عن شيء أو منع حدوثه.
+wasting|Using more money or resources than needed.|استخدام مال أو موارد أكثر مما يلزم.
+choice|An act of selecting one thing from several options.|اختيار شيء واحد من عدة خيارات.
+cheapest|Having the lowest price among the options.|له أقل سعر بين الخيارات.
+holiday|A period away from school or work for rest or travel.|فترة راحة من المدرسة أو العمل للراحة أو السفر.
+stayed|Spent time in a place for a period.|أقام في مكان مدة من الزمن.
+visited|Went to see a person or place.|ذهب لرؤية شخص أو مكان.
+village|A small community in the countryside.|مجتمع سكني صغير في الريف.
+passport|An official document used to travel between countries.|وثيقة رسمية تُستخدم للسفر بين البلدان.
+sunscreen|A lotion that protects skin from the sun's rays.|مستحضر يحمي البشرة من أشعة الشمس.
+castle|A large strong building from the past, often with walls and towers.|مبنى كبير محصن من الماضي، غالبًا له جدران وأبراج.
+hill|A raised area of land, lower than a mountain.|ارتفاع من الأرض أقل من الجبل.
+guide|A person who shows visitors around a place or explains it.|شخص يرافق الزوار ويشرح لهم المكان.
+told|Past form of tell; gave information or a story.|صيغة الماضي من tell؛ نقل معلومة أو قصة.
+explored|Travelled around a place to discover it.|تنقل في مكان لاكتشافه.
+boat|A vehicle that travels on water.|وسيلة نقل تسير على الماء.
+tour|A journey to see places or learn about them.|رحلة لرؤية أماكن أو التعرف عليها.
+lasted|Continued for a period of time.|استمر مدة من الزمن.
+traditional|Related to customs passed down through generations.|مرتبط بعادات انتقلت عبر الأجيال.
+dish|A prepared type of food served as a meal.|نوع من الطعام المحضر والمقدم كوجبة.
+view|What can be seen from a place.|ما يمكن رؤيته من مكان ما.
+amazing|Causing great surprise or admiration.|يسبب الدهشة أو الإعجاب الشديد.
+warmer|Having a higher temperature than something else.|ذو درجة حرارة أعلى من شيء آخر.
+friendly|Kind and pleasant toward other people.|لطيف وودود مع الآخرين.
+favourite|Liked more than all the others.|مفضل أكثر من غيره.
+aquarium|A place or tank where water animals are kept and observed.|مكان أو حوض تُحفظ فيه الحيوانات المائية وتُشاهد.
+culture|The customs, arts and way of life of a group of people.|عادات وفنون وطريقة حياة مجموعة من الناس.
+souvenir|An object kept to remember a place or experience.|شيء يحتفظ به لتذكر مكان أو تجربة.
+returned|Went back to a previous place or gave something back.|عاد إلى مكان سابق أو أعاد شيئًا.

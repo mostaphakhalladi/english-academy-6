@@ -1,0 +1,4 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),src=fs.readFileSync('travel-life-lexicon.cjs','utf8'),a=src.indexOf('const fs=require'),b=src.indexOf(';for(const [p,fn]',a),ctx={require,console};
+assert.ok(a>=0&&b>a);vm.runInNewContext(src.slice(a,b+1)+';globalThis.rows=rows;',ctx);assert.equal(ctx.rows.length,110);const d=require('./visual/definitions.json');for(const r of ctx.rows){assert.equal(d[r[0]].en,r[2],r[0]+' English');assert.equal(d[r[0]].ar,r[3],r[0]+' Arabic');assert.equal(d[r[0]].fr,r[4],r[0]+' French');}
+for(const w of ['hotel','arrived','visiting','shop','gift'])assert.ok(d[w]?.en&&d[w]?.fr&&d[w]?.ar,w);
+assert.equal(Object.keys(d).filter(w=>d[w].fr===d[w].en).length,0);assert.equal(d.caf,undefined);console.log('PASS exact FR/EN/AR source mapping for 110 travel terms + 5 supplemental terms; no truncated cafe token.');

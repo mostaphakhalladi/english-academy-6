@@ -1564,3 +1564,120 @@ holds|tient, détient
 beat|rythme ; battre
 singer|chanteur, chanteuse
 speaks|parle
+buy|acheter
+bakery|boulangerie
+pharmacy|pharmacie
+post|courrier ; poste
+closes|ferme
+traffic|circulation
+blocks|pâtés de maisons
+museum|musée
+town|ville
+hall|hôtel de ville ; salle
+bank|banque
+coffee|café
+train|train
+station|gare ; station
+dentist|dentiste
+centre|centre
+fire|feu ; incendie
+bridge|pont
+market|marché
+sells|vend
+theatre|théâtre
+saturdays|samedis
+playground|terrain de jeux
+restaurant|restaurant
+stadium|stade
+fans|partisans ; admirateurs
+public|public
+washroom|toilettes ; salle de bain
+closed|fermé
+roadwork|travaux routiers
+sidewalk|trottoir
+safer|plus sécuritaire
+walking|marche ; en marchant
+road|route ; rue
+drives|conduit ; roule
+plane|avion
+airport|aéroport
+scooter|trottinette ; scooter
+fasten|attacher ; boucler
+subway|métro
+arrives|arrive
+trip|voyage ; trajet
+journey|trajet ; voyage
+flight|vol
+delayed|retardé
+packed|a fait ses bagages ; emballé
+suitcase|valise
+ways|façons ; directions
+crossing|passage ; traversée
+pedestrian|piéton, piétonne
+cyclists|cyclistes
+platform|quai ; plateforme
+kilometres|kilomètres
+trains|trains
+crowded|bondé
+travelling|voyager ; en déplacement
+destination|destination
+sunset|coucher du soleil
+cost|coûter ; coût
+cheaper|moins cher
+section|rayon ; section
+receipt|reçu
+cashier|caissier, caissière
+gives|donne
+costs|coûte
+dollars|dollars
+saved|a économisé ; sauvegardé
+pocket|poche
+money|argent
+fifty|cinquante
+cents|cents
+discount|rabais ; réduction
+quality|qualité
+price|prix
+prices|prix
+buying|achat ; en train d'acheter
+headphones|écouteurs ; casque audio
+sale|solde ; vente
+label|étiquette
+replacing|remplacer ; remplacement
+shopping|magasinage ; achats
+avoid|éviter
+wasting|gaspiller ; gaspillage
+choice|choix
+cheapest|le moins cher
+holiday|vacances ; jour férié
+stayed|a séjourné ; est resté
+visited|a visité
+village|village
+passport|passeport
+sunscreen|crème solaire
+castle|château
+hill|colline
+guide|guide ; guider
+told|a raconté ; a dit
+explored|a exploré
+boat|bateau
+tour|visite guidée ; excursion
+lasted|a duré
+traditional|traditionnel
+dish|plat
+view|vue ; point de vue
+amazing|incroyable ; impressionnant
+warmer|plus chaud
+friendly|amical ; accueillant
+favourite|préféré, préférée
+aquarium|aquarium
+culture|culture
+souvenir|souvenir
+returned|est revenu ; a retourné
+hotel|hôtel
+arrived|est arrivé, est arrivé à
+visiting|en train de visiter ; visite
+
+shop|magasin
+
+gift|cadeau

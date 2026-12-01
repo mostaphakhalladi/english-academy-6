@@ -963,3 +963,120 @@ soundtrack|Musique et sons enregistrés qui accompagnent un film ou spectacle.
 scene|Partie d'un film, d'une pièce ou d'un récit située à un moment ou un lieu.
 hours|Unités de temps de soixante minutes chacune.
 his|Déterminant possessif qui indique l’appartenance à un garçon, à un homme ou à un animal masculin.
+buy|Obtenir quelque chose en payant de l'argent.
+bakery|Magasin où l'on fabrique ou vend du pain et des pâtisseries.
+pharmacy|Magasin où l'on vend des médicaments et des produits de santé.
+post|Lettres et colis envoyés par un service postal.
+closes|Cesse d'accueillir les clients ou les visiteurs.
+traffic|Véhicules et personnes qui se déplacent sur les routes.
+blocks|Parties d'une ville délimitées par des rues.
+museum|Lieu où sont exposés des objets historiques, artistiques ou scientifiques.
+town|Lieu habité, généralement plus petit qu'une grande ville.
+hall|Grande salle ou bâtiment public servant aux réunions.
+bank|Établissement où l'on dépose de l'argent et gère des comptes.
+coffee|Boisson préparée à partir de grains de café torréfiés.
+train|Ensemble de wagons reliés qui circule sur des rails.
+station|Lieu où les trains ou autobus s'arrêtent pour les voyageurs.
+dentist|Professionnel de la santé qui soigne les dents.
+centre|Lieu ou bâtiment consacré à une activité ou à un service.
+fire|Flammes et chaleur produites lorsqu'une matière brûle.
+bridge|Construction qui permet de franchir de l'eau, une route ou une vallée.
+market|Lieu où l'on achète et vend des marchandises.
+sells|Cède quelque chose à un acheteur contre de l'argent.
+theatre|Lieu où sont présentées des pièces et des représentations.
+saturdays|Pluriel de samedi, le jour qui suit vendredi.
+playground|Espace extérieur où les enfants peuvent jouer.
+restaurant|Établissement où l'on prépare et sert des repas.
+stadium|Grande enceinte sportive avec des places pour les spectateurs.
+fans|Personnes qui soutiennent fortement une équipe ou aiment quelque chose.
+public|Ensemble des gens ou service accessible à tous.
+washroom|Pièce qui contient des toilettes et un lavabo.
+closed|Qui n'est pas ouvert ou accessible.
+roadwork|Travaux de construction ou de réparation effectués sur une route.
+sidewalk|Chemin aménagé le long d'une rue pour les piétons.
+safer|Qui présente moins de danger qu'une autre option.
+walking|Action de se déplacer à pied plutôt qu'en véhicule.
+road|Voie aménagée pour la circulation des véhicules.
+drives|Conduit une voiture ou un autre véhicule.
+plane|Aéronef muni d'ailes et de moteurs.
+airport|Lieu où les avions décollent et atterrissent.
+scooter|Petit véhicule à deux roues, poussé au pied ou muni d'un moteur.
+fasten|Attacher ou fermer quelque chose avec une sangle ou une attache.
+subway|Réseau ferroviaire souterrain ou urbain.
+arrives|Atteint un lieu après un déplacement.
+trip|Déplacement vers un endroit, souvent avec un retour.
+journey|Déplacement d'un endroit à un autre.
+flight|Voyage effectué à bord d'un avion.
+delayed|Qui se produit plus tard que prévu.
+packed|A placé des vêtements ou des objets dans un sac ou une valise.
+suitcase|Bagage rigide ou souple servant à transporter des vêtements.
+ways|Manières de faire ou directions pour rejoindre un lieu.
+crossing|Lieu ou action permettant de traverser une route ou un espace.
+pedestrian|Personne qui se déplace à pied.
+cyclists|Personnes qui se déplacent à vélo.
+platform|Espace aménagé le long du train où attendent les voyageurs.
+kilometres|Unités de mesure des distances ; un kilomètre équivaut à 1 000 mètres.
+trains|Véhicules ferroviaires ou ensemble de wagons reliés.
+crowded|Rempli de nombreuses personnes, avec peu d'espace libre.
+travelling|Action de se déplacer d'un lieu à un autre, souvent sur une distance importante.
+destination|Lieu où une personne se rend.
+sunset|Moment où le soleil disparaît sous l'horizon.
+cost|Somme nécessaire pour acheter quelque chose.
+cheaper|Qui coûte moins cher qu'un autre article.
+section|Partie d'un magasin, d'un lieu ou d'un ensemble.
+receipt|Document papier ou numérique qui confirme un achat et son prix.
+cashier|Personne qui encaisse les paiements dans un magasin.
+gives|Remet ou fournit quelque chose à une autre personne.
+costs|A un prix déterminé.
+dollars|Unités monétaires utilisées au Canada et dans d'autres pays.
+saved|A gardé de l'argent pour plus tard au lieu de le dépenser.
+pocket|Petite ouverture cousue dans un vêtement pour transporter des objets.
+money|Moyen de paiement utilisé pour les biens et les services.
+fifty|Le nombre 50.
+cents|Petites unités monétaires ; cent cents forment un dollar.
+discount|Diminution du prix habituel.
+quality|Degré d'excellence ou de bonne fabrication d'un objet.
+price|Somme demandée pour obtenir quelque chose.
+prices|Montants demandés pour différents articles.
+buying|Action d'obtenir quelque chose en payant.
+headphones|Appareil porté sur ou dans les oreilles pour écouter du son.
+sale|Période pendant laquelle des articles sont vendus à prix réduit.
+label|Élément portant des renseignements et fixé à un produit.
+replacing|Action de mettre un nouvel objet à la place d'un autre.
+shopping|Activité qui consiste à chercher et acheter des articles.
+avoid|Ne pas faire quelque chose ou empêcher que cela arrive.
+wasting|Action d'utiliser plus d'argent ou de ressources que nécessaire.
+choice|Action de sélectionner une option parmi plusieurs.
+cheapest|Qui a le prix le plus bas parmi les options.
+holiday|Période de congé consacrée au repos ou aux voyages.
+stayed|A passé un certain temps dans un lieu.
+visited|S'est rendu auprès d'une personne ou dans un lieu.
+village|Petite communauté située à la campagne.
+passport|Document officiel permettant de voyager entre les pays.
+sunscreen|Produit qui protège la peau des rayons du soleil.
+castle|Grand bâtiment fortifié ancien, souvent muni de murs et de tours.
+hill|Élévation de terrain moins haute qu'une montagne.
+guide|Personne qui accompagne les visiteurs et leur présente un lieu.
+told|Passé de tell ; a communiqué une information ou une histoire.
+explored|A parcouru un lieu pour le découvrir.
+boat|Véhicule qui se déplace sur l'eau.
+tour|Déplacement organisé pour visiter des lieux ou les découvrir.
+lasted|S'est poursuivi pendant une certaine durée.
+traditional|Qui est lié à des coutumes transmises de génération en génération.
+dish|Préparation culinaire servie au cours d'un repas.
+view|Ce que l'on peut voir depuis un endroit.
+amazing|Qui provoque une grande surprise ou admiration.
+warmer|Qui a une température supérieure à autre chose.
+friendly|Qui se montre gentil et agréable avec les autres.
+favourite|Que l'on aime plus que les autres.
+aquarium|Lieu ou bassin où l'on garde et observe des animaux aquatiques.
+culture|Ensemble des coutumes, des arts et du mode de vie d'un groupe.
+souvenir|Objet que l'on garde en mémoire d'un lieu ou d'une expérience.
+returned|Est allé de nouveau dans un lieu ou a rendu un objet.
+hotel|Établissement où les voyageurs paient pour séjourner temporairement.
+arrived|A atteint un lieu après un déplacement.
+visiting|Action d'aller voir une personne ou un lieu pendant un certain temps.
+
+shop|Lieu où les gens achètent des produits ou des services.
+
+gift|Objet offert à une autre personne sans demander d’argent.

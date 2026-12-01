@@ -9548,5 +9548,530 @@
         "section": "Rythme et voix"
       }
     ]
+  },
+  {
+    "name": "Places in Town — Les lieux de la ville",
+    "items": [
+      {
+        "en": "The library is next to the school.",
+        "fr": "La bibliothèque est à côté de l'école.",
+        "section": "Les lieux publics"
+      },
+      {
+        "en": "The hospital is across from the park.",
+        "fr": "L'hôpital est en face du parc.",
+        "section": "Les lieux publics"
+      },
+      {
+        "en": "We buy bread at the bakery.",
+        "fr": "Nous achetons du pain à la boulangerie.",
+        "section": "Les lieux publics"
+      },
+      {
+        "en": "My mother works at the pharmacy.",
+        "fr": "Ma mère travaille à la pharmacie.",
+        "section": "Les lieux publics"
+      },
+      {
+        "en": "The post office closes at five.",
+        "fr": "Le bureau de poste ferme à cinq heures.",
+        "section": "Les lieux publics"
+      },
+      {
+        "en": "Turn left at the traffic lights.",
+        "fr": "Tourne à gauche aux feux de circulation.",
+        "section": "Se repérer en ville"
+      },
+      {
+        "en": "Go straight ahead for two blocks.",
+        "fr": "Continue tout droit pendant deux pâtés de maisons.",
+        "section": "Se repérer en ville"
+      },
+      {
+        "en": "The museum is behind the town hall.",
+        "fr": "Le musée est derrière l'hôtel de ville.",
+        "section": "Se repérer en ville"
+      },
+      {
+        "en": "The bank is between the coffee shop and the store.",
+        "fr": "La banque est entre le café et le magasin.",
+        "section": "Se repérer en ville"
+      },
+      {
+        "en": "How can I get to the train station?",
+        "fr": "Comment puis-je me rendre à la gare ?",
+        "section": "Se repérer en ville"
+      },
+      {
+        "en": "I need to visit the dentist.",
+        "fr": "Je dois aller chez le dentiste.",
+        "section": "Services et commerces"
+      },
+      {
+        "en": "Let's meet at the community centre.",
+        "fr": "Retrouvons-nous au centre communautaire.",
+        "section": "Services et commerces"
+      },
+      {
+        "en": "The fire station is near the bridge.",
+        "fr": "La caserne de pompiers est près du pont.",
+        "section": "Services et commerces"
+      },
+      {
+        "en": "You can borrow books at the library.",
+        "fr": "Tu peux emprunter des livres à la bibliothèque.",
+        "section": "Services et commerces"
+      },
+      {
+        "en": "The market sells fresh vegetables.",
+        "fr": "Le marché vend des légumes frais.",
+        "section": "Services et commerces"
+      },
+      {
+        "en": "We watched a play at the theatre.",
+        "fr": "Nous avons vu une pièce au théâtre.",
+        "section": "Activités en ville"
+      },
+      {
+        "en": "The swimming pool is open on Saturdays.",
+        "fr": "La piscine est ouverte le samedi.",
+        "section": "Activités en ville"
+      },
+      {
+        "en": "Children are playing in the playground.",
+        "fr": "Les enfants jouent dans le terrain de jeux.",
+        "section": "Activités en ville"
+      },
+      {
+        "en": "We had lunch at a small restaurant.",
+        "fr": "Nous avons déjeuné dans un petit restaurant.",
+        "section": "Activités en ville"
+      },
+      {
+        "en": "The stadium is full of excited fans.",
+        "fr": "Le stade est rempli de partisans enthousiastes.",
+        "section": "Activités en ville"
+      },
+      {
+        "en": "Is there a public washroom nearby?",
+        "fr": "Y a-t-il des toilettes publiques à proximité ?",
+        "section": "Questions pratiques"
+      },
+      {
+        "en": "What time does the museum open?",
+        "fr": "À quelle heure le musée ouvre-t-il ?",
+        "section": "Questions pratiques"
+      },
+      {
+        "en": "This street is closed because of roadwork.",
+        "fr": "Cette rue est fermée à cause des travaux.",
+        "section": "Questions pratiques"
+      },
+      {
+        "en": "The sidewalk is safer than walking on the road.",
+        "fr": "Le trottoir est plus sécuritaire que marcher sur la route.",
+        "section": "Questions pratiques"
+      },
+      {
+        "en": "Our town has a new sports centre.",
+        "fr": "Notre ville a un nouveau centre sportif.",
+        "section": "Questions pratiques"
+      }
+    ]
+  },
+  {
+    "name": "Transport & Travel — Les transports et les voyages",
+    "items": [
+      {
+        "en": "I take the bus to school every morning.",
+        "fr": "Je prends l'autobus pour aller à l'école chaque matin.",
+        "section": "Moyens de transport"
+      },
+      {
+        "en": "My father drives to work.",
+        "fr": "Mon père se rend au travail en voiture.",
+        "section": "Moyens de transport"
+      },
+      {
+        "en": "We travel by train during the holidays.",
+        "fr": "Nous voyageons en train pendant les vacances.",
+        "section": "Moyens de transport"
+      },
+      {
+        "en": "The plane lands at the airport.",
+        "fr": "L'avion atterrit à l'aéroport.",
+        "section": "Moyens de transport"
+      },
+      {
+        "en": "She rides her scooter to the park.",
+        "fr": "Elle va au parc en trottinette.",
+        "section": "Moyens de transport"
+      },
+      {
+        "en": "Please fasten your seat belt.",
+        "fr": "Attache ta ceinture de sécurité, s'il te plaît.",
+        "section": "Dans les transports"
+      },
+      {
+        "en": "Where is the bus stop?",
+        "fr": "Où se trouve l'arrêt d'autobus ?",
+        "section": "Dans les transports"
+      },
+      {
+        "en": "We missed the train by two minutes.",
+        "fr": "Nous avons raté le train de deux minutes.",
+        "section": "Dans les transports"
+      },
+      {
+        "en": "The next subway arrives in five minutes.",
+        "fr": "Le prochain métro arrive dans cinq minutes.",
+        "section": "Dans les transports"
+      },
+      {
+        "en": "Keep your ticket until the end of the trip.",
+        "fr": "Garde ton billet jusqu'à la fin du trajet.",
+        "section": "Dans les transports"
+      },
+      {
+        "en": "We are leaving early tomorrow morning.",
+        "fr": "Nous partons tôt demain matin.",
+        "section": "Planifier un voyage"
+      },
+      {
+        "en": "How long does the journey take?",
+        "fr": "Combien de temps dure le trajet ?",
+        "section": "Planifier un voyage"
+      },
+      {
+        "en": "Our flight is delayed because of the weather.",
+        "fr": "Notre vol est retardé à cause de la météo.",
+        "section": "Planifier un voyage"
+      },
+      {
+        "en": "I packed my suitcase last night.",
+        "fr": "J'ai préparé ma valise hier soir.",
+        "section": "Planifier un voyage"
+      },
+      {
+        "en": "We need a map to find the hotel.",
+        "fr": "Nous avons besoin d'une carte pour trouver l'hôtel.",
+        "section": "Planifier un voyage"
+      },
+      {
+        "en": "Look both ways before crossing the street.",
+        "fr": "Regarde des deux côtés avant de traverser la rue.",
+        "section": "Sécurité et déplacements"
+      },
+      {
+        "en": "Always use the pedestrian crossing.",
+        "fr": "Utilise toujours le passage pour piétons.",
+        "section": "Sécurité et déplacements"
+      },
+      {
+        "en": "Cyclists should wear a helmet.",
+        "fr": "Les cyclistes devraient porter un casque.",
+        "section": "Sécurité et déplacements"
+      },
+      {
+        "en": "The road is slippery after the rain.",
+        "fr": "La route est glissante après la pluie.",
+        "section": "Sécurité et déplacements"
+      },
+      {
+        "en": "Do not run near the station platform.",
+        "fr": "Ne cours pas près du quai de la gare.",
+        "section": "Sécurité et déplacements"
+      },
+      {
+        "en": "The airport is about thirty kilometres away.",
+        "fr": "L'aéroport se trouve à environ trente kilomètres.",
+        "section": "Décrire un trajet"
+      },
+      {
+        "en": "We changed trains in Montreal.",
+        "fr": "Nous avons changé de train à Montréal.",
+        "section": "Décrire un trajet"
+      },
+      {
+        "en": "The bus is crowded during rush hour.",
+        "fr": "L'autobus est bondé pendant l'heure de pointe.",
+        "section": "Décrire un trajet"
+      },
+      {
+        "en": "I prefer travelling by train because it is comfortable.",
+        "fr": "Je préfère voyager en train parce que c'est confortable.",
+        "section": "Décrire un trajet"
+      },
+      {
+        "en": "We arrived at our destination before sunset.",
+        "fr": "Nous sommes arrivés à destination avant le coucher du soleil.",
+        "section": "Décrire un trajet"
+      }
+    ]
+  },
+  {
+    "name": "Shopping & Money — Les achats et l’argent",
+    "items": [
+      {
+        "en": "I need a new pair of running shoes.",
+        "fr": "J'ai besoin d'une nouvelle paire de chaussures de course.",
+        "section": "Faire des achats"
+      },
+      {
+        "en": "How much does this backpack cost?",
+        "fr": "Combien coûte ce sac à dos ?",
+        "section": "Faire des achats"
+      },
+      {
+        "en": "Can I try this jacket on?",
+        "fr": "Puis-je essayer cette veste ?",
+        "section": "Faire des achats"
+      },
+      {
+        "en": "The blue shirt is cheaper than the red one.",
+        "fr": "La chemise bleue est moins chère que la rouge.",
+        "section": "Faire des achats"
+      },
+      {
+        "en": "We are looking for a birthday present.",
+        "fr": "Nous cherchons un cadeau d'anniversaire.",
+        "section": "Faire des achats"
+      },
+      {
+        "en": "Where can I find the sports section?",
+        "fr": "Où puis-je trouver le rayon des sports ?",
+        "section": "Dans un magasin"
+      },
+      {
+        "en": "Do you have this in a smaller size?",
+        "fr": "Avez-vous ceci dans une plus petite taille ?",
+        "section": "Dans un magasin"
+      },
+      {
+        "en": "I would like to pay by card.",
+        "fr": "Je voudrais payer par carte.",
+        "section": "Dans un magasin"
+      },
+      {
+        "en": "Please keep the receipt.",
+        "fr": "Garde le reçu, s'il te plaît.",
+        "section": "Dans un magasin"
+      },
+      {
+        "en": "The cashier gives me my change.",
+        "fr": "La caissière me remet ma monnaie.",
+        "section": "Dans un magasin"
+      },
+      {
+        "en": "This book costs twelve dollars.",
+        "fr": "Ce livre coûte douze dollars.",
+        "section": "Prix et argent"
+      },
+      {
+        "en": "I saved my pocket money for a new game.",
+        "fr": "J'ai économisé mon argent de poche pour un nouveau jeu.",
+        "section": "Prix et argent"
+      },
+      {
+        "en": "I have enough money to buy a sandwich.",
+        "fr": "J'ai assez d'argent pour acheter un sandwich.",
+        "section": "Prix et argent"
+      },
+      {
+        "en": "The total is twenty-five dollars and fifty cents.",
+        "fr": "Le total est de vingt-cinq dollars et cinquante cents.",
+        "section": "Prix et argent"
+      },
+      {
+        "en": "The discount is ten percent.",
+        "fr": "Le rabais est de dix pour cent.",
+        "section": "Prix et argent"
+      },
+      {
+        "en": "This one is more expensive than that one.",
+        "fr": "Celui-ci est plus cher que celui-là.",
+        "section": "Comparer et choisir"
+      },
+      {
+        "en": "I prefer quality over price.",
+        "fr": "Je préfère la qualité au prix.",
+        "section": "Comparer et choisir"
+      },
+      {
+        "en": "Let's compare the prices before buying.",
+        "fr": "Comparons les prix avant d'acheter.",
+        "section": "Comparer et choisir"
+      },
+      {
+        "en": "These headphones are on sale today.",
+        "fr": "Ces écouteurs sont en solde aujourd'hui.",
+        "section": "Comparer et choisir"
+      },
+      {
+        "en": "I don't need to buy everything I see.",
+        "fr": "Je n'ai pas besoin d'acheter tout ce que je vois.",
+        "section": "Comparer et choisir"
+      },
+      {
+        "en": "We bring reusable bags to the store.",
+        "fr": "Nous apportons des sacs réutilisables au magasin.",
+        "section": "Achats responsables"
+      },
+      {
+        "en": "I check the label before buying food.",
+        "fr": "Je vérifie l'étiquette avant d'acheter de la nourriture.",
+        "section": "Achats responsables"
+      },
+      {
+        "en": "We can repair this instead of replacing it.",
+        "fr": "Nous pouvons réparer ceci au lieu de le remplacer.",
+        "section": "Achats responsables"
+      },
+      {
+        "en": "I make a shopping list to avoid wasting money.",
+        "fr": "Je fais une liste d'achats pour éviter de gaspiller de l'argent.",
+        "section": "Achats responsables"
+      },
+      {
+        "en": "The best choice is not always the cheapest.",
+        "fr": "Le meilleur choix n'est pas toujours le moins cher.",
+        "section": "Achats responsables"
+      },
+      {
+        "en": "This gift is for my best friend.",
+        "fr": "Ce cadeau est pour mon meilleur ami.",
+        "section": "Cadeaux"
+      }
+    ]
+  },
+  {
+    "name": "Holidays & Trips — Les vacances et les excursions",
+    "items": [
+      {
+        "en": "We are going on holiday next week.",
+        "fr": "Nous partons en vacances la semaine prochaine.",
+        "section": "Les vacances"
+      },
+      {
+        "en": "I am spending the summer with my grandparents.",
+        "fr": "Je passe l'été chez mes grands-parents.",
+        "section": "Les vacances"
+      },
+      {
+        "en": "We stayed at a hotel near the beach.",
+        "fr": "Nous avons séjourné dans un hôtel près de la plage.",
+        "section": "Les vacances"
+      },
+      {
+        "en": "My family visited a beautiful old village.",
+        "fr": "Ma famille a visité un magnifique vieux village.",
+        "section": "Les vacances"
+      },
+      {
+        "en": "I took many pictures during our trip.",
+        "fr": "J'ai pris beaucoup de photos pendant notre voyage.",
+        "section": "Les vacances"
+      },
+      {
+        "en": "I packed my clothes and toothbrush.",
+        "fr": "J'ai mis mes vêtements et ma brosse à dents dans ma valise.",
+        "section": "Préparer ses bagages"
+      },
+      {
+        "en": "Don't forget your passport.",
+        "fr": "N'oublie pas ton passeport.",
+        "section": "Préparer ses bagages"
+      },
+      {
+        "en": "We need sunscreen and comfortable shoes.",
+        "fr": "Nous avons besoin de crème solaire et de chaussures confortables.",
+        "section": "Préparer ses bagages"
+      },
+      {
+        "en": "My suitcase is too heavy.",
+        "fr": "Ma valise est trop lourde.",
+        "section": "Préparer ses bagages"
+      },
+      {
+        "en": "I made a list of things to bring.",
+        "fr": "J'ai fait une liste des choses à apporter.",
+        "section": "Préparer ses bagages"
+      },
+      {
+        "en": "We visited a castle on the hill.",
+        "fr": "Nous avons visité un château sur la colline.",
+        "section": "Excursions et découvertes"
+      },
+      {
+        "en": "The guide told us interesting stories.",
+        "fr": "Le guide nous a raconté des histoires intéressantes.",
+        "section": "Excursions et découvertes"
+      },
+      {
+        "en": "We explored the old town on foot.",
+        "fr": "Nous avons exploré la vieille ville à pied.",
+        "section": "Excursions et découvertes"
+      },
+      {
+        "en": "The boat tour lasted one hour.",
+        "fr": "L'excursion en bateau a duré une heure.",
+        "section": "Excursions et découvertes"
+      },
+      {
+        "en": "I tried a traditional dish for the first time.",
+        "fr": "J'ai goûté un plat traditionnel pour la première fois.",
+        "section": "Excursions et découvertes"
+      },
+      {
+        "en": "The view from the mountain was amazing.",
+        "fr": "La vue depuis la montagne était magnifique.",
+        "section": "Décrire son expérience"
+      },
+      {
+        "en": "The weather was warmer than expected.",
+        "fr": "Il faisait plus chaud que prévu.",
+        "section": "Décrire son expérience"
+      },
+      {
+        "en": "We met friendly people during our trip.",
+        "fr": "Nous avons rencontré des gens sympathiques pendant notre voyage.",
+        "section": "Décrire son expérience"
+      },
+      {
+        "en": "My favourite part was visiting the aquarium.",
+        "fr": "Ma partie préférée était la visite de l'aquarium.",
+        "section": "Décrire son expérience"
+      },
+      {
+        "en": "I learned a lot about another culture.",
+        "fr": "J'ai beaucoup appris sur une autre culture.",
+        "section": "Décrire son expérience"
+      },
+      {
+        "en": "I bought a small souvenir for my friend.",
+        "fr": "J'ai acheté un petit souvenir pour mon ami.",
+        "section": "Souvenirs et retour"
+      },
+      {
+        "en": "We returned home on Sunday evening.",
+        "fr": "Nous sommes rentrés à la maison dimanche soir.",
+        "section": "Souvenirs et retour"
+      },
+      {
+        "en": "I was tired but happy after the trip.",
+        "fr": "J'étais fatigué, mais heureux après le voyage.",
+        "section": "Souvenirs et retour"
+      },
+      {
+        "en": "I want to visit that place again.",
+        "fr": "Je veux visiter cet endroit de nouveau.",
+        "section": "Souvenirs et retour"
+      },
+      {
+        "en": "Let's share our holiday pictures.",
+        "fr": "Partageons nos photos de vacances.",
+        "section": "Souvenirs et retour"
+      }
+    ]
   }
 ]
