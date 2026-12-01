@@ -558,3 +558,121 @@ bin|Récipient servant aux déchets ou au rangement.
 fold|Rabattre une partie sur une autre.
 its|Déterminant possessif renvoyant à une chose ou un animal.
 cozy|Confortable et agréablement chaleureux.
+wear|Avoir un vêtement sur soi.
+shirt|Vêtement porté sur le haut du corps.
+jeans|Pantalon fabriqué en denim.
+sweater|Vêtement tricoté qui tient chaud.
+pants|Vêtement couvrant les jambes séparément.
+long|Qui a une grande longueur ou durée.
+pockets|Petits compartiments cousus dans un vêtement.
+wearing|Action de porter un vêtement ou un accessoire.
+red|Couleur d'une tomate mûre.
+skirt|Vêtement qui descend à partir de la taille.
+black|Couleur la plus sombre.
+belt|Bande portée autour de la taille.
+pair|Ensemble de deux éléments associés.
+dress|Vêtement couvrant le buste et descendant sur les jambes ; aussi s'habiller.
+shorts|Pantalon court.
+hat|Accessoire porté sur la tête.
+indoors|À l'intérieur d'un bâtiment.
+winter|Saison généralement la plus froide.
+gloves|Vêtements qui couvrent les mains et doigts.
+scarf|Bande de tissu portée autour du cou.
+neck|Partie reliant la tête au tronc.
+boots|Chaussures qui couvrent le pied et la cheville ou davantage.
+wet|Couvert ou imbibé de liquide.
+raincoat|Manteau conçu pour protéger de la pluie.
+rains|Forme du verbe rain : il pleut.
+umbrella|Abri pliant tenu au-dessus de la tête.
+hood|Partie d'un vêtement qui couvre la tête.
+cap|Chapeau souple souvent muni d'une visière ; aussi bouchon.
+sandals|Chaussures ouvertes maintenues par des lanières.
+sneakers|Chaussures souples souvent utilisées pour le sport.
+size|Dimension d'un objet ou taille d'un vêtement.
+tight|Qui laisse peu d'espace.
+loose|Qui n'est pas serré ou solidement fixé.
+striped|Qui présente des bandes parallèles.
+buttons|Petits objets servant à fermer des vêtements ou commander des appareils.
+zipper|Fermeture à deux rangées de dents réunies par un curseur.
+outfit|Ensemble de vêtements portés ensemble.
+shirts|Plusieurs vêtements couvrant le haut du corps.
+laundry|Linge à laver ou action de le laver.
+cotton|Fibre végétale douce utilisée pour fabriquer des tissus.
+wool|Fibre provenant notamment du mouton, utilisée en textile.
+tie|Fixer à l'aide d'un nœud ; aussi cravate.
+shoelaces|Cordons qui servent à attacher les chaussures.
+muddy|Couvert de terre humide.
+nose|Organe du visage servant à sentir et à respirer.
+ears|Organes qui permettent d'entendre.
+mouth|Ouverture servant notamment à manger et parler.
+tongue|Organe musculaire de la bouche servant notamment au goût.
+chin|Partie inférieure du visage sous la bouche.
+eyebrows|Lignes de poils au-dessus des yeux.
+cheeks|Parties latérales du visage sous les yeux.
+forehead|Partie du visage au-dessus des sourcils.
+lips|Bords souples de la bouche.
+bend|Faire changer l'angle ou la courbure.
+elbow|Articulation entre le bras et l'avant-bras.
+wrist|Articulation reliant la main à l'avant-bras.
+fingers|Extrémités articulées de la main.
+thumb|Doigt court situé sur le côté de la main.
+fingernails|Plaques dures situées au bout des doigts.
+shoulders|Régions où les bras rejoignent le tronc.
+arms|Membres supérieurs du corps.
+head|Partie du corps contenant le cerveau et le visage.
+hold|Garder un objet en main ou en place.
+leg|Membre inférieur servant à se déplacer.
+knees|Articulations entre la cuisse et la jambe.
+toes|Extrémités articulées des pieds.
+feet|Pluriel du mot foot.
+ankle|Articulation entre le pied et la jambe.
+heel|Partie arrière du pied.
+touches|Entre en contact avec quelque chose.
+protect|Préserver quelqu'un ou quelque chose d'un danger.
+legs|Membres inférieurs du corps.
+knee|Articulation entre la cuisse et la jambe.
+foot|Partie du corps à l'extrémité de la jambe.
+flat|Qui présente une surface plane.
+pumps|Fait circuler un liquide ou un gaz par pression.
+blood|Liquide qui circule dans les vaisseaux sanguins.
+lungs|Organes de la respiration et des échanges gazeux.
+breathe|Faire entrer et sortir l'air des poumons.
+brain|Organe de la tête qui traite l'information et contrôle de nombreuses fonctions.
+digest|Transformer les aliments en substances absorbables par le corps.
+skin|Enveloppe extérieure du corps.
+covers|Se trouve par-dessus une surface.
+body|Ensemble des parties physiques d'un être vivant.
+bones|Structures dures qui forment le squelette.
+support|Maintenir quelque chose ou aider quelqu'un.
+chest|Partie avant et supérieure du tronc.
+connects|Met deux ou plusieurs éléments en relation.
+sore|Qui fait mal ou est sensible.
+throat|Passage derrière la bouche intervenant dans la déglutition et la respiration.
+runny|Qui laisse s'écouler un liquide.
+cough|Expulsion brusque d'air par la bouche.
+fever|Température corporelle supérieure à la normale.
+dizzy|Qui ressent une impression de rotation ou d'instabilité.
+weak|Qui manque de force ou d'énergie.
+toothache|Douleur dans une dent ou autour de celle-ci.
+stuffy|Obstrué, ce qui gêne le passage de l'air.
+finger|Une extrémité articulée de la main.
+swollen|Augmenté de volume en raison d'un gonflement.
+bruise|Zone colorée liée à du sang sous la peau.
+itchy|Qui donne envie de se gratter.
+nauseous|Qui éprouve une sensation de nausée.
+pain|Sensation physique ou émotionnelle désagréable.
+swallow|Faire passer un aliment ou liquide de la bouche vers l'estomac.
+adult|Personne qui a atteint l'âge adulte.
+clinic|Lieu où l'on reçoit des soins de santé.
+appointment|Rencontre prévue à un moment précis.
+doctor|Professionnel formé pour diagnostiquer et traiter les maladies.
+asks|Demande une information ou autre chose.
+checks|Examine quelque chose pour le vérifier.
+temperature|Mesure du degré de chaleur ou de froid.
+medicine|Substance utilisée pour traiter ou prévenir une maladie ; aussi médecine.
+means|A une signification particulière.
+cannot|N'est pas capable de faire quelque chose.
+cover|Placer quelque chose par-dessus une surface ou la protéger.
+tissue|Papier doux pour s'essuyer ; aussi ensemble de cellules.
+kinds|Catégories différentes d'éléments.
+helmet|Protection rigide ou renforcée portée sur la tête.

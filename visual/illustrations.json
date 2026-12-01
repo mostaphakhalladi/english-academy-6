@@ -355,9 +355,9 @@
     "kind": "pictogram"
   },
   "heart": {
-    "src": "visual/icons/2764.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/heart.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "nurse": {
     "src": "visual/icons/1F9D1-200D-2695-FE0F.svg",
@@ -1641,6 +1641,406 @@
   },
   "yogurt": {
     "src": "visual/custom/yogurt.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "shirt": {
+    "src": "visual/lexiarcade/shirt.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "dress": {
+    "src": "visual/lexiarcade/dress.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "pants": {
+    "src": "visual/lexiarcade/pants.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "foot": {
+    "src": "visual/lexiarcade/foot.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "hat": {
+    "src": "visual/lexiarcade/hat.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "shirts": {
+    "src": "visual/icons/1F455.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "jeans": {
+    "src": "visual/icons/1F456.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "shorts": {
+    "src": "visual/icons/1FA73.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "gloves": {
+    "src": "visual/icons/1F9E4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "scarf": {
+    "src": "visual/icons/1F9E3.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "boots": {
+    "src": "visual/icons/1F462.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "umbrella": {
+    "src": "visual/icons/2602.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "cap": {
+    "src": "visual/icons/1F9E2.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sandals": {
+    "src": "visual/icons/1F461.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sneakers": {
+    "src": "visual/icons/1F45F.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "wool": {
+    "src": "visual/icons/1F9F6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "tie": {
+    "src": "visual/icons/1F454.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "red": {
+    "src": "visual/icons/1F7E5.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "black": {
+    "src": "visual/icons/2B1B.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "winter": {
+    "src": "visual/icons/2744.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "nose": {
+    "src": "visual/icons/1F443.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "ears": {
+    "src": "visual/icons/1F442.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "mouth": {
+    "src": "visual/icons/1F444.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "lips": {
+    "src": "visual/icons/1F444.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "tongue": {
+    "src": "visual/icons/1F445.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "thumb": {
+    "src": "visual/icons/1F44D.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "fingers": {
+    "src": "visual/icons/1F590.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "finger": {
+    "src": "visual/icons/1F446.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "fingernails": {
+    "src": "visual/icons/1F485.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "arms": {
+    "src": "visual/icons/1F4AA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "leg": {
+    "src": "visual/icons/1F9B5.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "legs": {
+    "src": "visual/icons/1F9B5.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "feet": {
+    "src": "visual/icons/1F9B6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "blood": {
+    "src": "visual/icons/1FA78.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "lungs": {
+    "src": "visual/icons/1FAC1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "brain": {
+    "src": "visual/icons/1F9E0.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bones": {
+    "src": "visual/icons/1F9B4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "fever": {
+    "src": "visual/icons/1F912.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "dizzy": {
+    "src": "visual/icons/1F635.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "nauseous": {
+    "src": "visual/icons/1F922.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "cough": {
+    "src": "visual/icons/1F637.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "runny": {
+    "src": "visual/icons/1F927.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "toothache": {
+    "src": "visual/icons/1F9B7.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "adult": {
+    "src": "visual/icons/1F9D1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "clinic": {
+    "src": "visual/icons/1F3E5.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "doctor": {
+    "src": "visual/icons/1F9D1-200D-2695-FE0F.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "appointment": {
+    "src": "visual/icons/1F4C5.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "temperature": {
+    "src": "visual/icons/1F321.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "medicine": {
+    "src": "visual/icons/1F48A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "tissue": {
+    "src": "visual/icons/1F9FB.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "helmet": {
+    "src": "visual/icons/26D1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "protect": {
+    "src": "visual/icons/1F6E1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "laundry": {
+    "src": "visual/icons/1F9FA.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sweater": {
+    "src": "visual/custom/sweater.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "skirt": {
+    "src": "visual/custom/skirt.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "belt": {
+    "src": "visual/custom/belt.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "raincoat": {
+    "src": "visual/custom/raincoat.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "hood": {
+    "src": "visual/custom/hood.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "zipper": {
+    "src": "visual/custom/zipper.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "buttons": {
+    "src": "visual/custom/buttons.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "pockets": {
+    "src": "visual/custom/pockets.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "shoelaces": {
+    "src": "visual/custom/shoelaces.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "bruise": {
+    "src": "visual/custom/bruise.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "swollen": {
+    "src": "visual/custom/swollen.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "stomach": {
+    "src": "visual/custom/stomach.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "head": {
+    "src": "visual/custom/head.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "neck": {
+    "src": "visual/custom/neck.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "shoulders": {
+    "src": "visual/custom/shoulders.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "chest": {
+    "src": "visual/custom/chest.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "elbow": {
+    "src": "visual/custom/elbow.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "wrist": {
+    "src": "visual/custom/wrist.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "ankle": {
+    "src": "visual/custom/ankle.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "knee": {
+    "src": "visual/custom/knee.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "heel": {
+    "src": "visual/custom/heel.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "throat": {
+    "src": "visual/custom/throat.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "chin": {
+    "src": "visual/custom/chin.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "forehead": {
+    "src": "visual/custom/forehead.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "cheeks": {
+    "src": "visual/custom/cheeks.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "eyebrows": {
+    "src": "visual/custom/eyebrows.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "knees": {
+    "src": "visual/custom/knee.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   }

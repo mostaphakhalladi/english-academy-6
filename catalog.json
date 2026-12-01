@@ -7813,5 +7813,620 @@
         "section": "Décrire et ranger"
       }
     ]
+  },
+  {
+    "name": "Clothes — Les vêtements",
+    "items": [
+      {
+        "en": "I wear a shirt and jeans.",
+        "fr": "Je porte une chemise et un jean.",
+        "section": "S’habiller"
+      },
+      {
+        "en": "Put on your sweater.",
+        "fr": "Mets ton chandail.",
+        "section": "S’habiller"
+      },
+      {
+        "en": "These pants are too long.",
+        "fr": "Ce pantalon est trop long.",
+        "section": "S’habiller"
+      },
+      {
+        "en": "My shirt has two pockets.",
+        "fr": "Ma chemise a deux poches.",
+        "section": "S’habiller"
+      },
+      {
+        "en": "She is wearing a red skirt.",
+        "fr": "Elle porte une jupe rouge.",
+        "section": "S’habiller"
+      },
+      {
+        "en": "He has a black belt.",
+        "fr": "Il a une ceinture noire.",
+        "section": "S’habiller"
+      },
+      {
+        "en": "I need a clean pair of socks.",
+        "fr": "J'ai besoin d'une paire de chaussettes propres.",
+        "section": "S’habiller"
+      },
+      {
+        "en": "My dress is blue.",
+        "fr": "Ma robe est bleue.",
+        "section": "S’habiller"
+      },
+      {
+        "en": "I wear shorts in summer.",
+        "fr": "Je porte des shorts en été.",
+        "section": "S’habiller"
+      },
+      {
+        "en": "Take off your hat indoors.",
+        "fr": "Enlève ton chapeau à l'intérieur.",
+        "section": "S’habiller"
+      },
+      {
+        "en": "Wear a warm coat in winter.",
+        "fr": "Porte un manteau chaud en hiver.",
+        "section": "Vêtements selon la météo"
+      },
+      {
+        "en": "I need gloves for my hands.",
+        "fr": "J'ai besoin de gants pour mes mains.",
+        "section": "Vêtements selon la météo"
+      },
+      {
+        "en": "This scarf keeps my neck warm.",
+        "fr": "Cette écharpe garde mon cou au chaud.",
+        "section": "Vêtements selon la météo"
+      },
+      {
+        "en": "My boots are wet.",
+        "fr": "Mes bottes sont mouillées.",
+        "section": "Vêtements selon la météo"
+      },
+      {
+        "en": "I wear a raincoat when it rains.",
+        "fr": "Je porte un imperméable quand il pleut.",
+        "section": "Vêtements selon la météo"
+      },
+      {
+        "en": "Bring an umbrella with you.",
+        "fr": "Apporte un parapluie avec toi.",
+        "section": "Vêtements selon la météo"
+      },
+      {
+        "en": "My jacket has a hood.",
+        "fr": "Ma veste a un capuchon.",
+        "section": "Vêtements selon la météo"
+      },
+      {
+        "en": "I wear a cap on sunny days.",
+        "fr": "Je porte une casquette les jours ensoleillés.",
+        "section": "Vêtements selon la météo"
+      },
+      {
+        "en": "These sandals are comfortable.",
+        "fr": "Ces sandales sont confortables.",
+        "section": "Vêtements selon la météo"
+      },
+      {
+        "en": "I like my new sneakers.",
+        "fr": "J'aime mes nouvelles espadrilles.",
+        "section": "Vêtements selon la météo"
+      },
+      {
+        "en": "What size do you wear?",
+        "fr": "Quelle taille portes-tu ?",
+        "section": "Choisir et essayer"
+      },
+      {
+        "en": "This sweater is too tight.",
+        "fr": "Ce chandail est trop serré.",
+        "section": "Choisir et essayer"
+      },
+      {
+        "en": "These pants are too loose.",
+        "fr": "Ce pantalon est trop ample.",
+        "section": "Choisir et essayer"
+      },
+      {
+        "en": "Can I try on this shirt?",
+        "fr": "Puis-je essayer cette chemise ?",
+        "section": "Choisir et essayer"
+      },
+      {
+        "en": "It fits me well.",
+        "fr": "Il me va bien.",
+        "section": "Choisir et essayer"
+      },
+      {
+        "en": "I prefer the striped shirt.",
+        "fr": "Je préfère la chemise rayée.",
+        "section": "Choisir et essayer"
+      },
+      {
+        "en": "The buttons are small.",
+        "fr": "Les boutons sont petits.",
+        "section": "Choisir et essayer"
+      },
+      {
+        "en": "The zipper is broken.",
+        "fr": "La fermeture éclair est brisée.",
+        "section": "Choisir et essayer"
+      },
+      {
+        "en": "Which outfit do you prefer?",
+        "fr": "Quelle tenue préfères-tu ?",
+        "section": "Choisir et essayer"
+      },
+      {
+        "en": "I like the color of this dress.",
+        "fr": "J'aime la couleur de cette robe.",
+        "section": "Choisir et essayer"
+      },
+      {
+        "en": "Hang your jacket in the closet.",
+        "fr": "Accroche ta veste dans le placard.",
+        "section": "Ranger et entretenir"
+      },
+      {
+        "en": "Fold your shirts neatly.",
+        "fr": "Plie tes chemises soigneusement.",
+        "section": "Ranger et entretenir"
+      },
+      {
+        "en": "My clothes are dirty.",
+        "fr": "Mes vêtements sont sales.",
+        "section": "Ranger et entretenir"
+      },
+      {
+        "en": "Put the laundry in the basket.",
+        "fr": "Mets le linge à laver dans le panier.",
+        "section": "Ranger et entretenir"
+      },
+      {
+        "en": "These socks are not a matching pair.",
+        "fr": "Ces chaussettes ne forment pas une paire assortie.",
+        "section": "Ranger et entretenir"
+      },
+      {
+        "en": "My shirt is made of cotton.",
+        "fr": "Ma chemise est en coton.",
+        "section": "Ranger et entretenir"
+      },
+      {
+        "en": "This sweater is made of wool.",
+        "fr": "Ce chandail est en laine.",
+        "section": "Ranger et entretenir"
+      },
+      {
+        "en": "I need to tie my shoelaces.",
+        "fr": "Je dois attacher mes lacets.",
+        "section": "Ranger et entretenir"
+      },
+      {
+        "en": "My shoes are muddy.",
+        "fr": "Mes chaussures sont couvertes de boue.",
+        "section": "Ranger et entretenir"
+      },
+      {
+        "en": "I choose my outfit before school.",
+        "fr": "Je choisis ma tenue avant l'école.",
+        "section": "Ranger et entretenir"
+      }
+    ]
+  },
+  {
+    "name": "Body Parts — Les parties du corps",
+    "items": [
+      {
+        "en": "Point to your nose.",
+        "fr": "Montre ton nez.",
+        "section": "La tête et le visage"
+      },
+      {
+        "en": "I can hear with my ears.",
+        "fr": "Je peux entendre avec mes oreilles.",
+        "section": "La tête et le visage"
+      },
+      {
+        "en": "I see with my eyes.",
+        "fr": "Je vois avec mes yeux.",
+        "section": "La tête et le visage"
+      },
+      {
+        "en": "Open your mouth.",
+        "fr": "Ouvre la bouche.",
+        "section": "La tête et le visage"
+      },
+      {
+        "en": "My tongue helps me taste food.",
+        "fr": "Ma langue m'aide à goûter les aliments.",
+        "section": "La tête et le visage"
+      },
+      {
+        "en": "Touch your chin.",
+        "fr": "Touche ton menton.",
+        "section": "La tête et le visage"
+      },
+      {
+        "en": "I have two eyebrows.",
+        "fr": "J'ai deux sourcils.",
+        "section": "La tête et le visage"
+      },
+      {
+        "en": "My cheeks are red.",
+        "fr": "Mes joues sont rouges.",
+        "section": "La tête et le visage"
+      },
+      {
+        "en": "My forehead is warm.",
+        "fr": "Mon front est chaud.",
+        "section": "La tête et le visage"
+      },
+      {
+        "en": "My lips are dry.",
+        "fr": "Mes lèvres sont sèches.",
+        "section": "La tête et le visage"
+      },
+      {
+        "en": "Raise your right arm.",
+        "fr": "Lève ton bras droit.",
+        "section": "Les bras et les mains"
+      },
+      {
+        "en": "Bend your elbow.",
+        "fr": "Plie ton coude.",
+        "section": "Les bras et les mains"
+      },
+      {
+        "en": "Move your wrist slowly.",
+        "fr": "Bouge ton poignet lentement.",
+        "section": "Les bras et les mains"
+      },
+      {
+        "en": "I have ten fingers.",
+        "fr": "J'ai dix doigts.",
+        "section": "Les bras et les mains"
+      },
+      {
+        "en": "This is my thumb.",
+        "fr": "Voici mon pouce.",
+        "section": "Les bras et les mains"
+      },
+      {
+        "en": "Wash your fingernails.",
+        "fr": "Lave tes ongles.",
+        "section": "Les bras et les mains"
+      },
+      {
+        "en": "Put your hands on your shoulders.",
+        "fr": "Mets tes mains sur tes épaules.",
+        "section": "Les bras et les mains"
+      },
+      {
+        "en": "Stretch your arms above your head.",
+        "fr": "Étire tes bras au-dessus de ta tête.",
+        "section": "Les bras et les mains"
+      },
+      {
+        "en": "I hold my pencil with my fingers.",
+        "fr": "Je tiens mon crayon avec mes doigts.",
+        "section": "Les bras et les mains"
+      },
+      {
+        "en": "My left hand is cold.",
+        "fr": "Ma main gauche est froide.",
+        "section": "Les bras et les mains"
+      },
+      {
+        "en": "Stand on one leg.",
+        "fr": "Tiens-toi sur une jambe.",
+        "section": "Les jambes et les pieds"
+      },
+      {
+        "en": "Bend your knees.",
+        "fr": "Plie les genoux.",
+        "section": "Les jambes et les pieds"
+      },
+      {
+        "en": "Touch your toes.",
+        "fr": "Touche tes orteils.",
+        "section": "Les jambes et les pieds"
+      },
+      {
+        "en": "I have two feet.",
+        "fr": "J'ai deux pieds.",
+        "section": "Les jambes et les pieds"
+      },
+      {
+        "en": "Move your ankle in a circle.",
+        "fr": "Bouge ta cheville en cercle.",
+        "section": "Les jambes et les pieds"
+      },
+      {
+        "en": "My heel touches the floor.",
+        "fr": "Mon talon touche le plancher.",
+        "section": "Les jambes et les pieds"
+      },
+      {
+        "en": "My shoes protect my feet.",
+        "fr": "Mes chaussures protègent mes pieds.",
+        "section": "Les jambes et les pieds"
+      },
+      {
+        "en": "My legs help me run.",
+        "fr": "Mes jambes m'aident à courir.",
+        "section": "Les jambes et les pieds"
+      },
+      {
+        "en": "My knee is above my foot.",
+        "fr": "Mon genou est au-dessus de mon pied.",
+        "section": "Les jambes et les pieds"
+      },
+      {
+        "en": "Keep your feet flat on the floor.",
+        "fr": "Garde tes pieds à plat sur le plancher.",
+        "section": "Les jambes et les pieds"
+      },
+      {
+        "en": "My heart pumps blood.",
+        "fr": "Mon cœur pompe le sang.",
+        "section": "Le corps et les organes"
+      },
+      {
+        "en": "My lungs help me breathe.",
+        "fr": "Mes poumons m'aident à respirer.",
+        "section": "Le corps et les organes"
+      },
+      {
+        "en": "My brain helps me think.",
+        "fr": "Mon cerveau m'aide à réfléchir.",
+        "section": "Le corps et les organes"
+      },
+      {
+        "en": "My stomach helps digest food.",
+        "fr": "Mon estomac aide à digérer les aliments.",
+        "section": "Le corps et les organes"
+      },
+      {
+        "en": "My skin covers my body.",
+        "fr": "Ma peau recouvre mon corps.",
+        "section": "Le corps et les organes"
+      },
+      {
+        "en": "My bones support my body.",
+        "fr": "Mes os soutiennent mon corps.",
+        "section": "Le corps et les organes"
+      },
+      {
+        "en": "My muscles help me move.",
+        "fr": "Mes muscles m'aident à bouger.",
+        "section": "Le corps et les organes"
+      },
+      {
+        "en": "My chest moves when I breathe.",
+        "fr": "Ma poitrine bouge quand je respire.",
+        "section": "Le corps et les organes"
+      },
+      {
+        "en": "Keep your back straight.",
+        "fr": "Garde ton dos droit.",
+        "section": "Le corps et les organes"
+      },
+      {
+        "en": "Your neck connects your head to your body.",
+        "fr": "Ton cou relie ta tête à ton corps.",
+        "section": "Le corps et les organes"
+      }
+    ]
+  },
+  {
+    "name": "Health & Feeling Sick — La santé",
+    "items": [
+      {
+        "en": "I do not feel well today.",
+        "fr": "Je ne me sens pas bien aujourd'hui.",
+        "section": "Dire comment on se sent"
+      },
+      {
+        "en": "I have a sore throat.",
+        "fr": "J'ai mal à la gorge.",
+        "section": "Dire comment on se sent"
+      },
+      {
+        "en": "My nose is runny.",
+        "fr": "J'ai le nez qui coule.",
+        "section": "Dire comment on se sent"
+      },
+      {
+        "en": "I have a cough.",
+        "fr": "Je tousse.",
+        "section": "Dire comment on se sent"
+      },
+      {
+        "en": "I have a fever.",
+        "fr": "J'ai de la fièvre.",
+        "section": "Dire comment on se sent"
+      },
+      {
+        "en": "My stomach hurts.",
+        "fr": "J'ai mal au ventre.",
+        "section": "Dire comment on se sent"
+      },
+      {
+        "en": "I feel dizzy.",
+        "fr": "J'ai des étourdissements.",
+        "section": "Dire comment on se sent"
+      },
+      {
+        "en": "I feel weak and tired.",
+        "fr": "Je me sens faible et fatigué.",
+        "section": "Dire comment on se sent"
+      },
+      {
+        "en": "I have a toothache.",
+        "fr": "J'ai mal aux dents.",
+        "section": "Dire comment on se sent"
+      },
+      {
+        "en": "I have a stuffy nose.",
+        "fr": "J'ai le nez bouché.",
+        "section": "Dire comment on se sent"
+      },
+      {
+        "en": "I fell and hurt my knee.",
+        "fr": "Je suis tombé et je me suis fait mal au genou.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "I have a small cut on my finger.",
+        "fr": "J'ai une petite coupure au doigt.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "My ankle is swollen.",
+        "fr": "Ma cheville est enflée.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "I have a bruise on my arm.",
+        "fr": "J'ai un bleu sur le bras.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "My eyes are itchy.",
+        "fr": "Mes yeux me démangent.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "My back is sore.",
+        "fr": "J'ai mal au dos.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "I feel nauseous.",
+        "fr": "J'ai la nausée.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "My pain started this morning.",
+        "fr": "Ma douleur a commencé ce matin.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "It hurts when I swallow.",
+        "fr": "Ça fait mal quand j'avale.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "I need to tell an adult.",
+        "fr": "Je dois en parler à un adulte.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "Can you call my parents?",
+        "fr": "Peux-tu appeler mes parents ?",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "I need to see a nurse.",
+        "fr": "Je dois voir un infirmier ou une infirmière.",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "Where is the clinic?",
+        "fr": "Où est la clinique ?",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "I have an appointment with the doctor.",
+        "fr": "J'ai un rendez-vous avec le médecin.",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "The doctor asks me questions.",
+        "fr": "Le médecin me pose des questions.",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "The nurse checks my temperature.",
+        "fr": "L'infirmière vérifie ma température.",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "I am allergic to this medicine.",
+        "fr": "Je suis allergique à ce médicament.",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "Can you explain what this means?",
+        "fr": "Peux-tu expliquer ce que cela signifie ?",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "I need help right now.",
+        "fr": "J'ai besoin d'aide maintenant.",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "I cannot breathe well.",
+        "fr": "Je ne peux pas bien respirer.",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "I wash my hands with soap.",
+        "fr": "Je me lave les mains avec du savon.",
+        "section": "Habitudes de santé"
+      },
+      {
+        "en": "I cover my mouth when I cough.",
+        "fr": "Je couvre ma bouche quand je tousse.",
+        "section": "Habitudes de santé"
+      },
+      {
+        "en": "I use a tissue for my nose.",
+        "fr": "J'utilise un mouchoir pour mon nez.",
+        "section": "Habitudes de santé"
+      },
+      {
+        "en": "I brush my teeth twice a day.",
+        "fr": "Je me brosse les dents deux fois par jour.",
+        "section": "Habitudes de santé"
+      },
+      {
+        "en": "I drink water during the day.",
+        "fr": "Je bois de l'eau pendant la journée.",
+        "section": "Habitudes de santé"
+      },
+      {
+        "en": "I get enough sleep at night.",
+        "fr": "Je dors suffisamment la nuit.",
+        "section": "Habitudes de santé"
+      },
+      {
+        "en": "I eat different kinds of vegetables.",
+        "fr": "Je mange différentes sortes de légumes.",
+        "section": "Habitudes de santé"
+      },
+      {
+        "en": "I wear a helmet when I ride my bike.",
+        "fr": "Je porte un casque quand je fais du vélo.",
+        "section": "Habitudes de santé"
+      },
+      {
+        "en": "I feel better today.",
+        "fr": "Je me sens mieux aujourd'hui.",
+        "section": "Habitudes de santé"
+      },
+      {
+        "en": "I am ready to go back to school.",
+        "fr": "Je suis prêt à retourner à l'école.",
+        "section": "Habitudes de santé"
+      }
+    ]
   }
 ]

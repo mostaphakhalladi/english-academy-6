@@ -1,15 +1,15 @@
-# English Academy 6 — version 1.0
+# English Academy 6 — version 1.1
 
-Application statique d’apprentissage de l’anglais pour la 6e année primaire. 1 553 entrées dans dix packs, 1 493 phrases uniques et 1 161 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 329 formes (267 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 560 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
+Application statique d’apprentissage de l’anglais pour la 6e année primaire. 1 673 entrées dans treize packs, 1 612 phrases uniques et 1 279 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 409 formes (336 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 678 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
 
 ## Apprentissage
 
 - Lecture par lots de 10, 15 ou 25 phrases ou mots, sans interrogation immédiate. Reprise du lot à la position sauvegardée. Audio automatique et bouton Réécouter ; la synthèse dépend des voix et autorisations du navigateur. Les tests et jeux sont ciblés sur le lot terminé. La lecture ne crée aucune note FSRS.
-- Import en lecture seule du corpus original LexiArcade : 745 correspondances exactes et exemples bilingues. Source épinglée : 6d9a61f0f40f1f91313fbb834cfc0d304274490d. Aucun profil ou historique importé. Les traductions existantes restent prioritaires.
+- Import en lecture seule du corpus original LexiArcade : 818 correspondances exactes et exemples bilingues. Source épinglée : 6d9a61f0f40f1f91313fbb834cfc0d304274490d. Aucun profil ou historique importé. Les traductions existantes restent prioritaires.
 
 - Phrases, QCM bilingues, jeux de mots, historique des erreurs, révisions FSRS 6.
 - Survol/focus d’un mot : traduction française, illustration si disponible, niveau et aide dans la langue choisie. Clic/tap : fiche superposée fermable, définition, exemple et QCM hors lecture.
-- Atlas visuel filtré par thème et sous-thème, dix scènes interactives (classe, mathématiques, sciences, chambre, déjeuner, famille, amis, marché, salon, cuisine), jeu d’identification d’objet et jeu image → mot avec distracteurs du même niveau.
+- Atlas visuel filtré par thème et sous-thème, quatorze scènes interactives (classe, mathématiques, sciences, chambre, déjeuner, famille, amis, marché, salon, cuisine, vêtements, corps, organes, clinique), jeu d’identification d’objet et jeu image → mot avec distracteurs du même niveau.
 - Les scènes représentent une sélection de mots concrets ; l’atlas présente tous les mots du filtre, y compris ceux sans illustration.
 - Espace client local, profils étudiants indépendants, préférence de langue maternelle, difficulté, objectif et parcours sauvegardés. Migration additive de l’ancien format : même clé de stockage et mêmes identifiants de progression. Pas de compte en ligne, ni de synchronisation entre appareils.
 
@@ -41,3 +41,5 @@ Version 0.8 : Daily Routine, 72 entrées dont 71 phrases uniques supplémentaire
 Version 0.9 : Family et Friends, 50 phrases chacun. 75 nouvelles formes avec définitions trilingues ; 40 formes illustrées supplémentaires. Arbre familial schématique et scène de loisirs entre amis. Import LexiArcade : 42 correspondances supplémentaires. Les arbres sont des exemples de liens de parenté, non des modèles imposés de famille.
 
 Version 1.0 : Food & Drinks et Home & Rooms, 100 phrases inédites, 109 nouvelles formes lexicales définies en français, arabe et anglais, 66 formes illustrées supplémentaires dont 17 issues de LexiArcade. Trois scènes schématiques supplémentaires de 12 objets chacune.
+
+Version 1.1 : Clothes, Body Parts, Health & Feeling Sick, 120 phrases sources dont 119 nouvelles uniques ; 118 nouvelles formes avec définitions trilingues ; 80 formes illustrées supplémentaires. Quatre planches visuelles schématiques. Les phrases de santé servent à apprendre l’anglais et ne constituent pas des conseils médicaux.

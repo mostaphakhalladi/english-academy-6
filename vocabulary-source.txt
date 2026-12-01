@@ -1159,3 +1159,121 @@ bin|poubelle, bac
 fold|plier
 its|son, sa, ses (pour une chose ou un animal)
 cozy|douillet, chaleureux
+wear|porter (un vêtement)
+shirt|chemise
+jeans|jean, pantalon en denim
+sweater|chandail, pull
+pants|pantalon
+long|long
+pockets|poches
+wearing|en train de porter
+red|rouge
+skirt|jupe
+black|noir
+belt|ceinture
+pair|paire
+dress|robe ; s'habiller
+shorts|shorts, culotte courte
+hat|chapeau
+indoors|à l'intérieur
+winter|hiver
+gloves|gants
+scarf|écharpe, foulard
+neck|cou
+boots|bottes
+wet|mouillé
+raincoat|imperméable
+rains|pleut
+umbrella|parapluie
+hood|capuchon
+cap|casquette ; bouchon
+sandals|sandales
+sneakers|espadrilles, chaussures de sport
+size|taille, dimension
+tight|serré
+loose|ample ; desserré
+striped|rayé
+buttons|boutons
+zipper|fermeture éclair
+outfit|tenue
+shirts|chemises
+laundry|linge à laver ; lessive
+cotton|coton
+wool|laine
+tie|attacher, nouer ; cravate
+shoelaces|lacets
+muddy|boueux, couvert de boue
+nose|nez
+ears|oreilles
+mouth|bouche
+tongue|langue (organe)
+chin|menton
+eyebrows|sourcils
+cheeks|joues
+forehead|front
+lips|lèvres
+bend|plier, fléchir
+elbow|coude
+wrist|poignet
+fingers|doigts
+thumb|pouce
+fingernails|ongles des mains
+shoulders|épaules
+arms|bras
+head|tête
+hold|tenir
+leg|jambe
+knees|genoux
+toes|orteils
+feet|pieds
+ankle|cheville
+heel|talon
+touches|touche
+protect|protéger
+legs|jambes
+knee|genou
+foot|pied
+flat|plat, à plat
+pumps|pompe, propulse
+blood|sang
+lungs|poumons
+breathe|respirer
+brain|cerveau
+digest|digérer
+skin|peau
+covers|recouvre
+body|corps
+bones|os
+support|soutenir ; soutien
+chest|poitrine, thorax
+connects|relie
+sore|douloureux, irrité
+throat|gorge
+runny|qui coule
+cough|toux ; tousser
+fever|fièvre
+dizzy|étourdi
+weak|faible
+toothache|mal de dents
+stuffy|bouché (nez)
+finger|doigt
+swollen|enflé
+bruise|bleu, ecchymose
+itchy|qui démange
+nauseous|nauséeux
+pain|douleur
+swallow|avaler
+adult|adulte
+clinic|clinique
+appointment|rendez-vous
+doctor|médecin
+asks|demande, pose une question
+checks|vérifie
+temperature|température
+medicine|médicament ; médecine
+means|signifie
+cannot|ne peut pas
+cover|couvrir ; couverture
+tissue|mouchoir en papier ; tissu biologique
+kinds|sortes, types
+helmet|casque

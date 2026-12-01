@@ -559,3 +559,121 @@ bin|A container for waste or storage.|سلّة مهملات أو حاوية لل
 fold|To bend something so one part lies over another.|يطوي شيئًا بحيث ينطبق جزء على آخر.
 its|Belonging to a thing or animal previously mentioned.|خاصّ به أو بها؛ يدل على الملكية لشيء أو حيوان.
 cozy|Comfortable and pleasantly warm.|مريح ودافئ بطريقة لطيفة.
+wear|To have clothing on your body.|يرتدي ملابس على جسمه.
+shirt|A garment worn on the upper body.|قميص يُلبس على الجزء العلوي من الجسم.
+jeans|Trousers made of denim.|بنطال مصنوع من قماش الدنيم.
+sweater|A warm knitted garment for the upper body.|سترة محبوكة دافئة للجزء العلوي من الجسم.
+pants|Clothing covering the legs separately.|بنطال يغطي كل ساق على حدة.
+long|Having a great length or duration.|طويل؛ ذو امتداد أو مدة كبيرة.
+pockets|Small fabric compartments in clothing.|جيوب صغيرة في الملابس لحفظ الأشياء.
+wearing|Having clothes or accessories on the body.|يرتدي ملابس أو إكسسوارات.
+red|The color of a ripe tomato.|أحمر؛ لون الطماطم الناضجة.
+skirt|A garment hanging from the waist.|تنورة؛ لباس يتدلّى من الخصر.
+black|The darkest color.|أسود؛ أحلك الألوان.
+belt|A band worn around the waist.|حزام يُلبس حول الخصر.
+pair|Two matching or related items.|زوج من شيئين متطابقين أو مرتبطين.
+dress|A garment covering the upper body and hanging down; also to put on clothes.|فستان؛ أو ارتداء الملابس.
+shorts|Short trousers ending above or near the knee.|سروال قصير ينتهي قرب الركبة أو فوقها.
+hat|A covering worn on the head.|قبعة تُلبس على الرأس.
+indoors|Inside a building.|داخل مبنى.
+winter|The coldest season in many places.|الشتاء؛ أبرد فصول السنة في مناطق كثيرة.
+gloves|Clothing that covers the hands and fingers.|قفازات تغطي اليدين والأصابع.
+scarf|A strip of fabric worn around the neck.|وشاح من القماش يُلبس حول العنق.
+neck|The part joining the head and torso.|العنق؛ الجزء الذي يصل الرأس بالجذع.
+boots|Footwear that covers the foot and ankle or more.|أحذية طويلة تغطي القدم والكاحل أو أكثر.
+wet|Covered or soaked with liquid.|مبلّل؛ مغطّى بسائل أو مشبع به.
+raincoat|A coat designed to protect against rain.|معطف واقٍ من المطر.
+rains|Water falls from clouds.|تمطر؛ يسقط الماء من السحب.
+umbrella|A folding cover held above the head against rain.|مظلّة قابلة للطي تحمي من المطر.
+hood|A part of a garment covering the head.|غطاء للرأس متصل بقطعة من الملابس.
+cap|A soft hat, often with a visor; also a cover for a container.|قبعة بواقية أمامية؛ أو غطاء لوعاء.
+sandals|Open shoes held on the feet by straps.|صنادل؛ أحذية مفتوحة تثبت بأشرطة.
+sneakers|Casual shoes with flexible soles, often used for sports.|أحذية رياضية بنعال مرنة.
+size|How big or small something is.|حجم أو مقاس شيء.
+tight|Fitting closely with little extra space.|ضيّق؛ يلتصق بالجسم أو لا يترك مساحة.
+loose|Not fitting tightly or not firmly attached.|فضفاض أو غير مثبت بإحكام.
+striped|Having a pattern of long parallel bands.|مخطّط بخطوط طويلة متوازية.
+buttons|Small objects used to fasten clothing or control devices.|أزرار لإغلاق الملابس أو تشغيل الأجهزة.
+zipper|A fastener with two rows of teeth joined by a slider.|سحّاب ذو صفين من الأسنان يتحرك بينهما منزلق.
+outfit|A set of clothes worn together.|طقم ملابس يُرتدى معًا.
+shirts|Garments worn on the upper body.|قمصان تُلبس على الجزء العلوي من الجسم.
+laundry|Clothes to be washed or the activity of washing them.|غسيل؛ ملابس تحتاج إلى الغسل أو عملية غسلها.
+cotton|A soft plant fiber used to make fabric.|قطن؛ ألياف نباتية ناعمة لصنع القماش.
+wool|A fiber from sheep or other animals used in textiles.|صوف؛ ألياف من الأغنام أو حيوانات أخرى لصنع النسيج.
+tie|To fasten with a knot; also a neck accessory.|يربط بعقدة؛ أو ربطة عنق.
+shoelaces|Cords used to fasten shoes.|أربطة تُستخدم لربط الأحذية.
+muddy|Covered in wet earth.|مغطّى بالطين الرطب.
+nose|The facial organ used to smell and breathe.|أنف؛ عضو في الوجه للشم والتنفس.
+ears|Body parts used for hearing.|آذان؛ أعضاء السمع.
+mouth|The opening used for eating and speaking.|فم؛ فتحة تُستعمل للأكل والكلام.
+tongue|The muscular organ in the mouth used in tasting and speech.|لسان؛ عضو عضلي في الفم للتذوق والكلام.
+chin|The lower part of the face below the mouth.|ذقن؛ الجزء السفلي من الوجه تحت الفم.
+eyebrows|Lines of hair above the eyes.|حاجبان؛ شعر فوق العينين.
+cheeks|The sides of the face below the eyes.|خدود؛ جانبا الوجه أسفل العينين.
+forehead|The part of the face above the eyebrows.|جبهة؛ جزء الوجه فوق الحاجبين.
+lips|The soft edges of the mouth.|شفاه؛ الحواف اللينة للفم.
+bend|To make something curve or change its angle.|يثني شيئًا أو يغيّر زاويته.
+elbow|The joint between the upper arm and forearm.|مرفق؛ مفصل يصل العضد بالساعد.
+wrist|The joint connecting the hand to the forearm.|رسغ؛ مفصل يصل اليد بالساعد.
+fingers|The digits of the hand.|أصابع اليد.
+thumb|The short thick digit on the side of the hand.|إبهام؛ الإصبع القصير السميك في اليد.
+fingernails|Hard coverings at the tips of fingers.|أظافر؛ أغلفة صلبة عند أطراف الأصابع.
+shoulders|Parts where the arms join the upper body.|كتفان؛ موضع اتصال الذراعين بالجذع.
+arms|The upper limbs of the body.|ذراعان؛ الطرفان العلويان للجسم.
+head|The part of the body containing the brain and face.|رأس؛ جزء الجسم الذي يحتوي على الدماغ والوجه.
+hold|To keep something in your hand or in place.|يمسك شيئًا بيده أو يثبّته في مكانه.
+leg|A lower limb used for standing and moving.|ساق؛ طرف سفلي للوقوف والحركة.
+knees|Joints between the thigh and lower leg.|ركبتان؛ مفصلان بين الفخذ والساق.
+toes|Digits at the ends of the feet.|أصابع القدمين.
+feet|Plural of foot.|قدمان؛ جمع قدم.
+ankle|The joint connecting the foot and leg.|كاحل؛ مفصل يصل القدم بالساق.
+heel|The back part of the foot.|عقب؛ الجزء الخلفي من القدم.
+touches|Makes physical contact with something.|يلمس شيئًا أو يتصل به جسديًا.
+protect|To keep someone or something safe from harm.|يحمي شخصًا أو شيئًا من الضرر.
+legs|Lower limbs used for standing and moving.|ساقان؛ طرفان سفليان للوقوف والحركة.
+knee|The joint between the thigh and lower leg.|ركبة؛ مفصل بين الفخذ والساق.
+foot|The body part at the end of the leg.|قدم؛ جزء الجسم في نهاية الساق.
+flat|Level or without a raised surface.|مسطّح أو مستوٍ دون نتوءات.
+pumps|Moves liquid or gas by pressure.|يضخ سائلًا أو غازًا بواسطة الضغط.
+blood|The liquid circulating through the body in blood vessels.|دم؛ سائل يدور في الأوعية الدموية.
+lungs|Organs involved in breathing and gas exchange.|رئتان؛ عضوان للتنفس وتبادل الغازات.
+breathe|To take air into and out of the lungs.|يتنفس؛ يدخل الهواء إلى الرئتين ويخرجه.
+brain|The organ in the head that processes information and controls many body functions.|دماغ؛ عضو يعالج المعلومات ويتحكم في وظائف كثيرة للجسم.
+digest|To break food down into substances the body can absorb.|يهضم الطعام إلى مواد يمكن للجسم امتصاصها.
+skin|The outer covering of the body.|جلد؛ الغطاء الخارجي للجسم.
+covers|Lies over a surface.|يغطي سطحًا أو يكسوه.
+body|The physical structure of a living being.|جسم؛ البنية المادية للكائن الحي.
+bones|Hard structures forming the skeleton.|عظام؛ تراكيب صلبة تكوّن الهيكل العظمي.
+support|To hold something up or help someone.|يسند شيئًا أو يساعد شخصًا.
+chest|The front upper part of the torso.|صدر؛ الجزء الأمامي العلوي من الجذع.
+connects|Joins two or more things.|يربط شيئين أو أكثر.
+sore|Painful or tender.|مؤلم أو حساس عند اللمس.
+throat|The passage behind the mouth involved in swallowing and breathing.|حلق؛ ممر خلف الفم يشارك في البلع والتنفس.
+runny|Producing a flowing liquid.|يسيل؛ يفرز سائلًا.
+cough|To force air out suddenly through the mouth.|سعال؛ إخراج الهواء فجأة من الفم.
+fever|A body temperature higher than normal.|حمّى؛ ارتفاع حرارة الجسم عن المعتاد.
+dizzy|Feeling unsteady or as if things are spinning.|يشعر بالدوار أو عدم التوازن.
+weak|Having little strength or energy.|ضعيف؛ قليل القوة أو الطاقة.
+toothache|Pain in or around a tooth.|ألم في السن أو حوله.
+stuffy|Blocked, making airflow difficult.|مسدود؛ يصعب مرور الهواء فيه.
+finger|One digit of the hand.|إصبع من أصابع اليد.
+swollen|Larger than usual due to swelling.|متورّم؛ أكبر من المعتاد بسبب انتفاخ.
+bruise|A discolored area caused by blood leaking under the skin.|كدمة؛ تغيّر لون الجلد بسبب نزف تحته.
+itchy|Causing a desire to scratch.|مثير للحكة؛ يدفع إلى الحك.
+nauseous|Feeling as if you might vomit.|يشعر بالغثيان وكأنه قد يتقيأ.
+pain|An unpleasant physical or emotional sensation.|ألم؛ إحساس جسدي أو نفسي مزعج.
+swallow|To move food or liquid from the mouth toward the stomach.|يبلع الطعام أو الشراب من الفم نحو المعدة.
+adult|A fully grown person.|بالغ؛ شخص مكتمل النمو.
+clinic|A place where people receive healthcare.|عيادة؛ مكان لتلقي الرعاية الصحية.
+appointment|An arrangement to meet at a particular time.|موعد متفق عليه في وقت محدد.
+doctor|A professional trained to diagnose and treat illness.|طبيب؛ مختص بتشخيص الأمراض وعلاجها.
+asks|Requests information or something else.|يسأل أو يطلب شيئًا.
+checks|Examines something to make sure or find out.|يتحقق من شيء أو يفحصه.
+temperature|A measure of how hot or cold something is.|درجة الحرارة؛ مقياس السخونة أو البرودة.
+medicine|A substance used to treat or prevent illness; also the field of medicine.|دواء لعلاج مرض أو الوقاية منه؛ أو الطب.
+means|Has a particular meaning.|يعني أو يدلّ على معنى معين.
+cannot|Is not able to do something.|لا يستطيع القيام بشيء.
+cover|To put something over a surface or protect it.|يغطي شيئًا أو يحميه.
+tissue|Soft paper for wiping; also a group of cells in the body.|منديل ورقي؛ أو نسيج من خلايا الجسم.
+kinds|Different categories of things.|أنواع أو أصناف من الأشياء.
+helmet|A hard or protective covering worn on the head.|خوذة واقية تُلبس على الرأس.
