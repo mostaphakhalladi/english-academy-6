@@ -1397,3 +1397,20 @@ walks|Se déplace à pied.
 safely|Sans danger ou en évitant les dangers.
 emma's|Forme possessive du prénom Emma ; indique un lien ou une appartenance.
 adam's|Forme possessive du prénom Adam ; indique un lien ou une appartenance.
+repeating|Action de dire ou faire de nouveau quelque chose.
+moment|Courte période de temps.
+lend|Donner temporairement quelque chose à quelqu’un qui le rendra.
+interrupted|A arrêté une action ou une parole avant sa fin.
+bother|Causer une gêne ou interrompre quelqu’un.
+fan|Personne qui apprécie beaucoup quelque chose, ou appareil qui déplace de l’air.
+rather|Indique notamment une préférence ou un degré.
+choices|Possibilités parmi lesquelles on peut choisir.
+else's|Forme possessive de else, notamment dans someone else's.
+kindly|De façon aimable et attentionnée.
+container|Objet destiné à renfermer ou transporter quelque chose.
+tasks|Travaux ou actions à accomplir.
+responsibilities|Obligations ou tâches dont une personne doit s’occuper.
+advice|Suggestion sur ce que quelqu’un pourrait faire.
+then|Indique notamment une étape suivante ou un moment passé.
+differently|D’une manière différente.
+even|Marque notamment l’insistance ; comme adjectif, peut signifier pair ou régulier.

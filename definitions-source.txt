@@ -1398,3 +1398,20 @@ walks|Moves on foot.|يمشي على قدميه.
 safely|Without danger or while avoiding danger.|بأمان أو مع تجنب الأخطار.
 emma's|The possessive form of Emma, showing a relationship or ownership.|صيغة الملكية للاسم إيما، تدل على علاقة أو انتماء.
 adam's|The possessive form of Adam, showing a relationship or ownership.|صيغة الملكية للاسم آدم، تدل على علاقة أو انتماء.
+repeating|Saying or doing something again.|قول شيء أو فعله مرة أخرى.
+moment|A short period of time.|فترة زمنية قصيرة.
+lend|To give something temporarily to someone who will return it.|إعطاء شيء لشخص مؤقتًا على أن يعيده.
+interrupted|Stopped an action or speech before it was finished.|أوقف فعلًا أو كلامًا قبل انتهائه.
+bother|To cause annoyance or disturb someone.|إزعاج شخص أو مقاطعته.
+fan|A person who greatly likes something, or a device that moves air.|شخص يحب شيئًا كثيرًا، أو جهاز يحرك الهواء.
+rather|Indicates a preference or a degree.|يدل على تفضيل أو درجة.
+choices|Options that one can choose from.|خيارات يمكن الاختيار من بينها.
+else's|The possessive form of else, as in someone else's.|صيغة الملكية لكلمة else كما في someone else's.
+kindly|In a kind and considerate way.|بطريقة لطيفة ومراعية.
+container|An object used to hold or carry something.|وعاء يستخدم لحفظ شيء أو نقله.
+tasks|Jobs or actions that need to be done.|مهام أو أعمال يجب إنجازها.
+responsibilities|Duties or tasks a person is expected to handle.|واجبات أو مهام يتعين على الشخص القيام بها.
+advice|A suggestion about what someone could do.|اقتراح بشأن ما يمكن لشخص فعله.
+then|Indicates a next step or a past time.|يدل على خطوة تالية أو وقت سابق.
+differently|In a different way.|بطريقة مختلفة.
+even|Adds emphasis; as an adjective it can mean divisible by two or regular.|يفيد التأكيد، وقد يعني كصفة عددًا زوجيًا أو شيئًا منتظمًا.

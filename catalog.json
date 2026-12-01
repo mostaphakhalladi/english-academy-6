@@ -12673,5 +12673,525 @@
         "section": "Communiquer clairement"
       }
     ]
+  },
+  {
+    "name": "Requests & Permission — Demandes et permission",
+    "items": [
+      {
+        "en": "May I come in?",
+        "fr": "Puis-je entrer ?",
+        "section": "Demander la permission"
+      },
+      {
+        "en": "May I open the window?",
+        "fr": "Puis-je ouvrir la fenêtre ?",
+        "section": "Demander la permission"
+      },
+      {
+        "en": "Can I borrow your eraser for a minute?",
+        "fr": "Puis-je emprunter ta gomme une minute ?",
+        "section": "Demander la permission"
+      },
+      {
+        "en": "Is it okay if I sit here?",
+        "fr": "Est-ce que je peux m’asseoir ici ?",
+        "section": "Demander la permission"
+      },
+      {
+        "en": "Could I use your computer for my project?",
+        "fr": "Pourrais-je utiliser ton ordinateur pour mon projet ?",
+        "section": "Demander la permission"
+      },
+      {
+        "en": "Could you show me how to do this?",
+        "fr": "Pourrais-tu me montrer comment faire ?",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "I do not understand this question.",
+        "fr": "Je ne comprends pas cette question.",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "Could you speak a little more slowly?",
+        "fr": "Pourrais-tu parler un peu plus lentement ?",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "Would you mind repeating that?",
+        "fr": "Cela te dérangerait-il de répéter ?",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "Can you explain the meaning of this word?",
+        "fr": "Peux-tu expliquer le sens de ce mot ?",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "Yes, you may use my pencil.",
+        "fr": "Oui, tu peux utiliser mon crayon.",
+        "section": "Répondre"
+      },
+      {
+        "en": "Of course, I can help you with that.",
+        "fr": "Bien sûr, je peux t’aider avec cela.",
+        "section": "Répondre"
+      },
+      {
+        "en": "Please wait a moment.",
+        "fr": "Attends un instant, s’il te plaît.",
+        "section": "Répondre"
+      },
+      {
+        "en": "I am using it right now.",
+        "fr": "Je suis en train de l’utiliser.",
+        "section": "Répondre"
+      },
+      {
+        "en": "Sorry, I cannot lend it to you.",
+        "fr": "Désolé, je ne peux pas te le prêter.",
+        "section": "Répondre"
+      },
+      {
+        "en": "Thanks for your time.",
+        "fr": "Merci pour ton temps.",
+        "section": "Remercier et s’excuser"
+      },
+      {
+        "en": "That was very kind of you.",
+        "fr": "C’était très gentil de ta part.",
+        "section": "Remercier et s’excuser"
+      },
+      {
+        "en": "I am sorry I interrupted you.",
+        "fr": "Je suis désolé de t’avoir interrompu.",
+        "section": "Remercier et s’excuser"
+      },
+      {
+        "en": "I did not mean to bother you.",
+        "fr": "Je ne voulais pas te déranger.",
+        "section": "Remercier et s’excuser"
+      },
+      {
+        "en": "Do not worry about it.",
+        "fr": "Ne t’en fais pas.",
+        "section": "Remercier et s’excuser"
+      },
+      {
+        "en": "Could you pass me the salt?",
+        "fr": "Pourrais-tu me passer le sel ?",
+        "section": "Demander un service"
+      },
+      {
+        "en": "Please hold the door for me.",
+        "fr": "Tiens-moi la porte, s’il te plaît.",
+        "section": "Demander un service"
+      },
+      {
+        "en": "Would you mind moving your bag?",
+        "fr": "Cela te dérangerait-il de déplacer ton sac ?",
+        "section": "Demander un service"
+      },
+      {
+        "en": "Could you turn down the music?",
+        "fr": "Pourrais-tu baisser le volume de la musique ?",
+        "section": "Demander un service"
+      },
+      {
+        "en": "May I ask you another question?",
+        "fr": "Puis-je te poser une autre question ?",
+        "section": "Demander un service"
+      }
+    ]
+  },
+  {
+    "name": "Opinions & Preferences — Opinions et préférences",
+    "items": [
+      {
+        "en": "I prefer reading to watching television.",
+        "fr": "Je préfère lire plutôt que regarder la télévision.",
+        "section": "Exprimer ses goûts"
+      },
+      {
+        "en": "My favourite season is autumn.",
+        "fr": "Ma saison préférée est l’automne.",
+        "section": "Exprimer ses goûts"
+      },
+      {
+        "en": "I enjoy listening to quiet music.",
+        "fr": "J’aime écouter de la musique douce.",
+        "section": "Exprimer ses goûts"
+      },
+      {
+        "en": "I am not a big fan of cold weather.",
+        "fr": "Je ne suis pas très amateur de temps froid.",
+        "section": "Exprimer ses goûts"
+      },
+      {
+        "en": "I would rather stay at home tonight.",
+        "fr": "Je préférerais rester à la maison ce soir.",
+        "section": "Exprimer ses goûts"
+      },
+      {
+        "en": "In my opinion, this game is fun.",
+        "fr": "À mon avis, ce jeu est amusant.",
+        "section": "Donner son avis"
+      },
+      {
+        "en": "I think the second answer is correct.",
+        "fr": "Je pense que la deuxième réponse est correcte.",
+        "section": "Donner son avis"
+      },
+      {
+        "en": "This story is interesting because it is funny.",
+        "fr": "Cette histoire est intéressante parce qu’elle est drôle.",
+        "section": "Donner son avis"
+      },
+      {
+        "en": "I find this exercise difficult.",
+        "fr": "Je trouve cet exercice difficile.",
+        "section": "Donner son avis"
+      },
+      {
+        "en": "For me, science is the most exciting subject.",
+        "fr": "Pour moi, les sciences sont la matière la plus passionnante.",
+        "section": "Donner son avis"
+      },
+      {
+        "en": "I agree with your idea.",
+        "fr": "Je suis d’accord avec ton idée.",
+        "section": "Être d’accord"
+      },
+      {
+        "en": "You are right about that.",
+        "fr": "Tu as raison à ce sujet.",
+        "section": "Être d’accord"
+      },
+      {
+        "en": "I think so too.",
+        "fr": "Je le pense aussi.",
+        "section": "Être d’accord"
+      },
+      {
+        "en": "That makes sense to me.",
+        "fr": "Cela me semble logique.",
+        "section": "Être d’accord"
+      },
+      {
+        "en": "We both have the same opinion.",
+        "fr": "Nous avons tous les deux la même opinion.",
+        "section": "Être d’accord"
+      },
+      {
+        "en": "I see your point, but I disagree.",
+        "fr": "Je comprends ton point de vue, mais je ne suis pas d’accord.",
+        "section": "Nuancer et désaccord"
+      },
+      {
+        "en": "I am not sure about that answer.",
+        "fr": "Je ne suis pas certain de cette réponse.",
+        "section": "Nuancer et désaccord"
+      },
+      {
+        "en": "Maybe there is another solution.",
+        "fr": "Il y a peut-être une autre solution.",
+        "section": "Nuancer et désaccord"
+      },
+      {
+        "en": "I have a different idea.",
+        "fr": "J’ai une autre idée.",
+        "section": "Nuancer et désaccord"
+      },
+      {
+        "en": "We can have different opinions and still be friends.",
+        "fr": "Nous pouvons avoir des opinions différentes et rester amis.",
+        "section": "Nuancer et désaccord"
+      },
+      {
+        "en": "Which activity do you prefer?",
+        "fr": "Quelle activité préfères-tu ?",
+        "section": "Choisir et expliquer"
+      },
+      {
+        "en": "Why do you like this book?",
+        "fr": "Pourquoi aimes-tu ce livre ?",
+        "section": "Choisir et expliquer"
+      },
+      {
+        "en": "I chose the red one because it is smaller.",
+        "fr": "J’ai choisi le rouge parce qu’il est plus petit.",
+        "section": "Choisir et expliquer"
+      },
+      {
+        "en": "Both choices are good.",
+        "fr": "Les deux choix sont bons.",
+        "section": "Choisir et expliquer"
+      },
+      {
+        "en": "Let us decide together what to do.",
+        "fr": "Décidons ensemble quoi faire.",
+        "section": "Choisir et expliquer"
+      }
+    ]
+  },
+  {
+    "name": "Rules & Responsibilities — Règles et responsabilités",
+    "items": [
+      {
+        "en": "I have to tidy my room before dinner.",
+        "fr": "Je dois ranger ma chambre avant le souper.",
+        "section": "À la maison"
+      },
+      {
+        "en": "We must wash our hands before eating.",
+        "fr": "Nous devons nous laver les mains avant de manger.",
+        "section": "À la maison"
+      },
+      {
+        "en": "My brother helps set the table.",
+        "fr": "Mon frère aide à mettre la table.",
+        "section": "À la maison"
+      },
+      {
+        "en": "I should put my clothes away.",
+        "fr": "Je devrais ranger mes vêtements.",
+        "section": "À la maison"
+      },
+      {
+        "en": "Please turn off the lights when you leave.",
+        "fr": "Éteins les lumières en partant, s’il te plaît.",
+        "section": "À la maison"
+      },
+      {
+        "en": "Students must listen when others are speaking.",
+        "fr": "Les élèves doivent écouter quand les autres parlent.",
+        "section": "À l’école"
+      },
+      {
+        "en": "We should arrive at school on time.",
+        "fr": "Nous devrions arriver à l’école à l’heure.",
+        "section": "À l’école"
+      },
+      {
+        "en": "You must not run in the hallway.",
+        "fr": "Tu ne dois pas courir dans le corridor.",
+        "section": "À l’école"
+      },
+      {
+        "en": "I have to bring my homework on Monday.",
+        "fr": "Je dois apporter mes devoirs lundi.",
+        "section": "À l’école"
+      },
+      {
+        "en": "Everyone should take turns.",
+        "fr": "Tout le monde devrait attendre son tour.",
+        "section": "À l’école"
+      },
+      {
+        "en": "We must respect other people's ideas.",
+        "fr": "Nous devons respecter les idées des autres.",
+        "section": "Respecter les autres"
+      },
+      {
+        "en": "Ask before you use someone else's things.",
+        "fr": "Demande la permission avant d’utiliser les affaires de quelqu’un d’autre.",
+        "section": "Respecter les autres"
+      },
+      {
+        "en": "Be honest when you make a mistake.",
+        "fr": "Sois honnête quand tu fais une erreur.",
+        "section": "Respecter les autres"
+      },
+      {
+        "en": "Try to include everyone in the game.",
+        "fr": "Essaie d’inclure tout le monde dans le jeu.",
+        "section": "Respecter les autres"
+      },
+      {
+        "en": "We should speak kindly to each other.",
+        "fr": "Nous devrions nous parler gentiment.",
+        "section": "Respecter les autres"
+      },
+      {
+        "en": "Put paper in the recycling bin.",
+        "fr": "Mets le papier dans le bac de recyclage.",
+        "section": "Prendre soin de l’environnement"
+      },
+      {
+        "en": "Do not waste clean water.",
+        "fr": "Ne gaspille pas l’eau propre.",
+        "section": "Prendre soin de l’environnement"
+      },
+      {
+        "en": "Remember to close the tap.",
+        "fr": "N’oublie pas de fermer le robinet.",
+        "section": "Prendre soin de l’environnement"
+      },
+      {
+        "en": "We can reuse this plastic container.",
+        "fr": "Nous pouvons réutiliser ce contenant en plastique.",
+        "section": "Prendre soin de l’environnement"
+      },
+      {
+        "en": "Pick up your litter before you leave.",
+        "fr": "Ramasse tes déchets avant de partir.",
+        "section": "Prendre soin de l’environnement"
+      },
+      {
+        "en": "What do I need to do first?",
+        "fr": "Que dois-je faire en premier ?",
+        "section": "S’organiser"
+      },
+      {
+        "en": "I finished my work before playing.",
+        "fr": "J’ai terminé mon travail avant de jouer.",
+        "section": "S’organiser"
+      },
+      {
+        "en": "We need to share the tasks.",
+        "fr": "Nous devons partager les tâches.",
+        "section": "S’organiser"
+      },
+      {
+        "en": "It is my turn to feed the cat.",
+        "fr": "C’est à mon tour de nourrir le chat.",
+        "section": "S’organiser"
+      },
+      {
+        "en": "I will try to remember my responsibilities.",
+        "fr": "J’essaierai de me souvenir de mes responsabilités.",
+        "section": "S’organiser"
+      }
+    ]
+  },
+  {
+    "name": "Problems & Solutions — Problèmes et solutions",
+    "items": [
+      {
+        "en": "I cannot find the right page.",
+        "fr": "Je ne trouve pas la bonne page.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "Something is wrong with my computer.",
+        "fr": "Quelque chose ne va pas avec mon ordinateur.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "My pencil broke during the test.",
+        "fr": "Mon crayon s’est cassé pendant le test.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "I forgot to bring my notebook.",
+        "fr": "J’ai oublié d’apporter mon cahier.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "There is not enough space on the table.",
+        "fr": "Il n’y a pas assez de place sur la table.",
+        "section": "Expliquer un problème"
+      },
+      {
+        "en": "Let us look for the missing piece.",
+        "fr": "Cherchons la pièce manquante.",
+        "section": "Chercher une solution"
+      },
+      {
+        "en": "We could ask someone for advice.",
+        "fr": "Nous pourrions demander conseil à quelqu’un.",
+        "section": "Chercher une solution"
+      },
+      {
+        "en": "Try a different way to solve the problem.",
+        "fr": "Essaie une autre façon de résoudre le problème.",
+        "section": "Chercher une solution"
+      },
+      {
+        "en": "Can we work on this together?",
+        "fr": "Pouvons-nous travailler là-dessus ensemble ?",
+        "section": "Chercher une solution"
+      },
+      {
+        "en": "I will check my answer again.",
+        "fr": "Je vais vérifier ma réponse de nouveau.",
+        "section": "Chercher une solution"
+      },
+      {
+        "en": "First, read the instructions carefully.",
+        "fr": "D’abord, lis attentivement les consignes.",
+        "section": "Expliquer les étapes"
+      },
+      {
+        "en": "Next, write down the important information.",
+        "fr": "Ensuite, note les renseignements importants.",
+        "section": "Expliquer les étapes"
+      },
+      {
+        "en": "Then, choose the best solution.",
+        "fr": "Puis, choisis la meilleure solution.",
+        "section": "Expliquer les étapes"
+      },
+      {
+        "en": "Finally, check whether it works.",
+        "fr": "Enfin, vérifie si cela fonctionne.",
+        "section": "Expliquer les étapes"
+      },
+      {
+        "en": "If it does not work, try again.",
+        "fr": "Si cela ne fonctionne pas, réessaie.",
+        "section": "Expliquer les étapes"
+      },
+      {
+        "en": "Let us listen to each other.",
+        "fr": "Écoutons-nous les uns les autres.",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "We can take turns using the tablet.",
+        "fr": "Nous pouvons utiliser la tablette à tour de rôle.",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "I understand why you are upset.",
+        "fr": "Je comprends pourquoi tu es contrarié.",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "How can we make this fair for everyone?",
+        "fr": "Comment pouvons-nous rendre cela juste pour tout le monde ?",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "We found a solution that works for both of us.",
+        "fr": "Nous avons trouvé une solution qui nous convient à tous les deux.",
+        "section": "Résoudre un désaccord"
+      },
+      {
+        "en": "Everyone makes mistakes sometimes.",
+        "fr": "Tout le monde fait des erreurs parfois.",
+        "section": "Apprendre de ses erreurs"
+      },
+      {
+        "en": "What did you learn from this mistake?",
+        "fr": "Qu’as-tu appris de cette erreur ?",
+        "section": "Apprendre de ses erreurs"
+      },
+      {
+        "en": "I know what to do differently next time.",
+        "fr": "Je sais quoi faire autrement la prochaine fois.",
+        "section": "Apprendre de ses erreurs"
+      },
+      {
+        "en": "Keep trying even if it is difficult.",
+        "fr": "Continue d’essayer même si c’est difficile.",
+        "section": "Apprendre de ses erreurs"
+      },
+      {
+        "en": "We solved the problem together.",
+        "fr": "Nous avons résolu le problème ensemble.",
+        "section": "Apprendre de ses erreurs"
+      }
+    ]
   }
 ]
