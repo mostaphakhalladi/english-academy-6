@@ -1,4 +1,4 @@
-# English Academy 6 — version 2.3
+# English Academy 6 — version 2.4
 
 Application statique d’apprentissage de l’anglais pour la 6e année primaire. 2 291 entrées dans trente-six packs, 2 222 phrases uniques et 1 903 formes lexicales (dont 15 issues des conversations et textes). Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 630 formes (549 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 1 313 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
 
@@ -67,3 +67,5 @@ Version 2.1 : grammaire progressive (10 leçons, 30 exemples bilingues, 50 quest
 Version 2.2 : 50 verbes irréguliers en cinq lots de dix, 150 exercices de grammaire/conjugaison et 180 exemples bilingues. Nouveau mode Rédaction guidée : quatre ateliers, 20 modèles, 20 reconstructions et 20 rédactions à réponses définies. Variantes prévues acceptées ; ce correcteur ne juge pas les rédactions libres. Progression et reprises des erreurs par profil.
 
 Version 2.3 : huit nouvelles leçons (adjectifs, comparatifs, superlatifs, prépositions de lieu et de temps, pronoms personnels, possessifs et démonstratifs) et vingt verbes irréguliers supplémentaires. Total : 18 leçons, 70 verbes en sept lots, 264 exemples bilingues et 230 exercices de grammaire/conjugaison. Les identifiants des leçons et lots antérieurs sont conservés.
+
+Version 2.4 : atelier oral avec 4 dialogues originaux (24 répliques, 12 questions), 3 lots de dictées progressives (30 phrases) et 10 modèles de prononciation. Audio normal/lent, transcription ou sens français facultatif comptabilisé, reprises et score par profil. Synthèse vocale selon navigateur ; microphone facultatif avec enregistrement temporaire local et comparaison manuelle, sans score phonétique ni transmission par l’application. Cache hors ligne des contenus ; disponibilité des voix et du microphone dépend de l’appareil.

@@ -1,0 +1,384 @@
+{
+  "dialogues": [
+    {
+      "id": "oral-school",
+      "title": "After school",
+      "theme": "École",
+      "lines": [
+        "Hi, are you going home after school?",
+        "Not yet. I have to return a book to the library.",
+        "What time does the library close?",
+        "It closes at five.",
+        "Do you want to walk there together?",
+        "Yes, let's meet at the school entrance at four."
+      ],
+      "questions": [
+        {
+          "prompt": "Where does the student need to go?",
+          "correct": "To the library.",
+          "wrong": [
+            "To the gym.",
+            "To the cafeteria."
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": "What time does the library close?",
+          "correct": "At five.",
+          "wrong": [
+            "At four.",
+            "At six."
+          ],
+          "evidence": 3
+        },
+        {
+          "prompt": "Where will they meet?",
+          "correct": "At the school entrance.",
+          "wrong": [
+            "At the bus stop.",
+            "At the library entrance."
+          ],
+          "evidence": 5
+        }
+      ]
+    },
+    {
+      "id": "oral-shopping",
+      "title": "At the bakery",
+      "theme": "Achats",
+      "lines": [
+        "Good morning. Can I help you?",
+        "Yes, I would like two loaves of bread, please.",
+        "Would you like anything else?",
+        "Three small muffins, please.",
+        "That will be twelve dollars.",
+        "Here you are. Thank you!"
+      ],
+      "questions": [
+        {
+          "prompt": "How many loaves of bread does the customer want?",
+          "correct": "Two.",
+          "wrong": [
+            "Three.",
+            "Four."
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": "What else does the customer buy?",
+          "correct": "Muffins.",
+          "wrong": [
+            "Cookies.",
+            "Apples."
+          ],
+          "evidence": 3
+        },
+        {
+          "prompt": "How much does the order cost?",
+          "correct": "Twelve dollars.",
+          "wrong": [
+            "Ten dollars.",
+            "Twenty dollars."
+          ],
+          "evidence": 4
+        }
+      ]
+    },
+    {
+      "id": "oral-weather",
+      "title": "A change of plans",
+      "theme": "Météo",
+      "lines": [
+        "It is raining outside.",
+        "We cannot play soccer in the park today.",
+        "Why don't we play a board game instead?",
+        "Good idea. My sister has a new game.",
+        "Can we start after lunch?",
+        "Yes. I will bring some snacks."
+      ],
+      "questions": [
+        {
+          "prompt": "Why can't they play soccer in the park?",
+          "correct": "It is raining.",
+          "wrong": [
+            "It is too hot.",
+            "It is snowing."
+          ],
+          "evidence": 0
+        },
+        {
+          "prompt": "What will they do instead?",
+          "correct": "Play a board game.",
+          "wrong": [
+            "Watch a movie.",
+            "Read a book."
+          ],
+          "evidence": 2
+        },
+        {
+          "prompt": "When will they start?",
+          "correct": "After lunch.",
+          "wrong": [
+            "Before breakfast.",
+            "After dinner."
+          ],
+          "evidence": 4
+        }
+      ]
+    },
+    {
+      "id": "oral-trip",
+      "title": "Finding the right bus",
+      "theme": "Transport",
+      "lines": [
+        "Excuse me. Which bus goes to the museum?",
+        "You need bus number seven.",
+        "Where is the bus stop?",
+        "It is across from the library.",
+        "When does the next bus leave?",
+        "In ten minutes."
+      ],
+      "questions": [
+        {
+          "prompt": "Which bus goes to the museum?",
+          "correct": "Bus number seven.",
+          "wrong": [
+            "Bus number ten.",
+            "Bus number four."
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": "Where is the bus stop?",
+          "correct": "Across from the library.",
+          "wrong": [
+            "Behind the school.",
+            "Next to the museum."
+          ],
+          "evidence": 3
+        },
+        {
+          "prompt": "When does the next bus leave?",
+          "correct": "In ten minutes.",
+          "wrong": [
+            "In five minutes.",
+            "In twenty minutes."
+          ],
+          "evidence": 5
+        }
+      ]
+    }
+  ],
+  "dictations": [
+    {
+      "id": "basic",
+      "title": "Niveau 1 — phrases courtes",
+      "items": [
+        {
+          "en": "I am ready.",
+          "fr": "Je suis prêt."
+        },
+        {
+          "en": "She has a dog.",
+          "fr": "Elle a un chien."
+        },
+        {
+          "en": "We like music.",
+          "fr": "Nous aimons la musique."
+        },
+        {
+          "en": "Open the door.",
+          "fr": "Ouvre la porte."
+        },
+        {
+          "en": "My bag is blue.",
+          "fr": "Mon sac est bleu."
+        },
+        {
+          "en": "He can swim.",
+          "fr": "Il sait nager."
+        },
+        {
+          "en": "The cat is hungry.",
+          "fr": "Le chat a faim."
+        },
+        {
+          "en": "It is cold today.",
+          "fr": "Il fait froid aujourd’hui."
+        },
+        {
+          "en": "They play soccer.",
+          "fr": "Ils jouent au soccer."
+        },
+        {
+          "en": "I need a pencil.",
+          "fr": "J’ai besoin d’un crayon."
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "title": "Niveau 2 — phrases du quotidien",
+      "items": [
+        {
+          "en": "I read a book every evening.",
+          "fr": "Je lis un livre chaque soir."
+        },
+        {
+          "en": "My sister goes to school by bus.",
+          "fr": "Ma sœur va à l’école en autobus."
+        },
+        {
+          "en": "We are playing in the park.",
+          "fr": "Nous jouons dans le parc."
+        },
+        {
+          "en": "She does not like cold weather.",
+          "fr": "Elle n’aime pas le froid."
+        },
+        {
+          "en": "What time does the library close?",
+          "fr": "À quelle heure la bibliothèque ferme-t-elle ?"
+        },
+        {
+          "en": "I went to the museum yesterday.",
+          "fr": "Je suis allé au musée hier."
+        },
+        {
+          "en": "The keys are under the table.",
+          "fr": "Les clés sont sous la table."
+        },
+        {
+          "en": "He bought a new pair of shoes.",
+          "fr": "Il a acheté une nouvelle paire de chaussures."
+        },
+        {
+          "en": "Could you help me with my homework?",
+          "fr": "Pourrais-tu m’aider avec mes devoirs ?"
+        },
+        {
+          "en": "We will visit our grandparents tomorrow.",
+          "fr": "Nous rendrons visite à nos grands-parents demain."
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "title": "Niveau 3 — phrases longues",
+      "items": [
+        {
+          "en": "Before leaving the house, I always check my backpack.",
+          "fr": "Avant de quitter la maison, je vérifie toujours mon sac à dos."
+        },
+        {
+          "en": "The weather was sunny, so we decided to walk to the park.",
+          "fr": "Il faisait soleil, alors nous avons décidé de marcher jusqu’au parc."
+        },
+        {
+          "en": "My brother forgot his lunch, but I shared my sandwich with him.",
+          "fr": "Mon frère a oublié son dîner, mais j’ai partagé mon sandwich avec lui."
+        },
+        {
+          "en": "If you need help, you can ask the teacher after class.",
+          "fr": "Si tu as besoin d’aide, tu peux demander à l’enseignant après le cours."
+        },
+        {
+          "en": "She is going to prepare a science project with her friend.",
+          "fr": "Elle va préparer un projet de sciences avec son amie."
+        },
+        {
+          "en": "Although the room was small, it was clean and comfortable.",
+          "fr": "Même si la chambre était petite, elle était propre et confortable."
+        },
+        {
+          "en": "We have already finished our homework, but we still need to study.",
+          "fr": "Nous avons déjà terminé nos devoirs, mais nous devons encore étudier."
+        },
+        {
+          "en": "The library is between the school and the community centre.",
+          "fr": "La bibliothèque est entre l’école et le centre communautaire."
+        },
+        {
+          "en": "When the bus arrived, everyone was waiting near the entrance.",
+          "fr": "Quand l’autobus est arrivé, tout le monde attendait près de l’entrée."
+        },
+        {
+          "en": "I would like to learn more English because it helps me communicate.",
+          "fr": "J’aimerais apprendre davantage l’anglais parce que cela m’aide à communiquer."
+        }
+      ]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "ship-sheep",
+      "title": "ship — sheep",
+      "en": "ship. sheep.",
+      "fr": "navire — mouton",
+      "tip": "Écoute la différence entre /ɪ/ dans ship et /iː/ dans sheep. Le son de sheep est plus fermé et souvent plus long."
+    },
+    {
+      "id": "bit-beat",
+      "title": "bit — beat",
+      "en": "bit. beat.",
+      "fr": "petit morceau — battre",
+      "tip": "Même contraste /ɪ/ et /iː/. Ne transforme pas bit en beat."
+    },
+    {
+      "id": "full-fool",
+      "title": "full — fool",
+      "en": "full. fool.",
+      "fr": "plein — sot",
+      "tip": "Compare /ʊ/ et /uː/. Les lèvres sont arrondies dans les deux mots, mais la langue est plus haute pour fool."
+    },
+    {
+      "id": "hat-hot",
+      "title": "hat — hot",
+      "en": "hat. hot.",
+      "fr": "chapeau — chaud",
+      "tip": "En anglais américain, compare /æ/ dans hat et /ɑ/ dans hot. Ouvre la bouche et écoute le modèle."
+    },
+    {
+      "id": "thin-tin",
+      "title": "thin — tin",
+      "en": "thin. tin.",
+      "fr": "mince — étain",
+      "tip": "Pour /θ/ dans thin, place doucement le bout de la langue près des dents et laisse passer l’air. Tin commence par /t/."
+    },
+    {
+      "id": "three-tree",
+      "title": "three — tree",
+      "en": "three. tree.",
+      "fr": "trois — arbre",
+      "tip": "Compare le son /θ/ de three au /t/ de tree. Répète lentement."
+    },
+    {
+      "id": "right-light",
+      "title": "right — light",
+      "en": "right. light.",
+      "fr": "droite — lumière",
+      "tip": "Pour le r anglais, évite de rouler le r. Pour l, touche la zone derrière les dents du haut."
+    },
+    {
+      "id": "very-well",
+      "title": "very — well",
+      "en": "very. well.",
+      "fr": "très — bien",
+      "tip": "Pour /v/, touche légèrement la lèvre inférieure avec les dents du haut ; pour /w/, arrondis les lèvres."
+    },
+    {
+      "id": "stress",
+      "title": "I like playing soccer.",
+      "en": "I like playing soccer.",
+      "fr": "J’aime jouer au soccer.",
+      "tip": "Écoute le rythme naturel : les mots importants sont souvent plus accentués. Ne prononce pas chaque syllabe avec la même force."
+    },
+    {
+      "id": "question",
+      "title": "Can you help me?",
+      "en": "Can you help me?",
+      "fr": "Peux-tu m’aider ?",
+      "tip": "Écoute l’intonation de la question. Répète l’ensemble de la phrase sans séparer chaque mot."
+    }
+  ]
+}
