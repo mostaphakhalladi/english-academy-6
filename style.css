@@ -28,3 +28,19 @@
 .letters-board{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0}.letters-destination,.letters-bank{display:flex;flex-wrap:wrap;gap:7px;width:100%;border:1px solid #c5d4ea;border-radius:12px;padding:12px;box-sizing:border-box}.letters-destination{min-height:74px;background:#f1f5fa}.letter-tile,.letter-slot{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:48px;padding:7px;box-sizing:border-box;font-weight:700;font-size:1.35rem;border-radius:8px}.letter-slot{border:1px dashed #98acc8;color:#7b92b4}.letter-tile:disabled{opacity:.28}.letters-board>p{width:100%}
 
 .recall-board{display:grid;gap:12px;margin:14px 0}.recall-response{font:inherit;width:100%;box-sizing:border-box;border:1px solid #98acc8;border-radius:10px;padding:12px;resize:vertical;min-height:66px}.recall-result{background:#f0f6ff;padding:15px;border:1px solid #c5d4ea;border-radius:12px;overflow-wrap:anywhere}.recall-answer{font-size:1.3rem}.recall-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.recall-actions button{flex:1;min-height:44px}
+
+/* Unified activity focus: document flow, not browser fullscreen, so mobile keyboard and dialogs remain native. */
+#activity-bar[hidden]{display:none!important}
+#activity-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:20;background:#f0f4fa;padding:10px 0;border-bottom:1px solid var(--border);margin-bottom:12px}
+.activity-caption{font-size:13px;font-weight:700;color:var(--muted)}.activity-caption span{color:var(--green);margin-right:4px}
+body.activity-focus>header,body.activity-focus main>.hero,body.activity-focus main>nav,body.activity-focus #config,body.activity-focus main>details,body.activity-focus main>footer{display:none!important}
+body.activity-focus main{max-width:820px;min-height:100vh;min-height:100dvh;padding:0 18px 18px;padding-top:env(safe-area-inset-top,0px);padding-bottom:max(18px,env(safe-area-inset-bottom,0px))}
+body.activity-focus #screen{max-width:none;margin:0;min-height:calc(100vh - 100px);min-height:calc(100dvh - 100px);padding:24px;overflow-wrap:anywhere}
+body.activity-focus .visual-tabs,body.activity-focus .visual-overview{display:none!important}
+body.activity-focus .answers{margin:14px 0;gap:10px}
+body.activity-focus .answer{min-height:52px}
+body.activity-focus .word-link{white-space:normal}
+body.activity-focus textarea,body.activity-focus input,body.activity-focus select{font-size:16px}
+body.activity-focus .scene-board{margin:10px 0}
+body.activity-focus #screen>h2{font-size:clamp(21px,4vw,29px);line-height:1.2}
+@media(max-width:720px){body.activity-focus main{padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}body.activity-focus #activity-bar{padding:7px 3px;margin-bottom:6px}body.activity-focus #screen{padding:14px;border-radius:14px;min-height:calc(100dvh - 78px)}body.activity-focus .phrase{font-size:clamp(23px,6vw,30px);line-height:1.4;margin:12px 0}body.activity-focus .translation{font-size:20px;padding:12px 0}body.activity-focus .flash{padding:15px;margin:8px 0;min-height:0}body.activity-focus .progress{margin:8px 0 12px}body.activity-focus .answer{font-size:16px;padding:13px 12px}body.activity-focus .scene-hotspot{min-width:40px;min-height:40px}body.activity-focus .quiz-art{width:min(150px,35vw);height:auto;aspect-ratio:1}body.activity-focus .memory-card{min-height:76px}}
