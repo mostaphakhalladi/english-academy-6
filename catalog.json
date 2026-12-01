@@ -1,0 +1,1907 @@
+[
+  {
+    "name": "At School — À l’école",
+    "items": [
+      {
+        "en": "I’m going to school.",
+        "fr": "Je vais à l’école.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "I’m at school.",
+        "fr": "Je suis à l’école.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "I’m early today.",
+        "fr": "Je suis en avance aujourd’hui.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "I’m late.",
+        "fr": "Je suis en retard.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "Sorry I’m late.",
+        "fr": "Désolé(e), je suis en retard.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "The bus was late.",
+        "fr": "L’autobus était en retard.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "The bell is ringing.",
+        "fr": "La cloche sonne.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "It’s time to go to class.",
+        "fr": "C’est l’heure d’aller en classe.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "Where is my classroom?",
+        "fr": "Où est ma classe ?",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "My classroom is upstairs.",
+        "fr": "Ma classe est à l’étage.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "Our classroom is on the second floor.",
+        "fr": "Notre classe est au deuxième étage.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "Let’s go inside.",
+        "fr": "Entrons.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "Take off your coat.",
+        "fr": "Enlève ton manteau.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "Hang up your coat.",
+        "fr": "Accroche ton manteau.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "Put your backpack away.",
+        "fr": "Range ton sac à dos.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "Sit down, please.",
+        "fr": "Assieds-toi, s’il te plaît.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "Take your seat.",
+        "fr": "Prends ta place.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "Class is about to start.",
+        "fr": "Le cours va commencer.",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "Are you ready for class?",
+        "fr": "Es-tu prêt(e) pour le cours ?",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "Yes, I’m ready.",
+        "fr": "Oui, je suis prêt(e).",
+        "section": "Arriver à l’école"
+      },
+      {
+        "en": "This is my classroom.",
+        "fr": "Voici ma classe.",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "This is my desk.",
+        "fr": "Voici mon bureau.",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "That is the teacher’s desk.",
+        "fr": "Voilà le bureau de l’enseignant(e).",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "The board is at the front of the classroom.",
+        "fr": "Le tableau est à l’avant de la classe.",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "There are twenty students in my class.",
+        "fr": "Il y a vingt élèves dans ma classe.",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "I sit next to my friend.",
+        "fr": "Je suis assis(e) à côté de mon ami(e).",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "Who sits next to you?",
+        "fr": "Qui est assis à côté de toi ?",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "Where do you sit?",
+        "fr": "Où es-tu assis(e) ?",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "I sit near the window.",
+        "fr": "Je suis assis(e) près de la fenêtre.",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "I sit at the back of the classroom.",
+        "fr": "Je suis assis(e) au fond de la classe.",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "I sit at the front.",
+        "fr": "Je suis assis(e) devant.",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "Please close the door.",
+        "fr": "Ferme la porte, s’il te plaît.",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "Please open the window.",
+        "fr": "Ouvre la fenêtre, s’il te plaît.",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "Turn on the lights.",
+        "fr": "Allume les lumières.",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "Turn off the lights.",
+        "fr": "Éteins les lumières.",
+        "section": "Dans la classe"
+      },
+      {
+        "en": "I need a pencil.",
+        "fr": "J’ai besoin d’un crayon.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Do you have a pencil?",
+        "fr": "As-tu un crayon ?",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Can I borrow your pencil?",
+        "fr": "Puis-je emprunter ton crayon ?",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Here you go.",
+        "fr": "Voilà.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Thank you.",
+        "fr": "Merci.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Can I borrow an eraser?",
+        "fr": "Puis-je emprunter une gomme ?",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "I need a ruler.",
+        "fr": "J’ai besoin d’une règle.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Where is my notebook?",
+        "fr": "Où est mon cahier ?",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "My notebook is in my backpack.",
+        "fr": "Mon cahier est dans mon sac.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Take out your notebook.",
+        "fr": "Sors ton cahier.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Take out your pencil case.",
+        "fr": "Sors ta trousse.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Open your textbook.",
+        "fr": "Ouvre ton manuel.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Close your book.",
+        "fr": "Ferme ton livre.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Turn to page twenty.",
+        "fr": "Va à la page vingt.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "What page are we on?",
+        "fr": "À quelle page sommes-nous ?",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "We are on page thirty-five.",
+        "fr": "Nous sommes à la page trente-cinq.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "I forgot my book at home.",
+        "fr": "J’ai oublié mon livre à la maison.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "I lost my pencil.",
+        "fr": "J’ai perdu mon crayon.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "My pencil is broken.",
+        "fr": "Mon crayon est cassé.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "I need to sharpen my pencil.",
+        "fr": "Je dois tailler mon crayon.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Can I use the pencil sharpener?",
+        "fr": "Puis-je utiliser le taille-crayon ?",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Do you have some paper?",
+        "fr": "As-tu du papier ?",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "I need another sheet of paper.",
+        "fr": "J’ai besoin d’une autre feuille.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Can you give me a sheet of paper?",
+        "fr": "Peux-tu me donner une feuille ?",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "This is my school bag.",
+        "fr": "C’est mon sac d’école.",
+        "section": "Matériel scolaire"
+      },
+      {
+        "en": "Listen carefully.",
+        "fr": "Écoute attentivement.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Look at the board.",
+        "fr": "Regarde le tableau.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Pay attention.",
+        "fr": "Fais attention.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Be quiet, please.",
+        "fr": "Silence, s’il vous plaît.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Stop talking.",
+        "fr": "Arrête de parler.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Raise your hand.",
+        "fr": "Lève la main.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Put your hand down.",
+        "fr": "Baisse la main.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Stand up.",
+        "fr": "Lève-toi.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Sit down.",
+        "fr": "Assieds-toi.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Come here, please.",
+        "fr": "Viens ici, s’il te plaît.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Go back to your seat.",
+        "fr": "Retourne à ta place.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Wait for your turn.",
+        "fr": "Attends ton tour.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Follow the instructions.",
+        "fr": "Suis les consignes.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Read the instructions carefully.",
+        "fr": "Lis attentivement les consignes.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Write your name at the top.",
+        "fr": "Écris ton nom en haut.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Write the date.",
+        "fr": "Écris la date.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Underline the correct answer.",
+        "fr": "Souligne la bonne réponse.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Circle the correct answer.",
+        "fr": "Entoure la bonne réponse.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Choose the best answer.",
+        "fr": "Choisis la meilleure réponse.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Complete the sentences.",
+        "fr": "Complète les phrases.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Match the words with the pictures.",
+        "fr": "Associe les mots aux images.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Fill in the blanks.",
+        "fr": "Remplis les espaces.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Copy the sentence.",
+        "fr": "Copie la phrase.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Read the text.",
+        "fr": "Lis le texte.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Answer the questions.",
+        "fr": "Réponds aux questions.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Work quietly.",
+        "fr": "Travaille en silence.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Work by yourself.",
+        "fr": "Travaille seul(e).",
+        "section": "Consignes"
+      },
+      {
+        "en": "Work with a partner.",
+        "fr": "Travaille avec un partenaire.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Work in groups.",
+        "fr": "Travaillez en groupes.",
+        "section": "Consignes"
+      },
+      {
+        "en": "Check your work.",
+        "fr": "Vérifie ton travail.",
+        "section": "Consignes"
+      },
+      {
+        "en": "I don’t understand.",
+        "fr": "Je ne comprends pas.",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "I understand now.",
+        "fr": "Je comprends maintenant.",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "Can you explain it again?",
+        "fr": "Pouvez-vous l’expliquer encore une fois ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "Can you repeat, please?",
+        "fr": "Pouvez-vous répéter, s’il vous plaît ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "Could you speak more slowly?",
+        "fr": "Pouvez-vous parler plus lentement ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "Can you say that again?",
+        "fr": "Pouvez-vous redire cela ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "What does this mean?",
+        "fr": "Qu’est-ce que cela signifie ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "What does this word mean?",
+        "fr": "Que veut dire ce mot ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "How do you say this in English?",
+        "fr": "Comment dit-on cela en anglais ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "How do you spell it?",
+        "fr": "Comment ça s’écrit ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "Can you spell it, please?",
+        "fr": "Pouvez-vous l’épeler, s’il vous plaît ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "Can you write it on the board?",
+        "fr": "Pouvez-vous l’écrire au tableau ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "Can you give me an example?",
+        "fr": "Pouvez-vous me donner un exemple ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "Can you show me how to do it?",
+        "fr": "Pouvez-vous me montrer comment faire ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "What do I have to do?",
+        "fr": "Qu’est-ce que je dois faire ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "Which exercise should I do?",
+        "fr": "Quel exercice dois-je faire ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "Where should I write the answer?",
+        "fr": "Où dois-je écrire la réponse ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "Is this correct?",
+        "fr": "Est-ce correct ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "Am I doing it right?",
+        "fr": "Est-ce que je le fais correctement ?",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "I’m not sure.",
+        "fr": "Je ne suis pas sûr(e).",
+        "section": "Demander une explication"
+      },
+      {
+        "en": "I know the answer.",
+        "fr": "Je connais la réponse.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "I think I know the answer.",
+        "fr": "Je pense connaître la réponse.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "The answer is ten.",
+        "fr": "La réponse est dix.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "I think the answer is B.",
+        "fr": "Je pense que la réponse est B.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "My answer is different.",
+        "fr": "Ma réponse est différente.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "I agree.",
+        "fr": "Je suis d’accord.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "I disagree.",
+        "fr": "Je ne suis pas d’accord.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "I think she is right.",
+        "fr": "Je pense qu’elle a raison.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "I think he is wrong.",
+        "fr": "Je pense qu’il a tort.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "I’m not sure about my answer.",
+        "fr": "Je ne suis pas sûr(e) de ma réponse.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "Can I try?",
+        "fr": "Puis-je essayer ?",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "Let me try.",
+        "fr": "Laissez-moi essayer.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "I made a mistake.",
+        "fr": "J’ai fait une erreur.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "Can I change my answer?",
+        "fr": "Puis-je changer ma réponse ?",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "I want to correct my answer.",
+        "fr": "Je veux corriger ma réponse.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "Now I understand my mistake.",
+        "fr": "Maintenant, je comprends mon erreur.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "I got it right.",
+        "fr": "J’ai eu la bonne réponse.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "I got it wrong.",
+        "fr": "J’ai eu une mauvaise réponse.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "That was easy.",
+        "fr": "C’était facile.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "That was difficult.",
+        "fr": "C’était difficile.",
+        "section": "Répondre en classe"
+      },
+      {
+        "en": "What is your favorite subject?",
+        "fr": "Quelle est ta matière préférée ?",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "My favorite subject is English.",
+        "fr": "Ma matière préférée est l’anglais.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "I like math.",
+        "fr": "J’aime les mathématiques.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "I like science.",
+        "fr": "J’aime les sciences.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "I like French.",
+        "fr": "J’aime le français.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "I like English.",
+        "fr": "J’aime l’anglais.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "I like physical education.",
+        "fr": "J’aime l’éducation physique.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "I like art.",
+        "fr": "J’aime les arts.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "I like music.",
+        "fr": "J’aime la musique.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "I like geography.",
+        "fr": "J’aime la géographie.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "I like history.",
+        "fr": "J’aime l’histoire.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "Math is difficult for me.",
+        "fr": "Les mathématiques sont difficiles pour moi.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "Science is interesting.",
+        "fr": "Les sciences sont intéressantes.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "English is fun.",
+        "fr": "L’anglais est amusant.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "I’m good at math.",
+        "fr": "Je suis bon(ne) en mathématiques.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "I’m not very good at spelling.",
+        "fr": "Je ne suis pas très bon(ne) en orthographe.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "I need to practice my English.",
+        "fr": "Je dois pratiquer mon anglais.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "We have science today.",
+        "fr": "Nous avons sciences aujourd’hui.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "What subject do we have next?",
+        "fr": "Quelle matière avons-nous ensuite ?",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "We have physical education next.",
+        "fr": "Nous avons éducation physique ensuite.",
+        "section": "Matières scolaires"
+      },
+      {
+        "en": "What time does school start?",
+        "fr": "À quelle heure commence l’école ?",
+        "section": "Horaire"
+      },
+      {
+        "en": "School starts at eight thirty.",
+        "fr": "L’école commence à huit heures trente.",
+        "section": "Horaire"
+      },
+      {
+        "en": "What time does school finish?",
+        "fr": "À quelle heure finit l’école ?",
+        "section": "Horaire"
+      },
+      {
+        "en": "School finishes at three thirty.",
+        "fr": "L’école finit à quinze heures trente.",
+        "section": "Horaire"
+      },
+      {
+        "en": "What class do we have first?",
+        "fr": "Quel cours avons-nous en premier ?",
+        "section": "Horaire"
+      },
+      {
+        "en": "We have math first.",
+        "fr": "Nous avons mathématiques en premier.",
+        "section": "Horaire"
+      },
+      {
+        "en": "What class do we have after lunch?",
+        "fr": "Quel cours avons-nous après le dîner ?",
+        "section": "Horaire"
+      },
+      {
+        "en": "We have English after lunch.",
+        "fr": "Nous avons anglais après le dîner.",
+        "section": "Horaire"
+      },
+      {
+        "en": "Today is a busy day.",
+        "fr": "Aujourd’hui est une journée chargée.",
+        "section": "Horaire"
+      },
+      {
+        "en": "We have five classes today.",
+        "fr": "Nous avons cinq cours aujourd’hui.",
+        "section": "Horaire"
+      },
+      {
+        "en": "The class lasts one hour.",
+        "fr": "Le cours dure une heure.",
+        "section": "Horaire"
+      },
+      {
+        "en": "There are ten minutes left.",
+        "fr": "Il reste dix minutes.",
+        "section": "Horaire"
+      },
+      {
+        "en": "Class is almost over.",
+        "fr": "Le cours est presque terminé.",
+        "section": "Horaire"
+      },
+      {
+        "en": "The bell just rang.",
+        "fr": "La cloche vient de sonner.",
+        "section": "Horaire"
+      },
+      {
+        "en": "It’s time for the next class.",
+        "fr": "C’est l’heure du prochain cours.",
+        "section": "Horaire"
+      },
+      {
+        "en": "Do we have homework tonight?",
+        "fr": "Avons-nous des devoirs ce soir ?",
+        "section": "Devoirs"
+      },
+      {
+        "en": "Yes, we have homework.",
+        "fr": "Oui, nous avons des devoirs.",
+        "section": "Devoirs"
+      },
+      {
+        "en": "What is the homework?",
+        "fr": "Quels sont les devoirs ?",
+        "section": "Devoirs"
+      },
+      {
+        "en": "Which page is the homework on?",
+        "fr": "À quelle page sont les devoirs ?",
+        "section": "Devoirs"
+      },
+      {
+        "en": "When is the homework due?",
+        "fr": "Pour quand sont les devoirs ?",
+        "section": "Devoirs"
+      },
+      {
+        "en": "It’s due tomorrow.",
+        "fr": "C’est pour demain.",
+        "section": "Devoirs"
+      },
+      {
+        "en": "It’s due on Friday.",
+        "fr": "C’est pour vendredi.",
+        "section": "Devoirs"
+      },
+      {
+        "en": "I finished my homework.",
+        "fr": "J’ai terminé mes devoirs.",
+        "section": "Devoirs"
+      },
+      {
+        "en": "I haven’t finished my homework yet.",
+        "fr": "Je n’ai pas encore terminé mes devoirs.",
+        "section": "Devoirs"
+      },
+      {
+        "en": "I forgot to do my homework.",
+        "fr": "J’ai oublié de faire mes devoirs.",
+        "section": "Devoirs"
+      },
+      {
+        "en": "I left my homework at home.",
+        "fr": "J’ai laissé mes devoirs à la maison.",
+        "section": "Devoirs"
+      },
+      {
+        "en": "I need help with my homework.",
+        "fr": "J’ai besoin d’aide avec mes devoirs.",
+        "section": "Devoirs"
+      },
+      {
+        "en": "This homework is easy.",
+        "fr": "Ces devoirs sont faciles.",
+        "section": "Devoirs"
+      },
+      {
+        "en": "This homework is hard.",
+        "fr": "Ces devoirs sont difficiles.",
+        "section": "Devoirs"
+      },
+      {
+        "en": "It took me an hour.",
+        "fr": "Cela m’a pris une heure.",
+        "section": "Devoirs"
+      },
+      {
+        "en": "We have a test tomorrow.",
+        "fr": "Nous avons un examen demain.",
+        "section": "Examens"
+      },
+      {
+        "en": "I have to study for my test.",
+        "fr": "Je dois étudier pour mon examen.",
+        "section": "Examens"
+      },
+      {
+        "en": "Did you study?",
+        "fr": "As-tu étudié ?",
+        "section": "Examens"
+      },
+      {
+        "en": "Yes, I studied last night.",
+        "fr": "Oui, j’ai étudié hier soir.",
+        "section": "Examens"
+      },
+      {
+        "en": "I’m ready for the test.",
+        "fr": "Je suis prêt(e) pour l’examen.",
+        "section": "Examens"
+      },
+      {
+        "en": "I’m nervous about the test.",
+        "fr": "Je suis nerveux/nerveuse pour l’examen.",
+        "section": "Examens"
+      },
+      {
+        "en": "The test was easy.",
+        "fr": "L’examen était facile.",
+        "section": "Examens"
+      },
+      {
+        "en": "The test was difficult.",
+        "fr": "L’examen était difficile.",
+        "section": "Examens"
+      },
+      {
+        "en": "How did you do on the test?",
+        "fr": "Comment as-tu réussi l’examen ?",
+        "section": "Examens"
+      },
+      {
+        "en": "I think I did well.",
+        "fr": "Je pense que j’ai bien réussi.",
+        "section": "Examens"
+      },
+      {
+        "en": "I got a good grade.",
+        "fr": "J’ai eu une bonne note.",
+        "section": "Examens"
+      },
+      {
+        "en": "I need to improve my grade.",
+        "fr": "Je dois améliorer ma note.",
+        "section": "Examens"
+      },
+      {
+        "en": "What did you get?",
+        "fr": "Quelle note as-tu eue ?",
+        "section": "Examens"
+      },
+      {
+        "en": "I got eighty-five percent.",
+        "fr": "J’ai eu quatre-vingt-cinq pour cent.",
+        "section": "Examens"
+      },
+      {
+        "en": "I studied hard for this test.",
+        "fr": "J’ai beaucoup étudié pour cet examen.",
+        "section": "Examens"
+      },
+      {
+        "en": "I made a few mistakes.",
+        "fr": "J’ai fait quelques erreurs.",
+        "section": "Examens"
+      },
+      {
+        "en": "I forgot the answer.",
+        "fr": "J’ai oublié la réponse.",
+        "section": "Examens"
+      },
+      {
+        "en": "I need more time.",
+        "fr": "J’ai besoin de plus de temps.",
+        "section": "Examens"
+      },
+      {
+        "en": "Can I check my answers?",
+        "fr": "Puis-je vérifier mes réponses ?",
+        "section": "Examens"
+      },
+      {
+        "en": "I’m finished.",
+        "fr": "J’ai terminé.",
+        "section": "Examens"
+      },
+      {
+        "en": "Let’s work together.",
+        "fr": "Travaillons ensemble.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "Who wants to start?",
+        "fr": "Qui veut commencer ?",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "You can start.",
+        "fr": "Tu peux commencer.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "It’s your turn.",
+        "fr": "C’est ton tour.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "It’s my turn.",
+        "fr": "C’est mon tour.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "What do you think?",
+        "fr": "Qu’en penses-tu ?",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "That’s a good idea.",
+        "fr": "C’est une bonne idée.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "I have another idea.",
+        "fr": "J’ai une autre idée.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "Let’s write it down.",
+        "fr": "Écrivons-le.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "Can you help me with this part?",
+        "fr": "Peux-tu m’aider avec cette partie ?",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "I’ll do the first part.",
+        "fr": "Je vais faire la première partie.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "You can do the second part.",
+        "fr": "Tu peux faire la deuxième partie.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "Let’s check our answers together.",
+        "fr": "Vérifions nos réponses ensemble.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "We have the same answer.",
+        "fr": "Nous avons la même réponse.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "Our answers are different.",
+        "fr": "Nos réponses sont différentes.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "Let’s ask the teacher.",
+        "fr": "Demandons à l’enseignant(e).",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "We’re almost finished.",
+        "fr": "Nous avons presque terminé.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "Our project is ready.",
+        "fr": "Notre projet est prêt.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "Who will present?",
+        "fr": "Qui va présenter ?",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "I can present.",
+        "fr": "Je peux présenter.",
+        "section": "Travail en équipe"
+      },
+      {
+        "en": "Today I’m going to talk about…",
+        "fr": "Aujourd’hui, je vais parler de…",
+        "section": "Présentations"
+      },
+      {
+        "en": "Our project is about…",
+        "fr": "Notre projet porte sur…",
+        "section": "Présentations"
+      },
+      {
+        "en": "First, I’m going to explain…",
+        "fr": "D’abord, je vais expliquer…",
+        "section": "Présentations"
+      },
+      {
+        "en": "Next, I’ll talk about…",
+        "fr": "Ensuite, je vais parler de…",
+        "section": "Présentations"
+      },
+      {
+        "en": "Here is an example.",
+        "fr": "Voici un exemple.",
+        "section": "Présentations"
+      },
+      {
+        "en": "Look at this picture.",
+        "fr": "Regardez cette image.",
+        "section": "Présentations"
+      },
+      {
+        "en": "As you can see…",
+        "fr": "Comme vous pouvez le voir…",
+        "section": "Présentations"
+      },
+      {
+        "en": "This is important because…",
+        "fr": "C’est important parce que…",
+        "section": "Présentations"
+      },
+      {
+        "en": "Finally…",
+        "fr": "Finalement…",
+        "section": "Présentations"
+      },
+      {
+        "en": "That’s the end of my presentation.",
+        "fr": "C’est la fin de ma présentation.",
+        "section": "Présentations"
+      },
+      {
+        "en": "Thank you for listening.",
+        "fr": "Merci de m’avoir écouté(e).",
+        "section": "Présentations"
+      },
+      {
+        "en": "Do you have any questions?",
+        "fr": "Avez-vous des questions ?",
+        "section": "Présentations"
+      },
+      {
+        "en": "That’s a good question.",
+        "fr": "C’est une bonne question.",
+        "section": "Présentations"
+      },
+      {
+        "en": "I don’t know the answer.",
+        "fr": "Je ne connais pas la réponse.",
+        "section": "Présentations"
+      },
+      {
+        "en": "I’ll try to explain.",
+        "fr": "Je vais essayer d’expliquer.",
+        "section": "Présentations"
+      },
+      {
+        "en": "It’s recess time.",
+        "fr": "C’est l’heure de la récréation.",
+        "section": "Récréation"
+      },
+      {
+        "en": "Let’s go outside.",
+        "fr": "Allons dehors.",
+        "section": "Récréation"
+      },
+      {
+        "en": "Do you want to play with us?",
+        "fr": "Veux-tu jouer avec nous ?",
+        "section": "Récréation"
+      },
+      {
+        "en": "What do you want to play?",
+        "fr": "À quoi veux-tu jouer ?",
+        "section": "Récréation"
+      },
+      {
+        "en": "Let’s play soccer.",
+        "fr": "Jouons au soccer.",
+        "section": "Récréation"
+      },
+      {
+        "en": "Let’s play tag.",
+        "fr": "Jouons à la tag.",
+        "section": "Récréation"
+      },
+      {
+        "en": "Can I play too?",
+        "fr": "Puis-je jouer aussi ?",
+        "section": "Récréation"
+      },
+      {
+        "en": "Of course!",
+        "fr": "Bien sûr !",
+        "section": "Récréation"
+      },
+      {
+        "en": "Wait for me!",
+        "fr": "Attends-moi !",
+        "section": "Récréation"
+      },
+      {
+        "en": "Catch the ball!",
+        "fr": "Attrape le ballon !",
+        "section": "Récréation"
+      },
+      {
+        "en": "Throw it to me!",
+        "fr": "Lance-le-moi !",
+        "section": "Récréation"
+      },
+      {
+        "en": "Pass me the ball!",
+        "fr": "Passe-moi le ballon !",
+        "section": "Récréation"
+      },
+      {
+        "en": "It’s my turn.",
+        "fr": "C’est mon tour.",
+        "section": "Récréation"
+      },
+      {
+        "en": "That’s not fair.",
+        "fr": "Ce n’est pas juste.",
+        "section": "Récréation"
+      },
+      {
+        "en": "Be careful!",
+        "fr": "Fais attention !",
+        "section": "Récréation"
+      },
+      {
+        "en": "I fell down.",
+        "fr": "Je suis tombé(e).",
+        "section": "Récréation"
+      },
+      {
+        "en": "Are you okay?",
+        "fr": "Est-ce que ça va ?",
+        "section": "Récréation"
+      },
+      {
+        "en": "Yes, I’m okay.",
+        "fr": "Oui, ça va.",
+        "section": "Récréation"
+      },
+      {
+        "en": "The bell rang.",
+        "fr": "La cloche a sonné.",
+        "section": "Récréation"
+      },
+      {
+        "en": "We have to go back inside.",
+        "fr": "Nous devons retourner à l’intérieur.",
+        "section": "Récréation"
+      },
+      {
+        "en": "It’s lunchtime.",
+        "fr": "C’est l’heure du dîner.",
+        "section": "Dîner"
+      },
+      {
+        "en": "I’m hungry.",
+        "fr": "J’ai faim.",
+        "section": "Dîner"
+      },
+      {
+        "en": "What did you bring for lunch?",
+        "fr": "Qu’as-tu apporté pour dîner ?",
+        "section": "Dîner"
+      },
+      {
+        "en": "I brought a sandwich.",
+        "fr": "J’ai apporté un sandwich.",
+        "section": "Dîner"
+      },
+      {
+        "en": "I have an apple.",
+        "fr": "J’ai une pomme.",
+        "section": "Dîner"
+      },
+      {
+        "en": "What are you eating?",
+        "fr": "Qu’est-ce que tu manges ?",
+        "section": "Dîner"
+      },
+      {
+        "en": "This is delicious.",
+        "fr": "C’est délicieux.",
+        "section": "Dîner"
+      },
+      {
+        "en": "Do you want some?",
+        "fr": "Tu en veux ?",
+        "section": "Dîner"
+      },
+      {
+        "en": "Yes, please.",
+        "fr": "Oui, s’il te plaît.",
+        "section": "Dîner"
+      },
+      {
+        "en": "No, thank you.",
+        "fr": "Non, merci.",
+        "section": "Dîner"
+      },
+      {
+        "en": "Can I sit here?",
+        "fr": "Puis-je m’asseoir ici ?",
+        "section": "Dîner"
+      },
+      {
+        "en": "This seat is free.",
+        "fr": "Cette place est libre.",
+        "section": "Dîner"
+      },
+      {
+        "en": "I forgot my lunch.",
+        "fr": "J’ai oublié mon dîner.",
+        "section": "Dîner"
+      },
+      {
+        "en": "I’m thirsty.",
+        "fr": "J’ai soif.",
+        "section": "Dîner"
+      },
+      {
+        "en": "I need some water.",
+        "fr": "J’ai besoin d’eau.",
+        "section": "Dîner"
+      },
+      {
+        "en": "Can I go to the bathroom?",
+        "fr": "Puis-je aller aux toilettes ?",
+        "section": "Permission"
+      },
+      {
+        "en": "May I go to the bathroom?",
+        "fr": "Puis-je aller aux toilettes ?",
+        "section": "Permission"
+      },
+      {
+        "en": "Can I get some water?",
+        "fr": "Puis-je aller chercher de l’eau ?",
+        "section": "Permission"
+      },
+      {
+        "en": "Can I leave the classroom?",
+        "fr": "Puis-je quitter la classe ?",
+        "section": "Permission"
+      },
+      {
+        "en": "Can I open the window?",
+        "fr": "Puis-je ouvrir la fenêtre ?",
+        "section": "Permission"
+      },
+      {
+        "en": "Can I close the door?",
+        "fr": "Puis-je fermer la porte ?",
+        "section": "Permission"
+      },
+      {
+        "en": "Can I change seats?",
+        "fr": "Puis-je changer de place ?",
+        "section": "Permission"
+      },
+      {
+        "en": "Can I work with my friend?",
+        "fr": "Puis-je travailler avec mon ami(e) ?",
+        "section": "Permission"
+      },
+      {
+        "en": "Can I use the computer?",
+        "fr": "Puis-je utiliser l’ordinateur ?",
+        "section": "Permission"
+      },
+      {
+        "en": "Can I go to my locker?",
+        "fr": "Puis-je aller à mon casier ?",
+        "section": "Permission"
+      },
+      {
+        "en": "Can I call my parents?",
+        "fr": "Puis-je appeler mes parents ?",
+        "section": "Permission"
+      },
+      {
+        "en": "Can I go to the office?",
+        "fr": "Puis-je aller au secrétariat ?",
+        "section": "Permission"
+      },
+      {
+        "en": "Yes, you may.",
+        "fr": "Oui, tu peux.",
+        "section": "Permission"
+      },
+      {
+        "en": "Not right now.",
+        "fr": "Pas maintenant.",
+        "section": "Permission"
+      },
+      {
+        "en": "Wait a few minutes.",
+        "fr": "Attends quelques minutes.",
+        "section": "Permission"
+      },
+      {
+        "en": "I don’t feel well.",
+        "fr": "Je ne me sens pas bien.",
+        "section": "Problèmes"
+      },
+      {
+        "en": "I have a headache.",
+        "fr": "J’ai mal à la tête.",
+        "section": "Problèmes"
+      },
+      {
+        "en": "My stomach hurts.",
+        "fr": "J’ai mal au ventre.",
+        "section": "Problèmes"
+      },
+      {
+        "en": "I feel sick.",
+        "fr": "Je me sens malade.",
+        "section": "Problèmes"
+      },
+      {
+        "en": "I hurt my arm.",
+        "fr": "Je me suis fait mal au bras.",
+        "section": "Problèmes"
+      },
+      {
+        "en": "I need to see the nurse.",
+        "fr": "Je dois voir l’infirmière.",
+        "section": "Problèmes"
+      },
+      {
+        "en": "I lost my backpack.",
+        "fr": "J’ai perdu mon sac à dos.",
+        "section": "Problèmes"
+      },
+      {
+        "en": "I can’t find my book.",
+        "fr": "Je ne trouve pas mon livre.",
+        "section": "Problèmes"
+      },
+      {
+        "en": "Someone took my pencil.",
+        "fr": "Quelqu’un a pris mon crayon.",
+        "section": "Problèmes"
+      },
+      {
+        "en": "My computer isn’t working.",
+        "fr": "Mon ordinateur ne fonctionne pas.",
+        "section": "Problèmes"
+      },
+      {
+        "en": "I can’t log in.",
+        "fr": "Je n’arrive pas à me connecter.",
+        "section": "Problèmes"
+      },
+      {
+        "en": "I forgot my password.",
+        "fr": "J’ai oublié mon mot de passe.",
+        "section": "Problèmes"
+      },
+      {
+        "en": "The internet isn’t working.",
+        "fr": "Internet ne fonctionne pas.",
+        "section": "Problèmes"
+      },
+      {
+        "en": "I need help.",
+        "fr": "J’ai besoin d’aide.",
+        "section": "Problèmes"
+      },
+      {
+        "en": "Can you help me, please?",
+        "fr": "Pouvez-vous m’aider, s’il vous plaît ?",
+        "section": "Problèmes"
+      },
+      {
+        "en": "We have to follow the rules.",
+        "fr": "Nous devons respecter les règles.",
+        "section": "Règles"
+      },
+      {
+        "en": "We have to be respectful.",
+        "fr": "Nous devons être respectueux.",
+        "section": "Règles"
+      },
+      {
+        "en": "We have to listen to the teacher.",
+        "fr": "Nous devons écouter l’enseignant(e).",
+        "section": "Règles"
+      },
+      {
+        "en": "We have to raise our hands.",
+        "fr": "Nous devons lever la main.",
+        "section": "Règles"
+      },
+      {
+        "en": "We must not run in the hallway.",
+        "fr": "Nous ne devons pas courir dans le corridor.",
+        "section": "Règles"
+      },
+      {
+        "en": "Don’t push.",
+        "fr": "Ne pousse pas.",
+        "section": "Règles"
+      },
+      {
+        "en": "Don’t shout.",
+        "fr": "Ne crie pas.",
+        "section": "Règles"
+      },
+      {
+        "en": "Don’t interrupt.",
+        "fr": "N’interromps pas.",
+        "section": "Règles"
+      },
+      {
+        "en": "Be kind to others.",
+        "fr": "Sois gentil avec les autres.",
+        "section": "Règles"
+      },
+      {
+        "en": "Respect other students.",
+        "fr": "Respecte les autres élèves.",
+        "section": "Règles"
+      },
+      {
+        "en": "Keep your classroom clean.",
+        "fr": "Garde ta classe propre.",
+        "section": "Règles"
+      },
+      {
+        "en": "Put your things away.",
+        "fr": "Range tes affaires.",
+        "section": "Règles"
+      },
+      {
+        "en": "Use kind words.",
+        "fr": "Utilise des mots gentils.",
+        "section": "Règles"
+      },
+      {
+        "en": "Take turns.",
+        "fr": "Chacun son tour.",
+        "section": "Règles"
+      },
+      {
+        "en": "Always do your best.",
+        "fr": "Fais toujours de ton mieux.",
+        "section": "Règles"
+      },
+      {
+        "en": "Can I sit with you?",
+        "fr": "Puis-je m’asseoir avec toi ?",
+        "section": "Relations"
+      },
+      {
+        "en": "Do you want to work together?",
+        "fr": "Veux-tu travailler avec moi ?",
+        "section": "Relations"
+      },
+      {
+        "en": "Can you help me?",
+        "fr": "Peux-tu m’aider ?",
+        "section": "Relations"
+      },
+      {
+        "en": "Thanks for helping me.",
+        "fr": "Merci de m’avoir aidé(e).",
+        "section": "Relations"
+      },
+      {
+        "en": "You did a great job.",
+        "fr": "Tu as fait un excellent travail.",
+        "section": "Relations"
+      },
+      {
+        "en": "That was really good.",
+        "fr": "C’était vraiment bien.",
+        "section": "Relations"
+      },
+      {
+        "en": "Don’t worry about it.",
+        "fr": "Ne t’en fais pas.",
+        "section": "Relations"
+      },
+      {
+        "en": "Everyone makes mistakes.",
+        "fr": "Tout le monde fait des erreurs.",
+        "section": "Relations"
+      },
+      {
+        "en": "Let’s try again.",
+        "fr": "Essayons encore.",
+        "section": "Relations"
+      },
+      {
+        "en": "I’m sorry.",
+        "fr": "Je suis désolé(e).",
+        "section": "Relations"
+      },
+      {
+        "en": "That’s okay.",
+        "fr": "Ce n’est pas grave.",
+        "section": "Relations"
+      },
+      {
+        "en": "Please stop.",
+        "fr": "Arrête, s’il te plaît.",
+        "section": "Relations"
+      },
+      {
+        "en": "I don’t like that.",
+        "fr": "Je n’aime pas ça.",
+        "section": "Relations"
+      },
+      {
+        "en": "Leave me alone, please.",
+        "fr": "Laisse-moi tranquille, s’il te plaît.",
+        "section": "Relations"
+      },
+      {
+        "en": "I’m going to tell the teacher.",
+        "fr": "Je vais le dire à l’enseignant(e).",
+        "section": "Relations"
+      },
+      {
+        "en": "School is over.",
+        "fr": "L’école est terminée.",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "It’s time to go home.",
+        "fr": "C’est l’heure de rentrer à la maison.",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "Pack your things.",
+        "fr": "Range tes affaires.",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "Put your books in your backpack.",
+        "fr": "Mets tes livres dans ton sac.",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "Don’t forget your homework.",
+        "fr": "N’oublie pas tes devoirs.",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "I’m taking the bus home.",
+        "fr": "Je rentre chez moi en autobus.",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "My parents are picking me up.",
+        "fr": "Mes parents viennent me chercher.",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "Are you going home now?",
+        "fr": "Est-ce que tu rentres chez toi maintenant ?",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "Yes, I’m going home.",
+        "fr": "Oui, je rentre chez moi.",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "See you tomorrow!",
+        "fr": "À demain !",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "Have a good evening!",
+        "fr": "Bonne soirée !",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "See you on Monday!",
+        "fr": "À lundi !",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "Have a good weekend!",
+        "fr": "Bon week-end !",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "Don’t forget to study.",
+        "fr": "N’oublie pas d’étudier.",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "See you next week.",
+        "fr": "À la semaine prochaine.",
+        "section": "Fin de journée"
+      },
+      {
+        "en": "What class do you have now?",
+        "fr": "Quel cours as-tu maintenant ?",
+        "section": "Questions"
+      },
+      {
+        "en": "Who is your teacher?",
+        "fr": "Qui est ton enseignant(e) ?",
+        "section": "Questions"
+      },
+      {
+        "en": "What is your favorite subject?",
+        "fr": "Quelle est ta matière préférée ?",
+        "section": "Questions"
+      },
+      {
+        "en": "What time does school start?",
+        "fr": "À quelle heure commence l’école ?",
+        "section": "Questions"
+      },
+      {
+        "en": "What time does school finish?",
+        "fr": "À quelle heure finit l’école ?",
+        "section": "Questions"
+      },
+      {
+        "en": "Do you have homework today?",
+        "fr": "As-tu des devoirs aujourd’hui ?",
+        "section": "Questions"
+      },
+      {
+        "en": "Do you have a test this week?",
+        "fr": "As-tu un examen cette semaine ?",
+        "section": "Questions"
+      },
+      {
+        "en": "What did you learn today?",
+        "fr": "Qu’as-tu appris aujourd’hui ?",
+        "section": "Questions"
+      },
+      {
+        "en": "Was school fun today?",
+        "fr": "Est-ce que l’école était amusante aujourd’hui ?",
+        "section": "Questions"
+      },
+      {
+        "en": "What did you do at school today?",
+        "fr": "Qu’as-tu fait à l’école aujourd’hui ?",
+        "section": "Questions"
+      },
+      {
+        "en": "Who did you work with?",
+        "fr": "Avec qui as-tu travaillé ?",
+        "section": "Questions"
+      },
+      {
+        "en": "Did you understand the lesson?",
+        "fr": "As-tu compris la leçon ?",
+        "section": "Questions"
+      },
+      {
+        "en": "Was the work difficult?",
+        "fr": "Le travail était-il difficile ?",
+        "section": "Questions"
+      },
+      {
+        "en": "Did you finish your work?",
+        "fr": "As-tu terminé ton travail ?",
+        "section": "Questions"
+      },
+      {
+        "en": "What do you have to do tomorrow?",
+        "fr": "Qu’est-ce que tu dois faire demain ?",
+        "section": "Questions"
+      },
+      {
+        "en": "Yes, I did.",
+        "fr": "Oui.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "No, I didn’t.",
+        "fr": "Non.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "Yes, I can.",
+        "fr": "Oui, je peux.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "No, I can’t.",
+        "fr": "Non, je ne peux pas.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "Yes, I do.",
+        "fr": "Oui.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "No, I don’t.",
+        "fr": "Non.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "I think so.",
+        "fr": "Je pense que oui.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "I don’t think so.",
+        "fr": "Je ne pense pas.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "Maybe.",
+        "fr": "Peut-être.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "Probably.",
+        "fr": "Probablement.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "Of course.",
+        "fr": "Bien sûr.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "Not yet.",
+        "fr": "Pas encore.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "Almost.",
+        "fr": "Presque.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "I’m done.",
+        "fr": "J’ai terminé.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "I’m still working.",
+        "fr": "Je travaille encore.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "I need a little more time.",
+        "fr": "J’ai besoin d’un peu plus de temps.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "I forgot.",
+        "fr": "J’ai oublié.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "I remember now.",
+        "fr": "Je me souviens maintenant.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "I’ll try.",
+        "fr": "Je vais essayer.",
+        "section": "Réponses naturelles"
+      },
+      {
+        "en": "I’ll do my best.",
+        "fr": "Je vais faire de mon mieux.",
+        "section": "Réponses naturelles"
+      }
+    ]
+  }
+]

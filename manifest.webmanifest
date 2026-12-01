@@ -1,0 +1,18 @@
+{
+  "name": "English Academy 6",
+  "short_name": "English 6",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f4fa",
+  "theme_color": "#203b72",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
