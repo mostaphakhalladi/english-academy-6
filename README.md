@@ -1,4 +1,4 @@
-# English Academy 6 — version 2.1
+# English Academy 6 — version 2.2
 
 Application statique d’apprentissage de l’anglais pour la 6e année primaire. 2 291 entrées dans trente-six packs, 2 222 phrases uniques et 1 903 formes lexicales (dont 15 issues des conversations et textes). Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 630 formes (549 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 1 313 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
 
@@ -63,3 +63,5 @@ Version 1.9 : nouveau mode Conversations. Huit dialogues originaux à deux perso
 Version 2.0 : 12 conversations (96 répliques et 48 questions), 4 textes originaux de compréhension (28 phrases et 20 questions), lecture anglaise avec traduction facultative et audio, questions contextualisées, preuve issue du texte, reprise des erreurs et progression indépendante par profil. Les textes et dialogues sont des activités distinctes du catalogue principal ; leurs mots supplémentaires sont intégrés au dictionnaire.
 
 Version 2.1 : grammaire progressive (10 leçons, 30 exemples bilingues, 50 questions) et 30 verbes irréguliers en trois lots de dix (60 questions contextualisées, tableau des trois formes et 90 exemples bilingues avec audio). Lecture avant exercices, score initial distinct des reprises, progression indépendante par profil et cache hors ligne. Les exemples grammaticaux sont indépendants du catalogue lexical.
+
+Version 2.2 : 50 verbes irréguliers en cinq lots de dix, 150 exercices de grammaire/conjugaison et 180 exemples bilingues. Nouveau mode Rédaction guidée : quatre ateliers, 20 modèles, 20 reconstructions et 20 rédactions à réponses définies. Variantes prévues acceptées ; ce correcteur ne juge pas les rédactions libres. Progression et reprises des erreurs par profil.

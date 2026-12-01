@@ -1171,6 +1171,326 @@
         "J’ai cassé un œuf hier.",
         "J’ai cassé un œuf."
       ]
+    },
+    {
+      "base": "begin",
+      "past": "began",
+      "participle": "begun",
+      "fr": "commencer",
+      "examples": [
+        "I begin my homework after school.",
+        "I began my homework at four.",
+        "I have begun my homework."
+      ],
+      "translations": [
+        "Je commence mes devoirs après l’école.",
+        "J’ai commencé mes devoirs à quatre heures.",
+        "J’ai commencé mes devoirs."
+      ]
+    },
+    {
+      "base": "choose",
+      "past": "chose",
+      "participle": "chosen",
+      "fr": "choisir",
+      "examples": [
+        "I choose a book.",
+        "I chose a book yesterday.",
+        "I have chosen a book."
+      ],
+      "translations": [
+        "Je choisis un livre.",
+        "J’ai choisi un livre hier.",
+        "J’ai choisi un livre."
+      ]
+    },
+    {
+      "base": "drive",
+      "past": "drove",
+      "participle": "driven",
+      "fr": "conduire",
+      "examples": [
+        "They drive to work.",
+        "They drove to work yesterday.",
+        "They have driven to work before."
+      ],
+      "translations": [
+        "Ils vont au travail en voiture.",
+        "Ils sont allés au travail en voiture hier.",
+        "Ils sont déjà allés au travail en voiture."
+      ]
+    },
+    {
+      "base": "ride",
+      "past": "rode",
+      "participle": "ridden",
+      "fr": "faire du vélo ; monter",
+      "examples": [
+        "I ride my bike.",
+        "I rode my bike yesterday.",
+        "I have ridden my bike today."
+      ],
+      "translations": [
+        "Je fais du vélo.",
+        "J’ai fait du vélo hier.",
+        "J’ai fait du vélo aujourd’hui."
+      ]
+    },
+    {
+      "base": "fall",
+      "past": "fell",
+      "participle": "fallen",
+      "fr": "tomber",
+      "examples": [
+        "Leaves fall in autumn.",
+        "A leaf fell yesterday.",
+        "Many leaves have fallen."
+      ],
+      "translations": [
+        "Les feuilles tombent en automne.",
+        "Une feuille est tombée hier.",
+        "Beaucoup de feuilles sont tombées."
+      ]
+    },
+    {
+      "base": "forget",
+      "past": "forgot",
+      "participle": "forgotten",
+      "fr": "oublier",
+      "examples": [
+        "I sometimes forget my keys.",
+        "I forgot my keys yesterday.",
+        "I have forgotten my keys."
+      ],
+      "translations": [
+        "J’oublie parfois mes clés.",
+        "J’ai oublié mes clés hier.",
+        "J’ai oublié mes clés."
+      ]
+    },
+    {
+      "base": "grow",
+      "past": "grew",
+      "participle": "grown",
+      "fr": "grandir ; pousser",
+      "examples": [
+        "Plants grow in spring.",
+        "The plant grew last week.",
+        "The plant has grown."
+      ],
+      "translations": [
+        "Les plantes poussent au printemps.",
+        "La plante a poussé la semaine dernière.",
+        "La plante a poussé."
+      ]
+    },
+    {
+      "base": "throw",
+      "past": "threw",
+      "participle": "thrown",
+      "fr": "lancer",
+      "examples": [
+        "I throw the ball.",
+        "I threw the ball yesterday.",
+        "I have thrown the ball."
+      ],
+      "translations": [
+        "Je lance le ballon.",
+        "J’ai lancé le ballon hier.",
+        "J’ai lancé le ballon."
+      ]
+    },
+    {
+      "base": "catch",
+      "past": "caught",
+      "participle": "caught",
+      "fr": "attraper",
+      "examples": [
+        "I catch the ball.",
+        "I caught the ball yesterday.",
+        "I have caught the ball."
+      ],
+      "translations": [
+        "J’attrape le ballon.",
+        "J’ai attrapé le ballon hier.",
+        "J’ai attrapé le ballon."
+      ]
+    },
+    {
+      "base": "teach",
+      "past": "taught",
+      "participle": "taught",
+      "fr": "enseigner",
+      "examples": [
+        "I teach English.",
+        "I taught English yesterday.",
+        "I have taught English before."
+      ],
+      "translations": [
+        "J’enseigne l’anglais.",
+        "J’ai enseigné l’anglais hier.",
+        "J’ai déjà enseigné l’anglais."
+      ]
+    },
+    {
+      "base": "meet",
+      "past": "met",
+      "participle": "met",
+      "fr": "rencontrer",
+      "examples": [
+        "I meet my friends after school.",
+        "I met my friends yesterday.",
+        "I have met your brother."
+      ],
+      "translations": [
+        "Je retrouve mes amis après l’école.",
+        "J’ai retrouvé mes amis hier.",
+        "J’ai rencontré ton frère."
+      ]
+    },
+    {
+      "base": "lose",
+      "past": "lost",
+      "participle": "lost",
+      "fr": "perdre",
+      "examples": [
+        "I sometimes lose my pencils.",
+        "I lost my pencil yesterday.",
+        "I have lost my pencil."
+      ],
+      "translations": [
+        "Je perds parfois mes crayons.",
+        "J’ai perdu mon crayon hier.",
+        "J’ai perdu mon crayon."
+      ]
+    },
+    {
+      "base": "win",
+      "past": "won",
+      "participle": "won",
+      "fr": "gagner",
+      "examples": [
+        "We often win games.",
+        "We won the game yesterday.",
+        "We have won the game."
+      ],
+      "translations": [
+        "Nous gagnons souvent des parties.",
+        "Nous avons gagné la partie hier.",
+        "Nous avons gagné la partie."
+      ]
+    },
+    {
+      "base": "send",
+      "past": "sent",
+      "participle": "sent",
+      "fr": "envoyer",
+      "examples": [
+        "I send a message.",
+        "I sent a message yesterday.",
+        "I have sent a message."
+      ],
+      "translations": [
+        "J’envoie un message.",
+        "J’ai envoyé un message hier.",
+        "J’ai envoyé un message."
+      ]
+    },
+    {
+      "base": "build",
+      "past": "built",
+      "participle": "built",
+      "fr": "construire",
+      "examples": [
+        "We build houses.",
+        "We built a model last week.",
+        "We have built a model."
+      ],
+      "translations": [
+        "Nous construisons des maisons.",
+        "Nous avons construit une maquette la semaine dernière.",
+        "Nous avons construit une maquette."
+      ]
+    },
+    {
+      "base": "cut",
+      "past": "cut",
+      "participle": "cut",
+      "fr": "couper",
+      "examples": [
+        "I cut the paper.",
+        "I cut the paper yesterday.",
+        "I have cut the paper."
+      ],
+      "translations": [
+        "Je coupe le papier.",
+        "J’ai coupé le papier hier.",
+        "J’ai coupé le papier."
+      ]
+    },
+    {
+      "base": "put",
+      "past": "put",
+      "participle": "put",
+      "fr": "mettre",
+      "examples": [
+        "I put my bag on the chair.",
+        "I put my bag on the chair yesterday.",
+        "I have put my bag on the chair."
+      ],
+      "translations": [
+        "Je mets mon sac sur la chaise.",
+        "J’ai mis mon sac sur la chaise hier.",
+        "J’ai mis mon sac sur la chaise."
+      ]
+    },
+    {
+      "base": "sit",
+      "past": "sat",
+      "participle": "sat",
+      "fr": "s’asseoir",
+      "examples": [
+        "I sit near the window.",
+        "I sat near the window yesterday.",
+        "I have sat near the window before."
+      ],
+      "translations": [
+        "Je m’assois près de la fenêtre.",
+        "Je me suis assis près de la fenêtre hier.",
+        "Je me suis déjà assis près de la fenêtre."
+      ]
+    },
+    {
+      "base": "stand",
+      "past": "stood",
+      "participle": "stood",
+      "fr": "être debout ; se tenir",
+      "examples": [
+        "I stand near the door.",
+        "I stood near the door yesterday.",
+        "I have stood here before."
+      ],
+      "translations": [
+        "Je me tiens près de la porte.",
+        "Je me suis tenu près de la porte hier.",
+        "Je me suis déjà tenu ici."
+      ]
+    },
+    {
+      "base": "wear",
+      "past": "wore",
+      "participle": "worn",
+      "fr": "porter (vêtement)",
+      "examples": [
+        "I wear a blue shirt.",
+        "I wore a blue shirt yesterday.",
+        "I have worn this shirt before."
+      ],
+      "translations": [
+        "Je porte une chemise bleue.",
+        "J’ai porté une chemise bleue hier.",
+        "J’ai déjà porté cette chemise."
+      ]
     }
   ]
 }

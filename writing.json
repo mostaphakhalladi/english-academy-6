@@ -1,0 +1,174 @@
+[
+  {
+    "id": "habits",
+    "title": "Les habitudes au présent",
+    "rule": "Pour une phrase affirmative : sujet + verbe + complément. Avec he/she/it, ajoute généralement -s.",
+    "items": [
+      {
+        "fr": "Je lis un livre chaque soir.",
+        "en": "I read a book every evening.",
+        "why": "Sujet I + read + complément.",
+        "alternatives": [
+          "Every evening I read a book."
+        ]
+      },
+      {
+        "fr": "Elle joue au soccer le samedi.",
+        "en": "She plays soccer on Saturday.",
+        "why": "She → plays.",
+        "alternatives": [
+          "On Saturday she plays soccer."
+        ]
+      },
+      {
+        "fr": "Nous mangeons à midi.",
+        "en": "We eat at noon.",
+        "why": "We + eat + moment.",
+        "alternatives": []
+      },
+      {
+        "fr": "Mon frère aime les sciences.",
+        "en": "My brother likes science.",
+        "why": "My brother = he : likes.",
+        "alternatives": []
+      },
+      {
+        "fr": "Ils vont à l’école en autobus.",
+        "en": "They go to school by bus.",
+        "why": "They + go + lieu + moyen de transport.",
+        "alternatives": []
+      }
+    ]
+  },
+  {
+    "id": "questions",
+    "title": "Questions et négations",
+    "rule": "Do/does + sujet + base verbale pour une question. Don't/doesn't + base verbale pour une négation.",
+    "items": [
+      {
+        "fr": "Aimes-tu la musique ?",
+        "en": "Do you like music?",
+        "why": "Do + you + like.",
+        "alternatives": []
+      },
+      {
+        "fr": "Joue-t-elle au tennis ?",
+        "en": "Does she play tennis?",
+        "why": "Does + she + play, sans -s.",
+        "alternatives": []
+      },
+      {
+        "fr": "Je ne mange pas de poisson.",
+        "en": "I do not eat fish.",
+        "why": "Do not + eat.",
+        "alternatives": [
+          "I don't eat fish."
+        ]
+      },
+      {
+        "fr": "Il n’aime pas le froid.",
+        "en": "He does not like cold weather.",
+        "why": "Does not + like.",
+        "alternatives": [
+          "He doesn't like cold weather."
+        ]
+      },
+      {
+        "fr": "Où habites-tu ?",
+        "en": "Where do you live?",
+        "why": "Where + do + you + live.",
+        "alternatives": []
+      }
+    ]
+  },
+  {
+    "id": "past",
+    "title": "Raconter une action passée",
+    "rule": "Pour une action terminée, utilise le prétérit. Avec did/didn't, utilise la base verbale.",
+    "items": [
+      {
+        "fr": "J’ai joué au soccer hier.",
+        "en": "I played soccer yesterday.",
+        "why": "Play → played.",
+        "alternatives": [
+          "Yesterday I played soccer."
+        ]
+      },
+      {
+        "fr": "Elle a vu un oiseau.",
+        "en": "She saw a bird.",
+        "why": "See → saw.",
+        "alternatives": []
+      },
+      {
+        "fr": "Nous sommes allés au parc hier.",
+        "en": "We went to the park yesterday.",
+        "why": "Go → went.",
+        "alternatives": [
+          "Yesterday we went to the park."
+        ]
+      },
+      {
+        "fr": "As-tu terminé tes devoirs ?",
+        "en": "Did you finish your homework?",
+        "why": "Did + you + finish.",
+        "alternatives": []
+      },
+      {
+        "fr": "Il n’a pas pris l’autobus.",
+        "en": "He did not take the bus.",
+        "why": "Did not + take.",
+        "alternatives": [
+          "He didn't take the bus."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "future",
+    "title": "Exprimer ses projets",
+    "rule": "Will + base verbale ; am/is/are going to + base verbale. Respecte la structure demandée.",
+    "items": [
+      {
+        "fr": "Je t’aiderai demain. (Utilise will.)",
+        "en": "I will help you tomorrow.",
+        "why": "Will + help.",
+        "alternatives": [
+          "I'll help you tomorrow.",
+          "Tomorrow I will help you.",
+          "Tomorrow I'll help you."
+        ]
+      },
+      {
+        "fr": "Elle va visiter le musée. (Utilise going to.)",
+        "en": "She is going to visit the museum.",
+        "why": "She is going to + visit.",
+        "alternatives": [
+          "She's going to visit the museum."
+        ]
+      },
+      {
+        "fr": "Nous allons jouer au parc. (Utilise going to.)",
+        "en": "We are going to play in the park.",
+        "why": "We are going to + play.",
+        "alternatives": [
+          "We're going to play in the park."
+        ]
+      },
+      {
+        "fr": "Viendras-tu demain ? (Utilise will.)",
+        "en": "Will you come tomorrow?",
+        "why": "Will + you + come.",
+        "alternatives": []
+      },
+      {
+        "fr": "Je ne serai pas en retard. (Utilise will.)",
+        "en": "I will not be late.",
+        "why": "Will not + be.",
+        "alternatives": [
+          "I won't be late."
+        ]
+      }
+    ]
+  }
+]
