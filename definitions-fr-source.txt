@@ -321,3 +321,56 @@ that's|Contraction de that is ou that has.
 what's|Contraction de what is ou what has.
 who's|Contraction de who is ou who has.
 how's|Contraction de how is ou how has.
+alarm|Appareil ou signal sonore qui réveille ou avertit d'un danger.
+goes|Forme du verbe go à la troisième personne du singulier.
+days|Plusieurs périodes d'une journée.
+curtains|Pièces de tissu suspendues devant une fenêtre.
+wash|Nettoyer quelque chose avec de l'eau.
+face|Partie avant de la tête.
+comb|Mettre les cheveux en ordre avec un peigne ; désigne aussi cet outil.
+hair|Filaments qui poussent sur la tête ou le corps.
+clothes|Objets que l'on porte sur le corps.
+quick|Qui se fait en peu de temps.
+shower|Action de se laver sous un jet d'eau.
+usually|Dans la plupart des cas.
+cereal|Aliment à base de grains souvent consommé au déjeuner.
+milk|Liquide blanc produit par les mammifères ou boisson semblable.
+glass|Récipient pour boire ou matière dure et transparente.
+orange|Agrume ou couleur caractéristique de ce fruit.
+juice|Liquide extrait de fruits ou légumes.
+butter|Aliment fabriqué à partir de la matière grasse du lait.
+toast|Tranche de pain dorée par la chaleur.
+banana|Fruit allongé et courbé muni d'une peau.
+bottle|Récipient à ouverture étroite destiné aux liquides.
+bowl|Récipient rond et creux pour les aliments.
+leaving|Action de quitter un endroit.
+jacket|Vêtement extérieur généralement assez court.
+walk|Se déplacer à pied sans courir.
+arrive|Atteindre un endroit.
+rest|Prendre du repos pour retrouver son énergie ; désigne aussi ce qui reste.
+piano|Instrument de musique muni d'un clavier.
+set|Placer ou régler quelque chose ; désigne aussi un ensemble.
+plates|Récipients plats servant à présenter les aliments.
+forks|Ustensiles à plusieurs dents servant à manger.
+spoons|Ustensiles à extrémité creuse servant à manger.
+dishes|Objets servant à présenter ou manger des aliments ; désigne aussi des mets.
+dry|Enlever l'humidité ; qualifie aussi ce qui n'est pas mouillé.
+towel|Morceau de tissu absorbant utilisé pour sécher.
+feed|Donner de la nourriture à un être vivant.
+pet|Animal que l'on garde pour sa compagnie.
+dirty|Qui n'est pas propre.
+basket|Contenant servant à transporter ou ranger des objets.
+tidy|Mettre des objets en ordre ; qualifie aussi un lieu ordonné.
+bedtime|Moment habituel où l'on va se coucher.
+toys|Objets utilisés pour jouer.
+bath|Action de se laver dans une baignoire.
+pajamas|Vêtements portés pour dormir.
+bedroom|Pièce destinée au sommeil.
+sleep|État naturel de repos pendant lequel la conscience diminue ; action de dormir.
+sometimes|À certains moments, mais pas toujours.
+eggs|Produits pondus par les oiseaux ou d'autres animaux, parfois consommés.
+often|À de nombreuses reprises.
+her|Indique une appartenance à une personne féminine ou la désigne comme complément.
+weekends|Jours situés à la fin de la semaine.
+saturday|Jour situé entre le vendredi et le dimanche.
+routine|Ensemble d'actions que l'on répète régulièrement.

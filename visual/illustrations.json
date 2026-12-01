@@ -953,5 +953,165 @@
     "src": "visual/lexiarcade/table.svg",
     "source": "LexiArcade — illustrations originales",
     "kind": "illustration"
+  },
+  "banana": {
+    "src": "visual/lexiarcade/banana.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "basket": {
+    "src": "visual/lexiarcade/basket.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "bottle": {
+    "src": "visual/lexiarcade/bottle.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "bowl": {
+    "src": "visual/lexiarcade/bowl.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "orange": {
+    "src": "visual/lexiarcade/orange.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "piano": {
+    "src": "visual/lexiarcade/piano.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "towel": {
+    "src": "visual/lexiarcade/towel.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "comb": {
+    "src": "visual/lexiarcade/comb.svg",
+    "source": "LexiArcade — illustrations originales",
+    "kind": "illustration"
+  },
+  "alarm": {
+    "src": "visual/icons/23F0.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "shower": {
+    "src": "visual/icons/1F6BF.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "bath": {
+    "src": "visual/icons/1F6C1.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "milk": {
+    "src": "visual/icons/1F95B.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "butter": {
+    "src": "visual/icons/1F9C8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "eggs": {
+    "src": "visual/icons/1F95A.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "cereal": {
+    "src": "visual/icons/1F963.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "spoons": {
+    "src": "visual/icons/1F944.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "jacket": {
+    "src": "visual/icons/1F9E5.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "toys": {
+    "src": "visual/icons/1F9F8.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "sleep": {
+    "src": "visual/icons/1F4A4.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "clothes": {
+    "src": "visual/icons/1F455.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "walk": {
+    "src": "visual/icons/1F6B6.svg",
+    "source": "OpenMoji 17.0.0",
+    "kind": "pictogram"
+  },
+  "curtains": {
+    "src": "visual/custom/curtains.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "glass": {
+    "src": "visual/custom/glass.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "juice": {
+    "src": "visual/custom/juice.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "toast": {
+    "src": "visual/custom/toast.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "plates": {
+    "src": "visual/custom/plates.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "forks": {
+    "src": "visual/custom/forks.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "dishes": {
+    "src": "visual/custom/dishes.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "pajamas": {
+    "src": "visual/custom/pajamas.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "bedroom": {
+    "src": "visual/custom/bedroom.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "face": {
+    "src": "visual/custom/face.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "pet": {
+    "src": "visual/custom/pet.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   }
 }

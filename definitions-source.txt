@@ -322,3 +322,56 @@ that's|Short for that is or that has.|اختصار that is أو that has.
 what's|Short for what is or what has.|اختصار what is أو what has؛ ما؟
 who's|Short for who is or who has.|اختصار who is أو who has؛ من؟
 how's|Short for how is or how has.|اختصار how is أو how has؛ كيف؟
+alarm|A device or sound that tells you when to wake up or warns of danger.|منبّه يوقظك أو إنذار يحذّرك من خطر.
+goes|The present form of go with he, she, or it.|يذهب؛ صيغة المضارع مع المفرد.
+days|More than one day.|أيام؛ جمع يوم.
+curtains|Pieces of fabric hung over a window.|ستائر تغطي النافذة.
+wash|To clean something using water.|يغسل شيئًا بالماء.
+face|The front part of the head.|وجه؛ الجزء الأمامي من الرأس.
+comb|To arrange hair with a toothed tool; the tool itself.|يمشّط الشعر؛ مشط ذو أسنان.
+hair|Thin strands growing on the head or body.|شعر ينمو على الرأس أو الجسم.
+clothes|Things people wear on their bodies.|ملابس يرتديها الناس.
+quick|Done in a short time.|سريع؛ يتم في وقت قصير.
+shower|Washing your body under falling water.|استحمام تحت الماء المتدفق؛ دش.
+usually|On most occasions.|عادةً؛ في معظم الأحيان.
+cereal|A grain-based food often eaten at breakfast.|حبوب تؤكل غالبًا في وجبة الإفطار.
+milk|A white liquid produced by mammals, or a similar drink.|حليب؛ سائل أبيض تنتجه الثدييات.
+glass|A drinking container, or the hard transparent material.|كأس للشرب؛ أو مادة زجاجية شفافة.
+orange|A citrus fruit, or its typical colour.|برتقالة؛ أو اللون البرتقالي.
+juice|Liquid obtained from fruit or vegetables.|عصير يستخرج من الفواكه أو الخضروات.
+butter|A food made from milk fat.|زبدة مصنوعة من دهن الحليب.
+toast|Bread that has been browned by heat.|خبز محمّص بالحرارة.
+banana|A long curved fruit with a peel.|موزة؛ فاكهة طويلة منحنية ذات قشرة.
+bottle|A container with a narrow opening for liquids.|زجاجة أو قارورة لحفظ السوائل.
+bowl|A round, deep dish for food.|وعاء مستدير عميق للطعام.
+leaving|Moving away from a place.|مغادرة مكان أو الرحيل عنه.
+jacket|A short outer garment.|سترة تُلبس فوق الملابس.
+walk|To move on foot without running.|يمشي على قدميه دون ركض.
+arrive|To reach a place.|يصل إلى مكان.
+rest|To relax and regain energy; also what remains.|يستريح ليستعيد نشاطه؛ أو ما تبقّى.
+piano|A musical instrument played using keys.|بيانو؛ آلة موسيقية ذات مفاتيح.
+set|To place or adjust something; also a group of things.|يضع أو يضبط شيئًا؛ أو مجموعة.
+plates|Flat dishes used to serve food.|أطباق مسطحة لتقديم الطعام.
+forks|Eating utensils with several pointed prongs.|شوكات للطعام لها عدة أسنان.
+spoons|Eating utensils with a small bowl-shaped end.|ملاعق ذات طرف مقعّر لتناول الطعام.
+dishes|Containers used to serve or eat food; also prepared meals.|أواني الطعام؛ أو أطباق الطعام المحضّرة.
+dry|To remove water; also describes something without moisture.|يجفّف؛ أو جافّ غير رطب.
+towel|A piece of absorbent fabric used for drying.|منشفة أو قطعة قماش للتجفيف.
+feed|To give food to a person or animal.|يطعم إنسانًا أو حيوانًا.
+pet|An animal kept for companionship.|حيوان أليف يعيش مع الإنسان.
+dirty|Not clean.|متّسخ؛ غير نظيف.
+basket|A container used to carry or store objects.|سلّة لحمل الأشياء أو تخزينها.
+tidy|To put things in order; also describes a neat place.|يرتّب الأشياء؛ أو مكان مرتّب.
+bedtime|The usual time to go to bed.|وقت الذهاب إلى الفراش.
+toys|Objects used for playing.|ألعاب وأشياء تُستعمل للعب.
+bath|Washing yourself in a tub of water.|حمّام؛ غسل الجسم في حوض ماء.
+pajamas|Clothes worn for sleeping.|ملابس النوم؛ بيجامة.
+bedroom|A room used for sleeping.|غرفة النوم.
+sleep|To rest in a natural state with reduced awareness.|ينام؛ حالة راحة طبيعية للجسم والعقل.
+sometimes|On some occasions, but not always.|أحيانًا؛ ليس دائمًا.
+eggs|Objects laid by birds and other animals, often used as food.|بيض تضعه الطيور وحيوانات أخرى ويُستخدم غذاءً.
+often|Many times or regularly.|غالبًا؛ مرات عديدة.
+her|Belonging to a female person, or referring to her as an object.|لها أو خاصّتها؛ ضمير يعود على المؤنث.
+weekends|The usual days at the end of each week.|عطلات نهاية الأسبوع.
+saturday|The day between Friday and Sunday.|السبت؛ اليوم بين الجمعة والأحد.
+routine|A series of actions regularly repeated.|روتين؛ مجموعة أفعال تتكرر بانتظام.

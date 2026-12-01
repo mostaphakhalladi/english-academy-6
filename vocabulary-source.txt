@@ -922,3 +922,56 @@ research|recherche
 easiest|le plus facile
 concept|concept, idée générale
 exam|examen
+alarm|réveil ; alarme
+goes|va (forme de go)
+days|jours, journées
+curtains|rideaux
+wash|laver
+face|visage
+comb|peigner ; peigne
+hair|cheveux ; poils
+clothes|vêtements
+quick|rapide
+shower|douche
+usually|habituellement
+cereal|céréales (aliment)
+milk|lait
+glass|verre ; matière vitreuse
+orange|orange (fruit ou couleur)
+juice|jus
+butter|beurre
+toast|pain grillé, rôtie
+banana|banane
+bottle|bouteille
+bowl|bol
+leaving|en train de partir ; départ
+jacket|veste
+walk|marcher ; promenade
+arrive|arriver
+rest|se reposer ; repos ; reste
+piano|piano
+set|mettre, régler, fixer ; ensemble
+plates|assiettes
+forks|fourchettes
+spoons|cuillères
+dishes|vaisselle ; plats
+dry|sécher, essuyer ; sec
+towel|serviette, linge
+feed|nourrir
+pet|animal de compagnie
+dirty|sale
+basket|panier
+tidy|ranger ; bien rangé
+bedtime|heure du coucher
+toys|jouets
+bath|bain
+pajamas|pyjama
+bedroom|chambre à coucher
+sleep|dormir ; sommeil
+sometimes|parfois
+eggs|œufs
+often|souvent
+her|son, sa, ses ; elle
+weekends|fins de semaine
+saturday|samedi
+routine|routine, habitude

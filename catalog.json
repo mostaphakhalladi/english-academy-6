@@ -6428,5 +6428,370 @@
         "section": "Révision et organisation"
       }
     ]
+  },
+  {
+    "name": "Daily Routine — La routine quotidienne",
+    "items": [
+      {
+        "en": "My alarm goes off at six.",
+        "fr": "Mon réveil sonne à six heures.",
+        "section": "Se réveiller et se préparer"
+      },
+      {
+        "en": "I wake up early on school days.",
+        "fr": "Je me réveille tôt les jours d'école.",
+        "section": "Se réveiller et se préparer"
+      },
+      {
+        "en": "I turn off my alarm.",
+        "fr": "J'éteins mon réveil.",
+        "section": "Se réveiller et se préparer"
+      },
+      {
+        "en": "I get out of bed.",
+        "fr": "Je sors du lit.",
+        "section": "Se réveiller et se préparer"
+      },
+      {
+        "en": "I make my bed every morning.",
+        "fr": "Je fais mon lit chaque matin.",
+        "section": "Se réveiller et se préparer"
+      },
+      {
+        "en": "I open the curtains.",
+        "fr": "J'ouvre les rideaux.",
+        "section": "Se réveiller et se préparer"
+      },
+      {
+        "en": "I wash my face.",
+        "fr": "Je me lave le visage.",
+        "section": "Se réveiller et se préparer"
+      },
+      {
+        "en": "I brush my teeth after breakfast.",
+        "fr": "Je me brosse les dents après le déjeuner.",
+        "section": "Se réveiller et se préparer"
+      },
+      {
+        "en": "I comb my hair.",
+        "fr": "Je me peigne les cheveux.",
+        "section": "Se réveiller et se préparer"
+      },
+      {
+        "en": "I put on clean clothes.",
+        "fr": "Je mets des vêtements propres.",
+        "section": "Se réveiller et se préparer"
+      },
+      {
+        "en": "I take a quick shower.",
+        "fr": "Je prends une douche rapide.",
+        "section": "Se réveiller et se préparer"
+      },
+      {
+        "en": "I get ready for school.",
+        "fr": "Je me prépare pour l'école.",
+        "section": "Se réveiller et se préparer"
+      },
+      {
+        "en": "What do you usually eat for breakfast?",
+        "fr": "Que manges-tu habituellement au déjeuner ?",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "I usually eat cereal with milk.",
+        "fr": "Je mange habituellement des céréales avec du lait.",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "I drink a glass of orange juice.",
+        "fr": "Je bois un verre de jus d'orange.",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "I put butter on my toast.",
+        "fr": "Je mets du beurre sur mes rôties.",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "I eat a banana before school.",
+        "fr": "Je mange une banane avant l'école.",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "My breakfast is ready.",
+        "fr": "Mon déjeuner est prêt.",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "I fill my water bottle.",
+        "fr": "Je remplis ma bouteille d'eau.",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "I pack a snack for school.",
+        "fr": "Je prépare une collation pour l'école.",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "I put my lunch in my backpack.",
+        "fr": "Je mets mon dîner dans mon sac à dos.",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "I wash my bowl after breakfast.",
+        "fr": "Je lave mon bol après le déjeuner.",
+        "section": "Le déjeuner"
+      },
+      {
+        "en": "I check my backpack before leaving.",
+        "fr": "Je vérifie mon sac à dos avant de partir.",
+        "section": "Aller à l’école"
+      },
+      {
+        "en": "I put on my jacket and shoes.",
+        "fr": "Je mets ma veste et mes chaussures.",
+        "section": "Aller à l’école"
+      },
+      {
+        "en": "I leave home at seven thirty.",
+        "fr": "Je quitte la maison à sept heures trente.",
+        "section": "Aller à l’école"
+      },
+      {
+        "en": "I walk to the bus stop.",
+        "fr": "Je marche jusqu'à l'arrêt d'autobus.",
+        "section": "Aller à l’école"
+      },
+      {
+        "en": "I wait for the school bus.",
+        "fr": "J'attends l'autobus scolaire.",
+        "section": "Aller à l’école"
+      },
+      {
+        "en": "I get on the bus.",
+        "fr": "Je monte dans l'autobus.",
+        "section": "Aller à l’école"
+      },
+      {
+        "en": "I sit next to my friend.",
+        "fr": "Je m'assois à côté de mon ami.",
+        "section": "Aller à l’école"
+      },
+      {
+        "en": "I get off the bus near the school.",
+        "fr": "Je descends de l'autobus près de l'école.",
+        "section": "Aller à l’école"
+      },
+      {
+        "en": "I arrive at school on time.",
+        "fr": "J'arrive à l'école à l'heure.",
+        "section": "Aller à l’école"
+      },
+      {
+        "en": "I take off my coat when I arrive.",
+        "fr": "J'enlève mon manteau lorsque j'arrive.",
+        "section": "Aller à l’école"
+      },
+      {
+        "en": "I get home at four o'clock.",
+        "fr": "Je rentre à la maison à quatre heures.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I hang my coat by the door.",
+        "fr": "J'accroche mon manteau près de la porte.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I take my lunch box out of my bag.",
+        "fr": "Je sors ma boîte à lunch de mon sac.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I have a snack after school.",
+        "fr": "Je prends une collation après l'école.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I tell my parents about my day.",
+        "fr": "Je raconte ma journée à mes parents.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I rest for a few minutes.",
+        "fr": "Je me repose quelques minutes.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I do my homework before playing.",
+        "fr": "Je fais mes devoirs avant de jouer.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I read a book for twenty minutes.",
+        "fr": "Je lis un livre pendant vingt minutes.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I practice the piano after school.",
+        "fr": "Je pratique le piano après l'école.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I go outside when the weather is nice.",
+        "fr": "Je vais dehors quand il fait beau.",
+        "section": "Après l’école"
+      },
+      {
+        "en": "I set the table before dinner.",
+        "fr": "Je mets la table avant le souper.",
+        "section": "Aider à la maison"
+      },
+      {
+        "en": "I help prepare dinner.",
+        "fr": "J'aide à préparer le souper.",
+        "section": "Aider à la maison"
+      },
+      {
+        "en": "I put the plates on the table.",
+        "fr": "Je mets les assiettes sur la table.",
+        "section": "Aider à la maison"
+      },
+      {
+        "en": "I bring the forks and spoons.",
+        "fr": "J'apporte les fourchettes et les cuillères.",
+        "section": "Aider à la maison"
+      },
+      {
+        "en": "I help wash the dishes.",
+        "fr": "J'aide à laver la vaisselle.",
+        "section": "Aider à la maison"
+      },
+      {
+        "en": "I dry the dishes with a towel.",
+        "fr": "J'essuie la vaisselle avec un linge.",
+        "section": "Aider à la maison"
+      },
+      {
+        "en": "I feed our pet every evening.",
+        "fr": "Je nourris notre animal chaque soir.",
+        "section": "Aider à la maison"
+      },
+      {
+        "en": "I put my dirty clothes in the basket.",
+        "fr": "Je mets mes vêtements sales dans le panier.",
+        "section": "Aider à la maison"
+      },
+      {
+        "en": "I tidy my room before bedtime.",
+        "fr": "Je range ma chambre avant le coucher.",
+        "section": "Aider à la maison"
+      },
+      {
+        "en": "I put my toys away.",
+        "fr": "Je range mes jouets.",
+        "section": "Aider à la maison"
+      },
+      {
+        "en": "I take a bath in the evening.",
+        "fr": "Je prends un bain le soir.",
+        "section": "Se préparer pour la nuit"
+      },
+      {
+        "en": "I put on my pajamas.",
+        "fr": "Je mets mon pyjama.",
+        "section": "Se préparer pour la nuit"
+      },
+      {
+        "en": "I brush my teeth before bed.",
+        "fr": "Je me brosse les dents avant de me coucher.",
+        "section": "Se préparer pour la nuit"
+      },
+      {
+        "en": "I choose my clothes for tomorrow.",
+        "fr": "Je choisis mes vêtements pour demain.",
+        "section": "Se préparer pour la nuit"
+      },
+      {
+        "en": "I prepare my backpack for the next day.",
+        "fr": "Je prépare mon sac à dos pour le lendemain.",
+        "section": "Se préparer pour la nuit"
+      },
+      {
+        "en": "I set my alarm for the morning.",
+        "fr": "Je règle mon réveil pour le matin.",
+        "section": "Se préparer pour la nuit"
+      },
+      {
+        "en": "I read a story in bed.",
+        "fr": "Je lis une histoire au lit.",
+        "section": "Se préparer pour la nuit"
+      },
+      {
+        "en": "I turn off the bedroom light.",
+        "fr": "J'éteins la lumière de la chambre.",
+        "section": "Se préparer pour la nuit"
+      },
+      {
+        "en": "I go to sleep at nine o'clock.",
+        "fr": "Je m'endors à neuf heures.",
+        "section": "Se préparer pour la nuit"
+      },
+      {
+        "en": "I try to get enough sleep.",
+        "fr": "J'essaie de dormir suffisamment.",
+        "section": "Se préparer pour la nuit"
+      },
+      {
+        "en": "I usually wake up before my brother.",
+        "fr": "Je me réveille habituellement avant mon frère.",
+        "section": "Fréquence et habitudes"
+      },
+      {
+        "en": "I sometimes eat eggs for breakfast.",
+        "fr": "Je mange parfois des œufs au déjeuner.",
+        "section": "Fréquence et habitudes"
+      },
+      {
+        "en": "I always brush my teeth in the morning.",
+        "fr": "Je me brosse toujours les dents le matin.",
+        "section": "Fréquence et habitudes"
+      },
+      {
+        "en": "I never skip breakfast on school days.",
+        "fr": "Je ne saute jamais le déjeuner les jours d'école.",
+        "section": "Fréquence et habitudes"
+      },
+      {
+        "en": "I often walk home with my friends.",
+        "fr": "Je rentre souvent à pied avec mes amis.",
+        "section": "Fréquence et habitudes"
+      },
+      {
+        "en": "I sometimes help my sister with her homework.",
+        "fr": "J'aide parfois ma sœur avec ses devoirs.",
+        "section": "Fréquence et habitudes"
+      },
+      {
+        "en": "On weekends, I wake up later.",
+        "fr": "La fin de semaine, je me réveille plus tard.",
+        "section": "Fréquence et habitudes"
+      },
+      {
+        "en": "I usually have more free time on Saturday.",
+        "fr": "J'ai habituellement plus de temps libre le samedi.",
+        "section": "Fréquence et habitudes"
+      },
+      {
+        "en": "What is your morning routine?",
+        "fr": "Quelle est ta routine du matin ?",
+        "section": "Fréquence et habitudes"
+      },
+      {
+        "en": "What do you do before going to bed?",
+        "fr": "Que fais-tu avant de te coucher ?",
+        "section": "Fréquence et habitudes"
+      }
+    ]
   }
 ]
