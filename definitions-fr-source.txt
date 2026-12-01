@@ -1294,11 +1294,23 @@ fasten|Fermer ou fixer solidement quelque chose, comme une ceinture de sécurit�
 belt|Bande portée autour du corps ou servant à maintenir quelque chose.
 delay|Situation où quelque chose se produit plus tard que prévu.
 flight|Voyage effectué à bord d’un avion.
-
 access|Possibilité ou autorisation d’entrer dans un lieu ou d’utiliser quelque chose.
-
 stomach|Organe du corps où arrive la nourriture après avoir été avalée.
 room|Espace à l’intérieur d’un bâtiment, généralement séparé par des murs et destiné à un usage précis.
 elevator|Appareil qui transporte les personnes entre les étages d’un bâtiment.
-
 table|Meuble à plateau plat qui sert à manger, travailler ou poser des objets.
+apples|Fruits ronds pouvant être rouges, verts ou jaunes.
+emma|Prénom féminin.
+finds|Découvre ou retrouve quelque chose.
+helped|Passé de help : a apporté une aide à quelqu’un.
+large|D’une taille supérieure à la normale.
+maya|Prénom féminin.
+noah|Prénom masculin.
+opens|Ouvre quelque chose qui était fermé ou lance un fichier ou programme.
+picnic|Repas pris à l’extérieur, souvent dans un parc.
+prepares|Rend quelque chose prêt à être utilisé ou à servir.
+reads|Regarde et comprend des mots écrits.
+sandwiches|Aliments faits de pain et d’une garniture entre les tranches.
+saves|Conserve un fichier pour plus tard ou protège quelqu’un d’un danger.
+travellers|Personnes qui se déplacent d’un endroit à un autre.
+uses|Se sert de quelque chose dans un but précis.

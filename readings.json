@@ -1,0 +1,330 @@
+[
+  {
+    "id": "school-science",
+    "theme": "At School",
+    "title": "A science project",
+    "sentences": [
+      {
+        "en": "On Monday, Emma and Adam work on a science project at school.",
+        "fr": "Lundi, Emma et Adam travaillent sur un projet de sciences à l’école."
+      },
+      {
+        "en": "Their project is about plants and animals.",
+        "fr": "Leur projet porte sur les plantes et les animaux."
+      },
+      {
+        "en": "After lunch, they go to the library to find information.",
+        "fr": "Après le dîner, ils vont à la bibliothèque pour trouver des renseignements."
+      },
+      {
+        "en": "Emma reads a book, and Adam looks for pictures.",
+        "fr": "Emma lit un livre et Adam cherche des images."
+      },
+      {
+        "en": "They write their ideas on a large sheet of paper.",
+        "fr": "Ils écrivent leurs idées sur une grande feuille de papier."
+      },
+      {
+        "en": "On Friday, they present their project to the class.",
+        "fr": "Vendredi, ils présentent leur projet à la classe."
+      },
+      {
+        "en": "Their teacher is proud of their work because they helped each other.",
+        "fr": "Leur enseignant est fier de leur travail parce qu’ils se sont entraidés."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "When do Emma and Adam work on their project?",
+        "correct": "On Monday.",
+        "wrong": [
+          "On Sunday.",
+          "On Saturday."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "What is the project about?",
+        "correct": "Plants and animals.",
+        "wrong": [
+          "Music and movies.",
+          "Sports and games."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "Where do they go after lunch?",
+        "correct": "To the library.",
+        "wrong": [
+          "To the park.",
+          "To the hospital."
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": "Who looks for pictures?",
+        "correct": "Adam.",
+        "wrong": [
+          "Emma.",
+          "Their teacher."
+        ],
+        "evidence": 3
+      },
+      {
+        "prompt": "Why is their teacher proud?",
+        "correct": "They helped each other.",
+        "wrong": [
+          "They bought a new book.",
+          "They played soccer."
+        ],
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "family-picnic",
+    "theme": "Family",
+    "title": "A picnic in the park",
+    "sentences": [
+      {
+        "en": "On Saturday morning, a family prepares a picnic.",
+        "fr": "Samedi matin, une famille prépare un pique-nique."
+      },
+      {
+        "en": "They put sandwiches, apples and water in a bag.",
+        "fr": "Ils mettent des sandwichs, des pommes et de l’eau dans un sac."
+      },
+      {
+        "en": "The weather is sunny, so they walk to the park near their home.",
+        "fr": "Il fait soleil, alors ils marchent jusqu’au parc près de leur maison."
+      },
+      {
+        "en": "After lunch, the children play soccer with their father.",
+        "fr": "Après le dîner, les enfants jouent au soccer avec leur père."
+      },
+      {
+        "en": "Their mother reads a book under a tree.",
+        "fr": "Leur mère lit un livre sous un arbre."
+      },
+      {
+        "en": "Before leaving, everyone helps clean the picnic area.",
+        "fr": "Avant de partir, tout le monde aide à nettoyer l’espace de pique-nique."
+      },
+      {
+        "en": "They go home at four o'clock, tired but happy.",
+        "fr": "Ils rentrent à quatre heures, fatigués mais heureux."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "When does the family prepare the picnic?",
+        "correct": "On Saturday morning.",
+        "wrong": [
+          "On Monday evening.",
+          "On Friday afternoon."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "What do they put in the bag?",
+        "correct": "Sandwiches, apples and water.",
+        "wrong": [
+          "Rice, soup and milk.",
+          "Books, pencils and paper."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "How do they get to the park?",
+        "correct": "They walk.",
+        "wrong": [
+          "They take a train.",
+          "They take a bus."
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": "What does their mother do?",
+        "correct": "She reads a book.",
+        "wrong": [
+          "She plays soccer.",
+          "She sleeps."
+        ],
+        "evidence": 4
+      },
+      {
+        "prompt": "What do they do before leaving?",
+        "correct": "They clean the picnic area.",
+        "wrong": [
+          "They buy a ticket.",
+          "They go to school."
+        ],
+        "evidence": 5
+      }
+    ]
+  },
+  {
+    "id": "lost-bag",
+    "theme": "At the Airport",
+    "title": "A missing suitcase",
+    "sentences": [
+      {
+        "en": "Noah and his father arrive at the airport after a long flight.",
+        "fr": "Noah et son père arrivent à l’aéroport après un long vol."
+      },
+      {
+        "en": "They wait for their luggage, but Noah cannot find his suitcase.",
+        "fr": "Ils attendent leurs bagages, mais Noah ne trouve pas sa valise."
+      },
+      {
+        "en": "His father asks an airport worker for help.",
+        "fr": "Son père demande de l’aide à un employé de l’aéroport."
+      },
+      {
+        "en": "The worker asks Noah to describe his suitcase.",
+        "fr": "L’employé demande à Noah de décrire sa valise."
+      },
+      {
+        "en": "Noah says that it is small and blue.",
+        "fr": "Noah dit qu’elle est petite et bleue."
+      },
+      {
+        "en": "The worker finds the suitcase near the information desk.",
+        "fr": "L’employé trouve la valise près du comptoir d’information."
+      },
+      {
+        "en": "Noah thanks the worker, and the two travellers leave the airport.",
+        "fr": "Noah remercie l’employé, et les deux voyageurs quittent l’aéroport."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Who is travelling with Noah?",
+        "correct": "His father.",
+        "wrong": [
+          "His teacher.",
+          "His brother."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "What is missing?",
+        "correct": "His suitcase.",
+        "wrong": [
+          "His passport.",
+          "His ticket."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "Who asks for help?",
+        "correct": "His father.",
+        "wrong": [
+          "His teacher.",
+          "A doctor."
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": "What color is the suitcase?",
+        "correct": "Blue.",
+        "wrong": [
+          "Red.",
+          "Green."
+        ],
+        "evidence": 4
+      },
+      {
+        "prompt": "Where does the worker find it?",
+        "correct": "Near the information desk.",
+        "wrong": [
+          "In a restaurant.",
+          "At the hotel."
+        ],
+        "evidence": 5
+      }
+    ]
+  },
+  {
+    "id": "computer-project",
+    "theme": "Technology",
+    "title": "The missing file",
+    "sentences": [
+      {
+        "en": "Maya uses a computer to write a story for school.",
+        "fr": "Maya utilise un ordinateur pour écrire une histoire pour l’école."
+      },
+      {
+        "en": "She works on her story for thirty minutes.",
+        "fr": "Elle travaille sur son histoire pendant trente minutes."
+      },
+      {
+        "en": "When she opens her folder again, she cannot find the file.",
+        "fr": "Quand elle ouvre de nouveau son dossier, elle ne trouve pas le fichier."
+      },
+      {
+        "en": "She asks her teacher for help.",
+        "fr": "Elle demande de l’aide à son enseignant."
+      },
+      {
+        "en": "Together, they look in her folder and find the story.",
+        "fr": "Ensemble, ils regardent dans son dossier et trouvent l’histoire."
+      },
+      {
+        "en": "Maya saves the file before she turns off the computer.",
+        "fr": "Maya enregistre le fichier avant d’éteindre l’ordinateur."
+      },
+      {
+        "en": "She is happy because she can finish her homework on time.",
+        "fr": "Elle est heureuse parce qu’elle peut terminer ses devoirs à temps."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is Maya writing?",
+        "correct": "A story.",
+        "wrong": [
+          "A shopping list.",
+          "A letter to a doctor."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "How long does she work?",
+        "correct": "Thirty minutes.",
+        "wrong": [
+          "Ten minutes.",
+          "Two hours."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "What problem does she have?",
+        "correct": "She cannot find the file.",
+        "wrong": [
+          "Her screen is too bright.",
+          "Her keyboard is broken."
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": "Where do they find the story?",
+        "correct": "In her folder.",
+        "wrong": [
+          "In her backpack.",
+          "On the table."
+        ],
+        "evidence": 4
+      },
+      {
+        "prompt": "Why is Maya happy?",
+        "correct": "She can finish her homework on time.",
+        "wrong": [
+          "She has a new computer.",
+          "She is going to the park."
+        ],
+        "evidence": 6
+      }
+    ]
+  }
+]

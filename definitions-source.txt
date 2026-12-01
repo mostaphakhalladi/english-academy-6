@@ -1295,11 +1295,23 @@ fasten|To close or secure something firmly, such as a seat belt.|إغلاق شي
 belt|A strip worn around the body or used to hold something in place.|شريط يُلبس حول الجسم أو يُستخدم لتثبيت شيء.
 delay|A situation in which something happens later than planned.|حالة يحدث فيها شيء متأخرًا عن الموعد المحدد.
 flight|A journey made by an aircraft.|رحلة تقوم بها طائرة.
-
 access|The ability or permission to enter or use something.|القدرة أو الإذن بالدخول إلى شيء أو استخدامه.
-
 stomach|The organ in the body where food goes after it is swallowed.|العضو في الجسم الذي يصل إليه الطعام بعد ابتلاعه.
 room|A space inside a building, usually separated by walls and used for a purpose.|مساحة داخل مبنى، تفصلها الجدران وتُستخدم لغرض معين.
 elevator|A machine that carries people up and down between floors of a building.|آلة تنقل الناس صعودًا وهبوطًا بين طوابق المبنى.
-
 table|A piece of furniture with a flat top used for eating, working or placing objects.|قطعة أثاث ذات سطح مستوٍ تُستخدم للأكل أو العمل أو وضع الأشياء.
+apples|Round fruit that can be red, green or yellow.|ثمار مستديرة قد تكون حمراء أو خضراء أو صفراء.
+emma|A girl's given name.|اسم شخصي مؤنث.
+finds|Discovers something or locates something that was missing.|يكتشف شيئًا أو يعثر على شيء مفقود.
+helped|Past form of help: gave assistance to someone.|صيغة الماضي من help؛ قدّم المساعدة لشخص.
+large|Of a greater size than usual.|ذو حجم أكبر من المعتاد.
+maya|A girl's given name.|اسم شخصي مؤنث.
+noah|A boy's given name.|اسم شخصي مذكر.
+opens|Makes something no longer closed, or starts a file or program.|يفتح شيئًا مغلقًا أو يبدأ تشغيل ملف أو برنامج.
+picnic|A meal eaten outdoors, often in a park.|وجبة تؤكل في الهواء الطلق، غالبًا في حديقة.
+prepares|Makes something ready for use or for an event.|يجهز شيئًا للاستخدام أو لمناسبة.
+reads|Looks at and understands written words.|ينظر إلى الكلمات المكتوبة ويفهمها.
+sandwiches|Food made with bread and a filling between the slices.|طعام يتكون من خبز وحشوة بين الشرائح.
+saves|Keeps a file for later use, or protects someone from harm.|يحفظ ملفًا لاستخدامه لاحقًا أو يحمي شخصًا من الأذى.
+travellers|People going from one place to another.|أشخاص ينتقلون من مكان إلى آخر.
+uses|Employs something for a particular purpose.|يستخدم شيئًا لغرض معين.

@@ -1884,11 +1884,23 @@ fasten|attacher ; fixer
 belt|ceinture
 delay|retard ; retarder
 flight|vol ; trajet aérien
-
 access|accès
-
 stomach|estomac ; ventre
 room|chambre ; pièce
 elevator|ascenseur
-
 table|table
+apples|pommes
+emma|Emma (prénom)
+finds|trouve
+helped|a aidé
+large|grand ; vaste
+maya|Maya (prénom)
+noah|Noah (prénom)
+opens|ouvre
+picnic|pique-nique
+prepares|prépare
+reads|lit
+sandwiches|sandwichs
+saves|enregistre ; sauve
+travellers|voyageurs
+uses|utilise

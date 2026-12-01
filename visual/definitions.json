@@ -999,6 +999,11 @@
     "ar": "موسيقى.",
     "fr": "Art qui organise des sons pour produire un effet expressif ou agréable."
   },
+  "noah": {
+    "en": "A boy's given name.",
+    "ar": "اسم شخصي مذكر.",
+    "fr": "Prénom masculin."
+  },
   "nose": {
     "en": "The facial organ used to smell and breathe.",
     "ar": "أنف؛ عضو في الوجه للشم والتنفس.",
@@ -1549,6 +1554,11 @@
     "ar": "بيانو؛ آلة موسيقية ذات مفاتيح.",
     "fr": "Instrument de musique muni d'un clavier."
   },
+  "picnic": {
+    "en": "A meal eaten outdoors, often in a park.",
+    "ar": "وجبة تؤكل في الهواء الطلق، غالبًا في حديقة.",
+    "fr": "Repas pris à l’extérieur, souvent dans un parc."
+  },
   "playground": {
     "en": "An outdoor area where children can play.",
     "ar": "مكان خارجي يلعب فيه الأطفال.",
@@ -1999,6 +2009,11 @@
     "ar": "موسيقي يعزف على الطبول.",
     "fr": "Musicien qui joue de la batterie."
   },
+  "emma": {
+    "en": "A girl's given name.",
+    "ar": "اسم شخصي مؤنث.",
+    "fr": "Prénom féminin."
+  },
   "empty": {
     "en": "Containing nothing.",
     "ar": "فارغ؛ لا يحتوي على شيء.",
@@ -2249,6 +2264,11 @@
     "ar": "رئتان؛ عضوان للتنفس وتبادل الغازات.",
     "fr": "Organes de la respiration et des échanges gazeux."
   },
+  "maya": {
+    "en": "A girl's given name.",
+    "ar": "اسم شخصي مؤنث.",
+    "fr": "Prénom féminin."
+  },
   "met": {
     "en": "Past form of meet.",
     "ar": "التقى؛ صيغة الماضي من meet.",
@@ -2339,6 +2359,11 @@
     "ar": "لعبة أو مسألة تحتاج إلى التفكير لحلها.",
     "fr": "Jeu ou problème qui demande de la réflexion."
   },
+  "reads": {
+    "en": "Looks at and understands written words.",
+    "ar": "ينظر إلى الكلمات المكتوبة ويفهمها.",
+    "fr": "Regarde et comprend des mots écrits."
+  },
   "receipt": {
     "en": "A paper or digital record showing a purchase and its price.",
     "ar": "وثيقة ورقية أو رقمية تثبت عملية شراء وسعرها.",
@@ -2373,6 +2398,11 @@
     "en": "A white mineral used to add flavour to food.",
     "ar": "مادة معدنية تُستخدم لإضافة نكهة إلى الطعام؛ ملح.",
     "fr": "Substance minérale utilisée notamment pour assaisonner les aliments."
+  },
+  "sandwiches": {
+    "en": "Food made with bread and a filling between the slices.",
+    "ar": "طعام يتكون من خبز وحشوة بين الشرائح.",
+    "fr": "Aliments faits de pain et d’une garniture entre les tranches."
   },
   "saturday": {
     "en": "The day between Friday and Sunday.",
@@ -2738,6 +2768,11 @@
     "en": "Said sorry for doing something wrong.",
     "ar": "اعتذر عن فعل شيء خاطئ.",
     "fr": "A présenté des excuses après avoir fait quelque chose de mal."
+  },
+  "apples": {
+    "en": "Round fruit that can be red, green or yellow.",
+    "ar": "ثمار مستديرة قد تكون حمراء أو خضراء أو صفراء.",
+    "fr": "Fruits ronds pouvant être rouges, verts ou jaunes."
   },
   "aquarium": {
     "en": "A place or tank where water animals are kept and observed.",
@@ -3609,6 +3644,11 @@
     "ar": "العدد خمسون.",
     "fr": "Le nombre 50."
   },
+  "finds": {
+    "en": "Discovers something or locates something that was missing.",
+    "ar": "يكتشف شيئًا أو يعثر على شيء مفقود.",
+    "fr": "Découvre ou retrouve quelque chose."
+  },
   "finger": {
     "en": "One digit of the hand.",
     "ar": "إصبع من أصابع اليد.",
@@ -3804,6 +3844,11 @@
     "ar": "عقب؛ الجزء الخلفي من القدم.",
     "fr": "Partie arrière du pied."
   },
+  "helped": {
+    "en": "Past form of help: gave assistance to someone.",
+    "ar": "صيغة الماضي من help؛ قدّم المساعدة لشخص.",
+    "fr": "Passé de help : a apporté une aide à quelqu’un."
+  },
   "hen": {
     "en": "An adult female chicken.",
     "ar": "دجاجة بالغة.",
@@ -3968,6 +4013,11 @@
     "en": "Views of natural or built surroundings.",
     "ar": "مناظر طبيعية أو عمرانية.",
     "fr": "Vues d'un environnement naturel ou construit."
+  },
+  "large": {
+    "en": "Of a greater size than usual.",
+    "ar": "ذو حجم أكبر من المعتاد.",
+    "fr": "D’une taille supérieure à la normale."
   },
   "lasted": {
     "en": "Continued for a period of time.",
@@ -4249,6 +4299,11 @@
     "ar": "خضروات ذات رائحة ونكهة قويتين تُستخدم في الطبخ.",
     "fr": "Légumes à l’odeur et au goût prononcés, utilisés en cuisine."
   },
+  "opens": {
+    "en": "Makes something no longer closed, or starts a file or program.",
+    "ar": "يفتح شيئًا مغلقًا أو يبدأ تشغيل ملف أو برنامج.",
+    "fr": "Ouvre quelque chose qui était fermé ou lance un fichier ou programme."
+  },
   "ordered": {
     "en": "Asked for food or a product; past form of order.",
     "ar": "طلب طعامًا أو منتجًا؛ صيغة الماضي من order.",
@@ -4494,6 +4549,11 @@
     "ar": "يتمرّن أو يمارس نشاطًا بانتظام لتحسين مهاراته.",
     "fr": "Effectue régulièrement une activité pour progresser."
   },
+  "prepares": {
+    "en": "Makes something ready for use or for an event.",
+    "ar": "يجهز شيئًا للاستخدام أو لمناسبة.",
+    "fr": "Rend quelque chose prêt à être utilisé ou à servir."
+  },
   "prescription": {
     "en": "A written instruction from a qualified health professional for medicine or treatment.",
     "ar": "تعليمات مكتوبة من مختص صحي مؤهل للحصول على دواء أو علاج.",
@@ -4738,6 +4798,11 @@
     "en": "Kept money for later instead of spending it.",
     "ar": "احتفظ بالمال لوقت لاحق بدل إنفاقه.",
     "fr": "A gardé de l'argent pour plus tard au lieu de le dépenser."
+  },
+  "saves": {
+    "en": "Keeps a file for later use, or protects someone from harm.",
+    "ar": "يحفظ ملفًا لاستخدامه لاحقًا أو يحمي شخصًا من الأذى.",
+    "fr": "Conserve un fichier pour plus tard ou protège quelqu’un d’un danger."
   },
   "saying": {
     "en": "Words that someone speaks, or the act of speaking.",
@@ -5344,6 +5409,11 @@
     "ar": "قطارات أو عربات متصلة تسير على السكك.",
     "fr": "Véhicules ferroviaires ou ensemble de wagons reliés."
   },
+  "travellers": {
+    "en": "People going from one place to another.",
+    "ar": "أشخاص ينتقلون من مكان إلى آخر.",
+    "fr": "Personnes qui se déplacent d’un endroit à un autre."
+  },
   "travelling": {
     "en": "Going from one place to another, often over a distance.",
     "ar": "الانتقال من مكان إلى آخر غالبًا لمسافة طويلة.",
@@ -5393,6 +5463,11 @@
     "en": "To add the latest information or improve a program.",
     "ar": "إضافة أحدث المعلومات أو تحسين برنامج.",
     "fr": "Ajouter les informations les plus récentes ou améliorer un programme."
+  },
+  "uses": {
+    "en": "Employs something for a particular purpose.",
+    "ar": "يستخدم شيئًا لغرض معين.",
+    "fr": "Se sert de quelque chose dans un but précis."
   },
   "vegetarian": {
     "en": "Eating food that does not include meat or fish.",

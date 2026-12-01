@@ -35702,6 +35702,40 @@
     ]
   },
   {
+    "word": "noah",
+    "meaning": "Noah (prénom)",
+    "level": 1,
+    "count": 5,
+    "groups": [
+      {
+        "theme": "At the Airport — À l’aéroport",
+        "section": "A missing suitcase"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Noah says that it is small and blue.",
+        "fr": "Noah dit qu’elle est petite et bleue."
+      },
+      {
+        "en": "The worker asks Noah to describe his suitcase.",
+        "fr": "L’employé demande à Noah de décrire sa valise."
+      },
+      {
+        "en": "Noah and his father arrive at the airport after a long flight.",
+        "fr": "Noah et son père arrivent à l’aéroport après un long vol."
+      },
+      {
+        "en": "They wait for their luggage, but Noah cannot find his suitcase.",
+        "fr": "Ils attendent leurs bagages, mais Noah ne trouve pas sa valise."
+      },
+      {
+        "en": "Noah thanks the worker, and the two travellers leave the airport.",
+        "fr": "Noah remercie l’employé, et les deux voyageurs quittent l’aéroport."
+      }
+    ]
+  },
+  {
     "word": "nose",
     "meaning": "nez",
     "level": 1,
@@ -42904,6 +42938,36 @@
     ]
   },
   {
+    "word": "picnic",
+    "meaning": "pique-nique",
+    "level": 1,
+    "count": 3,
+    "groups": [
+      {
+        "theme": "Family — La famille",
+        "section": "Organiser une sortie en famille"
+      },
+      {
+        "theme": "Family — La famille",
+        "section": "A picnic in the park"
+      }
+    ],
+    "examples": [
+      {
+        "en": "We can bring a picnic if the weather is nice.",
+        "fr": "Nous pouvons apporter un pique-nique s’il fait beau."
+      },
+      {
+        "en": "On Saturday morning, a family prepares a picnic.",
+        "fr": "Samedi matin, une famille prépare un pique-nique."
+      },
+      {
+        "en": "Before leaving, everyone helps clean the picnic area.",
+        "fr": "Avant de partir, tout le monde aide à nettoyer l’espace de pique-nique."
+      }
+    ]
+  },
+  {
     "word": "piece",
     "meaning": "morceau",
     "level": 1,
@@ -46226,6 +46290,28 @@
     ]
   },
   {
+    "word": "emma",
+    "meaning": "Emma (prénom)",
+    "level": 1,
+    "count": 2,
+    "groups": [
+      {
+        "theme": "At School — À l’école",
+        "section": "A science project"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Emma reads a book, and Adam looks for pictures.",
+        "fr": "Emma lit un livre et Adam cherche des images."
+      },
+      {
+        "en": "On Monday, Emma and Adam work on a science project at school.",
+        "fr": "Lundi, Emma et Adam travaillent sur un projet de sciences à l’école."
+      }
+    ]
+  },
+  {
     "word": "empty",
     "meaning": "vide",
     "level": 1,
@@ -47758,6 +47844,28 @@
     ]
   },
   {
+    "word": "maya",
+    "meaning": "Maya (prénom)",
+    "level": 1,
+    "count": 2,
+    "groups": [
+      {
+        "theme": "Technology — La technologie",
+        "section": "The missing file"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Maya uses a computer to write a story for school.",
+        "fr": "Maya utilise un ordinateur pour écrire une histoire pour l’école."
+      },
+      {
+        "en": "Maya saves the file before she turns off the computer.",
+        "fr": "Maya enregistre le fichier avant d’éteindre l’ordinateur."
+      }
+    ]
+  },
+  {
     "word": "met",
     "meaning": "a rencontré (passé de meet)",
     "level": 1,
@@ -48352,6 +48460,32 @@
     ]
   },
   {
+    "word": "reads",
+    "meaning": "lit",
+    "level": 1,
+    "count": 2,
+    "groups": [
+      {
+        "theme": "At School — À l’école",
+        "section": "A science project"
+      },
+      {
+        "theme": "Family — La famille",
+        "section": "A picnic in the park"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Their mother reads a book under a tree.",
+        "fr": "Leur mère lit un livre sous un arbre."
+      },
+      {
+        "en": "Emma reads a book, and Adam looks for pictures.",
+        "fr": "Emma lit un livre et Adam cherche des images."
+      }
+    ]
+  },
+  {
     "word": "receipt",
     "meaning": "reçu",
     "level": 1,
@@ -48530,6 +48664,32 @@
       {
         "en": "Add a little salt and pepper.",
         "fr": "Ajoute un peu de sel et de poivre."
+      }
+    ]
+  },
+  {
+    "word": "sandwiches",
+    "meaning": "sandwichs",
+    "level": 1,
+    "count": 2,
+    "groups": [
+      {
+        "theme": "Family — La famille",
+        "section": "Organiser une sortie en famille"
+      },
+      {
+        "theme": "Family — La famille",
+        "section": "A picnic in the park"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Can we bring some sandwiches and fruit?",
+        "fr": "Pouvons-nous apporter des sandwichs et des fruits ?"
+      },
+      {
+        "en": "They put sandwiches, apples and water in a bag.",
+        "fr": "Ils mettent des sandwichs, des pommes et de l’eau dans un sac."
       }
     ]
   },
@@ -50660,6 +50820,24 @@
       {
         "en": "He apologized because he felt sorry.",
         "fr": "Il s'est excusé parce qu'il était désolé."
+      }
+    ]
+  },
+  {
+    "word": "apples",
+    "meaning": "pommes",
+    "level": 1,
+    "count": 1,
+    "groups": [
+      {
+        "theme": "Family — La famille",
+        "section": "A picnic in the park"
+      }
+    ],
+    "examples": [
+      {
+        "en": "They put sandwiches, apples and water in a bag.",
+        "fr": "Ils mettent des sandwichs, des pommes et de l’eau dans un sac."
       }
     ]
   },
@@ -53886,6 +54064,24 @@
     ]
   },
   {
+    "word": "finds",
+    "meaning": "trouve",
+    "level": 1,
+    "count": 1,
+    "groups": [
+      {
+        "theme": "At the Airport — À l’aéroport",
+        "section": "A missing suitcase"
+      }
+    ],
+    "examples": [
+      {
+        "en": "The worker finds the suitcase near the information desk.",
+        "fr": "L’employé trouve la valise près du comptoir d’information."
+      }
+    ]
+  },
+  {
     "word": "finger",
     "meaning": "doigt",
     "level": 1,
@@ -54624,6 +54820,24 @@
     ]
   },
   {
+    "word": "helped",
+    "meaning": "a aidé",
+    "level": 1,
+    "count": 1,
+    "groups": [
+      {
+        "theme": "At School — À l’école",
+        "section": "A science project"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Their teacher is proud of their work because they helped each other.",
+        "fr": "Leur enseignant est fier de leur travail parce qu’ils se sont entraidés."
+      }
+    ]
+  },
+  {
     "word": "hen",
     "meaning": "poule",
     "level": 1,
@@ -55268,6 +55482,24 @@
       {
         "en": "She paints landscapes with watercolors.",
         "fr": "Elle peint des paysages à l'aquarelle."
+      }
+    ]
+  },
+  {
+    "word": "large",
+    "meaning": "grand ; vaste",
+    "level": 1,
+    "count": 1,
+    "groups": [
+      {
+        "theme": "At School — À l’école",
+        "section": "A science project"
+      }
+    ],
+    "examples": [
+      {
+        "en": "They write their ideas on a large sheet of paper.",
+        "fr": "Ils écrivent leurs idées sur une grande feuille de papier."
       }
     ]
   },
@@ -56316,6 +56548,24 @@
     ]
   },
   {
+    "word": "opens",
+    "meaning": "ouvre",
+    "level": 1,
+    "count": 1,
+    "groups": [
+      {
+        "theme": "Technology — La technologie",
+        "section": "The missing file"
+      }
+    ],
+    "examples": [
+      {
+        "en": "When she opens her folder again, she cannot find the file.",
+        "fr": "Quand elle ouvre de nouveau son dossier, elle ne trouve pas le fichier."
+      }
+    ]
+  },
+  {
     "word": "ordered",
     "meaning": "commandé",
     "level": 1,
@@ -57194,6 +57444,24 @@
       {
         "en": "Our team practices twice a week.",
         "fr": "Notre équipe s'entraîne deux fois par semaine."
+      }
+    ]
+  },
+  {
+    "word": "prepares",
+    "meaning": "prépare",
+    "level": 1,
+    "count": 1,
+    "groups": [
+      {
+        "theme": "Family — La famille",
+        "section": "A picnic in the park"
+      }
+    ],
+    "examples": [
+      {
+        "en": "On Saturday morning, a family prepares a picnic.",
+        "fr": "Samedi matin, une famille prépare un pique-nique."
       }
     ]
   },
@@ -58112,6 +58380,24 @@
       {
         "en": "I saved my pocket money for a new game.",
         "fr": "J'ai économisé mon argent de poche pour un nouveau jeu."
+      }
+    ]
+  },
+  {
+    "word": "saves",
+    "meaning": "enregistre ; sauve",
+    "level": 1,
+    "count": 1,
+    "groups": [
+      {
+        "theme": "Technology — La technologie",
+        "section": "The missing file"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Maya saves the file before she turns off the computer.",
+        "fr": "Maya enregistre le fichier avant d’éteindre l’ordinateur."
       }
     ]
   },
@@ -60456,6 +60742,24 @@
     ]
   },
   {
+    "word": "travellers",
+    "meaning": "voyageurs",
+    "level": 1,
+    "count": 1,
+    "groups": [
+      {
+        "theme": "At the Airport — À l’aéroport",
+        "section": "A missing suitcase"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Noah thanks the worker, and the two travellers leave the airport.",
+        "fr": "Noah remercie l’employé, et les deux voyageurs quittent l’aéroport."
+      }
+    ]
+  },
+  {
     "word": "travelling",
     "meaning": "voyager ; en déplacement",
     "level": 1,
@@ -60650,6 +60954,24 @@
       {
         "en": "You used the wrong verb.",
         "fr": "Tu as utilisé le mauvais verbe."
+      }
+    ]
+  },
+  {
+    "word": "uses",
+    "meaning": "utilise",
+    "level": 1,
+    "count": 1,
+    "groups": [
+      {
+        "theme": "Technology — La technologie",
+        "section": "The missing file"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Maya uses a computer to write a story for school.",
+        "fr": "Maya utilise un ordinateur pour écrire une histoire pour l’école."
       }
     ]
   },

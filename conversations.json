@@ -646,5 +646,329 @@
         ]
       }
     ]
+  },
+  {
+    "id": "school-project",
+    "theme": "At School",
+    "title": "Préparer un projet de sciences",
+    "speakers": [
+      "Emma",
+      "Adam"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "What are you doing after school?",
+        "fr": "Que fais-tu après l’école ?"
+      },
+      {
+        "speaker": 1,
+        "en": "I am working on my science project.",
+        "fr": "Je travaille sur mon projet de sciences."
+      },
+      {
+        "speaker": 0,
+        "en": "Do you need any help?",
+        "fr": "As-tu besoin d’aide ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, could you help me find some pictures?",
+        "fr": "Oui, pourrais-tu m’aider à trouver des images ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Of course. We can go to the library.",
+        "fr": "Bien sûr. Nous pouvons aller à la bibliothèque."
+      },
+      {
+        "speaker": 1,
+        "en": "That is a good idea. Let us go together.",
+        "fr": "C’est une bonne idée. Allons-y ensemble."
+      },
+      {
+        "speaker": 0,
+        "en": "We can finish the project before dinner.",
+        "fr": "Nous pouvons terminer le projet avant le souper."
+      },
+      {
+        "speaker": 1,
+        "en": "Thank you for helping me.",
+        "fr": "Merci de m’aider."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "The library closes at five.",
+          "My pencil is blue."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "The project is about animals.",
+          "Our teacher is at school."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "I forgot my lunch.",
+          "My brother is at home."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "The picture is on the wall.",
+          "My book is in my bag."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-weekend",
+    "theme": "Family",
+    "title": "Organiser une sortie en famille",
+    "speakers": [
+      "Parent",
+      "Enfant"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "What would you like to do this weekend?",
+        "fr": "Qu’aimerais-tu faire cette fin de semaine ?"
+      },
+      {
+        "speaker": 1,
+        "en": "I would like to go to the park.",
+        "fr": "J’aimerais aller au parc."
+      },
+      {
+        "speaker": 0,
+        "en": "We can bring a picnic if the weather is nice.",
+        "fr": "Nous pouvons apporter un pique-nique s’il fait beau."
+      },
+      {
+        "speaker": 1,
+        "en": "Can we bring some sandwiches and fruit?",
+        "fr": "Pouvons-nous apporter des sandwichs et des fruits ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes, and we should bring water.",
+        "fr": "Oui, et nous devrions apporter de l’eau."
+      },
+      {
+        "speaker": 1,
+        "en": "I can help you prepare the food.",
+        "fr": "Je peux t’aider à préparer la nourriture."
+      },
+      {
+        "speaker": 0,
+        "en": "Great! We will leave after breakfast.",
+        "fr": "Super ! Nous partirons après le déjeuner."
+      },
+      {
+        "speaker": 1,
+        "en": "I am excited about our trip.",
+        "fr": "J’ai hâte de faire notre sortie."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "My homework is on the table.",
+          "The weather was cold yesterday."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "My shoes are under the bed.",
+          "The park is near our school."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "The water is cold.",
+          "My backpack is blue."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "I had a test yesterday.",
+          "The kitchen is clean."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "friends-game",
+    "theme": "Friends",
+    "title": "Inviter un ami à jouer",
+    "speakers": [
+      "Liam",
+      "Noah"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Would you like to play soccer with me?",
+        "fr": "Voudrais-tu jouer au soccer avec moi ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, but I have to finish my homework first.",
+        "fr": "Oui, mais je dois d’abord terminer mes devoirs."
+      },
+      {
+        "speaker": 0,
+        "en": "Can we meet at four o'clock?",
+        "fr": "Pouvons-nous nous retrouver à quatre heures ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, I can meet you at the park.",
+        "fr": "Oui, je peux te retrouver au parc."
+      },
+      {
+        "speaker": 0,
+        "en": "Do you have a soccer ball?",
+        "fr": "As-tu un ballon de soccer ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, I will bring my ball.",
+        "fr": "Oui, j’apporterai mon ballon."
+      },
+      {
+        "speaker": 0,
+        "en": "Do not forget your water bottle.",
+        "fr": "N’oublie pas ta bouteille d’eau."
+      },
+      {
+        "speaker": 1,
+        "en": "Thanks! See you at four.",
+        "fr": "Merci ! À quatre heures."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "The soccer ball is round.",
+          "My school is near the park."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "I have a blue pencil.",
+          "Soccer is my favourite sport."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "I played soccer yesterday.",
+          "My water bottle is empty."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "My shoes are black.",
+          "The park is very big."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "technology-help",
+    "theme": "Technology",
+    "title": "Demander de l’aide avec un ordinateur",
+    "speakers": [
+      "Élève",
+      "Enseignant"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Excuse me. I cannot find my file.",
+        "fr": "Excusez-moi. Je ne trouve pas mon fichier."
+      },
+      {
+        "speaker": 1,
+        "en": "Did you save your work?",
+        "fr": "As-tu enregistré ton travail ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes, I saved it in a folder.",
+        "fr": "Oui, je l’ai enregistré dans un dossier."
+      },
+      {
+        "speaker": 1,
+        "en": "Let us look in your folder together.",
+        "fr": "Regardons ensemble dans ton dossier."
+      },
+      {
+        "speaker": 0,
+        "en": "Here it is! Thank you.",
+        "fr": "Le voici ! Merci."
+      },
+      {
+        "speaker": 1,
+        "en": "Remember to save your work before closing the computer.",
+        "fr": "N’oublie pas d’enregistrer ton travail avant de fermer l’ordinateur."
+      },
+      {
+        "speaker": 0,
+        "en": "I will do that next time.",
+        "fr": "Je le ferai la prochaine fois."
+      },
+      {
+        "speaker": 1,
+        "en": "Good. Now you can finish your project.",
+        "fr": "Bien. Maintenant, tu peux terminer ton projet."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "Your keyboard is black.",
+          "The screen is very bright."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "The robot can follow instructions.",
+          "I have a new phone."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "The Internet connects people.",
+          "The charger is on the desk."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "My tablet is in my bag.",
+          "I forgot my headphones."
+        ]
+      }
+    ]
   }
 ]
