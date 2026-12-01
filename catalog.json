@@ -12153,5 +12153,525 @@
         "section": "Apprendre en lisant"
       }
     ]
+  },
+  {
+    "name": "Describing People — Décrire les personnes",
+    "items": [
+      {
+        "en": "My sister has long brown hair.",
+        "fr": "Ma sœur a les cheveux longs et bruns.",
+        "section": "Apparence"
+      },
+      {
+        "en": "He has short black hair and blue eyes.",
+        "fr": "Il a les cheveux courts et noirs et les yeux bleus.",
+        "section": "Apparence"
+      },
+      {
+        "en": "The boy is wearing glasses.",
+        "fr": "Le garçon porte des lunettes.",
+        "section": "Apparence"
+      },
+      {
+        "en": "My grandfather has grey hair.",
+        "fr": "Mon grand-père a les cheveux gris.",
+        "section": "Apparence"
+      },
+      {
+        "en": "The girl is taller than her brother.",
+        "fr": "La fille est plus grande que son frère.",
+        "section": "Apparence"
+      },
+      {
+        "en": "She is kind to everyone.",
+        "fr": "Elle est gentille avec tout le monde.",
+        "section": "Caractère"
+      },
+      {
+        "en": "My friend is patient and helpful.",
+        "fr": "Mon ami est patient et serviable.",
+        "section": "Caractère"
+      },
+      {
+        "en": "He is shy when he meets new people.",
+        "fr": "Il est timide lorsqu’il rencontre de nouvelles personnes.",
+        "section": "Caractère"
+      },
+      {
+        "en": "Our teacher is very friendly.",
+        "fr": "Notre enseignant est très sympathique.",
+        "section": "Caractère"
+      },
+      {
+        "en": "Adam is curious about the world.",
+        "fr": "Adam est curieux de découvrir le monde.",
+        "section": "Caractère"
+      },
+      {
+        "en": "Maya likes to help her friends.",
+        "fr": "Maya aime aider ses amis.",
+        "section": "Décrire les habitudes"
+      },
+      {
+        "en": "Noah always listens carefully.",
+        "fr": "Noah écoute toujours attentivement.",
+        "section": "Décrire les habitudes"
+      },
+      {
+        "en": "My cousin enjoys learning new things.",
+        "fr": "Mon cousin aime apprendre de nouvelles choses.",
+        "section": "Décrire les habitudes"
+      },
+      {
+        "en": "Emma shares her books with others.",
+        "fr": "Emma partage ses livres avec les autres.",
+        "section": "Décrire les habitudes"
+      },
+      {
+        "en": "He works hard at school.",
+        "fr": "Il travaille fort à l’école.",
+        "section": "Décrire les habitudes"
+      },
+      {
+        "en": "My sister is younger than me.",
+        "fr": "Ma sœur est plus jeune que moi.",
+        "section": "Comparer sans juger"
+      },
+      {
+        "en": "We both like playing soccer.",
+        "fr": "Nous aimons tous les deux jouer au soccer.",
+        "section": "Comparer sans juger"
+      },
+      {
+        "en": "Our hair is the same color.",
+        "fr": "Nos cheveux sont de la même couleur.",
+        "section": "Comparer sans juger"
+      },
+      {
+        "en": "We have different interests.",
+        "fr": "Nous avons des intérêts différents.",
+        "section": "Comparer sans juger"
+      },
+      {
+        "en": "She is more talkative than I am.",
+        "fr": "Elle est plus bavarde que moi.",
+        "section": "Comparer sans juger"
+      },
+      {
+        "en": "What does your friend look like?",
+        "fr": "À quoi ressemble ton ami ?",
+        "section": "Poser des questions"
+      },
+      {
+        "en": "What is your friend like?",
+        "fr": "Comment est ton ami ?",
+        "section": "Poser des questions"
+      },
+      {
+        "en": "Is your brother older than you?",
+        "fr": "Ton frère est-il plus âgé que toi ?",
+        "section": "Poser des questions"
+      },
+      {
+        "en": "Does she wear glasses?",
+        "fr": "Porte-t-elle des lunettes ?",
+        "section": "Poser des questions"
+      },
+      {
+        "en": "What do you like about your friend?",
+        "fr": "Qu’aimes-tu chez ton ami ?",
+        "section": "Poser des questions"
+      }
+    ]
+  },
+  {
+    "name": "Birthday & Celebrations — Anniversaires et fêtes",
+    "items": [
+      {
+        "en": "My birthday is next Friday.",
+        "fr": "Mon anniversaire est vendredi prochain.",
+        "section": "Préparer une fête"
+      },
+      {
+        "en": "We are planning a small birthday party.",
+        "fr": "Nous préparons une petite fête d’anniversaire.",
+        "section": "Préparer une fête"
+      },
+      {
+        "en": "Can you come to my party?",
+        "fr": "Peux-tu venir à ma fête ?",
+        "section": "Préparer une fête"
+      },
+      {
+        "en": "I will invite my classmates.",
+        "fr": "J’inviterai mes camarades de classe.",
+        "section": "Préparer une fête"
+      },
+      {
+        "en": "Let us decorate the room together.",
+        "fr": "Décorons la pièce ensemble.",
+        "section": "Préparer une fête"
+      },
+      {
+        "en": "Happy birthday to you!",
+        "fr": "Joyeux anniversaire !",
+        "section": "À la fête"
+      },
+      {
+        "en": "Make a wish before you blow out the candles.",
+        "fr": "Fais un vœu avant de souffler les bougies.",
+        "section": "À la fête"
+      },
+      {
+        "en": "Would you like a piece of cake?",
+        "fr": "Voudrais-tu un morceau de gâteau ?",
+        "section": "À la fête"
+      },
+      {
+        "en": "We can play music and dance.",
+        "fr": "Nous pouvons mettre de la musique et danser.",
+        "section": "À la fête"
+      },
+      {
+        "en": "The children are playing a game.",
+        "fr": "Les enfants jouent à un jeu.",
+        "section": "À la fête"
+      },
+      {
+        "en": "This gift is for you.",
+        "fr": "Ce cadeau est pour toi.",
+        "section": "Offrir et remercier"
+      },
+      {
+        "en": "Thank you for the lovely present.",
+        "fr": "Merci pour ce joli cadeau.",
+        "section": "Offrir et remercier"
+      },
+      {
+        "en": "I made a card for your birthday.",
+        "fr": "J’ai fabriqué une carte pour ton anniversaire.",
+        "section": "Offrir et remercier"
+      },
+      {
+        "en": "I hope you like your surprise.",
+        "fr": "J’espère que tu aimes ta surprise.",
+        "section": "Offrir et remercier"
+      },
+      {
+        "en": "Thank you for coming to my party.",
+        "fr": "Merci d’être venu à ma fête.",
+        "section": "Offrir et remercier"
+      },
+      {
+        "en": "We celebrate with our family.",
+        "fr": "Nous célébrons en famille.",
+        "section": "Célébrer ensemble"
+      },
+      {
+        "en": "People have different holiday traditions.",
+        "fr": "Les gens ont différentes traditions de fête.",
+        "section": "Célébrer ensemble"
+      },
+      {
+        "en": "We prepare a special meal together.",
+        "fr": "Nous préparons un repas spécial ensemble.",
+        "section": "Célébrer ensemble"
+      },
+      {
+        "en": "Everyone is welcome at our table.",
+        "fr": "Tout le monde est le bienvenu à notre table.",
+        "section": "Célébrer ensemble"
+      },
+      {
+        "en": "We take pictures to remember the day.",
+        "fr": "Nous prenons des photos pour nous souvenir de cette journée.",
+        "section": "Célébrer ensemble"
+      },
+      {
+        "en": "What time does the party begin?",
+        "fr": "À quelle heure la fête commence-t-elle ?",
+        "section": "Organiser"
+      },
+      {
+        "en": "Who is bringing the cake?",
+        "fr": "Qui apporte le gâteau ?",
+        "section": "Organiser"
+      },
+      {
+        "en": "Please put the balloons near the door.",
+        "fr": "Place les ballons près de la porte, s’il te plaît.",
+        "section": "Organiser"
+      },
+      {
+        "en": "We should clean up after the party.",
+        "fr": "Nous devrions ranger après la fête.",
+        "section": "Organiser"
+      },
+      {
+        "en": "I had a wonderful time.",
+        "fr": "J’ai passé un excellent moment.",
+        "section": "Organiser"
+      }
+    ]
+  },
+  {
+    "name": "Plans & Invitations — Projets et invitations",
+    "items": [
+      {
+        "en": "Would you like to come to my house?",
+        "fr": "Voudrais-tu venir chez moi ?",
+        "section": "Proposer une activité"
+      },
+      {
+        "en": "Let us go to the library after school.",
+        "fr": "Allons à la bibliothèque après l’école.",
+        "section": "Proposer une activité"
+      },
+      {
+        "en": "How about a picnic in the park?",
+        "fr": "Et si nous faisions un pique-nique au parc ?",
+        "section": "Proposer une activité"
+      },
+      {
+        "en": "Do you want to watch a movie tonight?",
+        "fr": "Veux-tu regarder un film ce soir ?",
+        "section": "Proposer une activité"
+      },
+      {
+        "en": "We could play a board game together.",
+        "fr": "Nous pourrions jouer ensemble à un jeu de société.",
+        "section": "Proposer une activité"
+      },
+      {
+        "en": "Yes, I would love to come.",
+        "fr": "Oui, j’aimerais beaucoup venir.",
+        "section": "Accepter"
+      },
+      {
+        "en": "That sounds like a great idea.",
+        "fr": "Cela semble être une excellente idée.",
+        "section": "Accepter"
+      },
+      {
+        "en": "I am free on Saturday afternoon.",
+        "fr": "Je suis libre samedi après-midi.",
+        "section": "Accepter"
+      },
+      {
+        "en": "Thank you for inviting me.",
+        "fr": "Merci de m’avoir invité.",
+        "section": "Accepter"
+      },
+      {
+        "en": "I am looking forward to it.",
+        "fr": "J’ai hâte.",
+        "section": "Accepter"
+      },
+      {
+        "en": "I am sorry, I cannot come today.",
+        "fr": "Désolé, je ne peux pas venir aujourd’hui.",
+        "section": "Refuser poliment"
+      },
+      {
+        "en": "I have to finish my homework first.",
+        "fr": "Je dois d’abord terminer mes devoirs.",
+        "section": "Refuser poliment"
+      },
+      {
+        "en": "Maybe we can meet another day.",
+        "fr": "Peut-être pourrons-nous nous retrouver un autre jour.",
+        "section": "Refuser poliment"
+      },
+      {
+        "en": "I already have plans for tonight.",
+        "fr": "J’ai déjà des projets pour ce soir.",
+        "section": "Refuser poliment"
+      },
+      {
+        "en": "Thanks, but I need to go home.",
+        "fr": "Merci, mais je dois rentrer.",
+        "section": "Refuser poliment"
+      },
+      {
+        "en": "What time should we meet?",
+        "fr": "À quelle heure devrions-nous nous retrouver ?",
+        "section": "Fixer un rendez-vous"
+      },
+      {
+        "en": "Let us meet at four o'clock.",
+        "fr": "Retrouvons-nous à quatre heures.",
+        "section": "Fixer un rendez-vous"
+      },
+      {
+        "en": "Where would you like to meet?",
+        "fr": "Où aimerais-tu nous retrouver ?",
+        "section": "Fixer un rendez-vous"
+      },
+      {
+        "en": "I will wait for you at the entrance.",
+        "fr": "Je t’attendrai à l’entrée.",
+        "section": "Fixer un rendez-vous"
+      },
+      {
+        "en": "Please tell me if you are running late.",
+        "fr": "Dis-moi si tu es en retard.",
+        "section": "Fixer un rendez-vous"
+      },
+      {
+        "en": "It is raining, so let us stay inside.",
+        "fr": "Il pleut, alors restons à l’intérieur.",
+        "section": "Changer de plan"
+      },
+      {
+        "en": "Can we change the time of our meeting?",
+        "fr": "Pouvons-nous changer l’heure de notre rendez-vous ?",
+        "section": "Changer de plan"
+      },
+      {
+        "en": "We can meet tomorrow instead.",
+        "fr": "Nous pouvons nous retrouver demain à la place.",
+        "section": "Changer de plan"
+      },
+      {
+        "en": "Do not forget to bring your water bottle.",
+        "fr": "N’oublie pas d’apporter ta bouteille d’eau.",
+        "section": "Changer de plan"
+      },
+      {
+        "en": "See you there on Saturday!",
+        "fr": "On se voit là-bas samedi !",
+        "section": "Changer de plan"
+      }
+    ]
+  },
+  {
+    "name": "Emergency & Safety — Urgences et sécurité",
+    "items": [
+      {
+        "en": "I need help, please.",
+        "fr": "J’ai besoin d’aide, s’il vous plaît.",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "Please tell a trusted adult.",
+        "fr": "Préviens un adulte de confiance, s’il te plaît.",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "Where is the nearest hospital?",
+        "fr": "Où est l’hôpital le plus proche ?",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "Someone is hurt and needs help.",
+        "fr": "Quelqu’un est blessé et a besoin d’aide.",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "Call emergency services if there is immediate danger.",
+        "fr": "Appelle les services d’urgence en cas de danger immédiat.",
+        "section": "Demander de l’aide"
+      },
+      {
+        "en": "Look both ways before crossing the street.",
+        "fr": "Regarde des deux côtés avant de traverser la rue.",
+        "section": "À l’extérieur"
+      },
+      {
+        "en": "Wait until the pedestrian light turns green.",
+        "fr": "Attends que le feu pour piétons passe au vert.",
+        "section": "À l’extérieur"
+      },
+      {
+        "en": "Wear a helmet when you ride your bike.",
+        "fr": "Porte un casque lorsque tu fais du vélo.",
+        "section": "À l’extérieur"
+      },
+      {
+        "en": "Stay away from moving cars.",
+        "fr": "Reste loin des voitures en mouvement.",
+        "section": "À l’extérieur"
+      },
+      {
+        "en": "Tell an adult if you get lost.",
+        "fr": "Préviens un adulte si tu te perds.",
+        "section": "À l’extérieur"
+      },
+      {
+        "en": "Follow the teacher's instructions.",
+        "fr": "Suis les consignes de l’enseignant.",
+        "section": "À l’école"
+      },
+      {
+        "en": "Walk calmly to the emergency exit.",
+        "fr": "Marche calmement vers la sortie de secours.",
+        "section": "À l’école"
+      },
+      {
+        "en": "Stay with your class during a fire drill.",
+        "fr": "Reste avec ta classe pendant un exercice d’évacuation.",
+        "section": "À l’école"
+      },
+      {
+        "en": "Do not touch broken glass.",
+        "fr": "Ne touche pas au verre brisé.",
+        "section": "À l’école"
+      },
+      {
+        "en": "Ask an adult to help you.",
+        "fr": "Demande à un adulte de t’aider.",
+        "section": "À l’école"
+      },
+      {
+        "en": "Keep your password private.",
+        "fr": "Garde ton mot de passe secret.",
+        "section": "Sécurité en ligne"
+      },
+      {
+        "en": "Do not share your address online.",
+        "fr": "Ne communique pas ton adresse en ligne.",
+        "section": "Sécurité en ligne"
+      },
+      {
+        "en": "Ask a trusted adult before opening an unknown link.",
+        "fr": "Demande à un adulte de confiance avant d’ouvrir un lien inconnu.",
+        "section": "Sécurité en ligne"
+      },
+      {
+        "en": "Tell someone you trust if a message worries you.",
+        "fr": "Parle à une personne de confiance si un message t’inquiète.",
+        "section": "Sécurité en ligne"
+      },
+      {
+        "en": "You can stop an online conversation.",
+        "fr": "Tu peux mettre fin à une conversation en ligne.",
+        "section": "Sécurité en ligne"
+      },
+      {
+        "en": "I do not know where I am.",
+        "fr": "Je ne sais pas où je suis.",
+        "section": "Communiquer clairement"
+      },
+      {
+        "en": "Can you help me find my family?",
+        "fr": "Pouvez-vous m’aider à retrouver ma famille ?",
+        "section": "Communiquer clairement"
+      },
+      {
+        "en": "Please stay with me until help arrives.",
+        "fr": "Restez avec moi jusqu’à l’arrivée des secours, s’il vous plaît.",
+        "section": "Communiquer clairement"
+      },
+      {
+        "en": "My friend fell and hurt his leg.",
+        "fr": "Mon ami est tombé et s’est blessé à la jambe.",
+        "section": "Communiquer clairement"
+      },
+      {
+        "en": "I will explain what happened.",
+        "fr": "Je vais expliquer ce qui s’est passé.",
+        "section": "Communiquer clairement"
+      }
+    ]
   }
 ]

@@ -1358,3 +1358,42 @@ circles|Figures planes dont tous les points du bord sont à égale distance du c
 also|Indique que l’on ajoute un élément à ce qui a déjà été dit.
 him|Pronom complément utilisé pour une personne de genre masculin.
 circle|Figure plane dont tous les points du bord sont à la même distance du centre.
+glasses|Accessoire à verres porté devant les yeux pour corriger ou protéger la vision.
+grey|Couleur intermédiaire entre le noir et le blanc.
+girl|Enfant de sexe féminin.
+helpful|Qui aide les autres ou facilite une tâche.
+shy|Qui se sent réservé ou gêné en présence d’autres personnes.
+shares|Donne une partie de quelque chose à d’autres personnes ou l’utilise avec elles.
+talkative|Qui parle beaucoup.
+planning|Organiser à l’avance ce que l’on veut faire.
+decorate|Ajouter des éléments pour rendre un lieu ou un objet plus attrayant.
+blow|Faire sortir de l’air de sa bouche ou déplacer de l’air.
+candles|Objets de cire munis d’une mèche que l’on allume.
+dance|Bouger le corps en suivant un rythme.
+surprise|Chose ou événement inattendu.
+traditions|Coutumes transmises au sein d’une famille ou d’un groupe.
+bringing|Action de transporter quelque chose vers une personne ou un endroit.
+balloons|Enveloppes souples gonflées d’air ou de gaz.
+nearest|Situé à la plus courte distance.
+services|Activités organisées pour répondre à des besoins.
+immediate|Qui se produit ou doit être traité sans délai.
+moving|Qui change de position.
+calmly|D’une manière tranquille et maîtrisée.
+drill|Exercice répété pour apprendre à agir dans une situation.
+private|Réservé à une personne ou à un groupe autorisé.
+address|Renseignement indiquant où se trouve un lieu ou comment joindre quelqu’un.
+opening|Action de rendre accessible ce qui est fermé.
+unknown|Que l’on ne connaît pas.
+link|Élément qui relie deux choses, notamment une adresse cliquable sur Internet.
+trust|Croire que quelqu’un est digne de confiance.
+worries|Provoque de l’inquiétude ou désigne des préoccupations.
+wears|A sur soi un vêtement ou un accessoire.
+cinema|Lieu où des films sont projetés au public.
+named|Qui porte un nom particulier.
+being|Forme en -ing du verbe be.
+sends|Fait parvenir quelque chose à une personne ou un lieu.
+decide|Choisir ce que l’on va faire.
+walks|Se déplace à pied.
+safely|Sans danger ou en évitant les dangers.
+emma's|Forme possessive du prénom Emma ; indique un lien ou une appartenance.
+adam's|Forme possessive du prénom Adam ; indique un lien ou une appartenance.

@@ -170,5 +170,186 @@
         ]
       }
     ]
+  },
+  {
+    "id": "describe",
+    "title": "Décrire une personne",
+    "rule": "Utilise be pour les adjectifs et have/has pour les caractéristiques physiques.",
+    "items": [
+      {
+        "fr": "Elle a les cheveux bruns.",
+        "en": "She has brown hair.",
+        "why": "She + has.",
+        "alternatives": []
+      },
+      {
+        "fr": "Mon ami est serviable.",
+        "en": "My friend is helpful.",
+        "why": "Be + adjectif.",
+        "alternatives": []
+      },
+      {
+        "fr": "Il porte des lunettes.",
+        "en": "He wears glasses.",
+        "why": "He + wears.",
+        "alternatives": []
+      },
+      {
+        "fr": "Ma sœur est plus grande que moi.",
+        "en": "My sister is taller than me.",
+        "why": "Comparatif taller than.",
+        "alternatives": [
+          "My sister is taller than I am."
+        ]
+      },
+      {
+        "fr": "Nous aimons tous les deux le soccer.",
+        "en": "We both like soccer.",
+        "why": "Both indique les deux personnes.",
+        "alternatives": [
+          "Both of us like soccer."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inviting",
+    "title": "Inviter et répondre poliment",
+    "rule": "Would you like to + verbe de base ; could et can expriment une proposition ou une demande.",
+    "items": [
+      {
+        "fr": "Voudrais-tu venir chez moi ?",
+        "en": "Would you like to come to my house?",
+        "why": "Would you like to + come.",
+        "alternatives": [
+          "Would you like to come over to my house?"
+        ]
+      },
+      {
+        "fr": "Retrouvons-nous à quatre heures.",
+        "en": "Let us meet at four o'clock.",
+        "why": "Let us + meet.",
+        "alternatives": [
+          "Let's meet at four o'clock.",
+          "Let's meet at four."
+        ]
+      },
+      {
+        "fr": "Je suis libre samedi.",
+        "en": "I am free on Saturday.",
+        "why": "On devant un jour.",
+        "alternatives": [
+          "I'm free on Saturday.",
+          "I am free Saturday."
+        ]
+      },
+      {
+        "fr": "Je ne peux pas venir aujourd’hui.",
+        "en": "I cannot come today.",
+        "why": "Cannot + come.",
+        "alternatives": [
+          "I can't come today.",
+          "I can not come today."
+        ]
+      },
+      {
+        "fr": "Merci de m’avoir invité.",
+        "en": "Thank you for inviting me.",
+        "why": "For + inviting.",
+        "alternatives": [
+          "Thanks for inviting me."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "safety",
+    "title": "Donner des consignes de sécurité",
+    "rule": "L’impératif utilise la base verbale ; do not + verbe pour interdire.",
+    "items": [
+      {
+        "fr": "Porte un casque.",
+        "en": "Wear a helmet.",
+        "why": "Impératif wear.",
+        "alternatives": []
+      },
+      {
+        "fr": "Ne touche pas au verre brisé.",
+        "en": "Do not touch broken glass.",
+        "why": "Do not + touch.",
+        "alternatives": [
+          "Don't touch broken glass."
+        ]
+      },
+      {
+        "fr": "Demande de l’aide à un adulte.",
+        "en": "Ask an adult for help.",
+        "why": "Ask someone for help.",
+        "alternatives": [
+          "Ask an adult to help you."
+        ]
+      },
+      {
+        "fr": "Garde ton mot de passe secret.",
+        "en": "Keep your password private.",
+        "why": "Keep + objet + adjectif.",
+        "alternatives": [
+          "Keep your password secret."
+        ]
+      },
+      {
+        "fr": "Attends que le feu passe au vert.",
+        "en": "Wait until the light turns green.",
+        "why": "Until indique jusqu’à ce que.",
+        "alternatives": [
+          "Wait until the light is green."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "celebrate",
+    "title": "Raconter une fête",
+    "rule": "Le passé simple raconte des actions terminées. Utilise les verbes réguliers ou irréguliers appropriés.",
+    "items": [
+      {
+        "fr": "Nous avons préparé un gâteau.",
+        "en": "We made a cake.",
+        "why": "Make → made.",
+        "alternatives": [
+          "We prepared a cake."
+        ]
+      },
+      {
+        "fr": "Elle a invité ses amis.",
+        "en": "She invited her friends.",
+        "why": "Invite → invited.",
+        "alternatives": []
+      },
+      {
+        "fr": "Ils ont dansé ensemble.",
+        "en": "They danced together.",
+        "why": "Dance → danced.",
+        "alternatives": []
+      },
+      {
+        "fr": "Il a reçu un cadeau.",
+        "en": "He got a gift.",
+        "why": "Get → got.",
+        "alternatives": [
+          "He received a gift.",
+          "He got a present.",
+          "He received a present."
+        ]
+      },
+      {
+        "fr": "J’ai passé un excellent moment.",
+        "en": "I had a wonderful time.",
+        "why": "Have → had.",
+        "alternatives": [
+          "I had a great time."
+        ]
+      }
+    ]
   }
 ]

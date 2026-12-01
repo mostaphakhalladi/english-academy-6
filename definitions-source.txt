@@ -1359,3 +1359,42 @@ circles|Flat shapes whose boundary points are all the same distance from the cen
 also|Indicates that something is added to what has already been said.|يدل على إضافة شيء إلى ما قيل سابقًا.
 him|An object pronoun used for a male person.|ضمير مفعول به يُستخدم للإشارة إلى شخص مذكر.
 circle|A round flat shape whose boundary points are all equally far from its center.|شكل مستوٍ مستدير تبعد نقاط محيطه المسافة نفسها عن مركزه.
+glasses|Lenses worn in a frame in front of the eyes to improve or protect vision.|عدسات توضع في إطار أمام العينين لتحسين الرؤية أو حمايتها.
+grey|A color between black and white.|لون بين الأسود والأبيض.
+girl|A female child.|طفلة صغيرة في سن الطفولة.
+helpful|Giving help or making a task easier.|يقدم المساعدة أو يسهل مهمة.
+shy|Feeling nervous or reserved around other people.|يشعر بالخجل أو التحفظ أمام الآخرين.
+shares|Gives part of something to others or uses it with them.|يعطي جزءًا من شيء للآخرين أو يستخدمه معهم.
+talkative|Someone who talks a lot.|شخص كثير الكلام.
+planning|Arranging in advance what one intends to do.|تنظيم ما ينوي المرء فعله مسبقًا.
+decorate|To add things to make a place or object more attractive.|إضافة أشياء لجعل مكان أو جسم أكثر جمالًا.
+blow|To push air out of the mouth or move air.|إخراج الهواء من الفم أو تحريك الهواء.
+candles|Wax objects with wicks that can be lit.|أجسام من الشمع لها فتائل يمكن إشعالها.
+dance|To move the body to a rhythm.|تحريك الجسم وفق إيقاع.
+surprise|An unexpected thing or event.|شيء أو حدث غير متوقع.
+traditions|Customs passed down within a family or group.|عادات تنتقل داخل الأسرة أو الجماعة.
+bringing|Carrying something toward a person or place.|نقل شيء إلى شخص أو مكان.
+balloons|Flexible containers filled with air or gas.|أغلفة مرنة مملوءة بالهواء أو الغاز.
+nearest|Located at the shortest distance.|يقع على أقصر مسافة.
+services|Organized activities that meet people's needs.|أنشطة منظمة لتلبية احتياجات الناس.
+immediate|Happening or needing attention without delay.|يحدث أو يتطلب اهتمامًا دون تأخير.
+moving|Changing position.|يغير موضعه.
+calmly|In a peaceful and controlled manner.|بطريقة هادئة ومتزنة.
+drill|A practice activity for learning how to act in a situation.|تدريب لتعلم كيفية التصرف في موقف معين.
+private|Reserved for a person or authorized group.|مخصص لشخص أو مجموعة مخولة.
+address|Information indicating a location or how to contact someone.|معلومات تحدد مكانًا أو طريقة الاتصال بشخص.
+opening|Making something that is closed accessible.|جعل شيء مغلق متاحًا.
+unknown|Not known or familiar.|غير معروف أو غير مألوف.
+link|Something connecting two things, including a clickable web address.|شيء يربط بين شيئين، مثل عنوان إلكتروني قابل للنقر.
+trust|To believe that someone is reliable.|الاعتقاد بأن شخصًا جدير بالثقة.
+worries|Causes concern or refers to concerns.|يسبب القلق أو يشير إلى المخاوف.
+wears|Has clothing or an accessory on the body.|يرتدي ملابس أو إكسسوارًا.
+cinema|A place where films are shown to an audience.|مكان تُعرض فيه الأفلام على الجمهور.
+named|Having a particular name.|يحمل اسمًا معينًا.
+being|The -ing form of the verb be.|صيغة الفعل be المنتهية بـ ing.
+sends|Causes something to reach a person or place.|يرسل شيئًا إلى شخص أو مكان.
+decide|To choose what to do.|اختيار ما ينبغي فعله.
+walks|Moves on foot.|يمشي على قدميه.
+safely|Without danger or while avoiding danger.|بأمان أو مع تجنب الأخطار.
+emma's|The possessive form of Emma, showing a relationship or ownership.|صيغة الملكية للاسم إيما، تدل على علاقة أو انتماء.
+adam's|The possessive form of Adam, showing a relationship or ownership.|صيغة الملكية للاسم آدم، تدل على علاقة أو انتماء.

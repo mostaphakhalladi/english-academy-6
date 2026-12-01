@@ -1294,5 +1294,329 @@
         ]
       }
     ]
+  },
+  {
+    "id": "describe-friend",
+    "theme": "Describing People",
+    "title": "Présenter un ami",
+    "speakers": [
+      "Emma",
+      "Adam"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Who is your new friend?",
+        "fr": "Qui est ton nouvel ami ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Her name is Maya.",
+        "fr": "Elle s’appelle Maya."
+      },
+      {
+        "speaker": 0,
+        "en": "What does she look like?",
+        "fr": "À quoi ressemble-t-elle ?"
+      },
+      {
+        "speaker": 1,
+        "en": "She has long brown hair and wears glasses.",
+        "fr": "Elle a les cheveux longs et bruns et porte des lunettes."
+      },
+      {
+        "speaker": 0,
+        "en": "What is she like?",
+        "fr": "Comment est-elle ?"
+      },
+      {
+        "speaker": 1,
+        "en": "She is kind and helpful.",
+        "fr": "Elle est gentille et serviable."
+      },
+      {
+        "speaker": 0,
+        "en": "What does she like to do?",
+        "fr": "Qu’aime-t-elle faire ?"
+      },
+      {
+        "speaker": 1,
+        "en": "She likes to read books and play soccer.",
+        "fr": "Elle aime lire des livres et jouer au soccer."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "At four o'clock.",
+          "In the school bag."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "She goes to school by bus.",
+          "She likes science."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "She has two pencils.",
+          "She lives near the park."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "She is eleven years old.",
+          "She has blue eyes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "birthday-planning",
+    "theme": "Birthday & Celebrations",
+    "title": "Préparer une fête",
+    "speakers": [
+      "Parent",
+      "Enfant"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "What would you like for your birthday?",
+        "fr": "Que voudrais-tu pour ton anniversaire ?"
+      },
+      {
+        "speaker": 1,
+        "en": "I would like to invite my friends to our house.",
+        "fr": "J’aimerais inviter mes amis chez nous."
+      },
+      {
+        "speaker": 0,
+        "en": "When should we have the party?",
+        "fr": "Quand devrions-nous faire la fête ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Saturday afternoon would be great.",
+        "fr": "Samedi après-midi serait parfait."
+      },
+      {
+        "speaker": 0,
+        "en": "Can you help me decorate the room?",
+        "fr": "Peux-tu m’aider à décorer la pièce ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, I can put up the balloons.",
+        "fr": "Oui, je peux accrocher les ballons."
+      },
+      {
+        "speaker": 0,
+        "en": "We can make a cake together.",
+        "fr": "Nous pouvons préparer un gâteau ensemble."
+      },
+      {
+        "speaker": 1,
+        "en": "Thank you! I am looking forward to it.",
+        "fr": "Merci ! J’ai hâte."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "The library closes at five.",
+          "The bus is at the station."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "The cake is on the table.",
+          "My bag is red."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "I went to school yesterday.",
+          "My friend likes science."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "My homework is in my bag.",
+          "The light is green."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "invitation-movie",
+    "theme": "Plans & Invitations",
+    "title": "Inviter un ami au cinéma",
+    "speakers": [
+      "Maya",
+      "Emma"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Would you like to watch a movie with me?",
+        "fr": "Voudrais-tu regarder un film avec moi ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, that sounds like a great idea.",
+        "fr": "Oui, cela semble être une excellente idée."
+      },
+      {
+        "speaker": 0,
+        "en": "Are you free on Friday evening?",
+        "fr": "Es-tu libre vendredi soir ?"
+      },
+      {
+        "speaker": 1,
+        "en": "I am sorry, I have plans for Friday.",
+        "fr": "Désolée, j’ai des projets pour vendredi."
+      },
+      {
+        "speaker": 0,
+        "en": "Can we meet on Saturday instead?",
+        "fr": "Pouvons-nous nous retrouver samedi à la place ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, Saturday works for me.",
+        "fr": "Oui, samedi me convient."
+      },
+      {
+        "speaker": 0,
+        "en": "Let us meet at the cinema at two.",
+        "fr": "Retrouvons-nous au cinéma à deux heures."
+      },
+      {
+        "speaker": 1,
+        "en": "Great! See you there.",
+        "fr": "Super ! On se voit là-bas."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "I have a blue pencil.",
+          "The teacher is in the class."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "The movie is very funny.",
+          "I have two books."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "The airport is near the city.",
+          "I have a headache."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "The soup is delicious.",
+          "My sister is tall."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "safety-online",
+    "theme": "Emergency & Safety",
+    "title": "Un message inquiétant",
+    "speakers": [
+      "Enfant",
+      "Parent"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "I have a message from someone I do not know.",
+        "fr": "J’ai un message d’une personne que je ne connais pas."
+      },
+      {
+        "speaker": 1,
+        "en": "Does the message worry you?",
+        "fr": "Le message t’inquiète-t-il ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes, it asks for my address.",
+        "fr": "Oui, il demande mon adresse."
+      },
+      {
+        "speaker": 1,
+        "en": "Do not share your address with that person.",
+        "fr": "Ne communique pas ton adresse à cette personne."
+      },
+      {
+        "speaker": 0,
+        "en": "Should I open the link in the message?",
+        "fr": "Devrais-je ouvrir le lien dans le message ?"
+      },
+      {
+        "speaker": 1,
+        "en": "No. Let us look at the message together first.",
+        "fr": "Non. Regardons d’abord le message ensemble."
+      },
+      {
+        "speaker": 0,
+        "en": "Thank you for helping me.",
+        "fr": "Merci de m’aider."
+      },
+      {
+        "speaker": 1,
+        "en": "You can always ask me for help.",
+        "fr": "Tu peux toujours me demander de l’aide."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "Where is the library?",
+          "What time is dinner?"
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "Please open the window.",
+          "Put the pencil on the desk."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "The party starts at two.",
+          "My shoes are black."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "The room has two beds.",
+          "The bus leaves at seven."
+        ]
+      }
+    ]
   }
 ]

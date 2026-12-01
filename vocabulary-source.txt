@@ -1947,3 +1947,42 @@ draws|dessine
 circles|cercles
 also|aussi ; également
 him|lui ; le
+glasses|lunettes
+grey|gris
+girl|fille
+helpful|serviable ; utile
+shy|timide
+shares|partage
+talkative|bavard
+planning|planifier ; préparation
+decorate|décorer
+blow|souffler
+candles|bougies
+dance|danser ; danse
+surprise|surprise
+traditions|traditions
+bringing|apporter ; en apportant
+balloons|ballons de baudruche
+nearest|le plus proche
+services|services
+immediate|immédiat
+moving|en mouvement
+calmly|calmement
+drill|exercice d’entraînement
+private|privé ; confidentiel
+address|adresse
+opening|ouvrir ; ouverture
+unknown|inconnu
+link|lien
+trust|faire confiance ; confiance
+worries|inquiète ; soucis
+wears|porte
+cinema|cinéma
+named|nommé ; appelé
+being|étant ; être
+sends|envoie
+decide|décider
+walks|marche
+safely|en sécurité
+emma's|d’Emma
+adam's|d’Adam

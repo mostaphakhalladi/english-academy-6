@@ -3183,5 +3183,35 @@
     "src": "visual/custom/shapes-pink.svg",
     "source": "English Academy 6",
     "kind": "illustration"
+  },
+  "candles": {
+    "src": "visual/custom/v27-candles.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "balloons": {
+    "src": "visual/custom/v27-balloons.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "glasses": {
+    "src": "visual/custom/v27-glasses.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "dance": {
+    "src": "visual/custom/v27-dance.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "link": {
+    "src": "visual/custom/v27-link.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "address": {
+    "src": "visual/custom/v27-address.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   }
 }

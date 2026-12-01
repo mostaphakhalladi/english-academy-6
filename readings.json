@@ -654,5 +654,333 @@
         "evidence": 6
       }
     ]
+  },
+  {
+    "id": "helpful-friend",
+    "theme": "Describing People",
+    "title": "A helpful friend",
+    "sentences": [
+      {
+        "en": "Maya is Emma's friend.",
+        "fr": "Maya est l’amie d’Emma."
+      },
+      {
+        "en": "Maya has long brown hair and wears glasses.",
+        "fr": "Maya a les cheveux longs et bruns et porte des lunettes."
+      },
+      {
+        "en": "She is shy when she meets new people.",
+        "fr": "Elle est timide lorsqu’elle rencontre de nouvelles personnes."
+      },
+      {
+        "en": "At school, she likes to help her friends.",
+        "fr": "À l’école, elle aime aider ses amis."
+      },
+      {
+        "en": "On Monday, Emma cannot find her pencil.",
+        "fr": "Lundi, Emma ne trouve pas son crayon."
+      },
+      {
+        "en": "Maya gives Emma one of her pencils.",
+        "fr": "Maya donne un de ses crayons à Emma."
+      },
+      {
+        "en": "Emma thanks her for being so helpful.",
+        "fr": "Emma la remercie d’être si serviable."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Who is Emma's friend?",
+        "correct": "Maya.",
+        "wrong": [
+          "Noah.",
+          "Adam."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "What does Maya wear?",
+        "correct": "Glasses.",
+        "wrong": [
+          "A hat.",
+          "A helmet."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "How does Maya feel with new people?",
+        "correct": "Shy.",
+        "wrong": [
+          "Angry.",
+          "Tired."
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": "What can Emma not find?",
+        "correct": "Her pencil.",
+        "wrong": [
+          "Her book.",
+          "Her bag."
+        ],
+        "evidence": 4
+      },
+      {
+        "prompt": "How does Maya help Emma?",
+        "correct": "She gives her a pencil.",
+        "wrong": [
+          "She reads her a story.",
+          "She opens the door."
+        ],
+        "evidence": 5
+      }
+    ]
+  },
+  {
+    "id": "birthday-surprise",
+    "theme": "Birthday & Celebrations",
+    "title": "A birthday party",
+    "sentences": [
+      {
+        "en": "Noah has a birthday party on Saturday.",
+        "fr": "Noah fête son anniversaire samedi."
+      },
+      {
+        "en": "His family prepares a cake and a special meal.",
+        "fr": "Sa famille prépare un gâteau et un repas spécial."
+      },
+      {
+        "en": "His friends arrive at two o'clock.",
+        "fr": "Ses amis arrivent à deux heures."
+      },
+      {
+        "en": "They play music and dance together.",
+        "fr": "Ils mettent de la musique et dansent ensemble."
+      },
+      {
+        "en": "Noah makes a wish before he blows out the candles.",
+        "fr": "Noah fait un vœu avant de souffler les bougies."
+      },
+      {
+        "en": "His friends give him a birthday card.",
+        "fr": "Ses amis lui donnent une carte d’anniversaire."
+      },
+      {
+        "en": "Everyone helps clean the room after the party.",
+        "fr": "Tout le monde aide à ranger la pièce après la fête."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "When is the party?",
+        "correct": "On Saturday.",
+        "wrong": [
+          "On Monday.",
+          "On Friday."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "What does the family prepare?",
+        "correct": "A cake and a meal.",
+        "wrong": [
+          "A science project.",
+          "A new game."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "When do the friends arrive?",
+        "correct": "At two o'clock.",
+        "wrong": [
+          "At four o'clock.",
+          "At five o'clock."
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": "What do the friends give Noah?",
+        "correct": "A birthday card.",
+        "wrong": [
+          "A blue shirt.",
+          "A new bike."
+        ],
+        "evidence": 5
+      },
+      {
+        "prompt": "What do they do after the party?",
+        "correct": "They clean the room.",
+        "wrong": [
+          "They go to school.",
+          "They buy a cake."
+        ],
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "rainy-invitation",
+    "theme": "Plans & Invitations",
+    "title": "A different plan",
+    "sentences": [
+      {
+        "en": "Adam wants to play soccer with Noah on Saturday.",
+        "fr": "Adam veut jouer au soccer avec Noah samedi."
+      },
+      {
+        "en": "They plan to meet at the park at four o'clock.",
+        "fr": "Ils prévoient de se retrouver au parc à quatre heures."
+      },
+      {
+        "en": "On Saturday morning, it starts to rain.",
+        "fr": "Samedi matin, il commence à pleuvoir."
+      },
+      {
+        "en": "Adam sends Noah a message.",
+        "fr": "Adam envoie un message à Noah."
+      },
+      {
+        "en": "Noah goes to Adam's house instead.",
+        "fr": "Noah va chez Adam à la place."
+      },
+      {
+        "en": "They play a board game and listen to music.",
+        "fr": "Ils jouent à un jeu de société et écoutent de la musique."
+      },
+      {
+        "en": "They decide to play soccer when the weather is nice.",
+        "fr": "Ils décident de jouer au soccer quand il fera beau."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What do they first plan to play?",
+        "correct": "Soccer.",
+        "wrong": [
+          "Tennis.",
+          "A board game."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "Where do they first plan to meet?",
+        "correct": "At the park.",
+        "wrong": [
+          "At the library.",
+          "At school."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "Why do they change their plan?",
+        "correct": "It starts to rain.",
+        "wrong": [
+          "Noah is sick.",
+          "Adam has homework."
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": "Where does Noah go instead?",
+        "correct": "To Adam's house.",
+        "wrong": [
+          "To the museum.",
+          "To the airport."
+        ],
+        "evidence": 4
+      },
+      {
+        "prompt": "What do they decide to do when the weather is nice?",
+        "correct": "Play soccer.",
+        "wrong": [
+          "Watch a movie.",
+          "Go shopping."
+        ],
+        "evidence": 6
+      }
+    ]
+  },
+  {
+    "id": "safe-crossing",
+    "theme": "Emergency & Safety",
+    "title": "Walking to school safely",
+    "sentences": [
+      {
+        "en": "Maya walks to school with her father.",
+        "fr": "Maya se rend à l’école à pied avec son père."
+      },
+      {
+        "en": "They stop at the pedestrian crossing.",
+        "fr": "Ils s’arrêtent au passage pour piétons."
+      },
+      {
+        "en": "The light is red, so they wait.",
+        "fr": "Le feu est rouge, alors ils attendent."
+      },
+      {
+        "en": "When the light turns green, they look both ways.",
+        "fr": "Quand le feu passe au vert, ils regardent des deux côtés."
+      },
+      {
+        "en": "They wait for the cars to stop before they cross.",
+        "fr": "Ils attendent que les voitures s’arrêtent avant de traverser."
+      },
+      {
+        "en": "They walk calmly across the street.",
+        "fr": "Ils traversent calmement la rue à pied."
+      },
+      {
+        "en": "Maya arrives at school safely.",
+        "fr": "Maya arrive à l’école en sécurité."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Who walks with Maya?",
+        "correct": "Her father.",
+        "wrong": [
+          "Her friend.",
+          "Her brother."
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": "Where do they stop?",
+        "correct": "At the pedestrian crossing.",
+        "wrong": [
+          "At the library.",
+          "At the park."
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": "What color is the light when they stop?",
+        "correct": "Red.",
+        "wrong": [
+          "Green.",
+          "Blue."
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": "What do they do before crossing?",
+        "correct": "They wait for the cars to stop.",
+        "wrong": [
+          "They run into the street.",
+          "They look at a phone."
+        ],
+        "evidence": 4
+      },
+      {
+        "prompt": "Where does Maya arrive?",
+        "correct": "At school.",
+        "wrong": [
+          "At the airport.",
+          "At the hotel."
+        ],
+        "evidence": 6
+      }
+    ]
   }
 ]
