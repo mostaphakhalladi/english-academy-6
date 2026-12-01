@@ -1,4 +1,4 @@
-# English Academy 6 — version 1.8
+# English Academy 6 — version 1.9
 
 Application statique d’apprentissage de l’anglais pour la 6e année primaire. 2 291 entrées dans trente-six packs, 2 222 phrases uniques et 1 888 formes lexicales. Tous les mots du catalogue ont un sens français. Le lot visuel initial couvre 630 formes (549 illustrations distinctes), dont des pictogrammes OpenMoji et des dessins vectoriels originaux. 1 298 formes disposent de définitions explicatives en français, arabe et anglais ; les autres conservent leur traduction française et indiquent les définitions détaillées à compléter.
 
@@ -57,3 +57,5 @@ Version 1.6 : Human Body, Feelings & Emotions, Communication, Technology. 100 ph
 Version 1.7 : Jobs & Professions, Time & Dates, Directions & Places, Community & Services. 100 phrases, 94 définitions trilingues ajoutées au dictionnaire, 27 illustrations vectorielles originales et quatre scènes interactives de 12 objets.
 
 Version 1.8 : At the Restaurant, At the Doctor’s, At the Hotel et At the Airport. 100 phrases de situations pratiques, lexique de dialogue enrichi avec définitions en français, anglais et arabe, 48 dessins vectoriels originaux et quatre scènes interactives de 12 objets.
+
+Version 1.9 : nouveau mode Conversations. Huit dialogues originaux à deux personnages, 64 répliques et 32 questions contextuelles. Lecture intégrale avant le jeu, audio et dictionnaire cliquable, reprise différée des erreurs, progression locale par profil. Les dialogues constituent un parcours distinct du catalogue de phrases.

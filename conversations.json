@@ -1,0 +1,650 @@
+[
+  {
+    "id": "restaurant-order",
+    "theme": "At the Restaurant",
+    "title": "Commander un repas",
+    "speakers": [
+      "Serveur",
+      "Client"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Good evening. A table for two?",
+        "fr": "Bonsoir. Une table pour deux ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, please. Could we sit near the window?",
+        "fr": "Oui, s’il vous plaît. Pourrions-nous nous asseoir près de la fenêtre ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Of course. Here is the menu.",
+        "fr": "Bien sûr. Voici le menu."
+      },
+      {
+        "speaker": 1,
+        "en": "What do you recommend today?",
+        "fr": "Que recommandez-vous aujourd’hui ?"
+      },
+      {
+        "speaker": 0,
+        "en": "The chicken with rice is very good.",
+        "fr": "Le poulet avec du riz est très bon."
+      },
+      {
+        "speaker": 1,
+        "en": "I would like the chicken with rice, please.",
+        "fr": "Je voudrais le poulet avec du riz, s’il vous plaît."
+      },
+      {
+        "speaker": 0,
+        "en": "Would you like something to drink?",
+        "fr": "Voulez-vous boire quelque chose ?"
+      },
+      {
+        "speaker": 1,
+        "en": "A glass of water, please.",
+        "fr": "Un verre d’eau, s’il vous plaît."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "The chicken is served with rice.",
+          "The bill is on the table."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "We accept debit cards.",
+          "The soup is delicious."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "I have two room keys.",
+          "The restaurant closes at nine."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "The table is near the window.",
+          "The meal was delicious."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "restaurant-pay",
+    "theme": "At the Restaurant",
+    "title": "Demander l’addition",
+    "speakers": [
+      "Serveur",
+      "Client"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Did you enjoy your meal?",
+        "fr": "Avez-vous apprécié votre repas ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, the food was delicious.",
+        "fr": "Oui, le repas était délicieux."
+      },
+      {
+        "speaker": 0,
+        "en": "Would you like some dessert?",
+        "fr": "Voulez-vous un dessert ?"
+      },
+      {
+        "speaker": 1,
+        "en": "No, thank you. Could we have the bill?",
+        "fr": "Non, merci. Pourrions-nous avoir l’addition ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Of course. Here is your bill.",
+        "fr": "Bien sûr. Voici votre addition."
+      },
+      {
+        "speaker": 1,
+        "en": "Can we pay separately?",
+        "fr": "Pouvons-nous payer séparément ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes. We accept debit cards.",
+        "fr": "Oui. Nous acceptons les cartes de débit."
+      },
+      {
+        "speaker": 1,
+        "en": "Thank you. Have a nice day!",
+        "fr": "Merci. Bonne journée !"
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "At seven o'clock.",
+          "A glass of water, please."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "The table is near the window.",
+          "The menu is on the table."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "The chicken was delicious.",
+          "My glass is empty."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "The soup is vegetarian.",
+          "Could you bring us some bread?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "doctor-symptoms",
+    "theme": "At the Doctor’s",
+    "title": "Expliquer ses symptômes",
+    "speakers": [
+      "Médecin",
+      "Élève"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Hello. How do you feel today?",
+        "fr": "Bonjour. Comment te sens-tu aujourd’hui ?"
+      },
+      {
+        "speaker": 1,
+        "en": "I have a headache and a sore throat.",
+        "fr": "J’ai mal à la tête et à la gorge."
+      },
+      {
+        "speaker": 0,
+        "en": "When did the pain start?",
+        "fr": "Quand la douleur a-t-elle commencé ?"
+      },
+      {
+        "speaker": 1,
+        "en": "It started yesterday after school.",
+        "fr": "Elle a commencé hier après l’école."
+      },
+      {
+        "speaker": 0,
+        "en": "Do you have a fever?",
+        "fr": "As-tu de la fièvre ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, and I feel very tired.",
+        "fr": "Oui, et je me sens très fatigué."
+      },
+      {
+        "speaker": 0,
+        "en": "Do you have any allergies?",
+        "fr": "As-tu des allergies ?"
+      },
+      {
+        "speaker": 1,
+        "en": "No, I do not have any allergies.",
+        "fr": "Non, je n’ai aucune allergie."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "I have an appointment at ten thirty.",
+          "My room number is twelve."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "I feel dizzy when I stand up.",
+          "I have a sore throat."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "The pain started yesterday.",
+          "I need to make an appointment."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "My throat hurts when I swallow.",
+          "The pain is worse at night."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "doctor-questions",
+    "theme": "At the Doctor’s",
+    "title": "Comprendre les consignes",
+    "speakers": [
+      "Élève",
+      "Médecin"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Could you explain that more slowly?",
+        "fr": "Pourriez-vous expliquer cela plus lentement ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Of course. What do you want to know?",
+        "fr": "Bien sûr. Que veux-tu savoir ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Do I need to take this medicine with food?",
+        "fr": "Dois-je prendre ce médicament avec de la nourriture ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Let us read the instructions on the label together.",
+        "fr": "Lisons ensemble les consignes sur l’étiquette."
+      },
+      {
+        "speaker": 0,
+        "en": "Could you write that down for me?",
+        "fr": "Pourriez-vous me l’écrire ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, here are the instructions.",
+        "fr": "Oui, voici les consignes."
+      },
+      {
+        "speaker": 0,
+        "en": "Thank you for your help.",
+        "fr": "Merci pour votre aide."
+      },
+      {
+        "speaker": 1,
+        "en": "You are welcome. I hope you feel better soon.",
+        "fr": "De rien. J’espère que tu iras mieux bientôt."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "The pain started yesterday.",
+          "I have a sore throat."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "I feel dizzy when I stand up.",
+          "My throat hurts."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "I have been coughing for three days.",
+          "The pain is worse at night."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "Do I need to take this medicine with food?",
+          "I have a headache."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hotel-arrival",
+    "theme": "At the Hotel",
+    "title": "S’enregistrer à l’hôtel",
+    "speakers": [
+      "Réceptionniste",
+      "Voyageur"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Good evening. How can I help you?",
+        "fr": "Bonsoir. Comment puis-je vous aider ?"
+      },
+      {
+        "speaker": 1,
+        "en": "I have a reservation under my name.",
+        "fr": "J’ai une réservation à mon nom."
+      },
+      {
+        "speaker": 0,
+        "en": "Could I see your passport, please?",
+        "fr": "Puis-je voir votre passeport, s’il vous plaît ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Of course. Here it is.",
+        "fr": "Bien sûr. Le voici."
+      },
+      {
+        "speaker": 0,
+        "en": "Here is your room key.",
+        "fr": "Voici votre clé de chambre."
+      },
+      {
+        "speaker": 1,
+        "en": "What time is breakfast served?",
+        "fr": "À quelle heure le déjeuner est-il servi ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Breakfast is served at seven.",
+        "fr": "Le déjeuner est servi à sept heures."
+      },
+      {
+        "speaker": 1,
+        "en": "Thank you. Where is the elevator?",
+        "fr": "Merci. Où est l’ascenseur ?"
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "The air conditioner is not working.",
+          "The room is a little noisy."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "Breakfast is served at seven.",
+          "The room has two beds."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "The key card does not open the door.",
+          "The room is a little noisy."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "I have a reservation under my name.",
+          "My room number is twelve."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hotel-problem",
+    "theme": "At the Hotel",
+    "title": "Signaler un problème de chambre",
+    "speakers": [
+      "Voyageur",
+      "Réceptionniste"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Excuse me. The air conditioner is not working.",
+        "fr": "Excusez-moi. La climatisation ne fonctionne pas."
+      },
+      {
+        "speaker": 1,
+        "en": "I am sorry. What is your room number?",
+        "fr": "Je suis désolé. Quel est votre numéro de chambre ?"
+      },
+      {
+        "speaker": 0,
+        "en": "My room number is twelve.",
+        "fr": "Mon numéro de chambre est le douze."
+      },
+      {
+        "speaker": 1,
+        "en": "We can send someone to fix it.",
+        "fr": "Nous pouvons envoyer quelqu’un pour le réparer."
+      },
+      {
+        "speaker": 0,
+        "en": "Thank you. Could we have an extra blanket?",
+        "fr": "Merci. Pourrions-nous avoir une couverture supplémentaire ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Of course. I will bring one to your room.",
+        "fr": "Bien sûr. Je vous en apporterai une dans votre chambre."
+      },
+      {
+        "speaker": 0,
+        "en": "Thank you for solving the problem.",
+        "fr": "Merci d’avoir réglé le problème."
+      },
+      {
+        "speaker": 1,
+        "en": "You are welcome. Enjoy your stay.",
+        "fr": "De rien. Bon séjour."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "We booked a room with two beds.",
+          "I need an extra blanket."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "The key card does not open the door.",
+          "I have a reservation under my name."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "My room number is twelve.",
+          "The room is a little noisy."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "The air conditioner is not working.",
+          "Could we have two room keys?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "airport-checkin",
+    "theme": "At the Airport",
+    "title": "Enregistrer ses bagages",
+    "speakers": [
+      "Agent",
+      "Voyageur"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Good morning. May I see your passport and ticket?",
+        "fr": "Bonjour. Puis-je voir votre passeport et votre billet ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Of course. Here are my passport and ticket.",
+        "fr": "Bien sûr. Voici mon passeport et mon billet."
+      },
+      {
+        "speaker": 0,
+        "en": "How many bags do you have?",
+        "fr": "Combien de bagages avez-vous ?"
+      },
+      {
+        "speaker": 1,
+        "en": "I have one suitcase and a backpack.",
+        "fr": "J’ai une valise et un sac à dos."
+      },
+      {
+        "speaker": 0,
+        "en": "Please put your suitcase on the belt.",
+        "fr": "Veuillez poser votre valise sur le tapis."
+      },
+      {
+        "speaker": 1,
+        "en": "What time does boarding begin?",
+        "fr": "À quelle heure l’embarquement commence-t-il ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Boarding begins at ten thirty.",
+        "fr": "L’embarquement commence à dix heures trente."
+      },
+      {
+        "speaker": 1,
+        "en": "Thank you. Where is my gate?",
+        "fr": "Merci. Où est ma porte d’embarquement ?"
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "I have one suitcase.",
+          "Boarding begins at ten thirty."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "My gate is number twelve.",
+          "My ticket is in my bag."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "My suitcase is blue.",
+          "I have two passports."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "I have one suitcase and a backpack.",
+          "The flight has been delayed."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "airport-luggage",
+    "theme": "At the Airport",
+    "title": "Retrouver ses bagages",
+    "speakers": [
+      "Voyageur",
+      "Agent"
+    ],
+    "lines": [
+      {
+        "speaker": 0,
+        "en": "Excuse me. My suitcase did not arrive.",
+        "fr": "Excusez-moi. Ma valise n’est pas arrivée."
+      },
+      {
+        "speaker": 1,
+        "en": "I am sorry. What does your suitcase look like?",
+        "fr": "Je suis désolé. À quoi ressemble votre valise ?"
+      },
+      {
+        "speaker": 0,
+        "en": "It is small and blue.",
+        "fr": "Elle est petite et bleue."
+      },
+      {
+        "speaker": 1,
+        "en": "May I see your ticket, please?",
+        "fr": "Puis-je voir votre billet, s’il vous plaît ?"
+      },
+      {
+        "speaker": 0,
+        "en": "Yes, here is my ticket.",
+        "fr": "Oui, voici mon billet."
+      },
+      {
+        "speaker": 1,
+        "en": "Thank you. Please wait here.",
+        "fr": "Merci. Veuillez attendre ici."
+      },
+      {
+        "speaker": 0,
+        "en": "Could you help me find my suitcase?",
+        "fr": "Pourriez-vous m’aider à retrouver ma valise ?"
+      },
+      {
+        "speaker": 1,
+        "en": "Yes, of course. Let us check together.",
+        "fr": "Oui, bien sûr. Vérifions ensemble."
+      }
+    ],
+    "questions": [
+      {
+        "line": 1,
+        "wrong": [
+          "I have one suitcase and a backpack.",
+          "Boarding begins at ten thirty."
+        ]
+      },
+      {
+        "line": 3,
+        "wrong": [
+          "My suitcase is blue.",
+          "The flight has been delayed."
+        ]
+      },
+      {
+        "line": 5,
+        "wrong": [
+          "The suitcase is small and blue.",
+          "I have one backpack."
+        ]
+      },
+      {
+        "line": 7,
+        "wrong": [
+          "My ticket is in my bag.",
+          "I have one suitcase and a backpack."
+        ]
+      }
+    ]
+  }
+]
