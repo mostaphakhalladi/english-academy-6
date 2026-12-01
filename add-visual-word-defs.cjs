@@ -1,0 +1,5 @@
+const fs=require('fs'),rows=[
+['nervous','Feeling worried or not relaxed about something that may happen.','يشعر بالقلق أو عدم الارتياح بشأن شيء قد يحدث.','Qui ressent de l’inquiétude ou de la tension à propos de quelque chose qui pourrait arriver.'],
+['proud','Feeling pleased about something you or someone else has done.','يشعر بالسعادة والاعتزاز بشيء قمت به أو قام به شخص آخر.','Qui ressent de la satisfaction ou de la fierté à propos de quelque chose que soi-même ou une autre personne a accompli.'],
+['group','A number of people or things considered together.','عدد من الأشخاص أو الأشياء يُنظر إليهم معًا.','Ensemble de plusieurs personnes ou choses considérées comme un tout.']
+];for(const [p,fn] of [['definitions-source.txt',r=>r[0]+'|'+r[1]+'|'+r[2]],['definitions-fr-source.txt',r=>r[0]+'|'+r[3]]]){const keys=new Set(rows.map(r=>r[0]));let s=fs.readFileSync(p,'utf8').split(/\r?\n/).filter(l=>l&&!keys.has(l.split('|')[0])).join('\n');fs.writeFileSync(p,s+'\n'+rows.map(fn).join('\n')+'\n');}

@@ -15,8 +15,8 @@
     "kind": "illustration"
   },
   "book": {
-    "src": "visual/lexiarcade/book.svg",
-    "source": "LexiArcade — illustrations originales",
+    "src": "visual/custom/communication-book.svg",
+    "source": "English Academy 6",
     "kind": "illustration"
   },
   "books": {
@@ -130,18 +130,18 @@
     "kind": "pictogram"
   },
   "computer": {
-    "src": "visual/lexiarcade/computer.svg",
-    "source": "LexiArcade — illustrations originales",
+    "src": "visual/custom/technology-computer.svg",
+    "source": "English Academy 6",
     "kind": "illustration"
   },
   "screen": {
-    "src": "visual/icons/1F5A5.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/technology-screen.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "phone": {
-    "src": "visual/lexiarcade/phone.svg",
-    "source": "LexiArcade — illustrations originales",
+    "src": "visual/custom/technology-phone.svg",
+    "source": "English Academy 6",
     "kind": "illustration"
   },
   "battery": {
@@ -150,9 +150,9 @@
     "kind": "pictogram"
   },
   "charger": {
-    "src": "visual/icons/1F50C.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/technology-charger.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "keys": {
     "src": "visual/icons/1F511.svg",
@@ -160,9 +160,9 @@
     "kind": "pictogram"
   },
   "password": {
-    "src": "visual/icons/1F510.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/technology-password.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "light": {
     "src": "visual/icons/1F4A1.svg",
@@ -320,9 +320,9 @@
     "kind": "pictogram"
   },
   "friend": {
-    "src": "visual/icons/1F91D.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/communication-friend.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "friends": {
     "src": "visual/icons/1F91D.svg",
@@ -330,8 +330,8 @@
     "kind": "pictogram"
   },
   "hand": {
-    "src": "visual/lexiarcade/hand.svg",
-    "source": "LexiArcade — illustrations originales",
+    "src": "visual/custom/body-hand.svg",
+    "source": "English Academy 6",
     "kind": "illustration"
   },
   "hands": {
@@ -340,22 +340,22 @@
     "kind": "pictogram"
   },
   "arm": {
-    "src": "visual/icons/1F4AA.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/body-arm.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "eyes": {
-    "src": "visual/icons/1F440.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/body-eyes.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "teeth": {
-    "src": "visual/icons/1F9B7.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/body-teeth.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "heart": {
-    "src": "visual/custom/heart.svg",
+    "src": "visual/custom/body-heart.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -365,9 +365,9 @@
     "kind": "pictogram"
   },
   "happy": {
-    "src": "visual/icons/1F600.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/emotions-happy.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "sad": {
     "src": "visual/icons/1F622.svg",
@@ -395,14 +395,14 @@
     "kind": "pictogram"
   },
   "worried": {
-    "src": "visual/icons/1F61F.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/emotions-worried.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "excited": {
-    "src": "visual/icons/1F929.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/emotions-excited.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "confused": {
     "src": "visual/icons/1F615.svg",
@@ -690,9 +690,9 @@
     "kind": "pictogram"
   },
   "message": {
-    "src": "visual/icons/1F4AC.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/communication-message.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "internet": {
     "src": "visual/icons/1F310.svg",
@@ -700,9 +700,9 @@
     "kind": "pictogram"
   },
   "file": {
-    "src": "visual/icons/1F4C1.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/technology-file.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "document": {
     "src": "visual/icons/1F4C4.svg",
@@ -760,14 +760,14 @@
     "kind": "pictogram"
   },
   "question": {
-    "src": "visual/icons/2753.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/communication-question.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "answer": {
-    "src": "visual/icons/1F4AC.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/communication-answer.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "correct": {
     "src": "visual/icons/2705.svg",
@@ -780,14 +780,14 @@
     "kind": "pictogram"
   },
   "idea": {
-    "src": "visual/icons/1F4A1.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/communication-idea.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "listen": {
-    "src": "visual/icons/1F442.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/communication-listen.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "hear": {
     "src": "visual/icons/1F442.svg",
@@ -795,19 +795,19 @@
     "kind": "pictogram"
   },
   "speak": {
-    "src": "visual/icons/1F5E3.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/communication-speak.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "write": {
-    "src": "visual/icons/270D.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/communication-write.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "read": {
-    "src": "visual/icons/1F4D6.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/communication-read.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "run": {
     "src": "visual/icons/1F3C3.svg",
@@ -1745,19 +1745,19 @@
     "kind": "pictogram"
   },
   "nose": {
-    "src": "visual/icons/1F443.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/body-nose.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "ears": {
-    "src": "visual/icons/1F442.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/body-ears.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "mouth": {
-    "src": "visual/icons/1F444.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/body-mouth.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "lips": {
     "src": "visual/icons/1F444.svg",
@@ -1795,9 +1795,9 @@
     "kind": "pictogram"
   },
   "leg": {
-    "src": "visual/icons/1F9B5.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/body-leg.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "legs": {
     "src": "visual/icons/1F9B5.svg",
@@ -1805,9 +1805,9 @@
     "kind": "pictogram"
   },
   "feet": {
-    "src": "visual/icons/1F9B6.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/body-feet.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "blood": {
     "src": "visual/icons/1FA78.svg",
@@ -1815,9 +1815,9 @@
     "kind": "pictogram"
   },
   "lungs": {
-    "src": "visual/icons/1FAC1.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/body-lungs.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "brain": {
     "src": "visual/icons/1F9E0.svg",
@@ -1970,7 +1970,7 @@
     "kind": "illustration"
   },
   "head": {
-    "src": "visual/custom/head.svg",
+    "src": "visual/custom/body-head.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -2540,8 +2540,8 @@
     "kind": "illustration"
   },
   "keyboard": {
-    "src": "visual/lexiarcade/keyboard.svg",
-    "source": "LexiArcade — illustrations originales",
+    "src": "visual/custom/technology-keyboard.svg",
+    "source": "English Academy 6",
     "kind": "illustration"
   },
   "violin": {
@@ -2715,9 +2715,9 @@
     "kind": "pictogram"
   },
   "camera": {
-    "src": "visual/icons/1F4F7.svg",
-    "source": "OpenMoji 17.0.0",
-    "kind": "pictogram"
+    "src": "visual/custom/technology-camera.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
   },
   "controller": {
     "src": "visual/icons/1F3AE.svg",
@@ -2840,7 +2840,7 @@
     "kind": "illustration"
   },
   "headphones": {
-    "src": "visual/custom/headphones.svg",
+    "src": "visual/custom/technology-headphones.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   },
@@ -2881,6 +2881,71 @@
   },
   "souvenir": {
     "src": "visual/custom/souvenir.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "nervous": {
+    "src": "visual/custom/emotions-nervous.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "proud": {
+    "src": "visual/custom/emotions-proud.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "surprised": {
+    "src": "visual/custom/emotions-surprised.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "calm": {
+    "src": "visual/custom/emotions-calm.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "disappointed": {
+    "src": "visual/custom/emotions-disappointed.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "embarrassed": {
+    "src": "visual/custom/emotions-embarrassed.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "lonely": {
+    "src": "visual/custom/emotions-lonely.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "relieved": {
+    "src": "visual/custom/emotions-relieved.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "grateful": {
+    "src": "visual/custom/emotions-grateful.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "group": {
+    "src": "visual/custom/communication-group.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "tablet": {
+    "src": "visual/custom/technology-tablet.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "robot": {
+    "src": "visual/custom/technology-robot.svg",
+    "source": "English Academy 6",
+    "kind": "illustration"
+  },
+  "website": {
+    "src": "visual/custom/technology-website.svg",
     "source": "English Academy 6",
     "kind": "illustration"
   }

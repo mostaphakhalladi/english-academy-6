@@ -1076,7 +1076,78 @@ returned|Est allé de nouveau dans un lieu ou a rendu un objet.
 hotel|Établissement où les voyageurs paient pour séjourner temporairement.
 arrived|A atteint un lieu après un déplacement.
 visiting|Action d'aller voir une personne ou un lieu pendant un certain temps.
-
 shop|Lieu où les gens achètent des produits ou des services.
-
 gift|Objet offert à une autre personne sans demander d’argent.
+brown|Qui a une couleur proche de celle du chocolat ou du café.
+broke|Passé de break ; a endommagé quelque chose ou s'est cassé.
+smells|Dégage une odeur particulière.
+shoulder|Partie du corps située entre le cou et le haut du bras.
+lift|Lever quelque chose vers une position plus haute.
+checked|A examiné quelque chose avec attention pour vérifier son état ou son exactitude.
+heartbeat|Mouvement régulier du cœur lorsqu'il pompe le sang.
+rested|Qui a suffisamment dormi ou pris du repos pour se sentir mieux.
+energy|Force nécessaire pour réaliser des activités ou travailler.
+taller|Qui a une taille supérieure à celle d'une autre personne ou chose.
+scar|Marque laissée sur la peau après la guérison d'une blessure.
+shape|Contour ou forme d'une personne ou d'un objet.
+human|Personne ; qui concerne les êtres humains plutôt que les animaux ou les machines.
+parts|Éléments ou sections qui forment un ensemble.
+felt|Passé de feel ; a éprouvé une émotion ou une sensation physique.
+tomorrow's|Qui appartient au jour suivant ou qui s'y déroule.
+were|Forme passée du verbe be employée avec you, we, they et les sujets pluriels.
+surprised|Qui ressent de l'étonnement à cause d'un événement inattendu.
+party|Événement où des personnes se réunissent pour célébrer et s'amuser.
+calm|Paisible, sans inquiétude ni agitation.
+gets|Devient quelque chose ou reçoit quelque chose selon le contexte.
+disappointed|Triste parce qu'une chose n'a pas été à la hauteur des attentes.
+embarrassed|Qui se sent mal à l'aise ou gêné à cause d'une situation.
+lines|Paroles dites par un acteur ou rangées de mots écrites.
+lonely|Triste parce qu'on se sent seul ou sans compagnie.
+nobody|Aucune personne.
+noise|Son, surtout s'il est fort ou désagréable.
+frightened|Qui a peur parce que quelque chose semble dangereux ou surprenant.
+relieved|Qui se sent mieux après la fin d'une inquiétude ou d'un danger.
+amazed|Très surpris ou impressionné par quelque chose.
+frustrated|Contrarié parce qu'une chose est difficile ou ne se déroule pas comme souhaité.
+grateful|Qui éprouve de la reconnaissance pour une aide ou une chose positive.
+family's|Qui appartient à la famille ou s'y rapporte.
+apologized|A présenté des excuses après avoir fait quelque chose de mal.
+deep|Qui va loin vers le bas ou présente une grande profondeur.
+breath|Air inspiré ou expiré par les poumons.
+positive|Optimiste ou tourné vers les possibilités favorables.
+brave|Qui ose affronter une situation difficile ou effrayante.
+someone's|Qui appartient à une personne non précisée ou s'y rapporte.
+saying|Paroles prononcées par quelqu'un ou action de parler.
+gave|Passé de give ; a remis ou fourni quelque chose.
+reason|Explication de la cause d'un événement ou d'une action.
+myself|S'emploie pour désigner personnellement la personne qui parle.
+discussion|Conversation dans laquelle des personnes échangent des idées ou des opinions.
+loudly|D'une manière qui produit un son fort.
+easier|Moins difficile qu'une autre chose.
+sent|Passé de send ; a fait parvenir quelque chose à une personne ou à un endroit.
+reply|Réponse donnée à une question ou à un message.
+bright|Qui éclaire beaucoup ou présente une couleur vive.
+plug|Relier un appareil à l'électricité ou désigner la fiche utilisée.
+tablet|Petit ordinateur portable muni d'un écran tactile.
+website|Ensemble de pages Internet regroupées sous une même adresse.
+videos|Images en mouvement, avec ou sans son.
+whether|S'emploie pour présenter deux possibilités ou exprimer un doute.
+folder|Emplacement informatique ou chemise servant à organiser des fichiers ou des papiers.
+application|Programme informatique conçu pour une tâche particulière.
+download|Copier un fichier d'Internet vers un appareil.
+trusted|Que l'on considère comme sûr, honnête ou fiable.
+source|Lieu ou personne d'où provient une information.
+update|Ajouter les informations les plus récentes ou améliorer un programme.
+personal|Qui appartient à une personne ou concerne sa vie privée.
+strong|Qui a de la force ou qui est difficile à casser ou à vaincre.
+account|Espace personnel permettant d'accéder à un service ou à un site.
+uncomfortable|Qui ne se sent pas à l'aise, en sécurité ou confortablement installé.
+technology|Outils, machines et systèmes conçus pour résoudre des problèmes ou accomplir des tâches.
+robot|Machine capable d'effectuer des tâches automatiquement ou sur commande.
+record|Capturer du son ou une vidéo, ou conserver une trace d'informations.
+world|La Terre ainsi que toutes les personnes et tous les lieux qui s'y trouvent.
+disturbing|Qui interrompt quelqu'un ou rend une situation moins paisible.
+responsibly|D'une manière réfléchie qui tient compte des autres et de la sécurité.
+nervous|Qui ressent de l’inquiétude ou de la tension à propos de quelque chose qui pourrait arriver.
+proud|Qui ressent de la satisfaction ou de la fierté à propos de quelque chose que soi-même ou une autre personne a accompli.
+group|Ensemble de plusieurs personnes ou choses considérées comme un tout.

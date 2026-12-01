@@ -1677,7 +1677,75 @@ returned|est revenu ; a retourné
 hotel|hôtel
 arrived|est arrivé, est arrivé à
 visiting|en train de visiter ; visite
-
 shop|magasin
-
 gift|cadeau
+brown|brun ; marron
+broke|a cassé ; s'est cassé
+smells|sentir ; dégage une odeur
+shoulder|épaule
+lift|soulever
+checked|a vérifié ; a examiné
+heartbeat|battement du cœur
+rested|reposée ; reposé
+energy|énergie
+taller|plus grand
+scar|cicatrice
+shape|forme ; morphologie
+human|humain ; humaine
+parts|parties
+felt|a ressenti ; s'est senti
+tomorrow's|de demain
+were|étaient ; étions ; étiez
+surprised|surpris ; étonné
+party|fête
+calm|calme
+gets|devient ; obtient
+disappointed|déçu ; déçue
+embarrassed|gêné ; embarrassé
+lines|répliques ; lignes
+lonely|seul ; solitaire
+nobody|personne
+noise|bruit
+frightened|effrayé ; apeuré
+relieved|soulagé ; soulagée
+amazed|émerveillé ; stupéfait
+frustrated|frustré ; frustrée
+grateful|reconnaissant ; reconnaissante
+family's|de la famille
+apologized|s'est excusé ; s'est excusée
+deep|profond ; profonde
+breath|respiration ; souffle
+positive|positif ; positive
+brave|courageux ; courageuse
+someone's|de quelqu'un
+saying|parole ; en disant
+gave|a donné
+reason|raison ; motif
+myself|moi-même
+discussion|discussion
+loudly|fort ; à voix haute
+easier|plus facile
+sent|a envoyé
+reply|réponse ; répondre
+bright|lumineux ; brillante
+plug|brancher ; fiche
+tablet|tablette électronique
+website|site Web
+videos|vidéos
+whether|si ; que
+folder|dossier
+application|application ; logiciel
+download|télécharger
+trusted|fiable ; de confiance
+source|source
+update|mise à jour ; mettre à jour
+personal|personnel ; personnelle
+strong|fort ; solide
+account|compte
+uncomfortable|mal à l'aise ; inconfortable
+technology|technologie
+robot|robot
+record|enregistrer ; enregistrement
+world|monde
+disturbing|déranger ; perturbant
+responsibly|de façon responsable

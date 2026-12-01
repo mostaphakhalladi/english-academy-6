@@ -1079,3 +1079,76 @@ aquarium|A place or tank where water animals are kept and observed.|مكان أ�
 culture|The customs, arts and way of life of a group of people.|عادات وفنون وطريقة حياة مجموعة من الناس.
 souvenir|An object kept to remember a place or experience.|شيء يحتفظ به لتذكر مكان أو تجربة.
 returned|Went back to a previous place or gave something back.|عاد إلى مكان سابق أو أعاد شيئًا.
+brown|Having a colour like chocolate or coffee.|ذو لون يشبه لون الشوكولاتة أو القهوة.
+broke|Past form of break; damaged something or became broken.|صيغة الماضي من break؛ أتلف شيئًا أو أصبح مكسورًا.
+smells|Has a particular smell.|له رائحة معينة.
+shoulder|The part of the body between the neck and the upper arm.|الجزء من الجسم بين الرقبة والذراع.
+lift|To raise something to a higher position.|يرفع شيئًا إلى مكان أعلى.
+checked|Looked at something carefully to make sure it was correct or healthy.|فحص شيئًا بعناية للتأكد من صحته أو سلامته.
+heartbeat|The regular movement of the heart as it pumps blood.|الحركة المنتظمة للقلب أثناء ضخ الدم.
+rested|Having relaxed or slept enough to feel better.|استراح أو نام بما يكفي ليشعر بتحسن.
+energy|The strength needed to do activities or work.|القوة اللازمة للقيام بالأنشطة أو العمل.
+taller|Having a greater height than someone or something else.|أطول قامة من شخص أو شيء آخر.
+scar|A mark left on the skin after a wound has healed.|علامة تبقى على الجلد بعد التئام الجرح.
+shape|The outline or form of a person or object.|الشكل الخارجي لشخص أو شيء.
+human|A person; belonging to people rather than animals or machines.|إنسان؛ ما يخص البشر وليس الحيوانات أو الآلات.
+parts|Pieces or sections of a whole.|أجزاء من كلّ.
+felt|Past form of feel; experienced an emotion or physical sensation.|صيغة الماضي من feel؛ شعر بعاطفة أو إحساس جسدي.
+tomorrow's|Belonging to or happening on the day after today.|ما يخص اليوم التالي أو يحدث فيه.
+were|Past form of be used with you, we, they and plural subjects.|صيغة الماضي من be مع you وwe وthey والفاعل الجمع.
+surprised|Feeling unexpected wonder because something happened.|يشعر بالدهشة لأن شيئًا غير متوقع حدث.
+party|A social event where people meet, celebrate and have fun.|مناسبة اجتماعية يلتقي فيها الناس للاحتفال والاستمتاع.
+calm|Peaceful and not worried or excited.|هادئ وغير قلق أو متحمس.
+gets|Becomes something or receives something, depending on context.|يصبح شيئًا أو يحصل على شيء بحسب السياق.
+disappointed|Sad because something was not as good as expected.|حزين لأن شيئًا لم يكن كما كان متوقعًا.
+embarrassed|Feeling shy or uncomfortable because of a situation.|يشعر بالحرج أو عدم الارتياح بسبب موقف ما.
+lines|Words spoken by an actor, or written rows of words.|كلمات يقولها الممثل أو أسطر مكتوبة.
+lonely|Sad because one feels alone or without company.|حزين لأنه يشعر بالوحدة أو غياب الرفقة.
+nobody|Not any person; no one.|لا أحد.
+noise|A sound, especially one that is loud or unwanted.|صوت، خاصة إذا كان مرتفعًا أو مزعجًا.
+frightened|Feeling afraid because something seems dangerous or surprising.|يشعر بالخوف لأن شيئًا يبدو خطيرًا أو مفاجئًا.
+relieved|Feeling better after worry or danger has ended.|يشعر بالارتياح بعد انتهاء القلق أو الخطر.
+amazed|Very surprised or impressed by something.|منبهر أو مندهش جدًا من شيء ما.
+frustrated|Upset because something is difficult or does not go as hoped.|منزعج لأن شيئًا صعب أو لا يسير كما أُريد.
+grateful|Feeling thankful for help or something good.|يشعر بالامتنان للمساعدة أو لشيء جيد.
+family's|Belonging to or relating to a family.|ما يخص العائلة أو يعود إليها.
+apologized|Said sorry for doing something wrong.|اعتذر عن فعل شيء خاطئ.
+deep|Going far down or having a large distance from top to bottom.|يمتد إلى عمق كبير أو له مسافة كبيرة من الأعلى إلى الأسفل.
+breath|The air taken into or sent out of the lungs.|الهواء الذي يدخل إلى الرئتين أو يخرج منهما.
+positive|Hopeful or focused on good possibilities.|متفائل أو يركز على الاحتمالات الجيدة.
+brave|Ready to face something difficult or frightening.|مستعد لمواجهة شيء صعب أو مخيف.
+someone's|Belonging to or relating to an unspecified person.|ما يخص شخصًا غير محدد أو يعود إليه.
+saying|Words that someone speaks, or the act of speaking.|كلمات يقولها شخص أو فعل الكلام.
+gave|Past form of give; handed or provided something.|صيغة الماضي من give؛ ناول أو قدم شيئًا.
+reason|An explanation for why something happens or is done.|تفسير لسبب حدوث شيء أو القيام به.
+myself|Used to refer to the speaker personally.|يُستخدم للإشارة إلى المتكلم نفسه.
+discussion|A conversation in which people share ideas or opinions.|محادثة يتبادل فيها الناس الأفكار أو الآراء.
+loudly|In a way that makes a lot of sound.|بطريقة تصدر صوتًا مرتفعًا.
+easier|Less difficult than something else.|أقل صعوبة من شيء آخر.
+sent|Past form of send; caused something to go to another person or place.|صيغة الماضي من send؛ جعل شيئًا يصل إلى شخص أو مكان آخر.
+reply|An answer given to a question or message.|إجابة تُقدّم عن سؤال أو رسالة.
+bright|Giving a lot of light or having a strong colour.|يعطي ضوءًا كثيرًا أو له لون قوي.
+plug|To connect an electrical device to power, or the connector used.|يوصل جهازًا بالكهرباء أو القابس المستخدم.
+tablet|A small portable computer with a touch screen.|حاسوب محمول صغير بشاشة تعمل باللمس.
+website|A collection of pages on the Internet under one address.|مجموعة صفحات على الإنترنت تحت عنوان واحد.
+videos|Moving pictures with sound or without sound.|صور متحركة مع صوت أو بدونه.
+whether|Used to introduce two possibilities or express doubt.|تُستخدم لتقديم احتمالين أو التعبير عن الشك.
+folder|A place on a computer or in a binder used to organize files or papers.|مكان في الحاسوب أو ملف ورقي لتنظيم الملفات أو الأوراق.
+application|A computer or phone program designed for a particular task.|برنامج للحاسوب أو الهاتف مصمم لمهمة معينة.
+download|To copy a file from the Internet to a device.|نسخ ملف من الإنترنت إلى جهاز.
+trusted|Believed to be safe, honest or reliable.|يُعتقد أنه آمن أو صادق أو موثوق.
+source|A place or person from which information comes.|مكان أو شخص تأتي منه المعلومات.
+update|To add the latest information or improve a program.|إضافة أحدث المعلومات أو تحسين برنامج.
+personal|Belonging to a particular person or about that person's private life.|يخص شخصًا معينًا أو يتعلق بحياته الخاصة.
+strong|Having power or being difficult to break or defeat.|ذو قوة أو يصعب كسره أو التغلب عليه.
+account|A personal record used to access a service or website.|سجل شخصي يُستخدم للدخول إلى خدمة أو موقع.
+uncomfortable|Not feeling relaxed, safe or physically comfortable.|لا يشعر بالراحة أو الأمان أو الارتياح الجسدي.
+technology|Tools, machines and systems created to solve problems or do tasks.|أدوات وآلات وأنظمة صُنعت لحل المشكلات أو تنفيذ المهام.
+robot|A machine that can perform tasks automatically or by instruction.|آلة تستطيع تنفيذ مهام تلقائيًا أو وفق تعليمات.
+record|To capture sound or video, or a stored account of information.|تسجيل الصوت أو الفيديو أو حفظ معلومات.
+world|The Earth and all the people and places on it.|الأرض وجميع الناس والأماكن عليها.
+disturbing|Interrupting someone or making a situation less peaceful.|يقاطع شخصًا أو يجعل الوضع أقل هدوءًا.
+responsibly|In a careful way that considers effects on others and safety.|بطريقة حذرة تراعي الآخرين والسلامة.
+nervous|Feeling worried or not relaxed about something that may happen.|يشعر بالقلق أو عدم الارتياح بشأن شيء قد يحدث.
+proud|Feeling pleased about something you or someone else has done.|يشعر بالسعادة والاعتزاز بشيء قمت به أو قام به شخص آخر.
+group|A number of people or things considered together.|عدد من الأشخاص أو الأشياء يُنظر إليهم معًا.

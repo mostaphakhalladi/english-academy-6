@@ -10073,5 +10073,525 @@
         "section": "Souvenirs et retour"
       }
     ]
+  },
+  {
+    "name": "Human Body — Le corps humain",
+    "items": [
+      {
+        "en": "My head hurts after a long day.",
+        "fr": "J'ai mal à la tête après une longue journée.",
+        "section": "Le corps et ses parties"
+      },
+      {
+        "en": "She has brown eyes and curly hair.",
+        "fr": "Elle a les yeux bruns et les cheveux bouclés.",
+        "section": "Le corps et ses parties"
+      },
+      {
+        "en": "Wash your hands before eating.",
+        "fr": "Lave tes mains avant de manger.",
+        "section": "Le corps et ses parties"
+      },
+      {
+        "en": "He broke his arm while playing soccer.",
+        "fr": "Il s'est cassé le bras en jouant au soccer.",
+        "section": "Le corps et ses parties"
+      },
+      {
+        "en": "My feet are cold because I forgot my socks.",
+        "fr": "J'ai les pieds froids parce que j'ai oublié mes chaussettes.",
+        "section": "Le corps et ses parties"
+      },
+      {
+        "en": "I can hear the birds outside.",
+        "fr": "Je peux entendre les oiseaux dehors.",
+        "section": "Les sens"
+      },
+      {
+        "en": "This soup smells delicious.",
+        "fr": "Cette soupe sent délicieusement bon.",
+        "section": "Les sens"
+      },
+      {
+        "en": "The lemon tastes sour.",
+        "fr": "Le citron a un goût acide.",
+        "section": "Les sens"
+      },
+      {
+        "en": "The blanket feels soft.",
+        "fr": "La couverture est douce au toucher.",
+        "section": "Les sens"
+      },
+      {
+        "en": "Use your eyes to read the words.",
+        "fr": "Utilise tes yeux pour lire les mots.",
+        "section": "Les sens"
+      },
+      {
+        "en": "Bend your knees before you jump.",
+        "fr": "Plie les genoux avant de sauter.",
+        "section": "Le corps et le mouvement"
+      },
+      {
+        "en": "Stretch your arms above your head.",
+        "fr": "Étire tes bras au-dessus de ta tête.",
+        "section": "Le corps et le mouvement"
+      },
+      {
+        "en": "My shoulder hurts when I lift this box.",
+        "fr": "Mon épaule me fait mal quand je soulève cette boîte.",
+        "section": "Le corps et le mouvement"
+      },
+      {
+        "en": "The doctor checked my heartbeat.",
+        "fr": "Le médecin a vérifié les battements de mon cœur.",
+        "section": "Le corps et le mouvement"
+      },
+      {
+        "en": "Our lungs help us breathe.",
+        "fr": "Nos poumons nous aident à respirer.",
+        "section": "Le corps et le mouvement"
+      },
+      {
+        "en": "Brush your teeth twice a day.",
+        "fr": "Brosse-toi les dents deux fois par jour.",
+        "section": "Hygiène et santé"
+      },
+      {
+        "en": "Cover your mouth when you cough.",
+        "fr": "Couvre ta bouche quand tu tousses.",
+        "section": "Hygiène et santé"
+      },
+      {
+        "en": "Get enough sleep to feel rested.",
+        "fr": "Dors suffisamment pour te sentir reposé.",
+        "section": "Hygiène et santé"
+      },
+      {
+        "en": "Drink water after exercising.",
+        "fr": "Bois de l'eau après avoir fait de l'exercice.",
+        "section": "Hygiène et santé"
+      },
+      {
+        "en": "A healthy meal gives your body energy.",
+        "fr": "Un repas sain donne de l'énergie à ton corps.",
+        "section": "Hygiène et santé"
+      },
+      {
+        "en": "My cousin is taller than me.",
+        "fr": "Mon cousin est plus grand que moi.",
+        "section": "Décrire son corps"
+      },
+      {
+        "en": "She has a small scar on her hand.",
+        "fr": "Elle a une petite cicatrice sur la main.",
+        "section": "Décrire son corps"
+      },
+      {
+        "en": "Everyone has a different body shape.",
+        "fr": "Chaque personne a une morphologie différente.",
+        "section": "Décrire son corps"
+      },
+      {
+        "en": "The human body has many important parts.",
+        "fr": "Le corps humain possède plusieurs parties importantes.",
+        "section": "Décrire son corps"
+      },
+      {
+        "en": "Take care of your body every day.",
+        "fr": "Prends soin de ton corps chaque jour.",
+        "section": "Décrire son corps"
+      }
+    ]
+  },
+  {
+    "name": "Feelings & Emotions — Les émotions",
+    "items": [
+      {
+        "en": "I feel happy when I spend time with my friends.",
+        "fr": "Je me sens heureux quand je passe du temps avec mes amis.",
+        "section": "Exprimer ses émotions"
+      },
+      {
+        "en": "She is nervous before the school concert.",
+        "fr": "Elle est nerveuse avant le concert de l'école.",
+        "section": "Exprimer ses émotions"
+      },
+      {
+        "en": "He felt proud of his science project.",
+        "fr": "Il était fier de son projet scientifique.",
+        "section": "Exprimer ses émotions"
+      },
+      {
+        "en": "I am worried about tomorrow's test.",
+        "fr": "Je suis inquiet pour le contrôle de demain.",
+        "section": "Exprimer ses émotions"
+      },
+      {
+        "en": "They were surprised by the birthday party.",
+        "fr": "Ils ont été surpris par la fête d'anniversaire.",
+        "section": "Exprimer ses émotions"
+      },
+      {
+        "en": "I feel calm when I listen to music.",
+        "fr": "Je me sens calme quand j'écoute de la musique.",
+        "section": "Décrire son humeur"
+      },
+      {
+        "en": "My little brother gets excited about new games.",
+        "fr": "Mon petit frère est enthousiaste à propos des nouveaux jeux.",
+        "section": "Décrire son humeur"
+      },
+      {
+        "en": "She looks disappointed because it is raining.",
+        "fr": "Elle a l'air déçue parce qu'il pleut.",
+        "section": "Décrire son humeur"
+      },
+      {
+        "en": "He was embarrassed when he forgot his lines.",
+        "fr": "Il était gêné quand il a oublié son texte.",
+        "section": "Décrire son humeur"
+      },
+      {
+        "en": "I feel lonely when nobody is home.",
+        "fr": "Je me sens seul quand personne n'est à la maison.",
+        "section": "Décrire son humeur"
+      },
+      {
+        "en": "That loud noise frightened the baby.",
+        "fr": "Ce bruit fort a effrayé le bébé.",
+        "section": "Réagir aux situations"
+      },
+      {
+        "en": "I was relieved when I found my keys.",
+        "fr": "J'étais soulagé quand j'ai retrouvé mes clés.",
+        "section": "Réagir aux situations"
+      },
+      {
+        "en": "We were amazed by the beautiful view.",
+        "fr": "Nous étions émerveillés par la belle vue.",
+        "section": "Réagir aux situations"
+      },
+      {
+        "en": "She gets frustrated when the puzzle is difficult.",
+        "fr": "Elle est frustrée quand le casse-tête est difficile.",
+        "section": "Réagir aux situations"
+      },
+      {
+        "en": "I feel grateful for my family's help.",
+        "fr": "Je suis reconnaissant pour l'aide de ma famille.",
+        "section": "Réagir aux situations"
+      },
+      {
+        "en": "Sometimes I need time to understand my feelings.",
+        "fr": "Parfois, j'ai besoin de temps pour comprendre mes émotions.",
+        "section": "Parler de ses sentiments"
+      },
+      {
+        "en": "It is okay to ask someone for help.",
+        "fr": "Il est normal de demander de l'aide à quelqu'un.",
+        "section": "Parler de ses sentiments"
+      },
+      {
+        "en": "Talking about a problem can make you feel better.",
+        "fr": "Parler d'un problème peut aider à se sentir mieux.",
+        "section": "Parler de ses sentiments"
+      },
+      {
+        "en": "I don't want to hurt your feelings.",
+        "fr": "Je ne veux pas te blesser.",
+        "section": "Parler de ses sentiments"
+      },
+      {
+        "en": "He apologized because he felt sorry.",
+        "fr": "Il s'est excusé parce qu'il était désolé.",
+        "section": "Parler de ses sentiments"
+      },
+      {
+        "en": "Take a deep breath and count to ten.",
+        "fr": "Prends une grande inspiration et compte jusqu'à dix.",
+        "section": "Gérer ses émotions"
+      },
+      {
+        "en": "A short break helps me relax.",
+        "fr": "Une courte pause m'aide à me détendre.",
+        "section": "Gérer ses émotions"
+      },
+      {
+        "en": "I try to stay positive when things are difficult.",
+        "fr": "J'essaie de rester positif quand les choses sont difficiles.",
+        "section": "Gérer ses émotions"
+      },
+      {
+        "en": "You can be scared and still be brave.",
+        "fr": "Tu peux avoir peur et être courageux malgré tout.",
+        "section": "Gérer ses émotions"
+      },
+      {
+        "en": "A kind word can change someone's day.",
+        "fr": "Un mot gentil peut changer la journée de quelqu'un.",
+        "section": "Gérer ses émotions"
+      }
+    ]
+  },
+  {
+    "name": "Communication — La communication",
+    "items": [
+      {
+        "en": "Could you explain that again, please?",
+        "fr": "Pourrais-tu expliquer cela encore une fois, s'il te plaît ?",
+        "section": "Poser des questions"
+      },
+      {
+        "en": "What do you mean by this word?",
+        "fr": "Que veux-tu dire par ce mot ?",
+        "section": "Poser des questions"
+      },
+      {
+        "en": "Can you speak a little more slowly?",
+        "fr": "Peux-tu parler un peu plus lentement ?",
+        "section": "Poser des questions"
+      },
+      {
+        "en": "How do you spell your last name?",
+        "fr": "Comment épelles-tu ton nom de famille ?",
+        "section": "Poser des questions"
+      },
+      {
+        "en": "May I ask you a question?",
+        "fr": "Puis-je te poser une question ?",
+        "section": "Poser des questions"
+      },
+      {
+        "en": "I understand what you are saying.",
+        "fr": "Je comprends ce que tu dis.",
+        "section": "Écouter et répondre"
+      },
+      {
+        "en": "I didn't hear the last part.",
+        "fr": "Je n'ai pas entendu la dernière partie.",
+        "section": "Écouter et répondre"
+      },
+      {
+        "en": "Let me think about your question.",
+        "fr": "Laisse-moi réfléchir à ta question.",
+        "section": "Écouter et répondre"
+      },
+      {
+        "en": "That's an interesting point.",
+        "fr": "C'est un point de vue intéressant.",
+        "section": "Écouter et répondre"
+      },
+      {
+        "en": "I agree with you because you gave a good reason.",
+        "fr": "Je suis d'accord avec toi parce que tu as donné une bonne raison.",
+        "section": "Écouter et répondre"
+      },
+      {
+        "en": "First, let me introduce myself.",
+        "fr": "D'abord, laisse-moi me présenter.",
+        "section": "Participer à une conversation"
+      },
+      {
+        "en": "Can I add something to the discussion?",
+        "fr": "Puis-je ajouter quelque chose à la discussion ?",
+        "section": "Participer à une conversation"
+      },
+      {
+        "en": "Please wait until your classmate has finished speaking.",
+        "fr": "Attends que ton camarade ait fini de parler, s'il te plaît.",
+        "section": "Participer à une conversation"
+      },
+      {
+        "en": "We should take turns when we speak.",
+        "fr": "Nous devrions parler chacun notre tour.",
+        "section": "Participer à une conversation"
+      },
+      {
+        "en": "I would like to share my opinion.",
+        "fr": "J'aimerais partager mon opinion.",
+        "section": "Participer à une conversation"
+      },
+      {
+        "en": "Use simple words to explain your idea.",
+        "fr": "Utilise des mots simples pour expliquer ton idée.",
+        "section": "Communiquer clairement"
+      },
+      {
+        "en": "Look at the person you are speaking to.",
+        "fr": "Regarde la personne à qui tu parles.",
+        "section": "Communiquer clairement"
+      },
+      {
+        "en": "Speak loudly enough for everyone to hear.",
+        "fr": "Parle assez fort pour que tout le monde entende.",
+        "section": "Communiquer clairement"
+      },
+      {
+        "en": "A clear message is easier to understand.",
+        "fr": "Un message clair est plus facile à comprendre.",
+        "section": "Communiquer clairement"
+      },
+      {
+        "en": "You can show an example to help others understand.",
+        "fr": "Tu peux montrer un exemple pour aider les autres à comprendre.",
+        "section": "Communiquer clairement"
+      },
+      {
+        "en": "I sent you a message after school.",
+        "fr": "Je t'ai envoyé un message après l'école.",
+        "section": "Messages et présentations"
+      },
+      {
+        "en": "Please read the instructions before you reply.",
+        "fr": "Lis les consignes avant de répondre, s'il te plaît.",
+        "section": "Messages et présentations"
+      },
+      {
+        "en": "Our group will present its ideas tomorrow.",
+        "fr": "Notre groupe présentera ses idées demain.",
+        "section": "Messages et présentations"
+      },
+      {
+        "en": "Write your answer in a complete sentence.",
+        "fr": "Écris ta réponse dans une phrase complète.",
+        "section": "Messages et présentations"
+      },
+      {
+        "en": "Thank you for listening to my presentation.",
+        "fr": "Merci d'avoir écouté ma présentation.",
+        "section": "Messages et présentations"
+      }
+    ]
+  },
+  {
+    "name": "Technology — La technologie",
+    "items": [
+      {
+        "en": "I use a computer to write my homework.",
+        "fr": "J'utilise un ordinateur pour écrire mes devoirs.",
+        "section": "Les appareils numériques"
+      },
+      {
+        "en": "My phone battery is almost empty.",
+        "fr": "La batterie de mon téléphone est presque vide.",
+        "section": "Les appareils numériques"
+      },
+      {
+        "en": "The screen is too bright in the dark.",
+        "fr": "L'écran est trop lumineux dans le noir.",
+        "section": "Les appareils numériques"
+      },
+      {
+        "en": "Plug the tablet into the charger.",
+        "fr": "Branche la tablette au chargeur.",
+        "section": "Les appareils numériques"
+      },
+      {
+        "en": "I use a keyboard to type a message.",
+        "fr": "J'utilise un clavier pour taper un message.",
+        "section": "Les appareils numériques"
+      },
+      {
+        "en": "Ask an adult before visiting a new website.",
+        "fr": "Demande à un adulte avant de visiter un nouveau site Web.",
+        "section": "Utiliser Internet"
+      },
+      {
+        "en": "I search the Internet for information about animals.",
+        "fr": "Je cherche sur Internet des informations sur les animaux.",
+        "section": "Utiliser Internet"
+      },
+      {
+        "en": "This website has useful videos.",
+        "fr": "Ce site Web contient des vidéos utiles.",
+        "section": "Utiliser Internet"
+      },
+      {
+        "en": "Do not share your password with anyone.",
+        "fr": "Ne partage ton mot de passe avec personne.",
+        "section": "Utiliser Internet"
+      },
+      {
+        "en": "Check whether the information is reliable.",
+        "fr": "Vérifie si l'information est fiable.",
+        "section": "Utiliser Internet"
+      },
+      {
+        "en": "Save your work before closing the computer.",
+        "fr": "Enregistre ton travail avant de fermer l'ordinateur.",
+        "section": "Fichiers et applications"
+      },
+      {
+        "en": "Open the file from your folder.",
+        "fr": "Ouvre le fichier à partir de ton dossier.",
+        "section": "Fichiers et applications"
+      },
+      {
+        "en": "This application helps me practise English.",
+        "fr": "Cette application m'aide à pratiquer l'anglais.",
+        "section": "Fichiers et applications"
+      },
+      {
+        "en": "Download the picture only from a trusted source.",
+        "fr": "Télécharge l'image seulement à partir d'une source fiable.",
+        "section": "Fichiers et applications"
+      },
+      {
+        "en": "I forgot to update the application.",
+        "fr": "J'ai oublié de mettre à jour l'application.",
+        "section": "Fichiers et applications"
+      },
+      {
+        "en": "Take a break after looking at a screen for a long time.",
+        "fr": "Fais une pause après avoir regardé un écran longtemps.",
+        "section": "Sécurité et bonnes habitudes"
+      },
+      {
+        "en": "Never give your personal information to strangers online.",
+        "fr": "Ne donne jamais tes renseignements personnels à des inconnus en ligne.",
+        "section": "Sécurité et bonnes habitudes"
+      },
+      {
+        "en": "Use a strong password for your account.",
+        "fr": "Utilise un mot de passe solide pour ton compte.",
+        "section": "Sécurité et bonnes habitudes"
+      },
+      {
+        "en": "Tell an adult if a message makes you uncomfortable.",
+        "fr": "Parle à un adulte si un message te met mal à l'aise.",
+        "section": "Sécurité et bonnes habitudes"
+      },
+      {
+        "en": "Technology should help us learn and create.",
+        "fr": "La technologie devrait nous aider à apprendre et à créer.",
+        "section": "Sécurité et bonnes habitudes"
+      },
+      {
+        "en": "The robot can follow simple instructions.",
+        "fr": "Le robot peut suivre des consignes simples.",
+        "section": "Décrire la technologie"
+      },
+      {
+        "en": "A camera can take pictures and record videos.",
+        "fr": "Une caméra peut prendre des photos et enregistrer des vidéos.",
+        "section": "Décrire la technologie"
+      },
+      {
+        "en": "The Internet connects people around the world.",
+        "fr": "Internet relie les gens partout dans le monde.",
+        "section": "Décrire la technologie"
+      },
+      {
+        "en": "My headphones help me listen without disturbing others.",
+        "fr": "Mes écouteurs m'aident à écouter sans déranger les autres.",
+        "section": "Décrire la technologie"
+      },
+      {
+        "en": "We use technology responsibly at school.",
+        "fr": "Nous utilisons la technologie de façon responsable à l'école.",
+        "section": "Décrire la technologie"
+      }
+    ]
   }
 ]
