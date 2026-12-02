@@ -82,3 +82,5 @@ body.activity-focus #screen>h2{font-size:clamp(21px,4vw,29px);line-height:1.2}
 .match-count{font-weight:650;margin:8px 0}.match-status{min-height:2.5em;overflow-wrap:anywhere}.match-option:disabled:not(.match-done){opacity:.55;cursor:default}.match-option:focus-visible{outline:3px solid #284d95;outline-offset:2px}.match-option.match-wrong{border-color:#a21f29;text-decoration:underline}.match-option.match-done{text-decoration:underline;text-decoration-color:#18734d}
 
 .memory-total{margin:8px 0;font-weight:650}.memory-card:disabled.memory-revealed{opacity:1}.memory-card.memory-miss{text-decoration:underline}.memory-card:focus-visible{outline:3px solid #284d95;outline-offset:2px}.memory-next{margin:0 0 12px;white-space:normal;min-height:44px}
+
+.lot-activities{margin:16px 0}.lot-activity-card p{overflow-wrap:anywhere}.lot-activity-count{font-weight:650}.lot-activity-card button:disabled{opacity:.55;cursor:default}
