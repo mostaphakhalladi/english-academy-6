@@ -98,3 +98,5 @@ Version 3.5 : correction de dictée mieux positionnée sur mobile, focus clavier
 Version 3.6 : navigation clavier dans le mode concentration. Le titre de la nouvelle activité/question ou du résultat reçoit le focus sans ouvrir le clavier virtuel. La sortie remet le focus sur le mode sélectionné. Les règles de notation et les progrès restent inchangés.
 
 Version 3.7 : les révisions FSRS et les reprises d’erreurs des phrases et du vocabulaire affichent le nombre restant dans la sélection et proposent de réviser directement le lot suivant. Les échéances sont recalculées au démarrage, les filtres sont conservés et le calcul FSRS reste inchangé.
+
+Version 3.8 : accès direct aux quatre files de révision (phrases/mots, échéances/erreurs) depuis Accueil et Mon parcours. Les compteurs respectent la sélection et le profil actif. Les files vides sont désactivées, et les erreurs peuvent également être échues.
