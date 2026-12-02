@@ -128,3 +128,5 @@ Version 3.20 : reconstruction de phrases avec compteur, remise à zéro de la co
 Version 3.21 : lettres mélangées avec navigation clavier après ajout, retrait et remise à zéro ; correction détaillée persistante en cas d’erreur, passage manuel à la question suivante et avance automatique en cas de réussite. Les règles de progression FSRS restent identiques.
 
 Version 3.22 : correction détaillée persistante pour Écrire le mot, avec passage manuel après erreur. La réponse reste comparée sans tenir compte de la casse ; les apostrophes typographiques équivalentes sont acceptées et la correction affiche la forme normalisée. La dictée conserve sa validation stricte. Entrée pendant une composition de texte ne valide pas prématurément.
+
+Version 3.23 : option individuelle dans Mon espace pour conserver la correction des erreurs de QCM, écoute, mots manquants et révisions jusqu’à Question suivante. Par défaut, l’avance automatique existante est conservée. Les bonnes réponses avancent automatiquement et la reprise FSRS reste inchangée.
