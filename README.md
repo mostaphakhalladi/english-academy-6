@@ -90,3 +90,5 @@ Version 3.2 : couverture trilingue complète des 2 084 formes du dictionnaire. 4
 
 
 Version 3.3 : mode concentration unifié des sessions, sur mobile et ordinateur. Les menus, statistiques, réglages globaux et sauvegardes sont masqués pendant les exercices ; une commande de sortie reste visible en haut. Les résultats et sélections rétablissent l’interface normale. Le défilement natif, les fiches de mots, le clavier et la progression locale restent disponibles. Le jeu image → mot conserve son sélecteur de niveau propre à l’activité. Aucun plein écran navigateur forcé.
+
+Version 3.4 : dictées de phrases, de mots et ateliers oraux — correction caractère par caractère (casse, ponctuation, lettres et espaces internes), maintien de la correction jusqu’à « Question suivante » en cas d’erreur. Les bonnes réponses avancent automatiquement. Apostrophes droites et typographiques équivalentes, espaces périphériques ignorés. Les reprises et le suivi FSRS restent inchangés.

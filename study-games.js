@@ -11,4 +11,36 @@ function track(s,item,ok){if(!ok){s.attemptErrors++;s.pending.push(item);}if(s.r
 function retry(s){if(!s.pending.length)return false;s.q=[...new Set(s.pending)];s.pending=[];s.i=0;s.round++;s.answered=false;return true;}
 function progress(s){return (s.i+1)+' / '+s.q.length+(s.round>1?' · Reprise des erreurs (tour '+s.round+')':' · '+s.correct+' réussites · '+s.wrong+' erreurs');}
 function advance(anchor,fn,ok=true){setTimeout(()=>{if(anchor.isConnected)fn();},ok?650:1500);}
-g.StudyGames={spelling,group,board,initRetry,track,retry,progress,advance};})(globalThis);
+
+function dictationText(s){return String(s).normalize('NFC').replace(/[’‘]/g,"'").trim();}
+function dictationDiff(actual,expected){
+const a=Array.from(dictationText(actual)),b=Array.from(dictationText(expected)),n=a.length,m=b.length;
+const d=Array.from({length:n+1},()=>new Uint16Array(m+1));
+for(let i=n;i>=0;i--)for(let j=m;j>=0;j--){if(i===n)d[i][j]=m-j;else if(j===m)d[i][j]=n-i;else d[i][j]=a[i]===b[j]?d[i+1][j+1]:1+Math.min(d[i+1][j+1],d[i+1][j],d[i][j+1]);}
+const edits=[];let i=0,j=0;
+while(i<n||j<m){if(i<n&&j<m&&a[i]===b[j]){edits.push({kind:'same',actual:a[i++],expected:b[j++]});continue;}
+let kind,x='',y='',pos=j+1;
+if(i<n&&j<m&&d[i][j]===1+d[i+1][j+1]){x=a[i++];y=b[j++];kind='replace';}
+else if(j<m&&d[i][j]===1+d[i][j+1]){y=b[j++];kind='missing';}
+else{x=a[i++];kind='extra';}
+const category=x&&y&&x.toLowerCase()===y.toLowerCase()?'Majuscule/minuscule':/^\s$/.test(x)||/^\s$/.test(y)?'Espace':/[\p{P}\p{S}]/u.test(x+y)?'Ponctuation':'Lettre ou chiffre';
+edits.push({kind,actual:x,expected:y,pos,category});}
+return {ok:d[0][0]===0,edits};
+}
+function dictationCorrection(ctx,actual,expected,result,onNext){
+const panel=ctx.el('section',undefined,'dictation-correction'),heading=ctx.el('h3','Correction détaillée');panel.setAttribute('aria-label','Correction de la dictée');
+const given=ctx.el('p',undefined,'dictation-line'),model=ctx.el('p',undefined,'dictation-line');
+given.setAttribute('aria-label','Ta réponse');model.setAttribute('aria-label','Réponse correcte');
+const show=c=>c===' '?'␣':c==='\n'?'↵':c==='\t'?'⇥':c;
+for(const e of result.edits){if(e.kind==='same'){given.append(document.createTextNode(e.actual));model.append(document.createTextNode(e.expected));continue;}
+if(e.actual)given.append(ctx.el('span',show(e.actual),'dictation-wrong'));
+else given.append(ctx.el('span','▯','dictation-missing'));
+if(e.expected)model.append(ctx.el('span',show(e.expected),'dictation-right'));}
+const list=ctx.el('ul',undefined,'dictation-errors');
+for(const e of result.edits.filter(x=>x.kind!=='same')){const x='« '+show(e.actual)+' »',y='« '+show(e.expected)+' »';list.append(ctx.el('li',e.category+' — position '+e.pos+' : '+(e.kind==='missing'?'ajouter '+y:e.kind==='extra'?'retirer '+x:x+' → '+y)));}
+const next=ctx.button('Question suivante',()=>{if(next.disabled||!panel.isConnected)return;next.disabled=true;onNext();});
+panel.append(heading,ctx.el('strong','Ta réponse'),given,ctx.el('strong','Réponse correcte'),model,list,next);ctx.screen.append(panel);next.focus({preventScroll:true});panel.scrollIntoView({block:'nearest'});
+return panel;
+}
+
+g.StudyGames={spelling,group,board,initRetry,track,retry,progress,advance,dictationDiff,dictationCorrection};})(globalThis);
