@@ -102,3 +102,5 @@ Version 3.7 : les révisions FSRS et les reprises d’erreurs des phrases et du 
 Version 3.8 : accès direct aux quatre files de révision (phrases/mots, échéances/erreurs) depuis Accueil et Mon parcours. Les compteurs respectent la sélection et le profil actif. Les files vides sont désactivées, et les erreurs peuvent également être échues.
 
 Version 3.9 : les compteurs signalent les éléments à réviser hors sélection. Un bouton explicite permet de passer à tous les thèmes, sous-thèmes et niveaux du profil actif ; aucune révision ni préférence n’est modifiée avant ce choix. Les erreurs et échéances peuvent se recouper.
+
+Version 3.10 : reprise directe du dernier lot de phrases et du dernier lot de mots depuis Accueil et Mon parcours, même après un changement de thème. Le bouton restaure explicitement les filtres du lot et le curseur enregistré, sans modifier les résultats FSRS. Les lots invalides ne sont pas proposés.
