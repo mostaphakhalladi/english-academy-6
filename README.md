@@ -122,3 +122,5 @@ Version 3.17 : le QCM, le mémo et les associations de vocabulaire utilisent la 
 Version 3.18 : le mot manquant choisit un exemple contenant une seule occurrence du mot si possible, sinon indique explicitement que le même mot complète tous les espaces. Les exemples sans occurrence ne sont pas utilisés. Les choix et les résultats FSRS restent inchangés ; aucune phrase du catalogue n’est modifiée.
 
 Version 3.19 : reconstruction avec ordre exact des tuiles, majuscules et ponctuation comprises. Les tuiles identiques restent interchangeables ; le mélange ne présente pas directement la réponse lorsque plusieurs tuiles sont différentes. Les zones de construction et de choix sont nommées. Aucun changement du catalogue ni du calcul FSRS.
+
+Version 3.20 : reconstruction de phrases avec compteur, remise à zéro de la construction, focus clavier conservé lors des déplacements et correction par position qui reste visible jusqu’à Question suivante en cas d’erreur. La réussite avance automatiquement et les reprises FSRS restent inchangées.
