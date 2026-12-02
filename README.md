@@ -151,3 +151,5 @@ Version 3.31 : accès direct aux révisions interrompues depuis Accueil et Mon p
 Les lots de révision valides peuvent aussi être retirés individuellement depuis Accueil ou Mon parcours, après confirmation, sans supprimer les acquis FSRS.
 
 Version 3.32 : les lots non reprenables identifiables sont signalés dans une section repliable sur Accueil et Mon parcours. Ils ne peuvent pas être repris et peuvent être retirés individuellement après confirmation, sans modifier les progrès, préférences ou autres lots. Aucun nettoyage automatique.
+
+Version 3.33 : modifier la taille ou la direction après un résultat réaffiche la sélection de l’activité au lieu de conserver un écran de résultat périmé. Les changements de sélection interrompent la session courante sans modifier les réponses déjà enregistrées. La fermeture du vocabulaire invalide la session ; les réponses de QCM et de rappel ne peuvent pas être déclenchées depuis un écran détaché. La direction est fixée pour chaque session.
