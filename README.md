@@ -126,3 +126,5 @@ Version 3.19 : reconstruction avec ordre exact des tuiles, majuscules et ponctua
 Version 3.20 : reconstruction de phrases avec compteur, remise à zéro de la construction, focus clavier conservé lors des déplacements et correction par position qui reste visible jusqu’à Question suivante en cas d’erreur. La réussite avance automatiquement et les reprises FSRS restent inchangées.
 
 Version 3.21 : lettres mélangées avec navigation clavier après ajout, retrait et remise à zéro ; correction détaillée persistante en cas d’erreur, passage manuel à la question suivante et avance automatique en cas de réussite. Les règles de progression FSRS restent identiques.
+
+Version 3.22 : correction détaillée persistante pour Écrire le mot, avec passage manuel après erreur. La réponse reste comparée sans tenir compte de la casse ; les apostrophes typographiques équivalentes sont acceptées et la correction affiche la forme normalisée. La dictée conserve sa validation stricte. Entrée pendant une composition de texte ne valide pas prématurément.
