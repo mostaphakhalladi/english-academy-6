@@ -159,3 +159,5 @@ Version 3.34 : association de phrases et mots avec compteur des paires, groupes 
 Version 3.35 : mémo des paires avec compteur global actualisé, cartes verrouillées pendant la correction, affichage persistant des deux cartes non associées et bouton Cacher les deux cartes. Navigation clavier vers la prochaine carte disponible ; aucune notation FSRS avant le QCM de vérification, comme auparavant.
 
 Version 3.36 : les changements de filtres et la sortie du mode concentration préservent l’activité de vocabulaire choisie (tous les modes, y compris les jeux). Le focus clavier revient au bouton de cette activité. Retour à l’apprentissage par un clic explicite ; aucune reprise automatique des jeux non sauvegardés.
+
+Version 3.37 : rappel actif des phrases étudiées accessible depuis le QCM et immédiatement après un lot d’apprentissage. Le bouton Rappel actif de ce lot utilise exactement les phrases apprises dans ce lot, indépendamment de la taille du prochain lot. Auto-évaluation, reprises, score et progression FSRS partagés avec les autres exercices. Aucune réponse écrite conservée ; le mode QCM reste inchangé.
