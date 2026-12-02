@@ -130,3 +130,5 @@ Version 3.21 : lettres mélangées avec navigation clavier après ajout, retrait
 Version 3.22 : correction détaillée persistante pour Écrire le mot, avec passage manuel après erreur. La réponse reste comparée sans tenir compte de la casse ; les apostrophes typographiques équivalentes sont acceptées et la correction affiche la forme normalisée. La dictée conserve sa validation stricte. Entrée pendant une composition de texte ne valide pas prématurément.
 
 Version 3.23 : option individuelle dans Mon espace pour conserver la correction des erreurs de QCM, écoute, mots manquants et révisions jusqu’à Question suivante. Par défaut, l’avance automatique existante est conservée. Les bonnes réponses avancent automatiquement et la reprise FSRS reste inchangée.
+
+Version 3.24 : comparaison explicite de la réponse saisie avant révélation avec le modèle dans le rappel actif. Focus sur la comparaison, consignes adaptées à chaque direction, réponse mentale toujours possible. Aucun enregistrement du texte libre et aucune notation automatique avant auto-évaluation.
