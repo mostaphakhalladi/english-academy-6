@@ -132,3 +132,5 @@ Version 3.22 : correction détaillée persistante pour Écrire le mot, avec pass
 Version 3.23 : option individuelle dans Mon espace pour conserver la correction des erreurs de QCM, écoute, mots manquants et révisions jusqu’à Question suivante. Par défaut, l’avance automatique existante est conservée. Les bonnes réponses avancent automatiquement et la reprise FSRS reste inchangée.
 
 Version 3.24 : comparaison explicite de la réponse saisie avant révélation avec le modèle dans le rappel actif. Focus sur la comparaison, consignes adaptées à chaque direction, réponse mentale toujours possible. Aucun enregistrement du texte libre et aucune notation automatique avant auto-évaluation.
+
+Version 3.25 : choix entre QCM et rappel actif pour les mots en erreur et les révisions FSRS échues. Le rappel respecte le thème, le sous-thème, le niveau, la taille du lot et l’ordre des échéances. La reprise du lot suivant conserve la méthode choisie ; seule l’auto-évaluation enregistre une révision.
