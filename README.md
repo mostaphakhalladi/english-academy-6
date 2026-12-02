@@ -106,3 +106,5 @@ Version 3.9 : les compteurs signalent les éléments à réviser hors sélection
 Version 3.10 : reprise directe du dernier lot de phrases et du dernier lot de mots depuis Accueil et Mon parcours, même après un changement de thème. Le bouton restaure explicitement les filtres du lot et le curseur enregistré, sans modifier les résultats FSRS. Les lots invalides ne sont pas proposés.
 
 Version 3.11 : plusieurs lots interrompus sont conservés par profil et par sélection (thème, sous-thème, niveau pour les mots). La reprise choisit le lot exact ; terminer un lot ne supprime pas les autres. Les anciens lots uniques restent compatibles.
+
+Version 3.12 : retrait individuel et confirmé des lots interrompus depuis Accueil ou Mon parcours. Seul le curseur du lot est supprimé ; les acquis, les échéances FSRS, les filtres et les autres lots sont conservés.

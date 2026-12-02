@@ -58,3 +58,5 @@ body.activity-focus #screen>h2{font-size:clamp(21px,4vw,29px);line-height:1.2}
 .review-outside{color:#596982;font-size:.8rem;line-height:1.4}.review-all{width:100%;min-height:48px;margin-top:4px;overflow-wrap:anywhere}
 
 .resume-dashboard{border:1px solid #c6dfce;background:#f1faf4;border-radius:14px;padding:14px;margin:14px 0}.resume-dashboard h3{margin:0 0 8px}.resume-item{background:#fff;border:1px solid var(--border);border-radius:10px;padding:12px;margin-top:10px;overflow-wrap:anywhere}.resume-item p{margin:5px 0}.resume-item button{width:100%;min-height:48px}.resume-item .progress{margin:8px 0 12px}
+
+.resume-item .resume-discard{margin-top:6px;color:var(--muted);font-size:.85rem;min-height:44px}
