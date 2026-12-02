@@ -143,3 +143,6 @@ Version 3.28 : choix de révision unifié pour phrases et mots, avec description
 Les modifications de thème, sous-thème, taille de lot et direction conservent le mode de révision de vocabulaire (erreurs ou échéances).
 
 Version 3.29 : reprise des lots de révision interrompus (phrases/mots, erreurs/échéances), dans la même sélection et direction. Le curseur, le score, la méthode et les reprises sont enregistrés avec les progrès FSRS dans la même écriture. Aucun texte de réponse sauvegardé. Un lot dont les progrès associés ont changé ailleurs n’est pas proposé à la reprise ; un nouveau lot remplace le précédent de même type.
+
+Version 3.30 : plusieurs lots de révision interrompus coexistent par profil, type, sélection, direction et méthode. Les anciennes sauvegardes 3.29 restent lisibles sans migration destructive. Terminer un lot ne supprime que ce lot ; les lots qui partagent des éléments modifiés ailleurs ne sont pas proposés à la reprise. Un nouveau lot identique en sélection et méthode remplace l’ancien.
+Le récapitulatif d’importation indique également le nombre de lots de révision enregistrés (y compris ceux devenus obsolètes).
