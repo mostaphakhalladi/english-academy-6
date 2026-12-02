@@ -74,3 +74,5 @@ body.activity-focus #screen>h2{font-size:clamp(21px,4vw,29px);line-height:1.2}
 .recall-result{scroll-margin-top:85px;overflow-wrap:anywhere}.recall-result h3{margin:0 0 10px}.recall-given{white-space:pre-wrap;background:#f4f7fc;border:1px solid #dce4f0;border-radius:8px;padding:10px;color:#1b2941}.recall-result h3:focus-visible{outline:2px solid #284d95;outline-offset:4px;border-radius:4px}
 
 .review-methods{margin-top:16px;padding:14px;border:1px solid var(--border);border-radius:14px}.review-methods h3{margin:0 0 8px}.review-method-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px}.review-method-card{min-width:0;border:1px solid var(--border);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}.review-method-card h4,.review-method-card p{margin:0}.review-method-card button{margin-top:auto;white-space:normal;overflow-wrap:anywhere}.review-lot-size{font-weight:650}.review-audio-note{font-size:13px;margin-bottom:0}
+
+.review-resume{padding:14px;border:1px solid var(--border);border-radius:14px;margin:12px 0;background:#f4f7fc}.review-resume h3{margin:0 0 8px}

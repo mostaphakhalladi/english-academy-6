@@ -141,3 +141,5 @@ Version 3.27 : dictée proposée dans les révisions FSRS et les erreurs de phra
 
 Version 3.28 : choix de révision unifié pour phrases et mots, avec descriptions des trois méthodes, nombre d’éléments du prochain lot et rappel de la méthode lors de la continuation. Les boutons et les filtres existants restent disponibles ; aucune modification de la progression ni des échéances.
 Les modifications de thème, sous-thème, taille de lot et direction conservent le mode de révision de vocabulaire (erreurs ou échéances).
+
+Version 3.29 : reprise des lots de révision interrompus (phrases/mots, erreurs/échéances), dans la même sélection et direction. Le curseur, le score, la méthode et les reprises sont enregistrés avec les progrès FSRS dans la même écriture. Aucun texte de réponse sauvegardé. Un lot dont les progrès associés ont changé ailleurs n’est pas proposé à la reprise ; un nouveau lot remplace le précédent de même type.
