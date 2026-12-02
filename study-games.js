@@ -27,8 +27,8 @@ const category=x&&y&&x.toLowerCase()===y.toLowerCase()?'Majuscule/minuscule':/^\
 edits.push({kind,actual:x,expected:y,pos,category});}
 return {ok:d[0][0]===0,edits};
 }
-function dictationCorrection(ctx,actual,expected,result,onNext){
-const panel=ctx.el('section',undefined,'dictation-correction'),heading=ctx.el('h3','Correction détaillée');panel.setAttribute('aria-label','Correction de la dictée');heading.tabIndex=-1;
+function dictationCorrection(ctx,actual,expected,result,onNext,kind='dictation'){
+const panel=ctx.el('section',undefined,'dictation-correction'),heading=ctx.el('h3','Correction détaillée');panel.setAttribute('aria-label',kind==='letters'?'Correction du mot':'Correction de la dictée');heading.tabIndex=-1;
 const given=ctx.el('p',undefined,'dictation-line'),model=ctx.el('p',undefined,'dictation-line');
 given.setAttribute('aria-label','Ta réponse');model.setAttribute('aria-label','Réponse correcte');
 const show=c=>c===' '?'␣':c==='\n'?'↵':c==='\t'?'⇥':c;

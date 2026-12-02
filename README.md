@@ -124,3 +124,5 @@ Version 3.18 : le mot manquant choisit un exemple contenant une seule occurrence
 Version 3.19 : reconstruction avec ordre exact des tuiles, majuscules et ponctuation comprises. Les tuiles identiques restent interchangeables ; le mélange ne présente pas directement la réponse lorsque plusieurs tuiles sont différentes. Les zones de construction et de choix sont nommées. Aucun changement du catalogue ni du calcul FSRS.
 
 Version 3.20 : reconstruction de phrases avec compteur, remise à zéro de la construction, focus clavier conservé lors des déplacements et correction par position qui reste visible jusqu’à Question suivante en cas d’erreur. La réussite avance automatiquement et les reprises FSRS restent inchangées.
+
+Version 3.21 : lettres mélangées avec navigation clavier après ajout, retrait et remise à zéro ; correction détaillée persistante en cas d’erreur, passage manuel à la question suivante et avance automatique en cas de réussite. Les règles de progression FSRS restent identiques.
