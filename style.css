@@ -100,3 +100,5 @@ body.activity-focus #screen>h2{font-size:clamp(21px,4vw,29px);line-height:1.2}
 .pronunciation-dialog{width:min(620px,calc(100% - 24px));max-height:85dvh;overflow:auto;padding:16px;border:1px solid var(--border);border-radius:14px;box-sizing:border-box}.pronunciation-dialog::backdrop{background:#0007}.pronunciation-model{font-size:clamp(18px,4vw,24px);line-height:1.6;overflow-wrap:anywhere;white-space:pre-wrap}.pronunciation-dialog audio{width:100%;max-width:100%}.pronunciation-dialog .actions{flex-wrap:wrap;gap:8px}.pronunciation-dialog button,.pronunciation-trigger{min-height:44px;white-space:normal}.pronunciation-dialog audio[hidden]{display:none}.pronunciation-status{overflow-wrap:anywhere}
 
 .pronunciation-nav select{width:100%;min-width:0;font-size:16px}.pronunciation-trigger{max-width:100%}
+
+.pronunciation-progress{font-weight:650}.pronunciation-mark{margin:10px 6px 10px 0}.pronunciation-mark[aria-pressed=true]{border-color:var(--green)}.pronunciation-lots{margin-top:18px;border:1px solid var(--border);padding:14px;border-radius:12px}.pronunciation-lots button{min-height:44px;white-space:normal}
