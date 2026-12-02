@@ -50,3 +50,5 @@ body.activity-focus #screen>h2{font-size:clamp(21px,4vw,29px);line-height:1.2}
 .dictation-correction{scroll-margin-top:85px}.dictation-correction h3:focus{outline:2px solid #9b1823;outline-offset:4px;border-radius:3px}.dictation-summary,.dictation-legend{color:#596982;font-size:.9rem;margin:5px 0 12px}.dictation-legend{margin-bottom:4px}.dictation-errors{margin-top:6px}
 
 #screen>h2[tabindex='-1']{scroll-margin-top:85px}#screen>h2[tabindex='-1']:focus-visible{outline:2px solid #284d95;outline-offset:4px;border-radius:4px}
+
+.review-continuation{border:1px solid #cfdaeb;background:#f4f8ff;border-radius:12px;padding:14px;margin:14px 0}.review-continuation h3{margin:0 0 6px}.review-continuation p{margin:6px 0 12px}.review-continuation button{width:100%;min-height:48px}

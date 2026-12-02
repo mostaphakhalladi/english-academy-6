@@ -43,4 +43,5 @@ const total=result.edits.filter(e=>e.kind!=='same').length;panel.append(heading,
 return panel;
 }
 
-g.StudyGames={spelling,group,board,initRetry,track,retry,progress,advance,dictationDiff,dictationCorrection};})(globalThis);
+function reviewContinuation(ctx,mode,eligible,start,empty,kind){const n=eligible().length,box=ctx.el('section',undefined,'review-continuation');box.append(ctx.el('h3',mode==='due'?'Révisions restantes':'Erreurs restantes'),ctx.el('p',n?n+' '+kind+'(s) à revoir dans la sélection actuelle.':mode==='due'?'Aucune autre révision arrivée à échéance dans cette sélection.':'Toutes les erreurs de cette sélection sont corrigées.','muted'));if(n)box.append(ctx.button('Réviser le lot suivant',()=>{const items=eligible();if(items.length)start(items);else empty();}));ctx.screen.append(box);}
+g.StudyGames={spelling,group,board,initRetry,track,retry,progress,advance,dictationDiff,dictationCorrection,reviewContinuation};})(globalThis);

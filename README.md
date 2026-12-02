@@ -96,3 +96,5 @@ Version 3.4 : dictées de phrases, de mots et ateliers oraux — correction cara
 Version 3.5 : correction de dictée mieux positionnée sur mobile, focus clavier sur le titre de la correction, nombre de caractères à corriger et légende des symboles. L’atelier oral évite d’afficher deux fois la réponse avant la correction détaillée. Les règles de notation et le FSRS sont inchangés.
 
 Version 3.6 : navigation clavier dans le mode concentration. Le titre de la nouvelle activité/question ou du résultat reçoit le focus sans ouvrir le clavier virtuel. La sortie remet le focus sur le mode sélectionné. Les règles de notation et les progrès restent inchangés.
+
+Version 3.7 : les révisions FSRS et les reprises d’erreurs des phrases et du vocabulaire affichent le nombre restant dans la sélection et proposent de réviser directement le lot suivant. Les échéances sont recalculées au démarrage, les filtres sont conservés et le calcul FSRS reste inchangé.
