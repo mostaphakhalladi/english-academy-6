@@ -12,4 +12,6 @@ function review(old,correct,now=new Date()){const x={...entry(),...old,studied:t
 const due=(x,now=Date.now())=>!!x?.studied&&!!x.card&&new Date(x.card.due).getTime()<=now;
 const mastered=x=>!!x&&x.streak>=3&&x.card?.state===g.FSRS.State.Review;
 function parsePack(name,raw){const items=[];let section='Général';for(const line of raw.split(/\r?\n/)){const head=line.match(/^#+\s+(.*)$/);if(head){section=head[1].replace(/^\d+\.\s*/,'').trim();continue;}const clean=line.replace(/^\s*\d+\.\s*/,'').replace(/\*\*/g,'').trim();const m=clean.match(/^(.+?)\s+(?:—|–|\|)\s+(.+)$/);if(m&&m[1].length<300&&m[2].length<500)items.push({en:m[1].trim(),fr:m[2].trim(),section});}return {name,items};}
-g.Academy={normalize,idFor,catalog,shuffle,quiz,entry,review,due,mastered,parsePack};})(globalThis);
+function normalizedMeaning(s){return s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,'').replace(/\([^)]*\)/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();}
+function senses(s){return new Set(s.split(/[;,]/).map(normalizedMeaning).filter(Boolean));}
+g.Academy={senses,normalize,idFor,catalog,shuffle,quiz,entry,review,due,mastered,parsePack};})(globalThis);

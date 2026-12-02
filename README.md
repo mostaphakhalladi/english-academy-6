@@ -116,3 +116,5 @@ Version 3.14 : protection des onglets obsolètes. Lorsqu’un autre onglet modif
 Version 3.15 : écritures sérialisées par Web Locks sur les navigateurs compatibles, comparaison de la version persistée sous verrou et export des copies obsolètes. Une fermeture pendant une écriture en attente déclenche la protection native du navigateur. En l’absence de Web Locks, la protection par comparaison de 3.14 reste active. Aucun rapprochement automatique des copies.
 
 Version 3.16 : état visible des sauvegardes en attente ou en échec, nouvelle tentative et export des données non enregistrées pendant les activités. Les échecs restent signalés jusqu’à une écriture réussie. La protection native avant fermeture dépend du navigateur.
+
+Version 3.17 : le QCM, le mémo et les associations de vocabulaire utilisent la même règle prudente de détection des sens français communs, en ignorant les précisions entre parenthèses et les accents pour filtrer les distracteurs. Aucune traduction ni donnée de progression n’est modifiée. Les cas incompatibles sont présentés dans un groupe suivant ou individuellement.
