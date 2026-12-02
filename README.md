@@ -134,3 +134,5 @@ Version 3.23 : option individuelle dans Mon espace pour conserver la correction 
 Version 3.24 : comparaison explicite de la réponse saisie avant révélation avec le modèle dans le rappel actif. Focus sur la comparaison, consignes adaptées à chaque direction, réponse mentale toujours possible. Aucun enregistrement du texte libre et aucune notation automatique avant auto-évaluation.
 
 Version 3.25 : choix entre QCM et rappel actif pour les mots en erreur et les révisions FSRS échues. Le rappel respecte le thème, le sous-thème, le niveau, la taille du lot et l’ordre des échéances. La reprise du lot suivant conserve la méthode choisie ; seule l’auto-évaluation enregistre une révision.
+
+Version 3.26 : rappel actif également disponible dans les révisions de phrases et les erreurs de phrases. Comparaison avec le modèle et les variantes du catalogue, auto-évaluation manuelle, texte libre non enregistré, méthode conservée entre lots. Le QCM reste disponible.
