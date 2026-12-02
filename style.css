@@ -84,3 +84,5 @@ body.activity-focus #screen>h2{font-size:clamp(21px,4vw,29px);line-height:1.2}
 .memory-total{margin:8px 0;font-weight:650}.memory-card:disabled.memory-revealed{opacity:1}.memory-card.memory-miss{text-decoration:underline}.memory-card:focus-visible{outline:3px solid #284d95;outline-offset:2px}.memory-next{margin:0 0 12px;white-space:normal;min-height:44px}
 
 .lot-activities{margin:16px 0}.lot-activity-card p{overflow-wrap:anywhere}.lot-activity-count{font-weight:650}.lot-activity-card button:disabled{opacity:.55;cursor:default}
+
+.completed-older{margin-top:12px;overflow-wrap:anywhere}.completed-older summary{cursor:pointer;font-weight:650;padding:10px 0}.completed-older .completed-item{margin-top:8px}
