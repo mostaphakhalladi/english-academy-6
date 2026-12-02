@@ -78,3 +78,5 @@ body.activity-focus #screen>h2{font-size:clamp(21px,4vw,29px);line-height:1.2}
 .review-resume{padding:14px;border:1px solid var(--border);border-radius:14px;margin:12px 0;background:#f4f7fc}.review-resume h3{margin:0 0 8px}
 
 .review-stale-list{margin-top:12px;border-top:1px solid var(--border);padding-top:12px;overflow-wrap:anywhere}.review-stale-list summary{cursor:pointer;font-weight:650;padding:8px 0}.review-stale-item{padding:10px;border:1px solid var(--border);border-radius:10px;margin:8px 0}.review-stale-item p{margin:6px 0}.review-stale-item button{width:100%;white-space:normal}
+
+.match-count{font-weight:650;margin:8px 0}.match-status{min-height:2.5em;overflow-wrap:anywhere}.match-option:disabled:not(.match-done){opacity:.55;cursor:default}.match-option:focus-visible{outline:3px solid #284d95;outline-offset:2px}.match-option.match-wrong{border-color:#a21f29;text-decoration:underline}.match-option.match-done{text-decoration:underline;text-decoration-color:#18734d}

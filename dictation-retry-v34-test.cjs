@@ -4,7 +4,7 @@ const assert=require('node:assert/strict'),{chromium}=require('playwright-core')
 const c=await b.newContext({viewport:{width:320,height:568},isMobile:true,hasTouch:true}),p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
 await p.addInitScript(()=>{window.spoken=[];Math.random=()=>.99999;Object.defineProperty(window.speechSynthesis,'speak',{value:u=>window.spoken.push(u.text)});Object.defineProperty(window.speechSynthesis,'cancel',{value:()=>{}});});
 await p.goto(process.env.TEST_URL||'http://127.0.0.1:18796/');await p.locator('#stats .stat b').first().waitFor();
-assert.match(await p.locator('footer').innerText(),/Version 3\.33/);
+assert.match(await p.locator('footer').innerText(),/Version 3\.34/);
 const btn=n=>p.getByRole('button',{name:n,exact:true}),input=p.getByRole('textbox',{name:'Écris la phrase anglaise'}),spoken=()=>persisted(p,()=>spoken.at(-1)),count=()=>persisted(p,()=>spoken.length),progress=()=>persisted(p,()=>JSON.parse(localStorage.getItem('english-academy-6-v1')).profiles.p1.progress);
 const cards=await p.evaluate(async()=>Academy.catalog(await(await fetch('catalog.json')).json()));
 await p.locator('#theme').selectOption({label:'At School — À l’école'});await p.locator('[data-mode=learn]').click();await btn('Commencer un lot de 10').click();
