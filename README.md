@@ -157,3 +157,5 @@ Version 3.33 : modifier la taille ou la direction après un résultat réaffiche
 Version 3.34 : association de phrases et mots avec compteur des paires, groupes accessibles, traductions désactivées avant sélection, annulation par second clic et retour clavier vers la prochaine paire. Une erreur reste visible jusqu’au prochain choix ; la première tentative par élément reste la seule notée dans chaque tour, avec reprise FSRS des erreurs inchangée.
 
 Version 3.35 : mémo des paires avec compteur global actualisé, cartes verrouillées pendant la correction, affichage persistant des deux cartes non associées et bouton Cacher les deux cartes. Navigation clavier vers la prochaine carte disponible ; aucune notation FSRS avant le QCM de vérification, comme auparavant.
+
+Version 3.36 : les changements de filtres et la sortie du mode concentration préservent l’activité de vocabulaire choisie (tous les modes, y compris les jeux). Le focus clavier revient au bouton de cette activité. Retour à l’apprentissage par un clic explicite ; aucune reprise automatique des jeux non sauvegardés.
