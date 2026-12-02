@@ -149,3 +149,5 @@ Le récapitulatif d’importation indique également le nombre de lots de révis
 
 Version 3.31 : accès direct aux révisions interrompues depuis Accueil et Mon parcours, avec type, méthode, sélection, direction, nombre de questions restantes et score. La reprise restaure les filtres et le curseur ; seuls les lots valides du profil courant sont affichés. Aucun changement du moteur FSRS.
 Les lots de révision valides peuvent aussi être retirés individuellement depuis Accueil ou Mon parcours, après confirmation, sans supprimer les acquis FSRS.
+
+Version 3.32 : les lots non reprenables identifiables sont signalés dans une section repliable sur Accueil et Mon parcours. Ils ne peuvent pas être repris et peuvent être retirés individuellement après confirmation, sans modifier les progrès, préférences ou autres lots. Aucun nettoyage automatique.
