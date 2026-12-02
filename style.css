@@ -102,3 +102,5 @@ body.activity-focus #screen>h2{font-size:clamp(21px,4vw,29px);line-height:1.2}
 .pronunciation-nav select{width:100%;min-width:0;font-size:16px}.pronunciation-trigger{max-width:100%}
 
 .pronunciation-progress{font-weight:650}.pronunciation-mark{margin:10px 6px 10px 0}.pronunciation-mark[aria-pressed=true]{border-color:var(--green)}.pronunciation-lots{margin-top:18px;border:1px solid var(--border);padding:14px;border-radius:12px}.pronunciation-lots button{min-height:44px;white-space:normal}
+
+.pronunciation-resume{margin-top:12px;padding:12px;border:1px solid var(--border);border-radius:10px;overflow-wrap:anywhere}.pronunciation-resume button{margin:4px 4px 0 0}
