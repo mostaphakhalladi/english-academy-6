@@ -1,0 +1,8 @@
+const assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm');
+const ctx={Academy:{}};vm.runInNewContext(fs.readFileSync('study-games.js','utf8'),ctx);const diff=ctx.StudyGames.dictationDiff,normalize=s=>s.normalize('NFC').replace(/[’‘]/g,"'").trim();
+const packs=require('./catalog.json'),vocab=require('./vocabulary.json'),oral=require('./oral.json');
+const entries=[...packs.flatMap(p=>p.items.map(x=>x.en)),...vocab.map(x=>x.word),...oral.dictations.flatMap(x=>x.items.map(q=>q.en))];
+let checks=0,mutations=0;
+function check(a,b,ok,distance){const r=diff(a,b);assert.equal(r.ok,ok,JSON.stringify({a,b}));assert.equal(r.edits.map(e=>e.actual).join(''),normalize(a));assert.equal(r.edits.map(e=>e.expected).join(''),normalize(b));if(distance!==undefined)assert.equal(r.edits.filter(e=>e.kind!=='same').length,distance,JSON.stringify({a,b}));checks++;}
+for(const s of new Set(entries)){assert.ok(typeof s==='string'&&s.trim());check(s,s,true,0);check(' '+s+' ',s,true,0);check(s+'!',s,false,1);mutations++;const a=Array.from(normalize(s)),i=a.findIndex(c=>/[a-z]/i.test(c));if(i>=0){const alt=a.slice();alt[i]=/[a-z]/.test(a[i])?a[i].toUpperCase():a[i].toLowerCase();check(alt.join(''),s,false,1);mutations++;if(a.length>1){const del=a.slice();del.splice(i,1);if(del.join('').trim()===del.join('')){check(del.join(''),s,false,1);mutations++;}}}}
+console.log('PASS '+checks+' exact catalog comparisons; '+mutations+' injected errors; '+new Set(entries).size+' unique phrases and words; both corrected strings reconstructed without loss');

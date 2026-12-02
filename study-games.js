@@ -28,7 +28,7 @@ edits.push({kind,actual:x,expected:y,pos,category});}
 return {ok:d[0][0]===0,edits};
 }
 function dictationCorrection(ctx,actual,expected,result,onNext){
-const panel=ctx.el('section',undefined,'dictation-correction'),heading=ctx.el('h3','Correction détaillée');panel.setAttribute('aria-label','Correction de la dictée');
+const panel=ctx.el('section',undefined,'dictation-correction'),heading=ctx.el('h3','Correction détaillée');panel.setAttribute('aria-label','Correction de la dictée');heading.tabIndex=-1;
 const given=ctx.el('p',undefined,'dictation-line'),model=ctx.el('p',undefined,'dictation-line');
 given.setAttribute('aria-label','Ta réponse');model.setAttribute('aria-label','Réponse correcte');
 const show=c=>c===' '?'␣':c==='\n'?'↵':c==='\t'?'⇥':c;
@@ -39,7 +39,7 @@ if(e.expected)model.append(ctx.el('span',show(e.expected),'dictation-right'));}
 const list=ctx.el('ul',undefined,'dictation-errors');
 for(const e of result.edits.filter(x=>x.kind!=='same')){const x='« '+show(e.actual)+' »',y='« '+show(e.expected)+' »';list.append(ctx.el('li',e.category+' — position '+e.pos+' : '+(e.kind==='missing'?'ajouter '+y:e.kind==='extra'?'retirer '+x:x+' → '+y)));}
 const next=ctx.button('Question suivante',()=>{if(next.disabled||!panel.isConnected)return;next.disabled=true;onNext();});
-panel.append(heading,ctx.el('strong','Ta réponse'),given,ctx.el('strong','Réponse correcte'),model,list,next);ctx.screen.append(panel);next.focus({preventScroll:true});panel.scrollIntoView({block:'nearest'});
+const total=result.edits.filter(e=>e.kind!=='same').length;panel.append(heading,ctx.el('p',total+' correction'+(total>1?'s':'')+' à observer avant de continuer.','dictation-summary'),ctx.el('strong','Ta réponse'),given,ctx.el('strong','Réponse correcte'),model,ctx.el('p','▯ = caractère manquant · ␣ = espace','dictation-legend'),list,next);ctx.screen.append(panel);heading.focus({preventScroll:true});panel.scrollIntoView({block:'start'});
 return panel;
 }
 
