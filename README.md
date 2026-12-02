@@ -110,3 +110,5 @@ Version 3.11 : plusieurs lots interrompus sont conservés par profil et par sél
 Version 3.12 : retrait individuel et confirmé des lots interrompus depuis Accueil ou Mon parcours. Seul le curseur du lot est supprimé ; les acquis, les échéances FSRS, les filtres et les autres lots sont conservés.
 
 Version 3.13 : validation des sauvegardes importées avant remplacement, résumé des profils, lots et packs dans la confirmation, refus sans écraser les données si le stockage local échoue. Le format JSON existant est conservé.
+
+Version 3.14 : protection des onglets obsolètes. Lorsqu’un autre onglet modifie les données, la sauvegarde de l’ancienne copie est suspendue ; elle peut être exportée séparément avant rechargement. La comparaison avant écriture complète la notification storage ; ce mécanisme ne fusionne pas les copies et ne constitue pas un verrou transactionnel multi-onglets.
