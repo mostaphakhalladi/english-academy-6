@@ -88,3 +88,5 @@ body.activity-focus #screen>h2{font-size:clamp(21px,4vw,29px);line-height:1.2}
 .completed-older{margin-top:12px;overflow-wrap:anywhere}.completed-older summary{cursor:pointer;font-weight:650;padding:10px 0}.completed-older .completed-item{margin-top:8px}
 
 .completed-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.completed-filters label{min-width:0;margin:0;font-size:.9rem}.completed-filters select,.completed-filters input{width:100%;min-width:0;font-size:16px}.completed-filters button{grid-column:1/-1;min-height:44px}.completed-count{margin:8px 0}@media(max-width:380px){.completed-filters{grid-template-columns:1fr}}
+
+.filter-info{grid-column:1/-1;margin:0;font-size:.85rem;overflow-wrap:anywhere}
