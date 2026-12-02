@@ -1,7 +1,8 @@
+const {persisted}=require('./test-storage-sync.cjs');
 const assert=require('node:assert/strict'),{chromium}=require('playwright-core');
 (async()=>{const b=await chromium.launch({channel:'msedge',headless:true});try{
 const c=await b.newContext({viewport:{width:360,height:640},isMobile:true,hasTouch:true}),p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));await p.addInitScript(()=>{window.spoken=[];Math.random=()=>.99999;Object.defineProperty(window.speechSynthesis,'speak',{value:u=>window.spoken.push(u.text)});Object.defineProperty(window.speechSynthesis,'cancel',{value:()=>{}});});
-const btn=n=>p.getByRole('button',{name:n,exact:true}),state=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('english-academy-6-v1'))),boot=()=>p.locator('#stats .stat b').first().waitFor(),input=p.getByRole('textbox',{name:'Écris la phrase anglaise'});
+const btn=n=>p.getByRole('button',{name:n,exact:true}),state=()=>persisted(p,()=>JSON.parse(localStorage.getItem('english-academy-6-v1'))),boot=()=>p.locator('#stats .stat b').first().waitFor(),input=p.getByRole('textbox',{name:'Écris la phrase anglaise'});
 await p.goto(process.env.TEST_URL||'http://127.0.0.1:18796/');await boot();
 await p.locator('#theme').selectOption({label:'At School — À l’école'});await p.locator('[data-mode=learn]').click();await btn('Commencer un lot de 10').click();for(let i=0;i<10;i++)await btn(i===9?'Terminer le lot':'Suivante').click();
 await btn('Dictée de ce lot').click();const cards=await p.evaluate(async()=>Academy.catalog(await(await fetch('catalog.json')).json()));const phrase=await p.evaluate(()=>spoken.at(-1)),card=cards.find(x=>x.en===phrase);

@@ -112,3 +112,5 @@ Version 3.12 : retrait individuel et confirmé des lots interrompus depuis Accue
 Version 3.13 : validation des sauvegardes importées avant remplacement, résumé des profils, lots et packs dans la confirmation, refus sans écraser les données si le stockage local échoue. Le format JSON existant est conservé.
 
 Version 3.14 : protection des onglets obsolètes. Lorsqu’un autre onglet modifie les données, la sauvegarde de l’ancienne copie est suspendue ; elle peut être exportée séparément avant rechargement. La comparaison avant écriture complète la notification storage ; ce mécanisme ne fusionne pas les copies et ne constitue pas un verrou transactionnel multi-onglets.
+
+Version 3.15 : écritures sérialisées par Web Locks sur les navigateurs compatibles, comparaison de la version persistée sous verrou et export des copies obsolètes. Une fermeture pendant une écriture en attente déclenche la protection native du navigateur. En l’absence de Web Locks, la protection par comparaison de 3.14 reste active. Aucun rapprochement automatique des copies.
