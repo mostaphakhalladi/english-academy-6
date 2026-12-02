@@ -62,3 +62,7 @@ body.activity-focus #screen>h2{font-size:clamp(21px,4vw,29px);line-height:1.2}
 .resume-item .resume-discard{margin-top:6px;color:var(--muted);font-size:.85rem;min-height:44px}
 
 .storage-conflict{max-width: min(480px, calc(100vw - 24px))}.storage-conflict button{display:block;width:100%;margin-top:10px;min-height:48px}
+
+.save-status{padding:8px 12px;background:#edf3ff;color:#203b72;border:1px solid #cfdaeb;border-radius:10px;margin:8px 0;font-size:14px}.save-status[hidden],#save-actions[hidden]{display:none}.save-status p{margin:0}.save-status.failed{background:#fff2cb;color:#644400;border-color:#dfc57d}.save-status #save-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.save-status #save-actions button{flex:1;min-width:0;overflow-wrap:anywhere}
+
+.save-status #save-actions[hidden]{display:none}
