@@ -138,3 +138,6 @@ Version 3.25 : choix entre QCM et rappel actif pour les mots en erreur et les r�
 Version 3.26 : rappel actif également disponible dans les révisions de phrases et les erreurs de phrases. Comparaison avec le modèle et les variantes du catalogue, auto-évaluation manuelle, texte libre non enregistré, méthode conservée entre lots. Le QCM reste disponible.
 
 Version 3.27 : dictée proposée dans les révisions FSRS et les erreurs de phrases ou de mots. Même sélection, même ordre des échéances et reprise de la méthode au lot suivant. La dictée conserve sa correction stricte et détaillée, avec passage manuel après erreur et automatique après réussite. La direction de traduction reste sans effet pour cette modalité audio anglaise.
+
+Version 3.28 : choix de révision unifié pour phrases et mots, avec descriptions des trois méthodes, nombre d’éléments du prochain lot et rappel de la méthode lors de la continuation. Les boutons et les filtres existants restent disponibles ; aucune modification de la progression ni des échéances.
+Les modifications de thème, sous-thème, taille de lot et direction conservent le mode de révision de vocabulaire (erreurs ou échéances).
