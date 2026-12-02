@@ -108,3 +108,5 @@ Version 3.10 : reprise directe du dernier lot de phrases et du dernier lot de mo
 Version 3.11 : plusieurs lots interrompus sont conservés par profil et par sélection (thème, sous-thème, niveau pour les mots). La reprise choisit le lot exact ; terminer un lot ne supprime pas les autres. Les anciens lots uniques restent compatibles.
 
 Version 3.12 : retrait individuel et confirmé des lots interrompus depuis Accueil ou Mon parcours. Seul le curseur du lot est supprimé ; les acquis, les échéances FSRS, les filtres et les autres lots sont conservés.
+
+Version 3.13 : validation des sauvegardes importées avant remplacement, résumé des profils, lots et packs dans la confirmation, refus sans écraser les données si le stockage local échoue. Le format JSON existant est conservé.
