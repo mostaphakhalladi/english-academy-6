@@ -146,3 +146,6 @@ Version 3.29 : reprise des lots de révision interrompus (phrases/mots, erreurs/
 
 Version 3.30 : plusieurs lots de révision interrompus coexistent par profil, type, sélection, direction et méthode. Les anciennes sauvegardes 3.29 restent lisibles sans migration destructive. Terminer un lot ne supprime que ce lot ; les lots qui partagent des éléments modifiés ailleurs ne sont pas proposés à la reprise. Un nouveau lot identique en sélection et méthode remplace l’ancien.
 Le récapitulatif d’importation indique également le nombre de lots de révision enregistrés (y compris ceux devenus obsolètes).
+
+Version 3.31 : accès direct aux révisions interrompues depuis Accueil et Mon parcours, avec type, méthode, sélection, direction, nombre de questions restantes et score. La reprise restaure les filtres et le curseur ; seuls les lots valides du profil courant sont affichés. Aucun changement du moteur FSRS.
+Les lots de révision valides peuvent aussi être retirés individuellement depuis Accueil ou Mon parcours, après confirmation, sans supprimer les acquis FSRS.
