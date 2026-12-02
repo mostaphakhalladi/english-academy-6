@@ -171,3 +171,5 @@ Version 3.40 : sauvegarde du dernier lot terminé de phrases et du dernier lot t
 Version 3.41 : dernier lot terminé conservé pour chaque combinaison de thème, sous-thème et (vocabulaire) niveau. Les champs singleton 3.40 sont compatibles, les autres sélections sont archivées. Un lot terminé de même sélection remplace seulement son précédent. Deux entrées visibles, autres lots dans une section repliable. Les sauvegardes incluent les archives ; aucun changement des acquis ni du FSRS.
 
 Version 3.42 : retrait individuel d’un lot appris depuis Accueil ou Mon parcours, après confirmation. Ce retrait ne supprime que le raccourci sauvegardé. Le lot précédent du même type devient visible si le dernier est retiré. Les acquis, scores, révisions FSRS, préférences et lots interrompus restent intacts.
+
+Version 3.43 : filtres locaux des lots appris par type, thème, niveau et recherche sans distinction d’accent sur les thèmes et sous-thèmes. Le filtrage déplie les résultats correspondants sans modifier les préférences d’apprentissage ni les données sauvegardées. Les filtres reviennent à zéro lors d’un changement de page ou de profil.
