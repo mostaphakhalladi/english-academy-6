@@ -54,3 +54,5 @@ body.activity-focus #screen>h2{font-size:clamp(21px,4vw,29px);line-height:1.2}
 .review-continuation{border:1px solid #cfdaeb;background:#f4f8ff;border-radius:12px;padding:14px;margin:14px 0}.review-continuation h3{margin:0 0 6px}.review-continuation p{margin:6px 0 12px}.review-continuation button{width:100%;min-height:48px}
 
 .review-dashboard{border:1px solid #cfdaeb;background:#f4f8ff;border-radius:14px;padding:14px;margin:14px 0}.review-dashboard h3{margin:0 0 6px}.review-dashboard p{margin:6px 0 12px}.review-dashboard-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.review-dashboard-item{background:#fff;border:1px solid var(--border);border-radius:10px;padding:10px;min-width:0;display:flex;flex-direction:column;gap:6px}.review-dashboard-item strong{font-size:24px}.review-dashboard-item button{width:100%;flex:1;overflow-wrap:anywhere;padding:8px;font-size:14px}
+
+.review-outside{color:#596982;font-size:.8rem;line-height:1.4}.review-all{width:100%;min-height:48px;margin-top:4px;overflow-wrap:anywhere}
