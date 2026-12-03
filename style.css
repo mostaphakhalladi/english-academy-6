@@ -106,3 +106,5 @@ body.activity-focus #screen>h2{font-size:clamp(21px,4vw,29px);line-height:1.2}
 .pronunciation-resume{margin-top:12px;padding:12px;border:1px solid var(--border);border-radius:10px;overflow-wrap:anywhere}.pronunciation-resume button{margin:4px 4px 0 0}
 
 .pronunciation-dashboard{margin:16px 0;border:1px solid var(--border);border-radius:12px;padding:14px;overflow-wrap:anywhere}.pronunciation-dashboard[hidden]{display:none!important}
+
+.listrow:has(.pronunciation-trigger){flex-wrap:wrap}.listrow:has(.pronunciation-trigger)>div:first-child{flex:1 1 100%;min-width:0}.dictation-correction .pronunciation-trigger,.choice-correction .pronunciation-trigger,.order-correction .pronunciation-trigger{margin:6px 6px 6px 0}
